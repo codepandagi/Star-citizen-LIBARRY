@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-05",
+  "changes": [
+    "RSI同步不再依赖旧版机库侧栏的账号标签；只读查询accountDashboard.account.nickname，扫描前、两类扫描结束及复核完成后检查同账号。",
+    "页面条目残缺、账号切换、无法确认空列表或无法识别既有船礼包内容时，保留原库存和人工成本。书签版本3需替换旧书签才能运行新版代码。",
+    "蓝图产出使用原生可折叠区域，保留本次浏览的展开状态，展开时取消子列表固定高度。",
+    "机库充能灯条整组共用呼吸动画，已亮段保持同色同光晕，避免各段亮起时间造成动画相位不同。减弱动态效果时关闭呼吸。",
+    "资料库模糊建议与空结果建议回填原搜索框，沿用筛选重新检索；普通资料卡仍跳转详情。"
+  ],
+  "identity_reference": {
+    "url": "https://github.com/waibcam/RSI_Companion/blob/v3/packages/shared/src/rsi/dashboard.ts",
+    "acquired_at": "2026-11-05",
+    "scope": "核对公开开源实现中RSI /graphql AccountDashboard只读查询与nickname字段；本站仅请求账号昵称，未复制原项目实现。未访问用户私有账户进行验收。"
+  },
+  "validation": {
+    "scope": "本地模拟账号与分页、真实资料库建议数据、API和源码回归",
+    "browser": "blocked",
+    "browser_reason": "Windows浏览器控制工具不能可靠识别当前网址，自动操作停止；未完成本轮目视或真实RSI登录验证。"
+  },
+  "data_boundary": "此轮界面和同步适配不构成游戏数据更新；私有库存、账号昵称、凭据不进入此审计或交付包。"
+}

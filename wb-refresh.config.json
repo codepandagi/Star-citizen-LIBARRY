@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "normal_interval_ms": 21600000,
+  "event_interval_ms": 1800000,
+  "host_delay_ms": 15000,
+  "max_requests_per_run": 3,
+  "timeout_ms": 20000,
+  "max_bytes": 1572864,
+  "robots_ttl_ms": 86400000,
+  "cadence_timezone": "UTC",
+  "user_agent": "DsaLibraryWbRefreshBot/1.0 (+local Star Citizen encyclopedia; public read-only maintenance)",
+  "confirmed_events": [],
+  "event_policy": "Only maintainer-verified explicit start/end dates on an RSI Comm-Link enable a multi-day event window. A freshly retrieved exact upgrade quote explicitly dated to today's UTC calendar day enables thirty-minute collection for this calendar day only; no inferred sale deadline or current availability claim. No future IAE 2956 dates have been verified as of 2026-11-04; annual patterns, storefront guesses and /orgs pages are not evidence.",
+  "sources": [
+    {
+      "id": "rsi-commlink",
+      "name": "RSI Comm-Link RSS / public archive",
+      "url": "https://robertsspaceindustries.com/en/comm-link/rss",
+      "kind": "official_news",
+      "priority": 1,
+      "note": "The historic RSS URL currently serves an HTML archive. It is discovery only; dates and standalone ship prices are not imported as exact upgrade quotes."
+    },
+    {
+      "id": "test-defencecon-2956",
+      "name": "TEST Squadron DefenceCon 2956 WB CCU Watch",
+      "url": "https://testsquadron.com/threads/i-l-w-drake-defence-con-2956-wb-ccu-watch.22038/",
+      "kind": "test_ccu_table",
+      "priority": 2,
+      "sale_month": "2026-05",
+      "date_context_verified": true,
+      "date_context_evidence": "https://testsquadron.com/threads/i-l-w-drake-defence-con-2956-wb-ccu-watch.22038/",
+      "note": "Historical thread's explicitly dated May 2026 event context, already audited locally; this is not a current sale or a future event window."
+    }
+  ]
+}

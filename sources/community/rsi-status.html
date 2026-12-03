@@ -1,0 +1,1557 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+  <head>
+    
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <meta name="description" content="We continuously monitor the status of our services and if there are any interruptions, a note will be posted here.">
+    <title>RSI Status</title>
+    <link rel="canonical" href="https://status.robertsspaceindustries.com/">
+
+    
+    <link href="https://use.typekit.net/ekv0rqe.css" rel="stylesheet">
+
+    <link rel="alternate" type="application/json" href="https://status.robertsspaceindustries.com/index.json" title="RSI Status" />
+    <link rel="alternate" type="application/rss+xml" href="https://status.robertsspaceindustries.com/index.xml" title="RSI Status" />
+    <link rel="alternate" type="image/svg+xml" href="https://status.robertsspaceindustries.com/index.svg" title="RSI Status" />
+    <meta name="generator" content="cState v5.3 - https://github.com/cstate/cstate">
+
+    <script>
+    </script>
+
+    
+    <style>
+
+     
+
+     
+
+
+     
+
+    html, body {
+      margin: 0;
+      background: var(--orion-color-primary-1);
+      color: var(--orion-color-neutral-3);
+      font-family: var(--orion-font-secondary);
+      letter-spacing: 0.8px;
+      box-sizing: border-box;
+    }
+
+    ::selection {
+      background: var(--orion-color-primary-3);
+    }
+
+    *, *:before, *:after {
+      box-sizing: inherit;
+    }
+
+    a {
+      text-decoration: none;
+      color: var(--orion-color-neutral-4);
+    }
+
+    h1, h2, h3, .h2 {
+      color: var(--orion-color-neutral-4);
+      font-family: var(--orion-font-primary);
+      margin: 0;
+    }
+
+    h1 {
+      font-weight: 350;
+      font-size: 32px;
+      line-height: 40px;
+    }
+
+    h2, .h2 {
+      font-size: 24px;
+      font-weight: 350;
+      line-height: 32px;
+    }
+
+    p {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    img {
+      border: 0;
+      width: 100%;
+      height: auto;
+    }
+
+     
+
+    .hidden {
+      display: none;
+    }
+
+    a.no-underline {
+      border-bottom: 0;
+    }
+
+    .ok {
+      color: var(--orion-color-green-1);
+    }
+
+    .warning {
+      color: var(--orion-color-orange-1);
+    }
+    .error {
+      color: var(--orion-color-red-2);
+    }
+
+    .contain,
+    .contain--more {
+      max-width: 672px;
+      margin: 16px auto;
+      padding: 16px;
+    }
+
+    .left {
+      text-align: left;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .right {
+      text-align: right;
+    }
+
+    .padding-s {
+      padding: 6px;
+    }
+
+    .padding {
+      padding: 12px;
+    }
+
+    .clicky {
+      cursor: pointer;
+    }
+
+    .link-style {
+      border: none;
+    }
+
+    .span-icon {
+      float: right;
+      margin-left: 16px;
+    }
+
+     
+
+     
+    .js .category--open .category__closed-marker { display: none; }
+    .js .category--closed .components { display: none; }
+    .js .category--closed .category__open-marker { display: none; }
+
+     
+    .js .hidden-with-js { display: none; }
+    .hide-without-js { display: none; }
+    .js span.hide-without-js { display: inline; }
+    .js div.hide-without-js { display: block; }
+
+     
+    .components {
+      color: var(--orion-color-neutral-4);
+     }
+
+     .component {
+      padding: 16px;
+      background-color: var(--orion-color-primary-3);
+     }
+
+     .component:first-of-type {
+      margin-bottom: 2px;
+      border-top-right-radius: 8px;
+      border-top-left-radius: 8px;
+     }
+
+     .component:last-of-type {
+      margin-top: 2px;
+      border-bottom-right-radius: 8px;
+      border-bottom-left-radius: 8px;
+     }
+
+
+     
+
+    .date {
+      display: block;
+      margin-top: 8px;
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--orion-color-neutral-4);
+    }
+
+    .tags {
+      display: flex;
+      gap: 5px;
+    }
+
+    .tag-component[tag-component-id="0"] {
+      margin-left: auto;
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 8px;
+      background: var(--orion-color-neutral-3);
+      color: var(--orion-color-neutral-1);
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 12px;
+      line-height: 16px;
+    }
+
+     
+
+    .header {
+      background: var(--orion-color-neutral-1);
+      display: flex;
+      justify-content: center;
+    }
+
+    .header > .contain {
+      padding: 0;
+    }
+
+    .header__logo img {
+      height: auto;
+      width: 320px;
+    }
+
+    .header__logo--small img {
+      height: auto;
+      width: 96px;
+    }
+
+    .header--large { padding: 16px; }
+    .header--large a { font-size: 20px; }
+
+    .footer {
+      color: var(--orion-color-neutral-4);
+      background-color: var(--orion-color-neutral-1);
+      font-size: 12px;
+      text-align: center;
+    }
+
+    .footer > .contain {
+      padding: 16px;
+      margin: 0 auto;
+    }
+
+     
+
+    .summary__intro {
+      padding-bottom: 12px;
+    }
+
+    .summary__header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .summary__header .h2 {
+      margin: 0;
+      color: var(--orion-color-neutral-4);
+    }
+
+    .summary__intro .p {
+      color: var(--orion-color-neutral-3);
+      margin: 8px 0;
+    }
+
+    .summary__subscribe {
+      background-color: var(--orion-color-accent-1);
+      padding: 4px 6px;
+      border-radius: 4px;
+    }
+
+    .summary__subscribe a {
+      font-family: 'univia-pro', arial, sans-serif;
+      color: var(--orion-color-neutral-1);
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 20px;
+      letter-spacing: 0.32px;
+    }
+
+    .summary {
+      padding: 16px;
+      color: var(--orion-color-neutral-4);
+      border-radius: 8px;
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 700;
+
+      display: flex;
+      flex-direction: row-reverse;
+      justify-content: space-between;
+    }
+
+    .summary__date {
+      font-weight: 400;
+    }
+
+    .summary__date:hover {
+      color: var(--orion-color-neutral-4);
+    }
+
+    .summary__date:hover:after {
+      color: var(--orion-color-primary-2);
+    }
+
+     
+
+    .incidents h2 {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--orion-color-primary-3);
+    }
+
+    .incidents.contain {
+      padding: 16px 16px 0;
+    }
+
+     
+
+    .issue {
+      display: block;
+      padding: 16px;
+      color:  var(--orion-color-neutral-3);
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+
+    .issue:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .issue:hover, .category__head:hover,
+    .issue:active, .category__head:active {
+      background: var(--orion-color-primary-3);
+      border-radius: 8px;
+    }
+
+    .issue h3 {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+    }
+
+    .issue__header {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .resolved,
+    .unresolved {
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 24px;
+    }
+
+    .resolved {
+      color: var(--orion-color-green-1);
+    }
+
+    .unresolved {
+     color: var(--orion-color-red-2);
+    }
+
+    .issue__content p {
+      margin-top: 12px;
+    }
+
+    .issues.single {
+      position: relative;
+      min-height: 100vh;
+    }
+
+    .issues.single > .footer {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 48px;
+    }
+
+    .issue__nav {
+      padding-top: 26px;
+      padding-bottom: 0;
+    }
+
+    .issue__nav > a {
+      color: var(--orion-color-accent-1);
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 20px;
+    }
+
+    .issue__nav > a > em {
+      font-style: normal;
+    }
+
+    .category__head { margin-top: 20px; }
+
+    .archive__head {
+      margin-top: 0;
+      padding: 16px;
+      background: var(--orion-color-primary-2);
+      color: var(--orion-color-neutral-4);
+      border-radius: 8px;
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 24px;
+    }
+
+    .article {
+      padding-bottom: 48px;
+    }
+
+    .article__content {
+      border-top: 1px solid var(--orion-color-primary-3);
+      padding: 8px 0;
+    }
+
+     
+
+     
+
+    .category--open .category-status { display: none; }
+    .component-status, .category-status {
+      float: right;
+      font-weight: 700;
+      line-height: 24px;
+    }
+
+    .component-status[data-status="operational"] {
+      color: var(--orion-color-green-1);
+    }
+
+    .component:has(.component-status[data-status="operational"]) {
+      border-left: 4px solid var(--orion-color-green-1);
+    }
+
+    .component-status[data-status="maintenance"] {
+      color: var(--orion-color-neutral-3);
+    }
+
+    .component:has(.component-status[data-status="maintenance"]) {
+      border-left: 4px solid var(--orion-color-neutral-3);
+    }
+
+    .component-status[data-status="partial"] {
+      color: var(--orion-color-orange-1);
+    }
+
+    .component:has(.component-status[data-status="partial"]) {
+      border-left: 4px solid var(--orion-color-orange-1);
+    }
+
+    .component-status[data-status="major"] {
+      color: var(--orion-color-red-2);
+    }
+
+    .component:has(.component-status[data-status="major"]) {
+      border-left: 4px solid var(--orion-color-red-2);
+    }
+
+    .component-status[data-status="degraded"] {
+      color: #969AE8;
+    }
+
+    .component:has(.component-status[data-status="degraded"]) {
+      border-left: 4px solid #969AE8;
+    }
+
+
+      
+
+     .announcement-box .padding {
+      padding: 16px;
+    }
+
+    .summary {
+      color: var(--orion-color-primary-2);
+    }
+
+     .tag {
+      color: var(--orion-color-neutral-1);
+     }
+
+     .summary[data-status="operational"],
+     .tag[data-status="operational"] {
+      background: var(--orion-color-green-1);
+     }
+
+     .summary[data-status="maintenance"],
+     .tag[data-status="maintenance"] {
+      background: var(--orion-color-neutral-3);
+     }
+
+     .summary[data-status="partial"],
+     .tag[data-status="partial"] {
+      background: var(--orion-color-orange-1);
+     }
+
+     .summary[data-status="major"],
+     .tag[data-status="major"] {
+      background: var(--orion-color-red-2);
+     }
+
+     .summary[data-status="degraded"],
+     .tag[data-status="degraded"] {
+      background: #969AE8;
+     }
+
+     
+
+    @media (min-width: 640px) {
+      .float-right {
+        float: right;
+        display: inline;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .issue__header > h1 {
+        font-size: 28px;
+      }
+      .issue__header > span {
+        font-size: 12px;
+      }
+      .issues.single > .footer {
+        font-size: 10px;
+        height: 64px;
+      }
+      .article {
+      padding-bottom:64px;
+      }
+    }
+
+     
+
+    :root {
+      --orion-color-accent-1: #3ca1f6;
+      --orion-color-accent-2: #6db9f8;
+      --orion-color-accent-3: #9dd0fb;
+
+      --orion-color-green-1: #51ae7a;
+      --orion-color-green-2: #74be95;
+      --orion-color-green-3: #97ceaf;
+
+      --orion-color-neutral-1: #000000;
+      --orion-color-neutral-2: #586774;
+      --orion-color-neutral-3: #aab5bb;
+      --orion-color-neutral-4: #ffffff;
+
+      --orion-color-orange-1: #e8944a;
+      --orion-color-orange-2: #eeaf77;
+      --orion-color-orange-3: #f4caa4;
+
+      --orion-color-primary-1: #0a1d29;
+      --orion-color-primary-2: #0f2c3e;
+      --orion-color-primary-3: #143a52;
+      --orion-color-primary-4: #194967;
+      --orion-color-primary-5: #1e577b;
+      --orion-color-primary-6: #2875a4;
+      --orion-color-primary-7: #6fb2dc;
+      --orion-color-primary-8: #add3eb;
+
+      --orion-color-premium-1: #9d852f;
+      --orion-color-premium-2: #d6c175;
+      --orion-color-premium-3: #ede4c4;
+
+      --orion-color-red-1: #ff4c4d;
+      --orion-color-red-2: #ff6666;
+      --orion-color-red-3: #ff9999;
+
+      --orion-color-transaction-1: #d7700f;
+      --orion-color-transaction-2: #f08928;
+      --orion-color-transaction-3: #fad8b7;
+
+      --orion-font-primary: 'univia-pro', arial, sans-serif;
+      --orion-font-secondary: 'roboto', arial, sans-serif;
+    }
+    </style>
+    
+  </head>
+
+
+
+
+
+
+
+
+
+  <body class="status-homepage status-ok ">
+    
+
+
+<div class="header">
+  <div class="contain">
+    <a href="https://status.robertsspaceindustries.com" class="header__logo header__logo--small">
+      
+        <img src="/logo.svg" alt="RSI Status">
+          
+    </a>
+  </div>
+</div>
+
+
+
+
+
+    
+    <div class="contain">
+      
+      <noscript>
+  <p class="error">Uh oh! It looks like you have disabled JavaScript. Please <a href="//enable-javascript.com">enable scripting</a> to enhance your experience on this website.</p>
+  <div class="padding"></div>
+</noscript>
+
+      
+      
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="summary__intro">
+  <div class="summary__header">
+    <p class="h2 left">RSI Status</h2>
+    
+      <div class="summary__subscribe">
+          
+            <a href="https://status.robertsspaceindustries.com/index.xml" class="no-underline">Subscribe via RSS</a>
+          
+      </div>
+    
+  </div>
+    <p class="p">We continuously monitor the status of our services and if there are any interruptions, a note will be posted here.</p>
+</div>
+
+<div class="summary" data-status="operational">
+  
+    No issues detected
+  
+  <div class="summary__date clicky float-right relative-time" onclick="location.reload()" data-time-prefix="Last updated "></div>
+</div>
+
+
+      
+      
+
+
+
+
+
+
+ 
+
+
+      
+      
+
+      
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="categories">
+  
+  
+
+  
+    <div class="category category--open" id="uncategorized">
+      
+      <div class="padding"></div>
+      
+
+      
+
+      <div class="components">
+      
+        
+
+        
+        
+        
+
+        
+        
+        
+        
+        
+
+        <div class="component">
+          
+            Platform
+          </a>
+
+          
+
+          
+
+          <span class="component-status" data-status="operational">
+            
+              Operational
+            
+          </span>
+
+          
+        </div>
+      
+        
+
+        
+        
+        
+
+        
+        
+        
+        
+        
+
+        <div class="component">
+          
+            Persistent Universe
+          </a>
+
+          
+
+          
+
+          <span class="component-status" data-status="operational">
+            
+              Operational
+            
+          </span>
+
+          
+        </div>
+      
+        
+
+        
+        
+        
+
+        
+        
+        
+        
+        
+
+        <div class="component">
+          
+            Arena Commander
+          </a>
+
+          
+
+          
+
+          <span class="component-status" data-status="operational">
+            
+              Operational
+            
+          </span>
+
+          
+        </div>
+      
+      </div> 
+
+      
+      <script>
+        
+        thisCategory = document.currentScript.parentNode 
+
+        componentsOfThisCategory = thisCategory.querySelectorAll('.component')
+        
+        
+        
+        
+        
+        
+        var highlestLevelStatus = '';
+
+        function checkStatus(element) {
+          var status = element.getAttribute('data-status');
+
+          if (status === 'operational') {
+            highlestLevelStatus = 'operational'
+          } 
+          if (status === 'maintenance') {
+            highlestLevelStatus = 'maintenance'
+          } 
+          if (status === 'partial') {
+            highlestLevelStatus = 'partial'
+          } 
+          if (status === 'major') {
+            highlestLevelStatus = 'major'
+          } 
+          if (status === 'degraded') {
+            highlestLevelStatus = 'degraded'
+          } 
+        }
+
+        componentsOfThisCategory.forEach(element => checkStatus(element));
+        
+        
+        var highlestLevelStatusReadable = highlestLevelStatus;
+
+        if (highlestLevelStatus === 'operational') { highlestLevelStatusReadable = 'Operational' } 
+        if (highlestLevelStatus === 'maintenance') { highlestLevelStatusReadable = 'Maintenance' } 
+        if (highlestLevelStatus === 'partial') { highlestLevelStatusReadable = 'Partial' } 
+        if (highlestLevelStatus === 'major') { highlestLevelStatusReadable = 'Major' } 
+        if (highlestLevelStatus === 'degraded') { highlestLevelStatusReadable = 'Degraded' } 
+
+        
+        
+        if (thisCategory.classList.contains('category--titled')) {
+          thisCategory.querySelector('.category__head').setAttribute('data-status', highlestLevelStatus);
+          thisCategory.querySelector('.category-status').innerHTML = highlestLevelStatusReadable;
+        }
+      </script>
+    </div>
+  
+
+</div>
+
+
+      
+      
+    </div>
+
+  
+  
+  
+    <div class="incidents contain">
+      <h2 class="left">Latest incidents</h2>
+    </div>
+  
+
+
+
+  
+  
+    <div class="contain contain--more" id="incidents">
+	  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div onClick="window.location='https:\/\/status.robertsspaceindustries.com\/issues\/2026-10-21_rsi-platform-maintenance\/index.html'" class="issue no-underline">
+    
+    <div class="issue__header ">
+        <h3>
+            RSI Platform Maintenance
+        </h3>
+        <span class="resolved">&#10004; Resolved</span>
+    </div>
+
+    <small class="date float-left relative-time" title="Oct 21 14:30:00 2026 UTC" data-date="2026-10-21T14:30:00Z">
+        
+        October 21, 2026 at 2:30 PM UTC
+        
+    </small>
+
+    <small class="tags">
+        
+            <span class="tag" data-status="degraded">Degraded</span>
+        
+
+        
+            <span class="tag tag-component" tag-component-id="0">Platform</span>
+        
+    </small>
+
+    <span class="issue__content"><p>The RSI Platform is currently in an unscheduled maintenance window.</p>
+<p>During this maintenance window RSI Platform services will see intermittent outages.</p>
+<p>This should <strong>not</strong> impact game connectivity.</p>
+<!-- raw HTML omitted -->
+<p><strong>[2026-10-22 Updates]</strong></p>
+<p>0500 UTC - Maintenance Complete</p>
+<p><em><strong>[2026-10-21 Updates]</strong></em></p>
+<p><em>1450 UTC - Initial notice, maintenance in-progress</em></p>
+<!-- raw HTML omitted -->
+</span>
+    
+        
+        
+        
+    
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+<div onClick="window.location='https:\/\/status.robertsspaceindustries.com\/issues\/2026-10-11_live-services-disruption\/index.html'" class="issue no-underline">
+    
+    <div class="issue__header ">
+        <h3>
+            Live Services Disruption
+        </h3>
+        <span class="resolved">&#10004; Resolved</span>
+    </div>
+
+    <small class="date float-left relative-time" title="Oct 11 15:36:00 2026 UTC" data-date="2026-10-11T15:36:00Z">
+        
+        October 11, 2026 at 3:36 PM UTC
+        
+    </small>
+
+    <small class="tags">
+        
+            <span class="tag" data-status="degraded">Degraded</span>
+        
+
+        
+            <span class="tag tag-component" tag-component-id="0">Persistent Universe</span>
+        
+    </small>
+
+    <span class="issue__content"><p>The Team has identified the root cause of Hybrid instability and will deploy a fix as soon as possible.</p>
+<!-- raw HTML omitted -->
+<p><strong>[2026-10-13 Updates]</strong></p>
+<p>1525 UTC - Resolving incident after monitoring server stability overnight.</p>
+<p><em><strong>[2026-10-12 Updates]</strong></em></p>
+<p><em>1820 UTC - Server Hotfix deployment has begun.</em></p>
+<p><em>2130 UTC - Server Hotfix deployment complete, Client Hotfix Deployed.</em></p>
+<p><em><strong>[2026-10-11 Updates]</strong></em></p>
+<p><em>1536 UTC - Investigation underway.</em></p>
+<p><em>1746 UTC - Team has begun work on mitigation.</em></p>
+<p><em>1952 UTC …</em></p></!--></span>
+    
+        
+        
+        
+    
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+<div onClick="window.location='https:\/\/status.robertsspaceindustries.com\/issues\/2026-10-09_live-deployment\/index.html'" class="issue no-underline">
+    
+    <div class="issue__header ">
+        <h3>
+            Live Deployment
+        </h3>
+        <span class="resolved">&#10004; Resolved</span>
+    </div>
+
+    <small class="date float-left relative-time" title="Oct 9 10:00:00 2026 UTC" data-date="2026-10-09T10:00:00Z">
+        
+        October 9, 2026 at 10:00 AM UTC
+        
+    </small>
+
+    <small class="tags">
+        
+            <span class="tag" data-status="maintenance">Maintenance</span>
+        
+
+        
+            <span class="tag tag-component" tag-component-id="0">Persistent Universe</span>
+        
+            <span class="tag tag-component" tag-component-id="1">Arena Commander</span>
+        
+    </small>
+
+    <span class="issue__content"><p>The Live Service is currently in maintenance to deploy Star Citizen Alpha 4.10.2.</p>
+<p>This maintenance window is not expected to exceed 4 hours.</p>
+<p>New connections to the game have been disabled.</p>
+<p>Servers will go offline at 1030 UTC.</p>
+<p><strong>Players are strongly advised to safely stow their vehicles and equipment before logging off in advance of server shutdown.</strong></p>
+<p><strong>[2026-10-09 Updates]</strong></p>
+<p>1000 UTC - Initial Notice, Matchmaking disabled.</p>
+<p>1400 UTC - 🚀 Star Citizen Alpha …</p></span>
+    
+        
+        
+        
+    
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+<div onClick="window.location='https:\/\/status.robertsspaceindustries.com\/issues\/2026-09-16_live-deployment\/index.html'" class="issue no-underline">
+    
+    <div class="issue__header ">
+        <h3>
+            Live Deployment
+        </h3>
+        <span class="resolved">&#10004; Resolved</span>
+    </div>
+
+    <small class="date float-left relative-time" title="Sep 16 13:00:00 2026 UTC" data-date="2026-09-16T13:00:00Z">
+        
+        September 16, 2026 at 1:00 PM UTC
+        
+    </small>
+
+    <small class="tags">
+        
+            <span class="tag" data-status="maintenance">Maintenance</span>
+        
+
+        
+            <span class="tag tag-component" tag-component-id="0">Persistent Universe</span>
+        
+            <span class="tag tag-component" tag-component-id="1">Arena Commander</span>
+        
+    </small>
+
+    <span class="issue__content"><p>The Live Service is currently in maintenance to deploy Star Citizen Alpha 4.10.1.</p>
+<p>This maintenance window is not expected to exceed <del>4</del> 6 hours.</p>
+<p>New connections to the game have been disabled.</p>
+<p>Servers will go offline at 1330 UTC.</p>
+<p><strong>Players are strongly advised to safely stow their vehicles and equipment before logging off in advance of server shutdown.</strong></p>
+<p><strong>[2026-09-16 Updates]</strong></p>
+<p>1300 UTC - Initial Notice, Matchmaking disabled.</p>
+<p>1655 UTC - Extending …</p></span>
+    
+        
+        
+        
+    
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+<div onClick="window.location='https:\/\/status.robertsspaceindustries.com\/issues\/2026-08-26_live-deployment\/index.html'" class="issue no-underline">
+    
+    <div class="issue__header ">
+        <h3>
+            Live Deployment
+        </h3>
+        <span class="resolved">&#10004; Resolved</span>
+    </div>
+
+    <small class="date float-left relative-time" title="Aug 26 14:15:00 2026 UTC" data-date="2026-08-26T14:15:00Z">
+        
+        August 26, 2026 at 2:15 PM UTC
+        
+    </small>
+
+    <small class="tags">
+        
+            <span class="tag" data-status="maintenance">Maintenance</span>
+        
+
+        
+            <span class="tag tag-component" tag-component-id="0">Persistent Universe</span>
+        
+            <span class="tag tag-component" tag-component-id="1">Arena Commander</span>
+        
+    </small>
+
+    <span class="issue__content"><p>The Live Service is currently in maintenance to deploy Star Citizen Alpha 4.10.0.</p>
+<p>This maintenance window is not expected to exceed 4 hours.</p>
+<p>New connections to the game have been disabled.</p>
+<p>Servers will go offline at 1445 UTC.</p>
+<p><strong>Players are strongly advised to safely stow their vehicles and equipment before logging off in advance of server shutdown.</strong></p>
+<!-- raw HTML omitted -->
+<p><strong>[2026-08-26 Updates]</strong></p>
+<p>1415 UTC - Initial Notice, Matchmaking disabled.</p>
+<p>1830 UTC - 🚀 Star Citizen …</p></!--></span>
+    
+        
+        
+        
+    
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+<div onClick="window.location='https:\/\/status.robertsspaceindustries.com\/issues\/2026-08-25_rsi-platform-maintenance\/index.html'" class="issue no-underline">
+    
+    <div class="issue__header ">
+        <h3>
+            RSI Platform Maintenance
+        </h3>
+        <span class="resolved">&#10004; Resolved</span>
+    </div>
+
+    <small class="date float-left relative-time" title="Aug 25 19:40:00 2026 UTC" data-date="2026-08-25T19:40:00Z">
+        
+        August 25, 2026 at 7:40 PM UTC
+        
+    </small>
+
+    <small class="tags">
+        
+            <span class="tag" data-status="maintenance">Maintenance</span>
+        
+
+        
+            <span class="tag tag-component" tag-component-id="0">Platform</span>
+        
+    </small>
+
+    <span class="issue__content"><p>The RSI Issue Council will enter a maintenance window at 2026-08-25 1940 UTC to perform mandatory infrastructure updates.</p>
+<p>This maintenance window is not expected to exceed 1 hour.</p>
+<!-- raw HTML omitted -->
+<p><strong>[2026-08-25 Updates]</strong></p>
+<p>1940 UTC - Initial notice, maintenance in-progress.</p>
+<p>2052 UTC - Maintenance complete.</p>
+<!-- raw HTML omitted -->
+</span>
+    
+        
+        
+        
+    
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+<div onClick="window.location='https:\/\/status.robertsspaceindustries.com\/issues\/2026-08-11_rsi-platform-maintenance\/index.html'" class="issue no-underline">
+    
+    <div class="issue__header ">
+        <h3>
+            RSI Platform Maintenance
+        </h3>
+        <span class="resolved">&#10004; Resolved</span>
+    </div>
+
+    <small class="date float-left relative-time" title="Aug 11 13:00:00 2026 UTC" data-date="2026-08-11T13:00:00Z">
+        
+        August 11, 2026 at 1:00 PM UTC
+        
+    </small>
+
+    <small class="tags">
+        
+            <span class="tag" data-status="maintenance">Maintenance</span>
+        
+
+        
+            <span class="tag tag-component" tag-component-id="0">Platform</span>
+        
+    </small>
+
+    <span class="issue__content"><p>The RSI Issue Council will enter a maintenance window at 2026-08-11 1300 UTC to perform mandatory infrastructure updates.</p>
+<p>This maintenance window is not expected to exceed 2 hours.</p>
+<!-- raw HTML omitted -->
+<p><strong>[2026-08-11 Updates]</strong></p>
+<p>1300 UTC - Initial notice, maintenance in-progress.</p>
+<p>1445 UTC - Migration complete, Final Validations in-progress.</p>
+<p>1505 UTC - Maintenance complete.</p>
+<!-- raw HTML omitted -->
+</span>
+    
+        
+        
+        
+    
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+<div onClick="window.location='https:\/\/status.robertsspaceindustries.com\/issues\/2026-07-21_live-service-maintenance\/index.html'" class="issue no-underline">
+    
+    <div class="issue__header ">
+        <h3>
+            Live Service Maintenance
+        </h3>
+        <span class="resolved">&#10004; Resolved</span>
+    </div>
+
+    <small class="date float-left relative-time" title="Jul 21 12:00:00 2026 UTC" data-date="2026-07-21T12:00:00Z">
+        
+        July 21, 2026 at 12:00 PM UTC
+        
+    </small>
+
+    <small class="tags">
+        
+            <span class="tag" data-status="maintenance">Maintenance</span>
+        
+
+        
+            <span class="tag tag-component" tag-component-id="0">Persistent Universe</span>
+        
+            <span class="tag tag-component" tag-component-id="1">Arena Commander</span>
+        
+    </small>
+
+    <span class="issue__content"><p>The Live Service will be in a maintenance window starting on <strong>2026-07-21 at 1200 UTC</strong> to apply necessary infrastructure updates.</p>
+<p>This maintenance window is not expected to exceed 4 hours.</p>
+<p>New connections to the game will be disabled at 1200 UTC.</p>
+<p>Servers will go offline at 1230 UTC.</p>
+<p><strong>Players are strongly advised to safely stow their vehicles and equipment before logging off in advance of server shutdown.</strong></p>
+<!-- raw HTML omitted -->
+<p><strong>[2026-07-21 Updates]</strong></p>
+<p>1200 UTC - Initial …</p></!--></span>
+    
+        
+        
+        
+    
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+<div onClick="window.location='https:\/\/status.robertsspaceindustries.com\/issues\/2026-07-15_live-deployment\/index.html'" class="issue no-underline">
+    
+    <div class="issue__header ">
+        <h3>
+            Live Deployment
+        </h3>
+        <span class="resolved">&#10004; Resolved</span>
+    </div>
+
+    <small class="date float-left relative-time" title="Jul 15 23:30:00 2026 UTC" data-date="2026-07-15T23:30:00Z">
+        
+        July 15, 2026 at 11:30 PM UTC
+        
+    </small>
+
+    <small class="tags">
+        
+            <span class="tag" data-status="maintenance">Maintenance</span>
+        
+
+        
+            <span class="tag tag-component" tag-component-id="0">Persistent Universe</span>
+        
+            <span class="tag tag-component" tag-component-id="1">Arena Commander</span>
+        
+    </small>
+
+    <span class="issue__content"><p>The Live Service is currently in maintenance to deploy Star Citizen Alpha 4.9.0.</p>
+<p>This maintenance window is not expected to exceed 4 hours.</p>
+<p>New connections to the game have been disabled.</p>
+<p>Servers will go offline at 2345 UTC.</p>
+<p><strong>Players are strongly advised to safely stow their vehicles and equipment before logging off in advance of server shutdown.</strong></p>
+<!-- raw HTML omitted -->
+<p><strong>[2026-07-16 Updates]</strong></p>
+<p>0230 UTC - 🚀 Star Citizen Alpha 4.9.0-live.12232306 available for download, …</p></!--></span>
+    
+        
+        
+        
+    
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+<div onClick="window.location='https:\/\/status.robertsspaceindustries.com\/issues\/2026-06-17_live-services-disruption\/index.html'" class="issue no-underline">
+    
+    <div class="issue__header ">
+        <h3>
+            Live Services Disruption
+        </h3>
+        <span class="resolved">&#10004; Resolved</span>
+    </div>
+
+    <small class="date float-left relative-time" title="Jun 17 17:30:00 2026 UTC" data-date="2026-06-17T17:30:00Z">
+        
+        June 17, 2026 at 5:30 PM UTC
+        
+    </small>
+
+    <small class="tags">
+        
+            <span class="tag" data-status="degraded">Degraded</span>
+        
+
+        
+            <span class="tag tag-component" tag-component-id="0">Persistent Universe</span>
+        
+    </small>
+
+    <span class="issue__content"><p>The Team is currently investigating elevated error rates leading to server instability.</p>
+<!-- raw HTML omitted -->
+<p><strong>[2026-06-18 Updates]</strong></p>
+<p>0227 UTC - Percussive maintenance applied, access to the AEGS Idris has been restored, Team will continue to monitor.</p>
+<p><em><strong>[2026-06-17 Updates]</strong></em></p>
+<p><em>1755 UTC - Initial Notice,  Team has identified the source of the errors and is working to resolve.</em></p>
+<p><em>2235 UTC - The AEGS Idris has been temporarily filtered out of ASOP Terminals. Access to spawn these …</em></p></!--></span>
+    
+        
+        
+        
+    
+
+    
+</div>
+
+
+
+
+
+<hr>
+<div class="right">
+	<a href="/issues/" class="next-link">
+		Next &nbsp; &rarr;
+	</a>
+</div>
+
+
+      <div class="padding"></div>
+    </div>
+  
+
+  <script type="text/javascript">
+  
+
+
+  console.log('cState v6.0.1 - https://github.com/cstate/cstate');
+  document.getElementsByTagName('html')[0].className = 'js';
+
+  
+
+
+  if (document.body.className === 'change-header-color') {
+    if (document.body.className === 'status-down') {
+      document.querySelector('meta[name=theme-color]').setAttribute('content', themeDownColor);
+    } else if (document.body.className === 'status-disrupted') {
+      document.querySelector('meta[name=theme-color]').setAttribute('content', themeDisruptedColor);
+    } else {
+      document.querySelector('meta[name=theme-color]').setAttribute('content', themeNoticeColor);
+    }
+  }
+
+  
+
+
+  if (window.location.hash.match('access_token')) {
+    document.location.pathname = '/admin';
+  }
+  if (window.location.hash.match('invite_token')) {
+    document.location.pathname = '/admin';
+  }
+  if (window.location.hash.match('confirmation_token')) {
+    document.location.pathname = '/admin';
+  }
+  if (window.location.hash.match('email_change_token')) {
+    document.location.pathname = '/admin';
+  }
+  if (window.location.hash.match('recovery_token')) {
+    document.location.pathname = '/admin';
+  }
+
+  
+
+
+  function toggleCategoryHead(el) {
+    if (el.parentNode.className == 'category category--open category--titled') {
+      el.parentNode.className = 'category category--closed category--titled';
+    } else {
+      el.parentNode.className = 'category category--open category--titled';
+    }
+  }
+
+  
+
+
+  function timeSince(date) {
+    var seconds = Math.floor((new Date() - date) / 1000);
+
+    var interval = Math.floor(seconds / 31536000);
+
+    if (interval > 1) {
+      return interval + ' years';
+    }
+    interval = Math.floor(seconds / 2592000);
+    if (interval > 1) {
+      return interval + ' months';
+    }
+    interval = Math.floor(seconds / 86400);
+    if (interval > 1) {
+      return interval + 'd';
+    }
+    interval = Math.floor(seconds / 3600);
+    if (interval > 1) {
+      return interval + 'h';
+    }
+    interval = Math.floor(seconds / 60);
+    if (interval > 1) {
+      return interval + ' min';
+    }
+
+    
+    if(Math.floor(seconds) < 0) {
+      return Math.floor(seconds);
+    }
+
+    
+    
+      return Math.floor(seconds) + 's';
+    
+  }
+
+  
+
+
+  function updateRelativeTimes() {
+    var elements = document.querySelectorAll('.relative-time');
+    for (var i = 0; i < elements.length; i++) {
+      var element = elements[i];
+      var time = Date.parse(element.dataset.date);
+      var html = element.getAttribute('data-time-prefix') || '';
+
+
+      if (!time) {
+        time = element.innerText;
+        element.setAttribute('title', time || new Date);
+        html += 'just now';
+      } else if (timeSince(time) < 0) {
+        html = element.innerText;
+      } else {
+        html += timeSince(time) + ' ago';
+      }
+      html += element.getAttribute('data-time-suffix') || '';
+      element.innerHTML = html.trim();
+    }
+  }
+
+  updateRelativeTimes();
+
+  
+  setInterval(updateRelativeTimes, 5000);
+</script>
+
+
+
+
+  
+
+<script type="module" data-cookieconsent="ignore" src="https://static.robertsspaceindustries.com/plt-client/plt-client.es.js"></script>
+<div data-rsi-component="PlatformFooter" data-rsi-component-props='{
+  "launcherButton": {
+  	"href": "https://robertsspaceindustries.com/en/download?auto-download=1",
+    "target": "_blank"
+  },
+  "squadron42": {
+    "href": "https://robertsspaceindustries.com/en/squadron42",
+    "target": "_blank"
+  },
+  "starCitizen": {
+    "href": "https://robertsspaceindustries.com/en/star-citizen",
+    "target": "_blank"
+  }
+}'></div>
+  </body>
+</html>

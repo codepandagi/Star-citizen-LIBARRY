@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Import map first: browsers ignore an import map that comes after any module script. -->
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/","/js/account.js":"/js/account.js?v=LMiivgta-p","/js/analytics.js":"/js/analytics.js?v=LoFlS9XHML","/js/app.js":"/js/app.js?v=LGuRmjl_Jj","/js/assistant.js":"/js/assistant.js?v=3PrM98dLh0","/js/bookmarklet.js":"/js/bookmarklet.js?v=GcjlUutdO0","/js/calendar.js":"/js/calendar.js?v=NXpItOhnIM","/js/community.js":"/js/community.js?v=Qt-0TAyoyY","/js/content/avatar-themes.js":"/js/content/avatar-themes.js?v=c5LvuY8Kq3","/js/content/dress.js":"/js/content/dress.js?v=d01bWSgvHw","/js/content/events.js":"/js/content/events.js?v=nE6LbwG3yZ","/js/content/guide.js":"/js/content/guide.js?v=DQD-SJCkqS","/js/content/help.js":"/js/content/help.js?v=Sb106GnLZm","/js/content/site.js":"/js/content/site.js?v=piXvnCvQ8K","/js/content/sq42.js":"/js/content/sq42.js?v=Aft8sJYT7c","/js/content/updates.js":"/js/content/updates.js?v=GvKn2ksyvF","/js/extension-bridge.js":"/js/extension-bridge.js?v=h0Wdm01CdN","/js/fleet-value.js":"/js/fleet-value.js?v=M3DSiqQC2a","/js/fleetstore.js":"/js/fleetstore.js?v=APfhhcnytA","/js/forum-bell.js":"/js/forum-bell.js?v=nTo7rcj-80","/js/forum-composer.js":"/js/forum-composer.js?v=fgTf3Ns89t","/js/forum-md.js":"/js/forum-md.js?v=uiPg6oS3g8","/js/forum-thread.js":"/js/forum-thread.js?v=SH1TsISNO3","/js/forum-ui.js":"/js/forum-ui.js?v=_WTTWQ7q62","/js/gamelog.js":"/js/gamelog.js?v=MXafQRO8R0","/js/item-stats.js":"/js/item-stats.js?v=ZSDd_UQGlW","/js/lib.js":"/js/lib.js?v=OvCw51Xu99","/js/livery.js":"/js/livery.js?v=zhJA8mokYC","/js/loadout-logic.js":"/js/loadout-logic.js?v=HsFe8fONeZ","/js/logwatch.js":"/js/logwatch.js?v=2k0s2XiLTb","/js/pages/account.js":"/js/pages/account.js?v=wUApzftFbe","/js/pages/admin-analytics.js":"/js/pages/admin-analytics.js?v=7Sdi6ksX6K","/js/pages/admin-forum.js":"/js/pages/admin-forum.js?v=jh8Ng0otOK","/js/pages/admin.js":"/js/pages/admin.js?v=W3ShUvqy5F","/js/pages/brand.js":"/js/pages/brand.js?v=ZlkmjBWZDJ","/js/pages/builds.js":"/js/pages/builds.js?v=cf3WtCpY3T","/js/pages/credits.js":"/js/pages/credits.js?v=1utXK5Htoc","/js/pages/developers.js":"/js/pages/developers.js?v=mdrFuF8cp5","/js/pages/engine-lab.js":"/js/pages/engine-lab.js?v=tQHBHzmAPS","/js/pages/events.js":"/js/pages/events.js?v=AewVRmy74J","/js/pages/extension.js":"/js/pages/extension.js?v=8dBAbqKIgA","/js/pages/factions.js":"/js/pages/factions.js?v=F8M_mgu6jc","/js/pages/fleet.js":"/js/pages/fleet.js?v=mhQCO2Oi7M","/js/pages/forum.js":"/js/pages/forum.js?v=Rf0DoFvwCN","/js/pages/guide.js":"/js/pages/guide.js?v=jsxsYvMKAF","/js/pages/help.js":"/js/pages/help.js?v=vSYxWV_Xp-","/js/pages/home.js":"/js/pages/home.js?v=KQJgfi4CXW","/js/pages/items.js":"/js/pages/items.js?v=RWQ0S3xP_F","/js/pages/lfg.js":"/js/pages/lfg.js?v=fOF9INLB13","/js/pages/loadout.js":"/js/pages/loadout.js?v=Pd1gbbWABG","/js/pages/loaners.js":"/js/pages/loaners.js?v=LCO09bJwZM","/js/pages/locations.js":"/js/pages/locations.js?v=MDWxo3-g33","/js/pages/logbook.js":"/js/pages/logbook.js?v=XC_1xpxI4x","/js/pages/missions.js":"/js/pages/missions.js?v=PBfwIXI_w6","/js/pages/news.js":"/js/pages/news.js?v=iDuQkrjj8a","/js/pages/orgs.js":"/js/pages/orgs.js?v=SxedzYoRpl","/js/pages/paints.js":"/js/pages/paints.js?v=TbZW_Es-EN","/js/pages/pledge.js":"/js/pages/pledge.js?v=Q5p653TGOO","/js/pages/ships.js":"/js/pages/ships.js?v=auvPmkqB9g","/js/pages/sq42.js":"/js/pages/sq42.js?v=8AlIJrm2mE","/js/pages/studio.js":"/js/pages/studio.js?v=cp1FETkEfD","/js/pages/suggestions.js":"/js/pages/suggestions.js?v=kTzmjqyztx","/js/pages/support.js":"/js/pages/support.js?v=x8X9-fUju_","/js/pages/trade.js":"/js/pages/trade.js?v=lnpuTRcHfS","/js/pages/updates.js":"/js/pages/updates.js?v=q7nyTN5PxK","/js/paint3d-math.js":"/js/paint3d-math.js?v=fmEDZXtOD3","/js/paint3d-worker.js":"/js/paint3d-worker.js?v=rDdFsZSdiS","/js/paint3d.js":"/js/paint3d.js?v=Frl7jmVyWl","/js/print3mf.js":"/js/print3mf.js?v=xTaM6Nsj5w","/js/reptrack.js":"/js/reptrack.js?v=rJc1Xbg4-0","/js/rsi-badges.js":"/js/rsi-badges.js?v=28zlDy5Xzy","/js/ship-lod.js":"/js/ship-lod.js?v=1CmCxPXPd6","/js/ship-match.js":"/js/ship-match.js?v=w_Wk7CiNYs","/js/shipart.js":"/js/shipart.js?v=GZGf9-EiWL","/js/store-drops.js":"/js/store-drops.js?v=LuYmDLaaBk","/js/studio/encode.js":"/js/studio/encode.js?v=jO2xPN1snz","/js/studio/poster-ui.js":"/js/studio/poster-ui.js?v=DFKvz_FPkv","/js/studio/poster.js":"/js/studio/poster.js?v=EpJ1P4O-KF","/js/studio/reel-ui.js":"/js/studio/reel-ui.js?v=dGa4zxfBKu","/js/studio/reel.js":"/js/studio/reel.js?v=ht9jsGv9z0","/js/studio/render.js":"/js/studio/render.js?v=ScZWaNH9Nq","/js/studio/share-opts.js":"/js/studio/share-opts.js?v=3JkALyQeRs","/js/tour.js":"/js/tour.js?v=vk6Yd0F6ju","/js/trade-logic.js":"/js/trade-logic.js?v=NWZUGAnToU","/js/vendor/mp4-muxer.js":"/js/vendor/mp4-muxer.js?v=oZwMlzrxKX","/js/vertex/flatten-worker.js":"/js/vertex/flatten-worker.js?v=MavSorJSjN","/js/vertex/graphics-notice.js":"/js/vertex/graphics-notice.js?v=3STOlzWN3K","/js/vertex/viewer.js":"/js/vertex/viewer.js?v=KHfMlU39e7","/js/vertex-ship.js":"/js/vertex-ship.js?v=nkHtZHIWwZ","/js/viewer3d.js":"/js/viewer3d.js?v=wI090Qprri"}}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bengal – Star Citizen Ship Price, Stats &amp; Where to Buy | Verse Atlas</title>
+  <meta name="description" content="The Roberts Space Industries Bengal is a Combat ship. Not sold in game right now. Crew of 1, 22 m/s SCM.">
+  <meta name="keywords" content="bengal, star citizen bengal, bengal price, where to buy bengal, bengal stats, roberts space industries bengal">
+  <link rel="canonical" href="https://verse.mintmotive.com.au/ships/rsi-bengal">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="Verse Atlas">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="Bengal – Star Citizen Ship Price, Stats &amp; Where to Buy">
+  <meta property="og:description" content="The Roberts Space Industries Bengal is a Combat ship. Not sold in game right now. Crew of 1, 22 m/s SCM.">
+  <meta property="og:url" content="https://verse.mintmotive.com.au/ships/rsi-bengal">
+  <meta property="og:image" content="https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU4ZjMzODVmLWU4ZjktNDFhZC1iNzc0LWUxODBiNzNjZmRhNiIsInB1ciI6ImJsb2JfaWQifX0=--35f3e74a2496f88f5fd1dd28360d6eb9039d2dde/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/5bf35241-66a1-4bb0-a371-498f803c11c6.png/">
+  <meta property="og:image:alt" content="Bengal – Star Citizen Ship Price, Stats &amp; Where to Buy">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bengal – Star Citizen Ship Price, Stats &amp; Where to Buy">
+  <meta name="twitter:description" content="The Roberts Space Industries Bengal is a Combat ship. Not sold in game right now. Crew of 1, 22 m/s SCM.">
+  <meta name="twitter:image" content="https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU4ZjMzODVmLWU4ZjktNDFhZC1iNzc0LWUxODBiNzNjZmRhNiIsInB1ciI6ImJsb2JfaWQifX0=--35f3e74a2496f88f5fd1dd28360d6eb9039d2dde/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/5bf35241-66a1-4bb0-a371-498f803c11c6.png/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://verse.mintmotive.com.au/#website","name":"Verse Atlas","alternateName":"Verse Atlas – Star Citizen field guide","url":"https://verse.mintmotive.com.au/","inLanguage":"en","publisher":{"@id":"https://verse.mintmotive.com.au/#org"}},{"@type":"Organization","@id":"https://verse.mintmotive.com.au/#org","name":"Mint Motive","url":"https://mintmotive.com.au/","logo":"https://verse.mintmotive.com.au/img/icon-512.png","sameAs":["https://www.youtube.com/@MintMotiveSolutions","https://www.tiktok.com/@mintmotivesolutions","https://vertex.mintmotive.com.au/","https://heatsink.mintmotive.com.au/","https://hotend.mintmotive.com.au/","https://modsmith.mintmotive.com.au/","https://api.mintmotive.com.au/"]},{"@type":"WebPage","@id":"https://verse.mintmotive.com.au/ships/rsi-bengal#page","url":"https://verse.mintmotive.com.au/ships/rsi-bengal","name":"Bengal – Star Citizen Ship Price, Stats & Where to Buy","description":"The Roberts Space Industries Bengal is a Combat ship. Not sold in game right now. Crew of 1, 22 m/s SCM.","isPartOf":{"@id":"https://verse.mintmotive.com.au/#website"},"inLanguage":"en","dateModified":"2026-10-26T13:25:40.017Z"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ships","item":"https://verse.mintmotive.com.au/ships"},{"@type":"ListItem","position":2,"name":"Bengal","item":"https://verse.mintmotive.com.au/ships/rsi-bengal"}]},{"@type":"Product","name":"Roberts Space Industries Bengal","description":"The Roberts Space Industries Bengal is a Combat ship. Not sold in game right now. Crew of 1, 22 m/s SCM.","image":["https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU4ZjMzODVmLWU4ZjktNDFhZC1iNzc0LWUxODBiNzNjZmRhNiIsInB1ciI6ImJsb2JfaWQifX0=--35f3e74a2496f88f5fd1dd28360d6eb9039d2dde/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/5bf35241-66a1-4bb0-a371-498f803c11c6.png/"],"brand":{"@type":"Brand","name":"Roberts Space Industries"},"category":"Star Citizen spacecraft"}]}</script>
+  <meta name="theme-color" content="#0d1318">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230d1318'/%3E%3Cpath d='M16 5l3.5 8.5L28 16l-8.5 3.5L16 27l-3.5-7.5L4 16l8.5-2.5z' fill='%23f0a33a'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="/img/icon-512.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Rajdhani:wght@300;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Rajdhani:wght@300;500;600&display=swap"></noscript>
+  <link rel="stylesheet" href="/css/app.css?v=Vw-3Xabs9k">
+  <link rel="stylesheet" href="/network/mm-network.css">
+  <script type="module" src="/network/mm-network.js"></script>
+  <link rel="modulepreload" href="/js/app.js?v=LGuRmjl_Jj">
+  <link rel="modulepreload" href="/js/lib.js?v=OvCw51Xu99">
+  <link rel="modulepreload" href="/js/account.js?v=LMiivgta-p">
+  <link rel="modulepreload" href="/js/content/site.js?v=piXvnCvQ8K">
+  <script>window.VA_DATA="FOxeSHJvBt";window.VA_BUILD="\"ZwoRpWtElla2HJ_DXuKzRT\"";window.VA_SITE="verse.mintmotive.com.au";window.VA_SETTINGS={"social":{},"donateUrl":null,"referral":{"code":"STAR-ZD96-FGSC","url":"https://www.robertsspaceindustries.com/enlist?referral=STAR-ZD96-FGSC"},"banner":null,"events":[],"forum":{"on":false,"readPublic":true,"newThreads":true,"replies":true,"notice":""}}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="side" id="side" aria-label="Main navigation">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" class="brand-ring"/><path d="M16 5l3.5 8.5L28 16l-8.5 3.5L16 27l-3.5-7.5L4 16l8.5-2.5z" class="brand-star"/></svg>
+        <span><strong>Verse Atlas</strong><small>Star Citizen field guide</small></span>
+      </a>
+      <nav id="nav"></nav>
+      <div class="side-foot" id="side-foot"></div>
+    </aside>
+    <div class="main-col">
+      <header class="top">
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-controls="side" aria-expanded="false"></button>
+        <button class="search-trigger" id="search-trigger" aria-label="Search everything">
+          <span class="st-icon"></span><span class="st-text">Search missions, ships, weapons, places…</span><kbd>Ctrl K</kbd>
+        </button>
+        <div class="top-right">
+          <button data-mm-network="verse"></button>
+          <span id="account-slot"></span>
+          <span class="chip chip-live" id="version-chip" title="Game version the data was built from">LIVE</span>
+          <button class="icon-btn" id="theme-btn" aria-label="Toggle light or dark theme"></button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"><div class="ssr"><div class="page-head"><span class="eyebrow">Roberts Space Industries · Combat</span><h1>Bengal</h1></div><dl class="ssr-facts"><dt>Size</dt><dd>Capital</dd><dt>Status</dt><dd>Flight ready</dd><dt>Crew</dt><dd>1–1</dd><dt>Length</dt><dd>985.45 m</dd><dt>SCM speed</dt><dd>22 m/s</dd><dt>Max speed</dt><dd>900 m/s</dd></dl><p class="ssr-notice"><img src="/img/fankit/made-by-the-community-128.png" width="48" height="48" alt="Made by the Community"> This is an unofficial Star Citizen fan site, not affiliated with the Cloud Imperium group of companies. All content on this site not authored by its host or users are property of their respective owners. Official site: <a href="https://robertsspaceindustries.com/">robertsspaceindustries.com</a>.</p></div></main>
+      <footer class="foot" id="foot"></footer>
+    </div>
+  </div>
+  <div class="palette" id="palette" hidden>
+    <div class="palette-box" role="dialog" aria-modal="true" aria-label="Search">
+      <input id="palette-input" type="search" placeholder="Type a mission, ship, weapon, item or place" autocomplete="off" spellcheck="false">
+      <div class="palette-results" id="palette-results"></div>
+      <div class="palette-hint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</div>
+    </div>
+  </div>
+  <script type="module" src="/js/app.js?v=LGuRmjl_Jj"></script>
+</body>
+</html>

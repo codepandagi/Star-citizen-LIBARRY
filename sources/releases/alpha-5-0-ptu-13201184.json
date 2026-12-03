@@ -1,0 +1,42 @@
+{
+  "id": "alpha-5-0-ptu-13201184",
+  "version": "5.0",
+  "channel": "PTU",
+  "state": "testing",
+  "wave": "Wave 1",
+  "date": null,
+  "announced_at": null,
+  "test_window_ends_at": null,
+  "renamed_from": "4.11",
+  "build": "13201184",
+  "label": "公开测试服 · Wave 1",
+  "label_en": "Public Test Universe · Wave 1",
+  "title": "Alpha 5.0 PTU 13201184 测试构建",
+  "title_en": "Alpha 5.0 PTU Build 13201184",
+  "sections": [
+    {
+      "title": "Wave 1 测试构建",
+      "body": "RSI 开发者追踪列出 Wakapedia-CIG 公布的 5.0.0-PTU.13201184，面向首批（Wave 1）测试者。",
+      "title_en": "Wave 1 test build",
+      "body_en": "The RSI Dev Tracker lists build 5.0.0-PTU.13201184, announced by Wakapedia-CIG for Wave 1 testers."
+    },
+    {
+      "title": "详细说明与测试时间",
+      "body": "完整变更参见官方补丁帖。具体玩法改动及测试结束时间待核实。",
+      "title_en": "Full notes and test window",
+      "body_en": "See the official patch notes for the full changelog. Individual gameplay changes and the end of the test window are pending verification."
+    }
+  ],
+  "source_title": "RSI Spectrum · 5.0 PTU 13201184 补丁帖",
+  "source_title_en": "RSI Spectrum · 5.0 PTU 13201184 Patch Notes",
+  "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1/9237938",
+  "source_scope": "RSI 开发者追踪已核对构建编号及测试批次。",
+  "source_scope_en": "The RSI Dev Tracker confirms the build number and testing wave.",
+  "sources": [
+    {
+      "title": "RSI · 开发者追踪",
+      "title_en": "RSI · Dev Tracker",
+      "url": "https://robertsspaceindustries.com/en/community/devtracker/"
+    }
+  ]
+}

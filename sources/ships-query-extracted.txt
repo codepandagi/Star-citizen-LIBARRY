@@ -1,0 +1,1 @@
+query GetShipList($query: SearchQuery!, $storeFront: String = \

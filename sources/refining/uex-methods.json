@@ -1,0 +1,338 @@
+{
+  "url": "https://uexcorp.space/mining/methods/",
+  "rows": [
+    [
+      "Name",
+      "Yield",
+      "Cost",
+      "Speed"
+    ],
+    [
+      "Cormack",
+      "Low",
+      "Moderate",
+      "Fast"
+    ],
+    [
+      "Dinyx Solventation",
+      "High",
+      "Low",
+      "Slow"
+    ],
+    [
+      "Electrostarolysis",
+      "Moderate",
+      "Moderate",
+      "Moderate"
+    ],
+    [
+      "Ferron Exchange",
+      "High",
+      "Moderate",
+      "Slow"
+    ],
+    [
+      "Gaskin Process",
+      "Moderate",
+      "High",
+      "Fast"
+    ],
+    [
+      "Kazen Winnowing",
+      "Low",
+      "Moderate",
+      "Moderate"
+    ],
+    [
+      "Pyrometric Chromalysis",
+      "High",
+      "High",
+      "Slow"
+    ],
+    [
+      "Thermonatic Deposition",
+      "Moderate",
+      "Moderate",
+      "Slow"
+    ],
+    [
+      "XCR Reaction",
+      "Low",
+      "High",
+      "Fast"
+    ],
+    [
+      "9 refining method(s) found Export as CSV"
+    ]
+  ],
+  "links": [
+    {
+      "href": "https://uexcorp.space/currencies?currency=UEC",
+      "text": "UEC IDX645.72  -2.16 (-0.33%)"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t"
+    },
+    {
+      "href": "https://www.patreon.com/uexcorp/membership",
+      "text": "\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?is_kiosk=1",
+      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t0\n\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/commodities",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tCommodities\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/commodities/locations",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tLocations\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/commodities/harvestables",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tHarvestables\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/commodities/fuel_prices",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tFuel Prices\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/currencies/home",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tCurrencies Index\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/trade/price_finder",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPrice Finder\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/trade/routes",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tRoutes\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/marketplace/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tMarketplace\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/marketplace/trends",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tTrends\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/events/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tEvents\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/items/home",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tItems\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/vehicles/home",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tVehicles\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/vehicles/components",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tComponents\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/components",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tComponents\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tMethods\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/pricing",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPricing\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tRefineries\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/locations",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tLocations\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tTerminals\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/crew",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tCrew\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/polls",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPolls\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/workarounds",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tWorkarounds\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/api/community_made",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tTools\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/resources/home",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tOther\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/login",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\tSign in\n\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/login",
+      "text": "\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\n\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining",
+      "text": "Methods"
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries",
+      "text": "\n\t\t\t\t\tRefineries\n\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/items",
+      "text": "\n\t\t\t\t\tFind Components\n\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tExport as CSV\n\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries",
+      "text": "\n\t\tRefineries\n\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining",
+      "text": "\n\t\tMy Refinery Jobs\n\t"
+    },
+    {
+      "href": "https://uexcorp.space/about",
+      "text": "About"
+    },
+    {
+      "href": "https://uexcorp.space/api",
+      "text": "API "
+    },
+    {
+      "href": "https://uexcorp.space/api/community_made",
+      "text": "Community Tools (1)"
+    },
+    {
+      "href": "https://uexcorp.space/signup",
+      "text": "Signup"
+    },
+    {
+      "href": "http://status.uexcorp.space",
+      "text": "Status"
+    },
+    {
+      "href": "https://uexcorp.space/news/release_notes",
+      "text": "Release Notes "
+    },
+    {
+      "href": "https://uexcorp.space/about/terms",
+      "text": "Terms and Privacy"
+    },
+    {
+      "href": "https://discord.gg/bF4W6V4xVD",
+      "text": "Discord"
+    },
+    {
+      "href": "https://sc-trade.tools",
+      "text": "SC Trade Tools"
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=en_US",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=de_DE",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=es_ES",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=fr_FR",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=it_IT",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=pt_BR",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=ru_RU",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=zh_CN",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=pl_PL",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=ja_JP",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods/?set_lang=ko_KR",
+      "text": ""
+    },
+    {
+      "href": "https://www.patreon.com/uexcorp/membership",
+      "text": "\n\t\t\t\t\tSupport us on Patreon\n\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\n\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\n\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\t\tOK\n\t\t\t\t\t\t\t"
+    }
+  ]
+}

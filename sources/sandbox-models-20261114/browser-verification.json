@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-11-14T03:48:56.934Z",
+  "browser": "Edge headless software WebGL",
+  "models": [
+    {
+      "id": "galaxy",
+      "firstLoadMs": 1737,
+      "modelState": "已加载外形模型"
+    },
+    {
+      "id": "liberator",
+      "firstLoadMs": 1689,
+      "modelState": "已加载外形模型"
+    },
+    {
+      "id": "skylark",
+      "firstLoadMs": 969,
+      "modelState": "已加载外形模型"
+    },
+    {
+      "id": "m80",
+      "firstLoadMs": 1216,
+      "modelState": "已加载外形模型"
+    }
+  ],
+  "requests": [
+    [
+      "/models/galaxy-fleetyards-20261113.glb",
+      200
+    ],
+    [
+      "/models/liberator-fleetyards-20261113.glb",
+      200
+    ],
+    [
+      "/models/skylark-fleetyards-20261113.glb",
+      200
+    ],
+    [
+      "/models/m80-fleetyards-20261113.glb",
+      200
+    ]
+  ],
+  "errors": [],
+  "publicCacheModels": 4,
+  "saveRefreshRestore": true,
+  "externalRequests": "blocked",
+  "views": [
+    "perspective",
+    "top"
+  ]
+}

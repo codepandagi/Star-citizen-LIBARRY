@@ -1,0 +1,113 @@
+{
+  "checked_at": "2026-11-14",
+  "requested_window": {
+    "start": "2025-01-01",
+    "end": "2026-11-14"
+  },
+  "historical_total": 343,
+  "within_default_window": 235,
+  "retained_before_window": 108,
+  "warbond_total": 335,
+  "ordinary_total": 8,
+  "supplement_pairs": 89,
+  "prior_backup_total": 254,
+  "increase_over_prior_backup": 89,
+  "reference_only_in_current_catalog": [
+    {
+      "id": "targeted-ilw2955-2025-05-16-217-186",
+      "from": "Perseus",
+      "to": "Nautilus",
+      "reason": "当前目录缺少有效标准价值，或该方向已不再升值"
+    },
+    {
+      "id": "targeted-ilw2955-2025-05-22-84-264",
+      "from": "Hull A",
+      "to": "Storm AA",
+      "reason": "当前目录缺少有效标准价值，或该方向已不再升值"
+    }
+  ],
+  "candidate_count": 90,
+  "rejected": [
+    {
+      "id": "targeted-ilw2955-2025-05-22-156-162",
+      "reason": "准确型号名称或 ID 不匹配",
+      "source": "sources/wb-2025-review-20261105/targeted-candidates.json"
+    }
+  ],
+  "supplement_reviews": {
+    "sources/wb-history-supplements/2026-11-12-centaurus.json": "2026-11-12",
+    "sources/wb-history-supplements/2026-11-12-iae-2955.json": "2026-11-12",
+    "sources/wb-history-supplements/2026-11-12-phoenix-defender.json": "2026-11-12",
+    "sources/wb-history-supplements/2026-11-14-iae-2955-antares-ion.json": "2026-11-14"
+  },
+  "pending_leads": [
+    {
+      "id": "pending-2026-10-17-razor-ex-sabre-raven-ex",
+      "source": "RSI Ship Upgrades 玩家报价 · Sabre Raven EX",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1x8il4i/ccu_game_help/",
+      "checked_at": "2026-11-12",
+      "reason": "10 月 17 日有玩家提到 Razor EX 至 Sabre Raven EX 的 Warbond 升级费为 10 美元。还缺独立的同活动报价或对应购买记录。"
+    },
+    {
+      "id": "pending-2026-10-21-day-of-the-vara-tiers",
+      "source": "Stanton Beacon 的 RSI 升级商店监测 · Day of the Vara 2956",
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico",
+      "official_event_url": "https://robertsspaceindustries.com/community-hub/post/day-of-the-vara-2956-biohazard-Sfc9B0uur2oCl",
+      "checked_at": "2026-11-12",
+      "reason": "10 月 21 日至 11 月 9 日观察到 Eclipse 270 美元、L-22 Alpha Wolf 110 美元和 Vulture 165 美元的 Warbond 目标档位。具体升级配对和单次报价待核。"
+    },
+    {
+      "id": "ordinary-2025-nova-raft-exact-sale-date",
+      "source": "r/starcitizen 玩家报价与持有记录",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1k1lki4/",
+      "corroboration_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1pcyerw/final_reminder_if_you_have_not_picked_up_hull_b/"
+      ],
+      "checked_at": "2026-11-12",
+      "reason": "4 月 17 日的讨论给出 Nova 至 RAFT 的 5 USD 普通 CCU 报价，12 月的展会讨论有玩家列出已持有该配对。仍需能确认该配对在特定日期可购买的报价或购买记录。"
+    },
+    {
+      "id": "wb-2025-pirate-week-m2-exact-origin",
+      "source": "StarZen 收录的 Zi-Tek Gaming 海盗周 WB 报价视频摘要",
+      "source_url": "https://www.starzen.space/t/star-citizen-pirate-week-2025-warbonds/28398",
+      "official_event_url": "https://robertsspaceindustries.com/en/comm-link/transmission/20733-Pirate-Week-2025",
+      "checked_at": "2026-11-12",
+      "reason": "9 月 10 日发布的视频摘要提到 M2 Hercules 的 Warbond 折扣为 35 USD，并提及 45 USD 支出。仍缺能够把该金额对应到确切起始型号的报价证据。"
+    },
+    {
+      "id": "pending-2026-10-phoenix-mk-iv-gemini",
+      "source_url": "https://www.reddit.com/r/starcitizen_fleets/comments/1xeaieo/recent_changes_and_prepping_for_iae/",
+      "corroborating_urls": [
+        "https://www.reddit.com/r/Starcitizen_trades/comments/1wxh5j4/blackmarket_selling_account_with_over_4000_in_ccu/"
+      ],
+      "checked_at": "2026-11-12",
+      "reason": "玩家报告从 Starfarer Gemini 升到凤凰座 Mk IV。另一公开清单记录同方向的 $10 成本，未记录购买日，仍缺可将原 RSI 升级费与日期对应的证据。"
+    },
+    {
+      "id": "pending-2026-03-phoenix-emerald-redeemer",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1rruw2b/you_can_ccu_to_the_phoenix_o/",
+      "checked_at": "2026-11-12",
+      "reason": "Stella Fortuna 玩家报告从 Redeemer 普通升级到凤凰座 Emerald。准确的该配对费用未核实，Emerald 历史礼包不映射到标准凤凰座。"
+    },
+    {
+      "id": "pending-2025-alien-week-defender-wb-tier",
+      "source_url": "https://citizen-logbook.com/fr/evenementiel/alien-week",
+      "corroborating_urls": [
+        "https://www.reddit.com/r/Starcitizen_trades/comments/1l9rqr3"
+      ],
+      "checked_at": "2026-11-12",
+      "reason": "Alien Week 2955 的巴努护卫者 WB 目标档位有记录。同日转售帖列出 Zeus Mk II MR 方向，原 RSI 单次升级费待核。"
+    },
+    {
+      "id": "pending-phoenix-galaxy-original-sale-date",
+      "source_url": "https://www.reddit.com/r/LowSodiumStarCitizen/comments/1xfvtxs/phoenix_to_galaxy/",
+      "corroborating_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1p9kj38/what_to_do_with_left_over_store_credit/"
+      ],
+      "checked_at": "2026-11-12",
+      "reason": "2026 年 10 月 26 日玩家报告曾用商店额度支付 $30 从凤凰座升到银河。2025 年 11 月 29 日的另一买家报告同一方向。仍缺可把 $30 与准确销售观察日对应的证据。"
+    }
+  ],
+  "distinct_dated_observations": 41,
+  "coverage": "已核对有明确配对和费用的活动样本；没有完整官方历史，观察日期不一定是首次开售日。"
+}

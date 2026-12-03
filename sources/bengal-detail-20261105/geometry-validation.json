@@ -1,0 +1,62 @@
+{
+  "sha256": "4c90a211508c9d3cbd775d991a0730858c569bcb6b8c475c9aaae0933c2c6565",
+  "sourceBytes": 10716360,
+  "decodedBytes": 131537584,
+  "meshes": [
+    {
+      "mesh": "RSI_Bengal_PU_AI_UEE_body",
+      "vertices": 3620652,
+      "triangles": 3714179,
+      "finite": true,
+      "indexRange": true,
+      "min": [
+        -267.15496826171875,
+        -201.73416137695312,
+        -588.0441284179688
+      ],
+      "max": [
+        266.92388916015625,
+        145.87725830078125,
+        397.40625
+      ],
+      "bounds": [
+        534.078857421875,
+        347.6114196777344,
+        985.4503784179688
+      ],
+      "zeroAreaTriangles": 1938088,
+      "nonzeroAreaTriangles": 1776091,
+      "maxNormalLengthError": 1.7881393432617188e-07
+    },
+    {
+      "mesh": "RSI_Bengal_PU_AI_UEE_window",
+      "vertices": 2220,
+      "triangles": 1374,
+      "finite": true,
+      "indexRange": true,
+      "min": [
+        -125.32522583007812,
+        -44.88801956176758,
+        -541.7116088867188
+      ],
+      "max": [
+        125.59747314453125,
+        89.02984619140625,
+        366.76715087890625
+      ],
+      "bounds": [
+        250.92269897460938,
+        133.91786575317383,
+        908.478759765625
+      ],
+      "zeroAreaTriangles": 467,
+      "nonzeroAreaTriangles": 907,
+      "maxNormalLengthError": 1.1920928955078125e-07
+    }
+  ],
+  "vertices": 3622872,
+  "triangles": 3715553,
+  "zeroAreaTriangles": 1938555,
+  "nonzeroAreaTriangles": 1776998,
+  "productionPreservesOriginalBytes": true
+}

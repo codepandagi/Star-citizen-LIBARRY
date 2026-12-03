@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html class="client-nojs skin-theme-clientpref-night citizen-feature-autohide-navigation-clientpref-1 citizen-feature-image-dimming-clientpref-0 citizen-feature-pure-black-clientpref-0 citizen-feature-custom-font-size-clientpref-standard citizen-feature-custom-width-clientpref-standard citizen-feature-performance-mode-clientpref-1 citizen-header-position-left citizen-header-position-mobile-bottom" lang="de" dir="ltr" data-mw-citizen-html="3.22 3.24">
+<head>
+<meta charset="UTF-8">
+<title>Datei:RSI Bengal Carrier.ctm – Star Citizen Wiki</title>
+<script>document.documentElement.className="client-js skin-theme-clientpref-night citizen-feature-autohide-navigation-clientpref-1 citizen-feature-image-dimming-clientpref-0 citizen-feature-pure-black-clientpref-0 citizen-feature-custom-font-size-clientpref-standard citizen-feature-custom-width-clientpref-standard citizen-feature-performance-mode-clientpref-1 citizen-header-position-left citizen-header-position-mobile-bottom";RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":[",\t.",".\t,"],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],"wgRequestId":"d875f89c1ee5c7cf72be8349","wgCanonicalNamespace":"File","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":6,"wgPageName":"Datei:RSI_Bengal_Carrier.ctm","wgTitle":"RSI Bengal Carrier.ctm","wgCurRevisionId":20729,"wgRevisionId":20729,"wgArticleId":2042,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Datei mit fehlender Quelle","RSI Lizenz","3D-Datei (Raumschiff)","Bengal Carrier"],"wgPageViewLanguage":"de","wgPageContentLanguage":"de","wgPageContentModel":"wikitext","wgRelevantPageName":"Datei:RSI_Bengal_Carrier.ctm","wgRelevantArticleId":2042,"wgIsProbablyEditable":false,"wgRelevantPageIsProbablyEditable":false,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgRestrictionUpload":[],"wgPageFormsTargetName":null,"wgPageFormsAutocompleteValues":[],"wgPageFormsAutocompleteOnAllChars":false,"wgPageFormsFieldProperties":[],"wgPageFormsCargoFields":[],"wgPageFormsDependentFields":[],"wgPageFormsCalendarValues":[],"wgPageFormsCalendarParams":[],"wgPageFormsCalendarHTML":null,"wgPageFormsGridValues":[],"wgPageFormsGridParams":[],"wgPageFormsContLangYes":null,"wgPageFormsContLangNo":null,"wgPageFormsContLangMonths":[],"wgPageFormsHeightForMinimizingInstances":800,"wgPageFormsDelayReload":false,"wgPageFormsShowOnSelect":[],"wgPageFormsScriptPath":"/extensions/PageForms","edgValues":[],"wgPageFormsEDSettings":null,"wgAmericanDates":false,"sdgDownArrowImage":"/extensions/SemanticDrilldown/skins/down-arrow.png","sdgRightArrowImage":"/extensions/SemanticDrilldown/skins/right-arrow.png","wgCiteReferencePreviewsActive":true,"wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgULSAcceptLanguageList":[],"wgVisualEditor":{"pageLanguageCode":"de","pageLanguageDir":"ltr","pageVariantFallbacks":"de"},"wgPopupsFlags":0,"srfFilteredConfig":null,"wgRelatedArticlesCompat":[],"wgULSPosition":"personal","wgULSisCompactLinksEnabled":true,"wgVector2022LanguageInHeader":false,"wgULSisLanguageSelectorEmpty":false,"wgEditSubmitButtonLabelPublish":false};
+RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.options":"loading","ext.smw.styles":"ready","ext.smw.tooltip.styles":"ready","mediawiki.interface.helpers.styles":"ready","mediawiki.action.view.filepage":"ready","skins.citizen.styles":"ready","skins.citizen.codex.styles":"ready","skins.citizen.icons":"ready","filepage":"ready","ext.CookieWarning.styles":"ready","oojs-ui-core.styles":"ready","oojs-ui.styles.indicators":"ready","mediawiki.widgets.styles":"ready","oojs-ui-core.icons":"ready","ext.embedVideo.styles":"ready","codex-search-styles":"ready","ext.uls.pt":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","skins.citizen.tokens":"ready","ext.srf.styles":"ready"};RLPAGEMODULES=["smw.entityexaminer","ext.smw.tooltip","ext.smw.styles","site","mediawiki.page.ready","skins.citizen.scripts","myUploadWizardResources","ext.CookieWarning","ext.embedVideo.overlay","mmv.bootstrap","ext.uls.compactlinks","ext.uls.interface","ext.visualEditor.desktopArticleTarget.init","ext.visualEditor.targetLoader","ext.popups","ext.smw.purge","skins.citizen.toc"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/load.php?lang=de&amp;modules=codex-search-styles%2Cfilepage%7Cext.CookieWarning.styles%7Cext.embedVideo.styles%7Cext.smw.styles%7Cext.smw.tooltip.styles%7Cext.srf.styles%7Cext.uls.pt%7Cext.visualEditor.desktopArticleTarget.noscript%7Cmediawiki.action.view.filepage%7Cmediawiki.interface.helpers.styles%7Cmediawiki.widgets.styles%7Coojs-ui-core.icons%2Cstyles%7Coojs-ui.styles.indicators%7Cskins.citizen.codex.styles%7Cskins.citizen.icons%2Cstyles%2Ctokens&amp;only=styles&amp;skin=citizen">
+<script async="" src="/load.php?lang=de&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=citizen"></script>
+<style>#mw-indicator-mw-helplink {display:none;}</style><style>#mw-indicator-mw-helplink {display:none;}</style><style>#mw-indicator-mw-helplink {display:none;}</style><style>#mw-indicator-mw-helplink {display:none;}</style>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/load.php?lang=de&amp;modules=site.styles&amp;only=styles&amp;skin=citizen">
+<meta name="generator" content="MediaWiki 1.43.9">
+<meta name="referrer" content="strict-origin">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta name="google-site-verification" content="28VBECpznA_OB2SI1Lx2qcwLtCnWauGZrOx_qfCTqDs">
+<meta name="twitter:site" content="@SC_Wiki">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0e12">
+<link rel="preconnect" href="//cdn.star-citizen.wiki">
+<link rel="preconnect" href="//cdn.star-citizen.wiki">
+<link rel="alternate" type="application/rdf+xml" title="Datei:RSI Bengal Carrier.ctm" href="/index.php?title=Spezial:RDF_exportieren&amp;xmlmime=rdf">
+<link rel="manifest" href="https://star-citizen.wiki/api.php?action=appmanifest">
+<link rel="icon" href="https://cdn.star-citizen.wiki/images/favicon.png">
+<link rel="search" type="application/opensearchdescription+xml" href="/rest.php/v1/search" title="Star Citizen Wiki (de)">
+<link rel="EditURI" type="application/rsd+xml" href="https://star-citizen.wiki/api.php?action=rsd">
+<link rel="canonical" href="https://star-citizen.wiki/Datei:RSI_Bengal_Carrier.ctm">
+<link rel="license" href="/Star_Citizen_Wiki:Urheberrechte">
+<link rel="alternate" type="application/atom+xml" title="Atom-Feed für „Star Citizen Wiki“" href="/index.php?title=Spezial:Letzte_%C3%84nderungen&amp;feed=atom">
+<link rel="alternate" href="https://star-citizen.wiki/Datei:RSI_Bengal_Carrier.ctm" hreflang="de-de">
+<meta property="og:title" content="Datei:RSI Bengal Carrier.ctm">
+<meta property="og:site_name" content="Star Citizen Wiki">
+<meta property="og:url" content="https://star-citizen.wiki/Datei:RSI_Bengal_Carrier.ctm">
+<meta property="og:image" content="https://cdn.star-citizen.wiki/images/icon.png">
+<meta property="article:modified_time" content="2022-12-16T17:08:10Z">
+<meta property="article:published_time" content="2022-12-16T17:08:10Z">
+<script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"Article","name":"Datei:RSI Bengal Carrier.ctm \u2013 Star Citizen Wiki","headline":"Datei:RSI Bengal Carrier.ctm \u2013 Star Citizen Wiki","mainEntityOfPage":"Datei:RSI Bengal Carrier.ctm","identifier":"https:\/\/star-citizen.wiki\/Datei:RSI_Bengal_Carrier.ctm","url":"https:\/\/star-citizen.wiki\/Datei:RSI_Bengal_Carrier.ctm","dateModified":"2022-12-16T17:08:10Z","datePublished":"2022-12-16T17:08:10Z","image":{"@type":"ImageObject","url":"https:\/\/cdn.star-citizen.wiki\/images\/icon.png"},"author":{"@type":"Organization","name":"Star Citizen Wiki","url":"https:\/\/star-citizen.wiki","logo":{"@type":"ImageObject","url":"https:\/\/cdn.star-citizen.wiki\/images\/icon.png","caption":"Star Citizen Wiki"}},"publisher":{"@type":"Organization","name":"Star Citizen Wiki","url":"https:\/\/star-citizen.wiki","logo":{"@type":"ImageObject","url":"https:\/\/cdn.star-citizen.wiki\/images\/icon.png","caption":"Star Citizen Wiki"}},"potentialAction":{"@type":"SearchAction","target":"https:\/\/star-citizen.wiki\/index.php?title=Spezial:Search&search={search_term}","query-input":"required name=search_term"}}</script>
+<script>window.clientPrefs=()=>{let className=document.documentElement.className;let storage;try{storage=localStorage.getItem('mwclientpreferences');}catch(e){}if(storage){storage.split(',').forEach((pref)=>{const pattern=new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)');if(pattern.test(className)){className=className.replace(pattern,'$1'+pref+'$2');}else{className+=' '+pref;}});document.documentElement.className=className;}};(()=>{window.clientPrefs();})();</script>
+</head>
+<body class="citizen-page-aside-enabled mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-6 ns-subject page-Datei_RSI_Bengal_Carrier_ctm rootpage-Datei_RSI_Bengal_Carrier_ctm skin-citizen action-view skin--responsive">
+<a class="mw-jump-link citizen-jump-link" href="#bodyContent">Jump to content</a>
+<header class="mw-header citizen-header">
+	<div class="citizen-header__logo">
+		<a href="/Star_Citizen_Wiki" class="mw-logo citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet" title="Hauptseite">
+			<img class="mw-logo-icon" src="https://cdn.star-citizen.wiki/images/icon.png 
+" alt="" aria-hidden="true" height="32" width="32">
+			<span class="citizen-ui-icon mw-ui-icon-home mw-ui-icon-wikimedia-home"></span>
+		</a>
+	</div>
+	
+<div class="citizen-search citizen-header__item citizen-dropdown">
+	<details id="citizen-search-details" class="citizen-dropdown-details">
+		<summary
+			id="citizen-search-summary"
+			class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet"
+			title="Suche aufrufen [/]"
+			aria-details="citizen-search__card">
+			<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+		<circle cx="8" cy="8" r="6" fill="none" stroke="currentcolor" stroke-width="2"/>
+		<line class="citizen-icon-search__handle" x1="12.5" y1="12.5" x2="18" y2="18" stroke="currentcolor" stroke-width="2" stroke-linecap="round"/>
+		<line class="citizen-icon-search__close" x1="3.6" y1="3.6" x2="16.4" y2="16.4" stroke="currentcolor" stroke-width="2" stroke-linecap="round"/>
+		<line class="citizen-icon-search__close" x1="16.4" y1="3.6" x2="3.6" y2="16.4" stroke="currentcolor" stroke-width="2" stroke-linecap="round"/>
+	</svg>
+	<span>Suche aufrufen</span>
+		</summary>
+	</details>
+	<div role="search" id="citizen-search__card" class="citizen-search-box citizen-search__card citizen-menu__card">
+		<div class="citizen-menu__card-content">
+			<form action="/index.php" class="citizen-search__form" id="searchform" autocomplete="off">
+				<input type="hidden" name="title" value="Spezial:Suche">
+				<label class="citizen-search__formIcon" for="searchInput">
+					<span class="citizen-search__icon citizen-ui-icon mw-ui-icon-wikimedia-search"></span>
+					<span class="screen-reader-text">Suche</span>
+				</label>
+				<input type="search" name="search" placeholder="Star Citizen Wiki durchsuchen" aria-label="Star Citizen Wiki durchsuchen" autocapitalize="sentences" title="Star Citizen Wiki durchsuchen [f]" accesskey="f" id="searchInput">
+			</form>
+		</div>
+	</div>
+</div>
+
+	<div class="citizen-drawer citizen-header__item citizen-dropdown">
+		<details class="citizen-dropdown-details">
+			<summary
+			class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet"
+			title="Menü aufrufen"
+			aria-details="citizen-drawer__card">
+			<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+		<rect x="1" y="3" width="18" height="2" fill="currentcolor" rx="1"/>
+		<rect x="1" y="9" width="18" height="2" fill="currentcolor" rx="1"/>
+		<rect x="1" y="15" width="18" height="2" fill="currentcolor" rx="1"/>
+	</svg>
+	<span>Menü aufrufen</span>
+		</summary>	</details>
+		<div id="citizen-drawer__card" class="citizen-drawer__card citizen-menu__card">
+			<div class="citizen-menu__card-content">
+				<div class="citizen-drawer__header">
+					<a href="/Star_Citizen_Wiki" class="mw-logo citizen-drawer__logo" title="Hauptseite">
+					<img class="mw-logo-icon" src="https://cdn.star-citizen.wiki/images/icon.png 
+" alt="" aria-hidden="true" height="80" width="80" loading="lazy">
+				</a>
+				<div class="citizen-drawer__siteinfo">
+						
+<ul class="citizen-siteStats" role="list" aria-label="Statistik">
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--articles" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article" title="Artikel"></span>
+		<span>18.715</span>
+		<span class="citizen-siteStats__label">Artikel</span>
+	</li>
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--images" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-image mw-ui-icon-wikimedia-image" title="Dateien"></span>
+		<span>8443</span>
+		<span class="citizen-siteStats__label">Dateien</span>
+	</li>
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--users" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-userAvatar mw-ui-icon-wikimedia-userAvatar" title="Benutzer"></span>
+		<span>385</span>
+		<span class="citizen-siteStats__label">Benutzer</span>
+	</li>
+	<li class="citizen-siteStats__item" id="citizen-siteStats__item--edits" role="listitem">
+		<span class="citizen-ui-icon mw-ui-icon-edit mw-ui-icon-wikimedia-edit" title="Bearbeitungen"></span>
+		<span>91.838</span>
+		<span class="citizen-siteStats__label">Bearbeitungen</span>
+	</li>
+</ul>
+
+						<div class="mw-logo-wordmark">Star Citizen Wiki</div>
+									</div>
+				</div>
+					<section id="citizen-main-menu" class="citizen-main-menu citizen-drawer__menu">
+					<nav
+	id="p-Navigation"
+	class="citizen-menu mw-portlet mw-portlet-Navigation"
+	aria-label="Navigation"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Navigation
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/Star_Citizen_Wiki" title="Hauptseite besuchen [z]" accesskey="z"><span class="citizen-ui-icon mw-ui-icon-home mw-ui-icon-wikimedia-home"></span> <span>Hauptseite</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/Spezial:Letzte_%C3%84nderungen" title="Liste der letzten Änderungen in diesem Wiki [r]" accesskey="r"><span class="citizen-ui-icon mw-ui-icon-recentChanges mw-ui-icon-wikimedia-recentChanges"></span> <span>Letzte Änderungen</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/Spezial:Zuf%C3%A4llige_Seite" title="Zufällige Seite aufrufen [x]" accesskey="x"><span class="citizen-ui-icon mw-ui-icon-die mw-ui-icon-wikimedia-die"></span> <span>Zufällige Seite</span></a></li><li id="t-specialpages" class="mw-list-item"><a href="/Spezial:Spezialseiten" title="Liste aller Spezialseiten [q]" accesskey="q"><span class="citizen-ui-icon mw-ui-icon-specialPages mw-ui-icon-wikimedia-specialPages"></span> <span>Spezialseiten</span></a></li><li id="t-upload" class="mw-list-item"><a href="/Spezial:Hochladeassistent" title="Dateien hochladen [u]" accesskey="u"><span class="citizen-ui-icon mw-ui-icon-upload mw-ui-icon-wikimedia-upload"></span> <span>Datei hochladen</span></a></li>
+		</ul>
+		
+	</div></nav>
+
+					<nav
+	id="p-Fahrzeuge"
+	class="citizen-menu mw-portlet mw-portlet-Fahrzeuge"
+	aria-label="Fahrzeuge"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Fahrzeuge
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="n-Raumschiffe" class="mw-list-item"><a href="/Raumschiffe"><span>Raumschiffe</span></a></li><li id="n-Bodenfahrzeuge" class="mw-list-item"><a href="/Fahrzeuge"><span>Bodenfahrzeuge</span></a></li><li id="n-In-Game-Preisliste" class="mw-list-item"><a href="/Raumschiffpreise"><span>In-Game Preisliste</span></a></li><li id="n-Komponenten" class="mw-list-item"><a href="/Raumschiffkomponenten"><span>Komponenten</span></a></li>
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-Universum"
+	class="citizen-menu mw-portlet mw-portlet-Universum"
+	aria-label="Universum"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Universum
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="n-Missionen" class="mw-list-item"><a href="/Missionen"><span>Missionen</span></a></li><li id="n-Rüstung" class="mw-list-item"><a href="/R%C3%BCstung"><span>Rüstung</span></a></li><li id="n-Kleidung" class="mw-list-item"><a href="/Kategorie:Kleidung"><span>Kleidung</span></a></li><li id="n-Waffen" class="mw-list-item"><a href="/Waffen"><span>Waffen</span></a></li><li id="n-Nahrung" class="mw-list-item"><a href="/Lebensmittel"><span>Nahrung</span></a></li>
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-Sternenkarte"
+	class="citizen-menu mw-portlet mw-portlet-Sternenkarte"
+	aria-label="Sternenkarte"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Sternenkarte
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="n-Stanton" class="mw-list-item"><a href="/Stanton"><span>Stanton</span></a></li><li id="n-Pyro" class="mw-list-item"><a href="/Pyro"><span>Pyro</span></a></li><li id="n-Sternensysteme" class="mw-list-item"><a href="/Sternensysteme"><span>Sternensysteme</span></a></li><li id="n-Landezonen" class="mw-list-item"><a href="/Landezonen"><span>Landezonen</span></a></li><li id="n-Raumstationen" class="mw-list-item"><a href="/Raumstationen"><span>Raumstationen</span></a></li>
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-Geschichte"
+	class="citizen-menu mw-portlet mw-portlet-Geschichte"
+	aria-label="Geschichte"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Geschichte
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="n-Galactapedia" class="mw-list-item"><a href="/Galactapedia"><span>Galactapedia</span></a></li><li id="n-Personen" class="mw-list-item"><a href="/Pers%C3%B6nlichkeiten"><span>Personen</span></a></li><li id="n-Völker" class="mw-list-item"><a href="/V%C3%B6lker"><span>Völker</span></a></li><li id="n-Unternehmen" class="mw-list-item"><a href="/Unternehmen"><span>Unternehmen</span></a></li>
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-Entwicklung"
+	class="citizen-menu mw-portlet mw-portlet-Entwicklung"
+	aria-label="Entwicklung"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Entwicklung
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="n-Patchnotes" class="mw-list-item"><a href="/Update:%C3%9Cbersicht"><span>Patchnotes</span></a></li><li id="n-Comm-Links" class="mw-list-item"><a href="/Comm-Link:%C3%9Cbersicht"><span>Comm-Links</span></a></li><li id="n-FAQ" class="mw-list-item"><a href="/Community/FAQ"><span>FAQ</span></a></li><li id="n-Spielmechaniken" class="mw-list-item"><a href="/Spielmechaniken"><span>Spielmechaniken</span></a></li><li id="n-Systemanforderungen" class="mw-list-item"><a href="/Systemanforderungen"><span>Systemanforderungen</span></a></li>
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-Wiki"
+	class="citizen-menu mw-portlet mw-portlet-Wiki"
+	aria-label="Wiki"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Wiki
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="n-Über-das-Wiki" class="mw-list-item"><a href="/Star_Citizen_Wiki:%C3%9Cber_Star_Citizen_Wiki"><span>Über das Wiki</span></a></li><li id="n-Hilfe" class="mw-list-item"><a href="/Hilfe:Star_Citizen_Wiki"><span>Hilfe</span></a></li><li id="n-Feedback" class="mw-list-item"><a href="/Diskussion:Star_Citizen_Wiki"><span>Feedback</span></a></li><li id="n-Wiki-Tools" class="mw-list-item"><a href="/Star_Citizen_Wiki:Tools"><span>Wiki Tools</span></a></li>
+		</ul>
+		
+	</div></nav>
+<nav
+	id="p-External"
+	class="citizen-menu mw-portlet mw-portlet-External"
+	aria-label="External"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		External
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="n-System-Status" class="mw-list-item"><a href="https://status.star-citizen.wiki" rel="nofollow" target="_blank"><span>System Status</span></a></li><li id="n-Kontaktiere-uns" class="mw-list-item"><a href=""><span>Kontaktiere uns</span></a></li><li id="n-sidebar-icon-discord" class="mw-list-item"><a href="https://discord.star-citizen.wiki" rel="nofollow" target="_blank"><span>sidebar-icon-discord</span></a></li><li id="n-sidebar-icon-twitter" class="mw-list-item"><a href="https://twitter.com/SC_Wiki" rel="nofollow" target="_blank"><span>sidebar-icon-twitter</span></a></li><li id="n-Sonstiges" class="mw-list-item"><a href=""><span>Sonstiges</span></a></li><li id="n-sidebar-icon-github" class="mw-list-item"><a href="https://github.com/StarCitizenWiki" rel="nofollow" target="_blank"><span>sidebar-icon-github</span></a></li><li id="n-sidebar-icon-api" class="mw-list-item"><a href="https://api.star-citizen.wiki" rel="nofollow" target="_blank"><span>sidebar-icon-api</span></a></li>
+		</ul>
+		
+	</div></nav>
+
+				</section>		</div>
+		</div>
+	</div>	<div class="citizen-header__inner">
+		<div class="citizen-header__start"></div>
+		<div class="citizen-header__end">
+			<div class="citizen-preferences-dropdown citizen-header__item citizen-dropdown">
+				<details id="citizen-preferences-details" class="citizen-dropdown-details">
+					<summary
+						class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only"
+						title="Toggle preferences menu"
+						aria-details="citizen-preferences-dropdown__card">
+						<span class="citizen-ui-icon mw-ui-icon-wikimedia-configure"></span>
+						<span>Toggle preferences menu</span>
+					</summary>
+				</details>
+				<div id="citizen-preferences-dropdown__card" class="citizen-menu__card">
+					<div class="citizen-menu__card-content">
+						<div id="citizen-preferences-content" class="citizen-preferences">
+							<div class="citizen-preferences-skeleton" role="status" aria-busy="true" aria-live="polite">
+								<div class="citizen-preferences-skeleton__heading"></div>
+								<div class="citizen-preferences-skeleton__row">
+									<div class="citizen-preferences-skeleton__label"></div>
+									<div class="citizen-preferences-skeleton__description"></div>
+								</div>
+								<div class="citizen-preferences-skeleton__row">
+									<div class="citizen-preferences-skeleton__label"></div>
+									<div class="citizen-preferences-skeleton__description"></div>
+								</div>
+								<div class="citizen-preferences-skeleton__row">
+									<div class="citizen-preferences-skeleton__label"></div>
+									<div class="citizen-preferences-skeleton__description"></div>
+								</div>
+								<div class="citizen-preferences-skeleton__heading"></div>
+								<div class="citizen-preferences-skeleton__row">
+									<div class="citizen-preferences-skeleton__label"></div>
+									<div class="citizen-preferences-skeleton__description"></div>
+								</div>
+								<div class="citizen-preferences-skeleton__row">
+									<div class="citizen-preferences-skeleton__label"></div>
+									<div class="citizen-preferences-skeleton__description"></div>
+								</div>
+							</div>
+							<div class="citizen-preferences-error" role="alert" hidden>
+								<p class="citizen-preferences-error__message">Couldn&#039;t load preferences. Check your connection and try again.</p>
+								<button class="cdx-button citizen-preferences-error__retry" type="button">
+									Retry
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<div class="citizen-userMenu citizen-header__item citizen-dropdown">
+				<details class="citizen-dropdown-details">
+					<summary
+						class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only"
+						title="Persönliches Menü aufrufen"
+						aria-details="citizen-userMenu__card">
+						<span class="citizen-ui-icon mw-ui-icon-wikimedia-userAvatar"></span>
+						<span>Persönliches Menü aufrufen</span>
+					</summary>
+				</details>
+				<div id="citizen-userMenu__card" class="citizen-menu__card">
+					<div class="citizen-menu__card-content">
+						<div class="citizen-userInfo">
+	<div class="citizen-userInfo-title">
+		<div>Nicht angemeldet</div>
+		
+	</div>
+	<div class="citizen-userInfo-text">
+		<div>Ihre IP-Adresse wird öffentlich sichtbar sein, wenn Sie Änderungen vornehmen.</div>
+	</div>
+</div>
+						<nav
+	id="p-user-interface-preferences"
+	class="citizen-menu mw-portlet mw-portlet-user-interface-preferences"
+	aria-label="user-interface-preferences"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		user-interface-preferences
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="ca-uls" class="mw-list-item active"><a href="#" class="uls-trigger"><span class="citizen-ui-icon mw-ui-icon-wikimedia-language mw-ui-icon-wikimedia-wikimedia-language"></span> <span>Deutsch</span></a></li>
+		</ul>
+		
+	</div></nav>
+
+						<nav
+	id="p-personal"
+	class="citizen-menu mw-portlet mw-portlet-personal"
+	aria-label="Meine Werkzeuge"
+	 title="Benutzermenü"
+	
+>
+	<div class="citizen-menu__heading">
+		Meine Werkzeuge
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="pt-createaccount" class="mw-list-item"><a href="/index.php?title=Spezial:Benutzerkonto_anlegen&amp;returnto=Datei%3ARSI+Bengal+Carrier.ctm" title="Wir ermutigen dich dazu, ein Benutzerkonto zu erstellen und dich anzumelden. Es ist jedoch nicht zwingend erforderlich."><span class="citizen-ui-icon mw-ui-icon-userAdd mw-ui-icon-wikimedia-userAdd"></span> <span>Benutzerkonto erstellen</span></a></li><li id="pt-login" class="mw-list-item"><a href="/index.php?title=Spezial:Anmelden&amp;returnto=Datei%3ARSI+Bengal+Carrier.ctm" title="Sich anzumelden wird gerne gesehen, ist jedoch nicht zwingend erforderlich. [o]" accesskey="o"><span class="citizen-ui-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn"></span> <span>Anmelden</span></a></li>
+		</ul>
+		
+	</div></nav>
+
+					</div>
+				</div>
+			</div>		</div>
+	</div>
+</header>
+<div class="citizen-page-container">
+	<div class="citizen-sitenotice-container"><div id="siteNotice"><div id="localNotice" data-nosnippet=""><div class="sitenotice" lang="de" dir="ltr"><div class="mw-message-box">⚠️ Wir suchen Nutzer, die das Wiki regelmäßig aktualisieren und pflegen können. <a href="/Hilfe:Star_Citizen_Wiki" title="Hilfe:Star Citizen Wiki">Siehe wie man Seiten bearbeitet</a> ⚠️</div></div></div></div></div>
+	<main class="mw-body" id="content">
+		<header class="mw-body-header citizen-page-header" id="citizen-page-header">
+	<div class="citizen-page-header-inner">
+		
+<div class="citizen-page-heading">
+	<div class="firstHeading-container">
+		<h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-namespace">Datei</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">RSI Bengal Carrier.ctm</span></h1>
+		
+		<div class="mw-indicators">
+		<div id="mw-indicator-smw-entity-examiner" class="mw-indicator"><div class="smw-entity-examiner smw-indicator-vertical-bar-loader" data-subject="RSI_Bengal_Carrier.ctm#6##" data-dir="ltr" data-uselang="" title="Eine Datenprüfung wird im Hintergrund ausgeführt."></div>
+</div>
+		</div>	</div>
+	<div id="siteSub">Aus Star Citizen Wiki</div>
+</div>
+		
+<div class="citizen-page-actions">
+	
+	
+	<div class="citizen-page-actions__tabs">
+		<nav
+	id="p-views"
+	class="citizen-menu mw-portlet mw-portlet-views"
+	aria-label="Ansichten"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Ansichten
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="ca-view" class="selected mw-list-item"><a href="/Datei:RSI_Bengal_Carrier.ctm" class="citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet"><span class="citizen-ui-icon mw-ui-icon-eye mw-ui-icon-wikimedia-eye"></span> <span>Lesen</span></a></li><li id="ca-viewsource" class="mw-list-item"><a href="/index.php?title=Datei:RSI_Bengal_Carrier.ctm&amp;action=edit" class="citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" title="Diese Seite ist geschützt. Ihr Quelltext kann dennoch angesehen und kopiert werden. [e]" accesskey="e"><span class="citizen-ui-icon mw-ui-icon-editLock mw-ui-icon-wikimedia-editLock"></span> <span>Quelltext anzeigen</span></a></li><li id="ca-history" class="mw-list-item"><a href="/index.php?title=Datei:RSI_Bengal_Carrier.ctm&amp;action=history" class="citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" title="Frühere Versionen dieser Seite listen [h]" accesskey="h"><span class="citizen-ui-icon mw-ui-icon-history mw-ui-icon-wikimedia-history"></span> <span>Versionsgeschichte</span></a></li>
+		</ul>
+		
+	</div></nav>
+
+		<nav
+	id="p-associated-pages"
+	class="citizen-menu mw-portlet mw-portlet-associated-pages"
+	aria-label="Related pages"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Related pages
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="ca-nstab-image" class="selected mw-list-item"><a href="/Datei:RSI_Bengal_Carrier.ctm" class="citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" title="Dateiseite anzeigen [c]" accesskey="c"><span class="citizen-ui-icon mw-ui-icon-arrowPrevious mw-ui-icon-wikimedia-arrowPrevious"></span> <span>Datei</span></a></li><li id="ca-talk" class="new mw-list-item"><a href="/index.php?title=Datei_Diskussion:RSI_Bengal_Carrier.ctm&amp;action=edit&amp;redlink=1" rel="discussion" class="new citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" title="Diskussion zum Seiteninhalt (Seite nicht vorhanden) [t]" accesskey="t"><span class="citizen-ui-icon mw-ui-icon-speechBubbles mw-ui-icon-wikimedia-speechBubbles"></span> <span>Diskussion</span></a></li>
+		</ul>
+		
+	</div></nav>
+
+	</div>
+	<div
+	id="citizen-page-more-dropdown"
+	class="citizen-page-actions-more citizen-page-actions__item citizen-dropdown"
+>
+	<details class="citizen-dropdown-details">
+		<summary
+			class="citizen-dropdown-summary citizen-cdx-button--size-large cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only"
+			title="Weitere Optionen"
+			aria-details="citizen-page-actions-more__card">
+			<span class="citizen-ui-icon mw-ui-icon-wikimedia-ellipsis"></span>
+			<span>Weitere Optionen</span>
+		</summary>
+	</details>
+	<div id="citizen-page-actions-more__card" class="citizen-menu__card">
+		<div class="citizen-menu__card-content">
+					<nav
+	id="p-cactions"
+	class="citizen-menu mw-portlet mw-portlet-cactions"
+	aria-label="Weitere"
+	 title="Weitere Optionen"
+	
+>
+	<div class="citizen-menu__heading">
+		Weitere
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="ca-purge" class="is-disabled mw-list-item"><a href="/index.php?title=Datei:RSI_Bengal_Carrier.ctm&amp;action=purge"><span class="citizen-ui-icon mw-ui-icon-reload mw-ui-icon-wikimedia-reload"></span> <span>Neu laden</span></a></li>
+		</ul>
+		
+	</div></nav>
+
+			<nav
+	id="p-tb"
+	class="citizen-menu mw-portlet mw-portlet-tb"
+	aria-label="Werkzeuge"
+	
+	
+>
+	<div class="citizen-menu__heading">
+		Werkzeuge
+	</div>
+	<div class="citizen-menu__content">
+		
+		<ul class="citizen-menu__content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/Spezial:Linkliste/Datei:RSI_Bengal_Carrier.ctm" title="Liste aller Seiten, die hierher verlinken [j]" accesskey="j"><span class="citizen-ui-icon mw-ui-icon-articleRedirect mw-ui-icon-wikimedia-articleRedirect"></span> <span>Links auf diese Seite</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/Spezial:%C3%84nderungen_an_verlinkten_Seiten/Datei:RSI_Bengal_Carrier.ctm" rel="nofollow" title="Letzte Änderungen an Seiten, die von hier verlinkt sind [k]" accesskey="k"><span class="citizen-ui-icon mw-ui-icon-recentChanges mw-ui-icon-wikimedia-recentChanges"></span> <span>Änderungen an verlinkten Seiten</span></a></li><li id="t-print" class="mw-list-item"><a href="javascript:print();" rel="alternate" title="Druckansicht dieser Seite [p]" accesskey="p"><span class="citizen-ui-icon mw-ui-icon-printer mw-ui-icon-wikimedia-printer"></span> <span>Druckversion</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/index.php?title=Datei:RSI_Bengal_Carrier.ctm&amp;oldid=20729" title="Dauerhafter Link zu dieser Seitenversion"><span class="citizen-ui-icon mw-ui-icon-link mw-ui-icon-wikimedia-link"></span> <span>Permanenter Link</span></a></li><li id="t-info" class="mw-list-item"><a href="/index.php?title=Datei:RSI_Bengal_Carrier.ctm&amp;action=info" title="Weitere Informationen über diese Seite"><span class="citizen-ui-icon mw-ui-icon-infoFilled mw-ui-icon-wikimedia-infoFilled"></span> <span>Seiten­­informationen</span></a></li><li id="t-smwbrowselink" class="mw-list-item"><a href="/Spezial:Durchsuchen/:Datei:RSI-5FBengal-5FCarrier.ctm" rel="search"><span class="citizen-ui-icon mw-ui-icon-database mw-ui-icon-wikimedia-database"></span> <span>Attribute anzeigen</span></a></li>
+		</ul>
+		
+	</div></nav>
+
+		</div>
+	</div>
+</div>
+</div>
+	</div>
+</header>
+<div id="citizen-page-header-sticky-sentinel"></div>
+
+		<div class="citizen-body-container">
+			<div id="bodyContent" class="citizen-body">
+				<div id="contentSub"><div id="mw-content-subtitle"></div></div>
+				
+				
+				<div id="mw-content-text" class="mw-body-content"><ul id="filetoc" role="navigation"><li><a href="#file">Datei</a></li>
+<li><a href="#filehistory">Dateiversionen</a></li>
+<li><a href="#filelinks">Dateiverwendung</a></li></ul><div class="mw-content-ltr fullMedia" lang="de" dir="ltr"><p><bdi dir="ltr"><span class="dangerousLink"><a href="https://cdn.star-citizen.wiki/images/3/32/RSI_Bengal_Carrier.ctm" class="internal" title="RSI Bengal Carrier.ctm">RSI_Bengal_Carrier.ctm</a></span></bdi> <span class="fileInfo">(Dateigröße: 25,73 MB, MIME-Typ: <span class="mime-type">application/x-ctm</span>)</span>
+</p></div><div class="mw-content-ltr mediaWarning" lang="de" dir="ltr"><p><strong>Warnung:</strong> Dieser Dateityp kann böswilligen Programmcode enthalten.
+Durch das Herunterladen und Öffnen der Datei kann dein Computer beschädigt werden.
+</p></div><div id="mw-imagepage-content"><div class="mw-content-ltr mw-parser-output" lang="de" dir="ltr"><h2><span class="mw-headline" id="Beschreibung">Beschreibung</span></h2>
+<table class="wikitable fileinfotpl-type-information" style="width:auto"><tbody><tr><th id="fileinfotpl_date">Erstelldatum:</th><td>24.10.2016</td></tr><tr><th id="fileinfotpl_src">Quelle:</th><td><a target="_blank" rel="nofollow noreferrer noopener" class="external free" href="https://robertsspaceindustries.com/rsi/static/ctm/Bengal.ctm">https://robertsspaceindustries.com/rsi/static/ctm/Bengal.ctm</a><span class="smw-highlighter" data-type="6" data-state="persistent" data-title="Information" title="Dieser Datei scheint der Direktlink, oder der Link zur Quellseite, die die Datei verwendet, zu fehlen."><span class="smwtticon info"></span><span class="smwttcontent">Dieser Datei scheint der Direktlink, oder der Link zur Quellseite, die die Datei verwendet, zu fehlen.</span></span></td></tr><tr><th id="fileinfotpl_aut">Autor:</th><td>Roberts Space Industries International Ltd.</td></tr><tr><th id="fileinfotpl_desc">Beschreibung:</th><td>3D Modell des Bengal Carrier</td></tr></tbody></table><style data-mw-deduplicate="TemplateStyles:r14618">.mw-parser-output .fileinfotpl-type-information a{word-break:break-word}</style>
+<h2><span class="mw-headline" id="Lizenz">Lizenz</span></h2>
+<style data-mw-deduplicate="TemplateStyles:r88579">.mw-parser-output #CC-by-sa30,.mw-parser-output #CC-by-sa40,.mw-parser-output #CC-by-nc-sa40,.mw-parser-output #Cloud_Imperium_Games_Fan_Use_License{width:90%;clear:both;margin:0.5em auto;padding:0.5em;background-color:var(--background-color-success);border:3px solid #E0EEE0;padding-left:2em;padding-right:2em}.mw-parser-output .license-img-left{float:left;margin-right:10px}html.skin-citizen-dark .mw-parser-output #CC-by-sa30,html.skin-citizen-dark .mw-parser-output #CC-by-sa40,html.skin-citizen-dark .mw-parser-output #CC-by-nc-sa40,html.skin-citizen-dark .mw-parser-output #Cloud_Imperium_Games_Fan_Use_License{background-color:#00af89;border:3px solid #14866d;color:#d5fdf4}.mw-parser-output .licensetpl-table{background-color:transparent;width:100%}</style>
+<div id="Cloud_Imperium_Games_Fan_Use_License" class="licensetpl">
+<table class="licensetpl-table">
+<tbody><tr>
+<td style="padding-right: 20px; text-align: center;"><b>Sie können diese Datei unter folgenden Bedingungen weiterverwenden:</b><br>
+</td>
+<td style="width:200px;text-align:center;"><span typeof="mw:File"><a href="https://robertsspaceindustries.com" title="Roberts Space Industries" target="_blank" rel="nofollow noreferrer noopener"><picture><source srcset="https://cdn.star-citizen.wiki/images/thumb/9/9e/Roberts_Space_Industries.svg/100px-Roberts_Space_Industries.svg.png, https://cdn.star-citizen.wiki/images/thumb/9/9e/Roberts_Space_Industries.svg/150px-Roberts_Space_Industries.svg.png 1.5x, https://cdn.star-citizen.wiki/images/thumb/9/9e/Roberts_Space_Industries.svg/200px-Roberts_Space_Industries.svg.png 2x"><img alt="Roberts Space Industries" src="https://cdn.star-citizen.wiki/images/thumb/9/9e/Roberts_Space_Industries.svg/100px-Roberts_Space_Industries.svg.png" decoding="async" loading="lazy" width="100" height="52" class="mw-file-element" data-file-width="475" data-file-height="249"></picture></a><a href="https://cdn.star-citizen.wiki/images/9/9e/Roberts_Space_Industries.svg" class="mw-file-source" title="View source image"><!-- Image link for Crawlers --></a></span>
+</td></tr></tbody></table>
+<hr>
+<div style="padding:0.5em; padding-left:2em; padding-right:2em;">
+<p>Den Lizenzvertrag finden Sie unter <a target="_blank" rel="nofollow noreferrer noopener" class="external text" href="https://robertsspaceindustries.com/tos#fansite_use">https://robertsspaceindustries.com/tos#fansite_use</a>. </p>
+<p>Es folgt eine <i>vereinfachte Zusammenfassung des Vertrags</i> in allgemeinverständlicher Sprache ohne juristische Wirkung.</p>
+</div>
+<hr>
+<p><b>Es ist Ihnen nicht gestattet,</b>
+</p>
+<dl><dd><span class="invert-if-dark license-img-left" typeof="mw:File"><span title="Keine kommerzielle Nutzung"><picture><source srcset="https://cdn.star-citizen.wiki/images/thumb/0/0a/Non-Commercial.svg/22px-Non-Commercial.svg.png, https://cdn.star-citizen.wiki/images/thumb/0/0a/Non-Commercial.svg/33px-Non-Commercial.svg.png 1.5x, https://cdn.star-citizen.wiki/images/thumb/0/0a/Non-Commercial.svg/44px-Non-Commercial.svg.png 2x"><img alt="Keine kommerzielle Nutzung" src="https://cdn.star-citizen.wiki/images/thumb/0/0a/Non-Commercial.svg/22px-Non-Commercial.svg.png" decoding="async" loading="lazy" width="22" height="22" class="mw-file-element" data-file-width="442" data-file-height="442"></picture></span><a href="https://cdn.star-citizen.wiki/images/0/0a/Non-Commercial.svg" class="mw-file-source" title="View source image"><!-- Image link for Crawlers --></a></span>&nbsp;das Werk kommerziell zu nutzen.<br clear="left"></dd></dl>
+<p><b>Es ist Ihnen gestattet,</b>
+</p>
+<dl><dd><span class="invert-if-dark license-img-left" typeof="mw:File"><span title="Weiterverwendung erlaubt"><picture><source srcset="https://cdn.star-citizen.wiki/images/thumb/4/4c/Share.svg/22px-Share.svg.png, https://cdn.star-citizen.wiki/images/thumb/4/4c/Share.svg/33px-Share.svg.png 1.5x, https://cdn.star-citizen.wiki/images/thumb/4/4c/Share.svg/44px-Share.svg.png 2x"><img alt="Weiterverwendung erlaubt" src="https://cdn.star-citizen.wiki/images/thumb/4/4c/Share.svg/22px-Share.svg.png" decoding="async" loading="lazy" width="22" height="22" class="mw-file-element" data-file-width="64" data-file-height="64"></picture></span><a href="https://cdn.star-citizen.wiki/images/4/4c/Share.svg" class="mw-file-source" title="View source image"><!-- Image link for Crawlers --></a></span>&nbsp;das Werk zu vervielfältigen, zu verbreiten und öffentlich zugänglich zu machen sowie<br clear="left"></dd>
+<dd><span class="invert-if-dark license-img-left" typeof="mw:File"><span title="Bearbeitung erlaubt"><picture><source srcset="https://cdn.star-citizen.wiki/images/thumb/2/2a/Remix.svg/22px-Remix.svg.png, https://cdn.star-citizen.wiki/images/thumb/2/2a/Remix.svg/33px-Remix.svg.png 1.5x, https://cdn.star-citizen.wiki/images/thumb/2/2a/Remix.svg/44px-Remix.svg.png 2x"><img alt="Bearbeitung erlaubt" src="https://cdn.star-citizen.wiki/images/thumb/2/2a/Remix.svg/22px-Remix.svg.png" decoding="async" loading="lazy" width="22" height="22" class="mw-file-element" data-file-width="64" data-file-height="64"></picture></span><a href="https://cdn.star-citizen.wiki/images/2/2a/Remix.svg" class="mw-file-source" title="View source image"><!-- Image link for Crawlers --></a></span>&nbsp;Abwandlungen und Bearbeitungen des Werkes anzufertigen.<br clear="left"></dd></dl>
+<p><b>sofern Sie folgende Bedingungen einhalten:</b>
+</p>
+<dl><dd><span class="invert-if-dark license-img-left" typeof="mw:File"><span title="Namensnennung"><picture><source srcset="https://cdn.star-citizen.wiki/images/thumb/3/3c/Cc-by_new.svg/22px-Cc-by_new.svg.png, https://cdn.star-citizen.wiki/images/thumb/3/3c/Cc-by_new.svg/33px-Cc-by_new.svg.png 1.5x, https://cdn.star-citizen.wiki/images/thumb/3/3c/Cc-by_new.svg/44px-Cc-by_new.svg.png 2x"><img alt="Namensnennung" src="https://cdn.star-citizen.wiki/images/thumb/3/3c/Cc-by_new.svg/22px-Cc-by_new.svg.png" decoding="async" loading="lazy" width="22" height="22" class="mw-file-element" data-file-width="80" data-file-height="80"></picture></span><a href="https://cdn.star-citizen.wiki/images/3/3c/Cc-by_new.svg" class="mw-file-source" title="View source image"><!-- Image link for Crawlers --></a></span> <i>Namensnennung:</i> Sie müssen Roberts Space Industries International Ltd. als Urheber nennen, sowie den Titel des Werkes und bei einer Abwandlung einen Hinweis darauf angeben.</dd></dl>
+<p style="display:none">
+  <span class="licensetpl_short">RSI Lizenz</span>
+  <span class="licensetpl_long">Cloud Imperium Games Fan Use License</span>
+  <span class="licensetpl_link">https://robertsspaceindustries.com/tos#fansite_use</span>
+  <span class="licensetpl_attr">Roberts Space Industries International Ltd.</span>
+  <span class="licensetpl_attr_req">true</span>
+  <span class="licensetpl_link_req">true</span>
+</p>
+</div>
+<!-- 
+NewPP limit report
+Cached time: 20261104051223
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: []
+[SMW] In‐text annotation parser time: 0 seconds
+CPU time usage: 0.045 seconds
+Real time usage: 0.053 seconds
+Preprocessor visited node count: 62/1000000
+Post‐expand include size: 4037/2097152 bytes
+Template argument size: 28/2097152 bytes
+Highest expansion depth: 5/100
+Expensive parser function count: 0/100
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 1039/5000000 bytes
+Lua time usage: 0.011/7.000 seconds
+Lua memory usage: 567268/52428800 bytes
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%   32.610      1 -total
+ 83.25%   27.148      1 Vorlage:Information
+ 15.90%    5.186      1 Vorlage:License-rsi
+  2.82%    0.919      1 Vorlage:De
+-->
+
+<!-- Saved in parser cache with key scw__wiki_live:pcache:idhash:2042-0!canonical and timestamp 20261104051223 and revision id 20729. Rendering was triggered because: page-view
+ -->
+</div></div><h2 id="filehistory">Dateiversionen</h2>
+<div id="mw-imagepage-section-filehistory">
+<p>Klicke auf einen Zeitpunkt, um diese Version zu laden.
+</p>
+<table class="wikitable filehistory">
+<tr><th></th><th>Version vom</th><th>Maße</th><th>Benutzer</th><th>Kommentar</th></tr>
+<tr><td>aktuell</td><td class="filehistory-selected" style="white-space: nowrap;"><a href="https://cdn.star-citizen.wiki/images/3/32/RSI_Bengal_Carrier.ctm">18:08, 16. Dez. 2022</a></td><td> <span style="white-space: nowrap;">(25,73 MB)</span></td><td><a href="/index.php?title=Benutzer:Maintenance_script&amp;action=edit&amp;redlink=1" class="new mw-userlink" title="Benutzer:Maintenance script (Seite nicht vorhanden)"><bdi>Maintenance script</bdi></a><span style="white-space: nowrap;"> <span class="mw-usertoollinks">(<a href="/index.php?title=Benutzer_Diskussion:Maintenance_script&amp;action=edit&amp;redlink=1" class="new mw-usertoollinks-talk" title="Benutzer Diskussion:Maintenance script (Seite nicht vorhanden)">Diskussion</a> | <a href="/Spezial:Beitr%C3%A4ge/Maintenance_script" class="mw-usertoollinks-contribs" title="Spezial:Beiträge/Maintenance script">Beiträge</a>)</span></span></td><td dir="ltr">== Beschreibung == Importing file </td></tr>
+</table>
+
+</div>
+<div class="mw-imagepage-upload-links"><p id="mw-imagepage-upload-disallowed">Du kannst diese Datei nicht überschreiben.</p></div><h2 id="filelinks">Dateiverwendung</h2>
+<div id="mw-imagepage-nolinkstoimage">
+<p>Keine Seite verwendet diese Datei.
+</p>
+</div>
+<div class="printfooter" data-nosnippet="">Abgerufen von „<a dir="ltr" href="https://star-citizen.wiki/index.php?title=Datei:RSI_Bengal_Carrier.ctm&amp;oldid=20729">https://star-citizen.wiki/index.php?title=Datei:RSI_Bengal_Carrier.ctm&amp;oldid=20729</a>“</div></div>
+			</div>
+			
+<aside class="citizen-page-aside" aria-label="Side column">
+			
+			
+<div id="citizen-page-aside-lastmod" class="citizen-page-aside__panel citizen-page-aside__panel--lastmod" data-order="10">
+	<div id="citizen-page-aside-lastmod-heading" class="citizen-page-aside__heading">Zuletzt geändert</div>
+	<div class="citizen-page-aside__body">
+<a class="citizen-page-aside__link cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" href="/index.php?title=Datei:RSI_Bengal_Carrier.ctm&amp;diff=" title="Diese Seite wurde zuletzt am 16. Dezember 2022 um 18:08 Uhr bearbeitet.">
+	<span class="citizen-ui-icon mw-ui-icon-history mw-ui-icon-wikimedia-history"></span>
+	<time id="citizen-page-aside-lastmod-time" datetime="2022-12-16T17:08:10Z">16. Dezember 2022</time>
+</a>
+</div>
+</div>
+
+		<div class="citizen-page-aside__sticky">
+				
+<nav id="citizen-toc" class="citizen-toc citizen-dropdown citizen-page-aside__panel citizen-page-aside__panel--toc" aria-labelledby="citizen-page-aside-toc-heading" data-order="20">
+	<div id="citizen-page-aside-toc-heading" class="citizen-page-aside__heading">Inhaltsverzeichnis</div>
+	<details class="citizen-dropdown-details">
+		<summary
+			class="citizen-dropdown-summary"
+			title="Inhaltsverzeichnis"
+			aria-details="mw-panel-toc">
+			<span class="citizen-ui-icon mw-ui-icon-wikimedia-listBullet"></span>
+			<span>Inhaltsverzeichnis</span>
+		</summary>
+	</details>
+	<div id="mw-panel-toc" class="citizen-page-aside__body citizen-toc-card citizen-menu__card">
+		<div class="citizen-menu__card-content">
+			<a class="citizen-toc-top citizen-toc-link citizen-page-aside__link cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" title="Zurück zum Anfang" href="#top" role="button">
+				<div class="citizen-ui-icon mw-ui-icon-wikimedia-arrowUp"></div>
+				<div class="citizen-toc-text">Zurück zum Anfang</div>
+			</a>
+			<div class="citizen-toc-contents" id="mw-panel-toc-list">
+				<div class="citizen-toc-indicator"></div>
+				<ul class="citizen-toc-list">
+					<li id="toc-Beschreibung"
+			class="citizen-toc-list-item citizen-toc-level-1">
+			<a class="citizen-toc-link citizen-page-aside__link cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" href="#Beschreibung" role="button">
+				<div class="citizen-toc-content">
+					<div class="citizen-toc-text">
+						<span class="citizen-toc-numb">1</span>
+						<span class="citizen-toc-heading">Beschreibung</span>
+					</div>
+					
+				</div>
+			</a>
+			
+			<ul id="toc-Beschreibung-sublist" class="citizen-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Lizenz"
+			class="citizen-toc-list-item citizen-toc-level-1">
+			<a class="citizen-toc-link citizen-page-aside__link cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" href="#Lizenz" role="button">
+				<div class="citizen-toc-content">
+					<div class="citizen-toc-text">
+						<span class="citizen-toc-numb">2</span>
+						<span class="citizen-toc-heading">Lizenz</span>
+					</div>
+					
+				</div>
+			</a>
+			
+			<ul id="toc-Lizenz-sublist" class="citizen-toc-list">
+			</ul>
+		</li>
+	</ul>
+			</div>		</div>
+	</div>
+</nav>
+
+				
+		</div>
+</aside>
+
+			<footer class="citizen-page-footer">
+				<div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/Spezial:Kategorien" title="Spezial:Kategorien">Kategorien</a>: <ul><li><a href="/Kategorie:Datei_mit_fehlender_Quelle" title="Kategorie:Datei mit fehlender Quelle">Datei mit fehlender Quelle</a></li><li><a href="/Kategorie:RSI_Lizenz" title="Kategorie:RSI Lizenz">RSI Lizenz</a></li><li><a href="/Kategorie:3D-Datei_(Raumschiff)" title="Kategorie:3D-Datei (Raumschiff)">3D-Datei (Raumschiff)</a></li><li><a href="/Kategorie:Bengal_Carrier" title="Kategorie:Bengal Carrier">Bengal Carrier</a></li></ul></div></div>
+					<div class="page-info">
+		    <section class="page-info__item">
+		        <div class="page-info__label">Zuletzt geändert</div>
+		        <div id="footer-info-lastmod" class="page-info__text"> Diese Seite wurde zuletzt am 16. Dezember 2022 um 18:08 Uhr bearbeitet.</div>
+		    </section>
+		    <section class="page-info__item">
+		        <div class="page-info__label">Urheberrecht</div>
+		        <div id="footer-info-copyright" class="page-info__text">Der Inhalt ist verfügbar unter der Lizenz <a href="/Star_Citizen_Wiki:Urheberrechte" title="Star Citizen Wiki:Urheberrechte">Creative Commons BY-NC-SA 4.0</a>, sofern nicht anders angegeben.</div>
+		    </section>
+		</div>
+</footer>		</div>
+		
+	</main>
+	<div id='mw-data-after-content'>
+	<div class="mw-cookiewarning-container"><div class="mw-cookiewarning-text"><span>Cookies helfen uns bei der Bereitstellung dieses Wikis. Durch die Nutzung des Star Citizen Wiki erklärst du dich damit einverstanden, dass wir Cookies speichern.</span></div><form method="POST"><div class='oo-ui-layout oo-ui-horizontalLayout'><span class='oo-ui-widget oo-ui-widget-enabled oo-ui-buttonElement oo-ui-buttonElement-framed oo-ui-labelElement oo-ui-flaggedElement-progressive oo-ui-buttonWidget'><a role='button' tabindex='0' href='https://star-citizen.wiki/Star_Citizen_Wiki:Datenschutz' rel='nofollow' class='oo-ui-buttonElement-button'><span class='oo-ui-iconElement-icon oo-ui-iconElement-noIcon oo-ui-image-progressive'></span><span class='oo-ui-labelElement-label'>Weitere Informationen</span><span class='oo-ui-indicatorElement-indicator oo-ui-indicatorElement-noIndicator oo-ui-image-progressive'></span></a></span><span class='oo-ui-widget oo-ui-widget-enabled oo-ui-inputWidget oo-ui-buttonElement oo-ui-buttonElement-framed oo-ui-labelElement oo-ui-flaggedElement-primary oo-ui-flaggedElement-progressive oo-ui-buttonInputWidget'><button type='submit' tabindex='0' name='disablecookiewarning' value='OK' class='oo-ui-inputWidget-input oo-ui-buttonElement-button'><span class='oo-ui-iconElement-icon oo-ui-iconElement-noIcon oo-ui-image-invert'></span><span class='oo-ui-labelElement-label'>Okay</span><span class='oo-ui-indicatorElement-indicator oo-ui-indicatorElement-noIndicator oo-ui-image-invert'></span></button></span></div></form></div>
+</div>
+
+	 
+
+<footer class="mw-footer citizen-footer" >
+	<div class="citizen-footer__container">
+		<section class="citizen-footer__content">
+			<div class="citizen-footer__siteinfo">
+				<div id="footer-sitetitle" class="citizen-footer__sitetitle mw-wiki-title">
+					<img class="mw-logo-icon" src="https://cdn.star-citizen.wiki/images/icon.png 
+" alt="" aria-hidden="true" loading="lazy" height="48" width="48">
+					<div class="mw-logo-wordmark">Star Citizen Wiki</div>
+									</div>
+				<p id="footer-desc" class="citizen-footer__desc">Das Star Citizen Wiki ist eine von der Community geführte Plattform, die sich als Akkumulation jedweder Themen aus dem Star Citizen Kosmos versteht und vertritt das Prinzip einer offenen Datenbank, die es sich zur Aufgabe gemacht hat, diese Informationen rund um das Thema Star Citizen und Squadron 42 zu sammeln und strukturiert -wie auch ansprechend- zur Verfügung zu stellen.</p>
+			</div>
+			<nav id="footer-places" >
+	<ul>
+		<li id="footer-places-privacy"><a href="/Star_Citizen_Wiki:Datenschutz">Datenschutz</a></li>
+		<li id="footer-places-about"><a href="/Star_Citizen_Wiki:%C3%9Cber_Star_Citizen_Wiki">Über Star Citizen Wiki</a></li>
+		<li id="footer-places-disclaimers"><a href="/Star_Citizen_Wiki:Impressum">Haftungsausschluss</a></li>
+		<li id="footer-places-cookiestatement"><a href="Star Citizen Wiki:Cookies" title="Star Citizen Wiki:Cookies">Cookies</a></li>
+		<li id="footer-places-analytics"><a href="https://analytics.star-citizen.wiki/share/star-citizen.wiki?auth=Bg-FxWU2kIBGG3kvvZTiP" rel="nofollow noreferrer noopener">Analytics</a></li>
+		<li id="footer-places-statuspage"><a href="https://status.star-citizen.wiki" rel="nofollow noreferrer noopener">System Status</a></li>
+		<li id="footer-places-github"><a href="https://github.com/StarCitizenWiki" rel="nofollow noreferrer noopener">GitHub</a></li>
+		<li id="footer-places-api"><a href="https://api.star-citizen.wiki" rel="nofollow noreferrer noopener">API</a></li>
+		<li id="footer-places-discord"><a href="https://discord.star-citizen.wiki" rel="nofollow noreferrer noopener">Discord</a></li>
+	</ul>
+</nav>
+		</section>
+		<section class="citizen-footer__bottom">
+			<div id="footer-tagline"></div>
+			<nav id="footer-icons" class="noprint">
+	<ul>
+		<li id="footer-copyrightico"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled" target="_blank"><img src="/resources/assets/licenses/cc-by-nc-sa.png" alt="Creative Commons BY-NC-SA 4.0" width="88" height="31" loading="lazy"></a></li>
+		<li id="footer-poweredbysmwico"><a href="https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled" target="_blank"><img src="/extensions/SemanticMediaWiki/res/smw/assets/logo_footer.svg" alt="Powered by Semantic MediaWiki" class="smw-footer" width="88" height="31" loading="lazy"></a></li>
+	</ul>
+</nav>
+		</section>
+	</div>
+</footer>
+
+</div>
+<div class="citizen-sticky-header-container">
+	<div id="citizen-sticky-header" class="citizen-sticky-header">
+		<div class="citizen-sticky-header-background"></div>
+		<div class="citizen-sticky-header-inner">
+			<div class="citizen-sticky-header-start">
+				<a
+					href="#top"
+					title="Zurück zum Anfang"
+					class="citizen-sticky-header-backtotop cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--size-large cdx-button--weight-quiet"
+					tabindex="-1"
+					aria-hidden="true"
+				>
+					<div class="citizen-ui-icon mw-ui-icon-wikimedia-arrowUp"></div>
+					<div class="citizen-sticky-header-page-info">
+						<div class="citizen-sticky-header-page-title"><span class="mw-page-title-namespace">Datei</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">RSI Bengal Carrier.ctm</span></div>
+						<div class="citizen-sticky-header-page-tagline">Aus Star Citizen Wiki</div>
+					</div>
+				</a>
+			</div>
+			<div class="citizen-sticky-header-end" aria-hidden="true">
+					<button class="cdx-button cdx-button--weight-quiet cdx-button--action-default cdx-button--size-large cdx-button--icon-only" id="ca-view-sticky-header" tabindex="-1" data-mw-citizen-click-target="#ca-view &gt; a"><span class="citizen-ui-icon mw-ui-icon-eye mw-ui-icon-wikimedia-eye"></span><span></span>
+					</button>					<button class="cdx-button cdx-button--weight-quiet cdx-button--action-default cdx-button--size-large cdx-button--icon-only" id="ca-subject-sticky-header" tabindex="-1" data-mw-citizen-click-target="[id^=&#039;ca-nstab-&#039;]:not(.selected) &gt; a"><span class="citizen-ui-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span><span></span>
+					</button>					<button class="cdx-button cdx-button--weight-quiet cdx-button--action-default cdx-button--size-large cdx-button--icon-only" id="ca-history-sticky-header" tabindex="-1" data-mw-citizen-click-target="#ca-history &gt; a"><span class="citizen-ui-icon mw-ui-icon-wikimedia-history mw-ui-icon-wikimedia-wikimedia-history"></span><span></span>
+					</button>					<button class="cdx-button cdx-button--weight-quiet cdx-button--action-default cdx-button--size-large cdx-button--icon-only" id="ca-edit-sticky-header" tabindex="-1" data-mw-citizen-click-target="#ca-edit &gt; a"><span class="citizen-ui-icon mw-ui-icon-wikimedia-wikiText mw-ui-icon-wikimedia-wikimedia-wikiText"></span><span></span>
+					</button>					<button class="cdx-button cdx-button--weight-quiet cdx-button--action-default cdx-button--size-large cdx-button--icon-only" id="ca-ve-edit-sticky-header" tabindex="-1" data-mw-citizen-click-target="#ca-ve-edit &gt; a"><span class="citizen-ui-icon mw-ui-icon-wikimedia-edit mw-ui-icon-wikimedia-wikimedia-edit"></span><span></span>
+					</button>					<button class="cdx-button cdx-button--weight-quiet cdx-button--action-default cdx-button--size-large cdx-button--icon-only" id="ca-viewsource-sticky-header" tabindex="-1" data-mw-citizen-click-target="#ca-viewsource &gt; a"><span class="citizen-ui-icon mw-ui-icon-wikimedia-editLock mw-ui-icon-wikimedia-wikimedia-editLock"></span><span></span>
+					</button>					<button class="cdx-button cdx-button--weight-quiet cdx-button--action-default cdx-button--size-large cdx-button--icon-only" id="ca-addsection-sticky-header" tabindex="-1" data-mw-citizen-click-target="#ca-addsection &gt; a"><span class="citizen-ui-icon mw-ui-icon-speechBubbleAdd mw-ui-icon-wikimedia-speechBubbleAdd"></span><span></span>
+					</button>					<button class="cdx-button cdx-button--weight-quiet cdx-button--action-default cdx-button--size-large cdx-button--icon-only" id="ca-talk-sticky-header" tabindex="-1" data-mw-citizen-click-target="#ca-talk &gt; a"><span class="citizen-ui-icon mw-ui-icon-speechBubbles mw-ui-icon-wikimedia-speechBubbles"></span><span></span>
+					</button>				<div id="citizen-sticky-header-languages" class="citizen-sticky-header-dropdown-container"></div>
+				<div id="citizen-sticky-header-more" class="citizen-sticky-header-dropdown-container"></div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<script>(RLQ=window.RLQ||[]).push(function(){mw.log.warn("This page is using the deprecated ResourceLoader module \"codex-search-styles\".\n[1.43] Use a CodexModule with codexComponents to set your specific components used: https://www.mediawiki.org/wiki/Codex#Using_a_limited_subset_of_components");mw.config.set({"wgBackendResponseTime":816,"wgPageParseReport":{"limitreport":{"cputime":"0.001","walltime":"0.001","ppvisitednodes":{"value":5,"limit":1000000},"postexpandincludesize":{"value":0,"limit":2097152},"templateargumentsize":{"value":0,"limit":2097152},"expansiondepth":{"value":1,"limit":100},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%    0.000      1 -total"]},"cachereport":{"timestamp":"20261104145756","ttl":2592000,"transientcontent":false}}});});</script>
+</body>
+</html>

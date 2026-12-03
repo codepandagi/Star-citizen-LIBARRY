@@ -1,0 +1,186 @@
+{
+  "checked_at": "2026-11-02T11:03:31.477891+00:00",
+  "scope": "Task rewards missing exact images; technical interior items excluded from this priority queue.",
+  "items": [
+    {
+      "uuid": "48a46604-7786-44f5-9c22-fa298fad141e",
+      "name": "ATLS Cool Metal Color",
+      "slug": null,
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/48a46604-7786-44f5-9c22-fa298fad141e.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    },
+    {
+      "uuid": "f183c17c-eb46-47d6-8029-24f4189be6f2",
+      "name": "ATLS Orange Line",
+      "slug": null,
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/f183c17c-eb46-47d6-8029-24f4189be6f2.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    },
+    {
+      "uuid": "8b2016c5-0eba-4cc7-87a2-24b7cd4b82d8",
+      "name": "ATLS Snowland Color",
+      "slug": null,
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/8b2016c5-0eba-4cc7-87a2-24b7cd4b82d8.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "uuid": "ddb8eb6e-a55d-4846-90f3-5adda9ea8e9d",
+      "name": "F55 \"Shadowflux\" LMG",
+      "slug": "f55-shadowflux-lmg-2fa79de84a",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/ddb8eb6e-a55d-4846-90f3-5adda9ea8e9d.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "uuid": "2f4ed822-21bb-4b47-8d9b-ef75114222f6",
+      "name": "Boomtube Rocket",
+      "slug": "boomtube-rocket-b199dabd87",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/2f4ed822-21bb-4b47-8d9b-ef75114222f6.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    },
+    {
+      "uuid": "02f5904f-62ef-48e7-b63c-4ea3d4a7385f",
+      "name": "Tripledown Pistol Magazine (12 Cap)",
+      "slug": "tripledown-pistol-magazine-12-cap--e6d8cdae1b",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/02f5904f-62ef-48e7-b63c-4ea3d4a7385f.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "not an image"
+    },
+    {
+      "uuid": "4a7a4b9d-ae3c-4375-af63-4100f831f43c",
+      "name": "Argo ATLS IKTI",
+      "slug": null,
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/4a7a4b9d-ae3c-4375-af63-4100f831f43c.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "not an image"
+    },
+    {
+      "uuid": "d4abc245-9a8d-43fe-a33d-c7988af62d0f",
+      "name": "Argo ATLS GEO IKTI",
+      "slug": null,
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/d4abc245-9a8d-43fe-a33d-c7988af62d0f.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    },
+    {
+      "uuid": "736a7125-d45d-4c54-8daf-aacad83fb021",
+      "name": "Monolith Armor Legs Shadowflux",
+      "slug": "monolith-armor-legs-shadowflux-1fa33ed8ee",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/736a7125-d45d-4c54-8daf-aacad83fb021.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "uuid": "3c7c48f2-0c4c-4b1f-9a6c-4f340dee6017",
+      "name": "Monolith Armor Core Shadowflux",
+      "slug": "monolith-armor-core-shadowflux-915439aa62",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/3c7c48f2-0c4c-4b1f-9a6c-4f340dee6017.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    },
+    {
+      "uuid": "20656be4-506f-4e4c-8db7-a813a9fd757d",
+      "name": "Monolith Backpack Shadowflux",
+      "slug": "monolith-backpack-shadowflux-524a913828",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/20656be4-506f-4e4c-8db7-a813a9fd757d.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "uuid": "b930194d-391e-48db-aa08-3b0e089e7273",
+      "name": "Monolith Armor Arms Shadowflux",
+      "slug": "monolith-armor-arms-shadowflux-b5e46f0fac",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/b930194d-391e-48db-aa08-3b0e089e7273.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    },
+    {
+      "uuid": "9d2f06d6-44c7-49d9-a4d6-ee74bfcd299f",
+      "name": "Monolith Helmet Shadowflux",
+      "slug": "monolith-helmet-shadowflux-4b5d259995",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/9d2f06d6-44c7-49d9-a4d6-ee74bfcd299f.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "uuid": "cf0864b2-687c-4f1a-b722-974dcb5d29df",
+      "name": "R97 \"Crimson Camo\" Shotgun",
+      "slug": "r97-crimson-camo-shotgun-ee08d4bffd",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/cf0864b2-687c-4f1a-b722-974dcb5d29df.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    },
+    {
+      "uuid": "2445465a-d906-4e06-9a02-7eaead122bf7",
+      "name": "Vendetta \"Snow Camo\" HMG",
+      "slug": "vendetta-snow-camo-hmg-26addea73e",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/2445465a-d906-4e06-9a02-7eaead122bf7.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    },
+    {
+      "uuid": "b601c979-1a7e-41a9-b4f4-7e74d954d186",
+      "name": "Vendetta HMG Magazine (1000 Cap)",
+      "slug": "vendetta-hmg-magazine-1000-cap--e53f12281f",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/b601c979-1a7e-41a9-b4f4-7e74d954d186.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "uuid": "29a75b64-4a86-423c-98e8-feccd35e6809",
+      "name": "IAE 2954 Hat Purple",
+      "slug": "iae-2954-hat-purple-077694531a",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/29a75b64-4a86-423c-98e8-feccd35e6809.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    },
+    {
+      "uuid": "41494cbf-8d90-4bb5-abd3-3b20cd694fc9",
+      "name": "Anvil F7 Hornet Mk Wikelo",
+      "slug": "wikelo-anvil-f7-hornet-mk-wikelo-41494cbf",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/41494cbf-8d90-4bb5-abd3-3b20cd694fc9.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+    },
+    {
+      "uuid": "0eec337e-d8e4-402c-98dd-c7c16bea2e1d",
+      "name": "Killshot \"Dominion Camo\" Rifle",
+      "slug": "killshot-dominion-camo-rifle-61aa4a615a",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/0eec337e-d8e4-402c-98dd-c7c16bea2e1d.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "HTTP Error 404: Not Found"
+    },
+    {
+      "uuid": "c40b7e8e-0f04-43d7-ac3a-7ffb8df071d8",
+      "name": "Killshot Rifle Magazine (45 Cap)",
+      "slug": "killshot-rifle-magazine-45-cap--a3da384993",
+      "status": "pending-exact-image",
+      "attempted_source": "https://cstone.space/uifimages/c40b7e8e-0f04-43d7-ac3a-7ffb8df071d8.png",
+      "version": "4.10.2-LIVE.12881860",
+      "reason": "HTTP Error 404: Not Found"
+    }
+  ]
+}

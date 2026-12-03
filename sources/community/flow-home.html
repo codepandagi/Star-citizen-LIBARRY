@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="zh-CN" id="html" style="font-size: 10px">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" />
+    <!-- canonical / hreflang / og:url 由 SSR(@unhead/vue) 或 CSR seoGuard 动态注入，此处不硬编码 -->
+
+    <!-- 预连接关键外部资源以优化 LCP -->
+    <link rel="preconnect" href="https://img.flowcld.com" crossorigin />
+    <link rel="dns-prefetch" href="https://img.flowcld.com" />
+    <link rel="preconnect" href="https://uexcorp.space" crossorigin />
+    <link rel="dns-prefetch" href="https://uexcorp.space" />
+
+    <!-- Cloudflare Turnstile 资源预连接优化 -->
+    <link rel="preconnect" href="https://challenges.cloudflare.com" />
+
+    <!-- 基础SEO标签 -->
+    <title>SCM - 星际公民社区工具网 | Star Citizen Community Tools</title>
+    <meta
+      name="description"
+      content="SCM 是粉丝制作的非官方星际公民社区工具网，提供制造蓝图查询、市场交易、3D 星图、物资管理、攻略索引、行政机库与实用小工具。与 CIG 无官方关联。"
+    />
+    <meta
+      name="keywords"
+      content="星际公民社区工具网,星际公民工具,星际公民查询,Star Citizen,SCM,SC工具,制造蓝图,蓝图制造,3D星图,物资管理,攻略查询,星际公民市场,星际公民交易,UEC,aUEC,行政机库,小工具"
+    />
+    <meta name="author" content="SCM" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <!-- og:url 由 SSR/CSR 动态注入 -->
+    <meta property="og:title" content="SCM - 星际公民社区工具网" />
+    <meta
+      property="og:description"
+      content="SCM 是粉丝制作的非官方星际公民社区工具网，提供制造蓝图查询、市场交易、3D 星图、物资管理、攻略索引、行政机库与实用小工具。与 CIG 和 RSI 无官方关联。"
+    />
+    <meta property="og:image" content="/favicon.ico" />
+    <meta property="og:site_name" content="SCM - 星际公民社区工具网" />
+    <meta property="og:locale" content="zh_CN" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- twitter:url 由 SSR/CSR 动态注入 -->
+    <meta name="twitter:title" content="SCM - 星际公民社区工具网" />
+    <meta
+      name="twitter:description"
+      content="SCM 是粉丝制作的非官方星际公民社区工具网，提供蓝图制造、市场交易、3D 星图、物资管理、攻略索引与实用小工具。"
+    />
+    <meta name="twitter:image" content="/favicon.ico" />
+
+    <!-- 移动端优化 -->
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+
+    <!-- 浏览器主题色 -->
+    <meta name="theme-color" content="#002f4d" />
+
+    <!-- 结构化数据 - 网站信息 -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "SCM - 星际公民社区工具网",
+        "alternateName": ["SCM", "星际公民社区工具网", "Star Citizen Community Tools"],
+        "url": "https://scm.flowcld.com/",
+        "description": "SCM 是粉丝制作的非官方星际公民社区工具网，与 Cloud Imperium Games 或 Roberts Space Industries 无官方关联。提供制造蓝图查询、市场交易、3D 星图、物资管理、攻略索引、行政机库与实用小工具等玩家社区工具。",
+        "inLanguage": "zh-CN",
+        "publisher": {
+          "@type": "Organization",
+          "name": "SCM",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://scm.flowcld.com/favicon.ico"
+          }
+        },
+        "disclaimer": {
+          "@type": "CreativeWork",
+          "text": "SCM 是粉丝制作的非官方网站，与 Cloud Imperium Games 或 Roberts Space Industries 无任何官方关联。我们的存在仅为了服务星际公民玩家社区。"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://scm.flowcld.com/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+
+    <!-- 结构化数据 - 站点导航（Sitelinks）优化版 -->
+    <!-- 注意：Sitelinks 由搜索引擎算法自动生成，此数据仅作为参考提示 -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ItemList",
+            "name": "SCM 主要导航",
+            "description": "SCM 星际公民社区工具网主要功能导航",
+            "itemListElement": [
+              {
+                "@type": "SiteNavigationElement",
+                "position": 1,
+                "name": "首页",
+                "description": "查看星际公民社区工具入口，包括蓝图制造、市场交易、3D 星图、物资管理、攻略索引与实用小工具",
+                "url": "https://scm.flowcld.com/"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 2,
+                "name": "搜索",
+                "description": "搜索星际公民游戏物品和订单",
+                "url": "https://scm.flowcld.com/search"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 3,
+                "name": "工具中心",
+                "description": "星际公民实用工具集合",
+                "url": "https://scm.flowcld.com/tools"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 4,
+                "name": "合约中心",
+                "description": "星际公民合约任务平台",
+                "url": "https://scm.flowcld.com/contract"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 5,
+                "name": "拍卖会",
+                "description": "星际公民稀有物品竞拍",
+                "url": "https://scm.flowcld.com/auction"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 6,
+                "name": "帮助中心",
+                "description": "SCM 平台使用帮助和常见问题",
+                "url": "https://scm.flowcld.com/help"
+              },
+              {
+                "@type": "SiteNavigationElement",
+                "position": 7,
+                "name": "关于我们",
+                "description": "了解 SCM 星际公民社区工具网",
+                "url": "https://scm.flowcld.com/about"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <script>
+      ;(function () {
+        const DESIGN_WIDTH = 1920
+        const BASE_FONT_SIZE = 10
+        const MOBILE_BREAKPOINT = 768
+        const clientWidth = document.documentElement.clientWidth || window.innerWidth
+
+        let fontSize = (clientWidth / DESIGN_WIDTH) * BASE_FONT_SIZE
+
+        if (clientWidth <= MOBILE_BREAKPOINT) {
+          fontSize = Math.max(9, Math.min(fontSize, 10))
+        } else {
+          fontSize = Math.max(10, Math.min(fontSize, 20))
+        }
+
+        document.documentElement.style.fontSize = fontSize + 'px'
+      })()
+    </script>
+    <style>
+      html,
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+          'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+          'Noto Color Emoji';
+        margin: 0 !important;
+        padding: 0 !important;
+        box-sizing: border-box;
+        background-color: #002f4d;
+        width: 100%;
+        height: 100%;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      #page {
+        width: 100%;
+        min-height: 100vh;
+        position: relative;
+      }
+
+      #app {
+        opacity: 0;
+        transition: opacity 0.3s ease-in-out;
+        min-height: 100vh;
+      }
+
+      #app.app-mounted {
+        opacity: 1;
+      }
+
+      #app-loader {
+        position: fixed;
+        inset: 0;
+        background-color: #002f4d;
+        z-index: 9999;
+        transition:
+          opacity 0.3s ease-out,
+          visibility 0.3s ease-out;
+        pointer-events: none;
+      }
+
+      #app-loader.app-loader--hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      #app-loader svg {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 15rem;
+        max-width: 60vw;
+        height: auto;
+        margin-top: -2rem;
+        z-index: 10000;
+      }
+
+      .app-loader-text {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        margin-top: 12rem;
+        color: rgb(255, 255, 255);
+        font-size: 1.8rem;
+        white-space: nowrap;
+        z-index: 10000;
+      }
+
+      /* SEO: 全站唯一 h1 - 真实可见样式，被 Header 导航栏(z-1000)自然覆盖 */
+      #site-h1 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        margin: 0;
+        padding: 0.4rem 1.6rem;
+        font-size: 1.4rem;
+        font-weight: 400;
+        line-height: 1.5;
+        color: #8899aa;
+        background: #001a2e;
+        z-index: 1;
+        pointer-events: none;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    </style>
+    <script type="module" crossorigin src="/jse/index-index-D9kTqjKC.js"></script>
+    <link rel="modulepreload" crossorigin href="/js/rolldown-runtime-DAXXjFlN.js">
+    <link rel="modulepreload" crossorigin href="/js/vendor-chat-CGmdEj2_.js">
+    <link rel="modulepreload" crossorigin href="/js/vendor-emoji-Bg7mrFvu.js">
+    <link rel="modulepreload" crossorigin href="/js/vendor-element-plus-w1cKopk9.js">
+    <link rel="modulepreload" crossorigin href="/js/vendor-antd-D8OtZJo_.js">
+    <link rel="modulepreload" crossorigin href="/js/vendor-C894FdI7.js">
+    <link rel="modulepreload" crossorigin href="/js/seo-BpiVn1WX.js">
+    <link rel="modulepreload" crossorigin href="/js/useI18n-Bd-EX6Gx.js">
+    <link rel="modulepreload" crossorigin href="/js/useScreenSize-C9jQpcGX.js">
+    <link rel="modulepreload" crossorigin href="/js/_plugin-vue_export-helper-BDNMzG2s.js">
+    <link rel="modulepreload" crossorigin href="/js/BaseModal-DzIz-oQU.js">
+    <link rel="modulepreload" crossorigin href="/js/QualityBadge-BIUOqG0x.js">
+    <link rel="modulepreload" crossorigin href="/js/QualityInput-BuJzkSCU.js">
+    <link rel="modulepreload" crossorigin href="/js/ListLoadingState-DznYtIVW.js">
+    <link rel="modulepreload" crossorigin href="/js/warehouse-BCBG2hAx.js">
+    <link rel="modulepreload" crossorigin href="/js/WarehouseAssetPickerModal-C_yciqAn.js">
+    <link rel="modulepreload" crossorigin href="/js/SvgIcon-yLWRGCFi.js">
+    <link rel="modulepreload" crossorigin href="/js/search-2BdcnhAc.js">
+    <link rel="modulepreload" crossorigin href="/js/NumberInput-DwPkoiZ6.js">
+    <link rel="modulepreload" crossorigin href="/js/NumberInput-Dr_zW4GH.js">
+    <link rel="modulepreload" crossorigin href="/js/orders-CjcbcfFG.js">
+    <link rel="modulepreload" crossorigin href="/js/checklist-DT99I0LQ.js">
+    <link rel="modulepreload" crossorigin href="/js/orderValidation-D2kLUJLi.js">
+    <link rel="modulepreload" crossorigin href="/js/ItemCardGrid-CVr32lev.js">
+    <link rel="modulepreload" crossorigin href="/js/OrderQualitySection-CXk0ZeEM.js">
+    <link rel="modulepreload" crossorigin href="/js/warehouseQuality-D2nqcTFI.js">
+    <link rel="modulepreload" crossorigin href="/js/RelatedOrdersCompact-5T0Axnqz.js">
+    <link rel="modulepreload" crossorigin href="/js/contract-D3z8QPKM.js">
+    <link rel="preload" as="style" href="/css/vendor-emoji-C25M4Aj-.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/vendor-element-plus-BTU5WfCF.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/vendor-antd-DsdSdPy2.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/vendor-DTVGTkFi.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/BaseModal-BjrcEnyG.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/QualityBadge-CvM5HDFK.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/QualityInput-PHXMdgbt.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/ListLoadingState-BOC7qBIF.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/WarehouseAssetPickerModal-Do14llFN.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/SvgIcon-DM5_V7k_.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/search-CAmLZBlM.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/NumberInput-N-xsmsSl.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/ItemCardGrid-Bt-Nz-BW.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/OrderQualitySection-Cx6BwarE.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/RelatedOrdersCompact-9FGZS2ta.css" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" as="style" href="/css/index-lPmMdOF4.css" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+
+  <body>
+    <div id="page">
+      <div id="app-loader" role="status" aria-live="polite" data-nosnippet>
+        <svg
+          width="1911"
+          height="2058"
+          viewBox="0 0 1911 2058"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <path
+            d="M656.304 527.276C447.28 637.551 294.906 860.302 294.906 1103.11C294.906 1182.54 311.272 1259.89 340.409 1331.77L332.946 1345.21C302.903 1270.17 286.396 1188.38 286.396 1102.72C286.397 841.677 440.048 615.55 663.534 508.484L656.304 527.276Z"
+            stroke="white"
+            stroke-width="100"
+          />
+          <path
+            d="M1234.78 502.772C1464.87 607.349 1624.15 836.938 1624.15 1102.72C1624.15 1194.77 1605.09 1282.36 1570.65 1361.91L1551.93 1325.63C1579.43 1255.49 1594.81 1180.27 1594.81 1103.11C1594.81 865.007 1448.89 646.127 1246.47 533.777L1234.78 502.772Z"
+            stroke="white"
+            stroke-width="100"
+          />
+          <path
+            d="M1182.25 1723.92C1111.43 1749.13 1035.02 1762.88 955.275 1762.88C874.116 1762.88 796.409 1748.64 724.526 1722.56L737.776 1716.99C803.446 1741.01 873.486 1754.37 945.524 1754.37C1020 1754.37 1092.29 1740.09 1159.79 1714.5L1182.25 1723.92Z"
+            stroke="white"
+            stroke-width="100"
+          />
+          <path
+            d="M758.487 261.724C392.809 359.452 95.8105 717.444 95.8105 1102.73C95.8106 1257.43 143.771 1409.31 223.727 1541.91L194.785 1594.03C103.174 1452.54 50 1283.9 50 1102.73C50 663.994 362.136 298.108 776.427 215.106L758.487 261.724Z"
+            stroke="white"
+            stroke-width="100"
+          />
+          <path
+            d="M1125.71 213.462C1544.18 293.168 1860.55 661.028 1860.55 1102.72C1860.55 1288.39 1804.71 1460.9 1708.88 1604.51L1690.41 1573.08C1787.52 1433.75 1848.17 1270.16 1848.17 1102.72C1848.16 711.525 1518.37 351.856 1142.83 258.873L1125.71 213.462Z"
+            stroke="white"
+            stroke-width="100"
+          />
+          <path
+            d="M481.628 1824.68C619.048 1925.46 783.385 1988.35 955.275 1988.35C1124.76 1988.35 1291.43 1927.19 1433.24 1829.11L1472.71 1845.65C1326.05 1948 1147.72 2008 955.275 2008C761.835 2008 582.651 1947.38 435.56 1844.05L481.628 1824.68Z"
+            stroke="white"
+            stroke-width="100"
+          />
+          <path
+            d="M952.331 0L1417.5 1248L1473 1383.5L1176 1248L952.331 638.5L652 1383.5L952.331 1248L1578.5 1564.5L1728.5 1835L952.331 1497.5L182 1835L457 1248L952.331 0Z"
+            fill="white"
+          />
+        </svg>
+
+        <p class="app-loader-text">感谢使用 SCM，正在加载中，请稍等</p>
+      </div>
+      <h1 id="site-h1">SCM - 星际公民社区工具网 | Star Citizen Community Tools</h1>
+      <div id="app"><!--ssr-outlet--></div>
+    </div>
+  </body>
+</html>

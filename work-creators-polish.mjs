@@ -1,0 +1,2 @@
+import fs from 'node:fs';for(const p of ['public/creators.js','public/photography.js']){let s=fs.readFileSync(p,'utf8');if(p.includes('creators'))s=s.replace('queueMicrotask(render);','queueMicrotask(()=>{input.value=\'\';render();});');else s=s.replace('queueMicrotask(()=>{render();synchronizeURL();});',"queueMicrotask(()=>{form.elements.year.value='';form.elements.orientation.value='';render();synchronizeURL();});");fs.writeFileSync(p,s);}
+console.log('avatar ids hardcoded:',fs.readFileSync('server.mjs','utf8').includes('Object.fromEntries'));

@@ -1,0 +1,39 @@
+{
+  "id": "skylark",
+  "source": {
+    "name": "flight_holo_lite.glb",
+    "contentType": "application/octet-stream",
+    "size": 1858004,
+    "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI1OGM0NGEzLTg4ODYtNGEyZC05MWVjLTlkMWYwNmEwMmIyNiIsInB1ciI6ImJsb2JfaWQifX0=--b62a1d7bc1ac80b92146e1755700db9d6513d1f5/flight_holo_lite.glb/",
+    "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjI1OGM0NGEzLTg4ODYtNGEyZC05MWVjLTlkMWYwNmEwMmIyNiIsInB1ciI6ImJsb2JfaWQifX0=--b62a1d7bc1ac80b92146e1755700db9d6513d1f5",
+    "uploadedAt": "2026-10-30T22:34:06.618+01:00"
+  },
+  "sha256": "5922318dc58e54b78a6cb4bed271cd246cbb8b02cfa9adeb063b7423e08b3cee",
+  "bytes": 1858004,
+  "triangles": 324535,
+  "meshes": [
+    "RSI_Skylark_body",
+    "RSI_Skylark_window"
+  ],
+  "extensions": [
+    "KHR_draco_mesh_compression"
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "RSI_Skylark_body"
+    },
+    {
+      "mesh": 1,
+      "name": "RSI_Skylark_window"
+    },
+    {
+      "children": [
+        0,
+        1
+      ],
+      "name": "RSI_Skylark"
+    }
+  ],
+  "external": []
+}

@@ -1,0 +1,3 @@
+import fs from 'node:fs';
+for(const p of ['public/theme.css','public/finish.css']){let s=fs.readFileSync(p,'utf8');s=s.replace(/body(?:\[data-view=[^\]]+\])?(?:\[data-collection=[^\]]+\])?\{--scene-image:url\('[^']+'\);?([^}]*)\}/g,(_,rest)=>rest?'body{'+rest+'}':'');s=s.replace("background:#07111c url('/posters/ship-223.jpg') center top/cover fixed no-repeat",'background:#07101b');fs.writeFileSync(p,s);}
+const p='public/photography.css';let s=fs.readFileSync(p,'utf8');s=s.replace("body{--scene-image:","/* SCENES-BEGIN */\nbody{--scene-image:");s=s.replace("body:before{background-image:","/* SCENES-END */\nbody:before{background-image:");fs.writeFileSync(p,s);

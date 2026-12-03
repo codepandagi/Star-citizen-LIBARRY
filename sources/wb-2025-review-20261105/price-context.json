@@ -1,0 +1,912 @@
+{
+  "checked_at": "2026-11-05",
+  "scope": "船体原价变化和目标档位观察；此文件不提供可用于规划的报价。",
+  "price_changes": [
+    {
+      "ship": "Hull B",
+      "from_msrp": 140,
+      "to_msrp": 280,
+      "flyable_date": "2026-04-08",
+      "date_basis": "official_launch_date_and_same_day_price_observation",
+      "sources": [
+        "https://robertsspaceindustries.com/en/comm-link/transmission/21098-This-Week-In-Star-Citizen",
+        "https://api.star-citizen.wiki/vehicles/MISC_Hull_B",
+        "https://www.reddit.com/r/starcitizen/comments/1sg5g85/current_warbond_offerings_by_cig/"
+      ]
+    },
+    {
+      "ship": "Apollo Triage",
+      "from_msrp": 250,
+      "to_msrp": 260,
+      "flyable_date": "2025-09-18",
+      "date_basis": "patch_release_and_contemporaneous_price_comparison",
+      "sources": [
+        "https://starcitizensocial.com/blogs/931/Star-Citizen-Alpha-4-3-1-10275505-LIVE-Release-Notes?lang=ru_ru",
+        "https://citizen-logbook.com/fr/blog/news/alpha-431-rsi-apollo-triage-medivac"
+      ]
+    },
+    {
+      "ship": "Apollo Medivac",
+      "from_msrp": 275,
+      "to_msrp": 290,
+      "flyable_date": "2025-09-18",
+      "date_basis": "patch_release_and_contemporaneous_price_comparison",
+      "sources": [
+        "https://starcitizensocial.com/blogs/931/Star-Citizen-Alpha-4-3-1-10275505-LIVE-Release-Notes?lang=ru_ru",
+        "https://citizen-logbook.com/fr/blog/news/alpha-431-rsi-apollo-triage-medivac"
+      ]
+    },
+    {
+      "ship": "Paladin",
+      "from_msrp": 300,
+      "to_msrp": 350,
+      "flyable_date": "2025-10-11",
+      "date_basis": "event_release_with_before_after_price_sources; exact time of price change not proven",
+      "sources": [
+        "https://starcitizen.tools/CitizenCon_2025",
+        "https://www.reddit.com/r/starcitizen/comments/1h49q4a",
+        "https://uexcorp.space/vehicles/home/list/pledge_store/?is_kiosk=1&set_lang=en_US"
+      ]
+    },
+    {
+      "ship": "Railen",
+      "from_msrp": 225,
+      "to_msrp": 400,
+      "flyable_date": "2026-06-17",
+      "date_basis": "4.8.2 release and before/after contemporaneous observations; exact price change time not established",
+      "sources": [
+        "https://api.star-citizen.wiki/vehicles/gama-railen",
+        "https://www.reddit.com/r/starcitizen/comments/1u8hm0r/alien_week_2956_ship_sales/",
+        "https://www.reddit.com/r/starcitizen/comments/1u8ztos/you_dont_need_the_railen/",
+        "https://robertsspaceindustries.com/en/Alien-Week-2956-Xeno-Craft-Challenge"
+      ],
+      "note": "2025年225和2026年上线400是船体标准价。同期整船WB 360，不代表任一起点的报价。未找到日期、准确起点和费用同时具备的 2026 新 WB 方向；二手 Asgard→Railen 要价不纳入。"
+    }
+  ],
+  "target_tiers": [
+    {
+      "target": "Zeus Mk II ES",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/rsi-zeus-es",
+      "observed_at": "2025-02-07T00:01:23.000000Z",
+      "wb_upgrade_value_usd": 160,
+      "cig_id": 17958,
+      "sku_title": "Imperator Subscribers Warbond Edition",
+      "subscription_only": true,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Zeus Mk II ES",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/rsi-zeus-es",
+      "observed_at": "2025-02-07T00:01:23.000000Z",
+      "wb_upgrade_value_usd": 160,
+      "cig_id": 17959,
+      "sku_title": "Centurion Subscribers Warbond Edition",
+      "subscription_only": true,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Guardian QI",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/mrai-guardian-qi",
+      "observed_at": "2025-02-07T00:01:24.000000Z",
+      "wb_upgrade_value_usd": 240,
+      "cig_id": 17814,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Guardian",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/mrai-guardian",
+      "observed_at": "2025-02-07T00:01:24.000000Z",
+      "wb_upgrade_value_usd": 230,
+      "cig_id": 17815,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "MOLE",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/argo-mole",
+      "observed_at": "2025-03-28T00:01:15.000000Z",
+      "wb_upgrade_value_usd": 290,
+      "cig_id": 18041,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Hurricane",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/anvl-hurricane",
+      "observed_at": "2025-06-05T00:01:17.000000Z",
+      "wb_upgrade_value_usd": 185,
+      "cig_id": 14149,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Carrack",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/anvl-carrack",
+      "observed_at": "2025-07-12T00:00:44.000000Z",
+      "wb_upgrade_value_usd": 560,
+      "cig_id": 15548,
+      "sku_title": "BIS Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Carrack",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/anvl-carrack",
+      "observed_at": "2025-07-12T00:00:44.000000Z",
+      "wb_upgrade_value_usd": 570,
+      "cig_id": 13968,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Eclipse",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/aegs-eclipse-bis2950",
+      "observed_at": "2025-07-12T00:00:46.000000Z",
+      "wb_upgrade_value_usd": 275,
+      "cig_id": 13967,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Valkyrie",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/anvl-valkyrie",
+      "observed_at": "2025-07-12T00:00:48.000000Z",
+      "wb_upgrade_value_usd": 345,
+      "cig_id": 13970,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Scorpius",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/rsi-scorpius",
+      "observed_at": "2025-07-12T00:00:49.000000Z",
+      "wb_upgrade_value_usd": 220,
+      "cig_id": 15547,
+      "sku_title": "BIS Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Cutlass Black",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/drak-cutlass-black-bis2950",
+      "observed_at": "2025-07-15T00:00:44.000000Z",
+      "wb_upgrade_value_usd": 95,
+      "cig_id": 13969,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Zeus Mk II CL",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/rsi-zeus-cl-collector-indust",
+      "observed_at": "2025-07-18T00:00:54.000000Z",
+      "wb_upgrade_value_usd": 165,
+      "cig_id": 18380,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Meteor",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/rsi-meteor",
+      "observed_at": "2025-07-19T00:00:50.000000Z",
+      "wb_upgrade_value_usd": 240,
+      "cig_id": 18335,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Apollo Medivac",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/rsi-apollo-medivac",
+      "observed_at": "2025-09-19T00:01:17.000000Z",
+      "wb_upgrade_value_usd": 275,
+      "cig_id": 18453,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Apollo Triage",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/rsi-apollo-triage",
+      "observed_at": "2025-09-19T00:01:17.000000Z",
+      "wb_upgrade_value_usd": 250,
+      "cig_id": 18452,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Paladin",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/anvl-paladin",
+      "observed_at": "2025-10-12T00:00:56.000000Z",
+      "wb_upgrade_value_usd": 325,
+      "cig_id": 18603,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Shiv",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/glsn-shiv",
+      "observed_at": "2025-10-13T00:00:40.000000Z",
+      "wb_upgrade_value_usd": 135,
+      "cig_id": 18614,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Stinger",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/vncl-stinger",
+      "observed_at": "2025-10-13T00:00:40.000000Z",
+      "wb_upgrade_value_usd": 290,
+      "cig_id": 18499,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Paladin",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/anvl-paladin",
+      "observed_at": "2026-01-23T00:00:18.000000Z",
+      "wb_upgrade_value_usd": 325,
+      "cig_id": 18880,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Guardian MX",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/mrai-guardian-mx",
+      "observed_at": "2026-01-23T00:00:19.000000Z",
+      "wb_upgrade_value_usd": 270,
+      "cig_id": 18883,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Hermes",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/rsi-hermes",
+      "observed_at": "2026-01-29T22:10:06.000000Z",
+      "wb_upgrade_value_usd": 200,
+      "cig_id": 18869,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "MOTH",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/argo-moth",
+      "observed_at": "2026-02-13T00:00:14.000000Z",
+      "wb_upgrade_value_usd": 290,
+      "cig_id": 18893,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "RAFT",
+      "source": "Star Citizen Wiki archived upgrade_api SKU",
+      "source_url": "https://api.star-citizen.wiki/vehicles/argo-raft",
+      "observed_at": "2026-04-09T00:00:37.000000Z",
+      "wb_upgrade_value_usd": 175,
+      "cig_id": 19077,
+      "sku_title": "Warbond Edition",
+      "subscription_only": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "L-22 Alpha Wolf",
+      "msrp": 120,
+      "wb_upgrade_value_usd": 110,
+      "observed_date": "2026-04-08",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1sg5g85/current_warbond_offerings_by_cig/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Prospector",
+      "msrp": 155,
+      "wb_upgrade_value_usd": 145,
+      "observed_date": "2026-04-08",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1sg5g85/current_warbond_offerings_by_cig/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "RAFT",
+      "msrp": 190,
+      "wb_upgrade_value_usd": 175,
+      "observed_date": "2026-04-08",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1sg5g85/current_warbond_offerings_by_cig/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Hull B",
+      "msrp": 280,
+      "wb_upgrade_value_usd": 260,
+      "observed_date": "2026-04-08",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1sg5g85/current_warbond_offerings_by_cig/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Valkyrie",
+      "msrp": 375,
+      "wb_upgrade_value_usd": 350,
+      "observed_date": "2026-04-08",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1sg5g85/current_warbond_offerings_by_cig/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "C2 Hercules",
+      "msrp": 400,
+      "wb_upgrade_value_usd": 360,
+      "observed_date": "2026-04-08",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1sg5g85/current_warbond_offerings_by_cig/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Hull E",
+      "msrp": 750,
+      "wb_upgrade_value_usd": 675,
+      "observed_date": "2026-04-08",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1sg5g85/current_warbond_offerings_by_cig/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Eclipse",
+      "msrp": 300,
+      "wb_upgrade_value_usd": 270,
+      "observed_at": "2026-11-04T17:03:00Z",
+      "price_kind": "target_tier_only",
+      "source_url": "https://starnotifier.com/daily-warbonds",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Eclipse",
+      "msrp": 300,
+      "wb_upgrade_value_usd": 275,
+      "observed_at": "2026-11-04T17:03:00Z",
+      "price_kind": "target_tier_only",
+      "source_url": "https://starnotifier.com/daily-warbonds",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Vulture",
+      "msrp": 175,
+      "wb_upgrade_value_usd": 165,
+      "observed_at": "2026-11-04T17:03:00Z",
+      "price_kind": "target_tier_only",
+      "source_url": "https://starnotifier.com/daily-warbonds",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Vulture",
+      "msrp": 175,
+      "wb_upgrade_value_usd": 160,
+      "observed_at": "2026-11-04T17:03:00Z",
+      "price_kind": "target_tier_only",
+      "source_url": "https://starnotifier.com/daily-warbonds",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "L-22 Alpha Wolf",
+      "msrp": 120,
+      "wb_upgrade_value_usd": 110,
+      "observed_at": "2026-11-04T17:03:00Z",
+      "price_kind": "target_tier_only",
+      "source_url": "https://starnotifier.com/daily-warbonds",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Constellation Mk V Centaurus",
+      "msrp": 300,
+      "wb_upgrade_value_usd": 275,
+      "observed_at": "2026-11-04T17:03:00Z",
+      "price_kind": "target_tier_only",
+      "source_url": "https://starnotifier.com/daily-warbonds",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Asgard",
+      "msrp": 350,
+      "wb_upgrade_value_usd": 325,
+      "observed_date": "2026-07-28",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/LowSodiumStarCitizen/comments/1v937c8/ship_showdown_alums/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Gladiator",
+      "msrp": 165,
+      "wb_upgrade_value_usd": 150,
+      "observed_date": "2026-07-28",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/LowSodiumStarCitizen/comments/1v937c8/ship_showdown_alums/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Polaris",
+      "msrp": 975,
+      "wb_upgrade_value_usd": 875,
+      "observed_date": "2026-07-28",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/LowSodiumStarCitizen/comments/1v937c8/ship_showdown_alums/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Zeus Mk II ES",
+      "msrp": 175,
+      "wb_upgrade_value_usd": 165,
+      "observed_date": "2026-07-28",
+      "price_kind": "target_tier_only",
+      "source_url": "https://www.reddit.com/r/LowSodiumStarCitizen/comments/1v937c8/ship_showdown_alums/",
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Eclipse",
+      "msrp": 300,
+      "wb_upgrade_value_usd": 270,
+      "first_observed": "2026-10-21",
+      "last_removed": null,
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "L-22 Alpha Wolf",
+      "msrp": 120,
+      "wb_upgrade_value_usd": 110,
+      "first_observed": "2026-10-21",
+      "last_removed": null,
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "Vulture",
+      "msrp": 175,
+      "wb_upgrade_value_usd": 165,
+      "first_observed": "2026-10-21",
+      "last_removed": null,
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "Constellation Mk V Centaurus",
+      "msrp": 300,
+      "wb_upgrade_value_usd": 275,
+      "first_observed": "2026-10-14",
+      "last_removed": null,
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "Sabre Raven EX",
+      "msrp": 185,
+      "wb_upgrade_value_usd": 165,
+      "first_observed": "2026-09-16",
+      "last_removed": "2026-10-19",
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "Ironclad Assault",
+      "msrp": 650,
+      "wb_upgrade_value_usd": 600,
+      "first_observed": "2026-09-09",
+      "last_removed": "2026-09-28",
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "Shiv",
+      "msrp": 150,
+      "wb_upgrade_value_usd": 135,
+      "first_observed": "2026-09-09",
+      "last_removed": "2026-09-28",
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "S-65 Stingray",
+      "msrp": 175,
+      "wb_upgrade_value_usd": 160,
+      "first_observed": "2026-08-26",
+      "last_removed": "2026-09-28",
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "Hermes",
+      "msrp": null,
+      "wb_upgrade_value_usd": 205,
+      "first_observed": null,
+      "last_removed": "2026-08-17",
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "MOLE",
+      "msrp": null,
+      "wb_upgrade_value_usd": 295,
+      "first_observed": null,
+      "last_removed": "2026-08-17",
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "Cutlass Black",
+      "msrp": null,
+      "wb_upgrade_value_usd": 100,
+      "first_observed": null,
+      "last_removed": "2026-08-12",
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "Prospector",
+      "msrp": null,
+      "wb_upgrade_value_usd": 145,
+      "first_observed": null,
+      "last_removed": "2026-08-12",
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "price_kind": "target_tier_only",
+      "from": null,
+      "fee_usd": null,
+      "note": "独立记录者的商店观察时点；未观测到开售的记录保持空，不推断起点或最低升级费。"
+    },
+    {
+      "target": "Prowler Utility",
+      "source": "Alien Week, Jour du Premier Contact — 2025 section",
+      "source_url": "https://citizen-logbook.com/fr/evenementiel/alien-week",
+      "event_year": 2025,
+      "checked_at": "2026-11-05",
+      "wb_upgrade_value_usd": 275,
+      "discount_usd": 25,
+      "taxIncluded": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Defender",
+      "source": "Alien Week, Jour du Premier Contact — 2025 section",
+      "source_url": "https://citizen-logbook.com/fr/evenementiel/alien-week",
+      "event_year": 2025,
+      "checked_at": "2026-11-05",
+      "wb_upgrade_value_usd": 200,
+      "discount_usd": 20,
+      "taxIncluded": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    },
+    {
+      "target": "Merchantman",
+      "source": "Alien Week, Jour du Premier Contact — 2025 section",
+      "source_url": "https://citizen-logbook.com/fr/evenementiel/alien-week",
+      "event_year": 2025,
+      "checked_at": "2026-11-05",
+      "wb_upgrade_value_usd": 600,
+      "discount_usd": 50,
+      "taxIncluded": false,
+      "price_kind": "target_tier_only",
+      "sale_date": null,
+      "from": null,
+      "fee_usd": null
+    }
+  ],
+  "event_notes": [
+    {
+      "start": "2025-07-02",
+      "end": "2025-07-14",
+      "event": "Foundation Festival 2025",
+      "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/foundation-festival-2025-has-begun",
+      "note": "活动和引导系统奖励窗口，不代表升舱折扣窗口。7/12 SKU 仅日期相交，不归因。"
+    },
+    {
+      "start": "2025-10-11",
+      "end": null,
+      "event": "CitizenCon Direct 2955",
+      "source_url": "https://starcitizen.tools/CitizenCon_2025",
+      "note": "实装 Paladin、Shiv、Stinger；10/12–13 的 SKU 进口日不等于上架日。"
+    },
+    {
+      "start": "2026-01-22",
+      "end": null,
+      "event": "In Case You Missed It",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/transmission/20945-In-Case-You-Missed-It-2026",
+      "note": "活动发布链接，1/23 Guardian MX 和 Paladin WB档位有本地观测；无活动完整起点报价。"
+    },
+    {
+      "start": null,
+      "end": "2026-02-23",
+      "event": "Coramor 2956",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/transmission/21027-This-Week-In-Star-Citizen",
+      "note": "2/16 官方称前一周已开始。MOTH同期发售但不把它自动归为Coramor活动价。"
+    },
+    {
+      "start": "2026-02-17",
+      "end": null,
+      "event": "Red Festival 2956",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/transmission/21027-This-Week-In-Star-Citizen",
+      "note": "官方确认开始日；视频文字提及 Carrack 等但没有原始报价。"
+    },
+    {
+      "start": "2026-04-08",
+      "end": null,
+      "event": "Captains of Industry",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/transmission/21098-This-Week-In-Star-Citizen",
+      "note": "活动及 Hull B 发布日期；4/9–20 指免费飞行，不可作为 WB 截止日期。"
+    },
+    {
+      "start": "2026-07-29",
+      "end": "2026-08-12",
+      "event": "Foundation Festival 2026",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/transmission/21237-Twitch-Drops-Foundation-Festival-2026",
+      "note": "掉宝窗口，不作为升级折扣窗口。"
+    },
+    {
+      "start": "2026-09-09",
+      "end": "2026-09-28",
+      "event": "Pirate Week 2026",
+      "source_url": "https://robertsspaceindustries.com/en/Pirate-Week-2026-Most-Wanted-Contest",
+      "note": "官方确认的是比赛窗口；社区贴仅证实整船包/保险等，不等于具体升级费。 另有独立升级商店观察，记录 Shiv 与 Ironclad Assault 的目标档位 09/09–09/28。",
+      "pricing_source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo"
+    },
+    {
+      "start": "2026-10-14",
+      "end": null,
+      "event": "RSI Discovery Month · Centaurus launch",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1x5v5e1/centaurus_is_up_300275_warbond/",
+      "note": "同日明确两对历史 WB 报价。"
+    },
+    {
+      "start": "2026-07-28",
+      "end": "2026-08-03",
+      "event": "Ship Showdown Alums 2956",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/transmission/21252-Ship-Showdown-Alums",
+      "pricing_source_url": "https://www.reddit.com/r/LowSodiumStarCitizen/comments/1v937c8/ship_showdown_alums/",
+      "note": "官方活动发布链接；同日社区帖转录活动日期及独立的三组明确WB升级费。不要与2025年Showdown或2026年Foundation Festival混用。"
+    },
+    {
+      "start": "2025-09-10",
+      "end": null,
+      "event": "Pirate Week 2025",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/transmission/20733-Pirate-Week-2025",
+      "note": "活动宣传有来源；公开视频的二次摘要只列M2的总折扣和费用，未写清起点，不能据此猜具体型号。"
+    },
+    {
+      "start": "2026-10-21",
+      "end": "2026-11-09",
+      "event": "Day of the Vara 2956",
+      "source_url": "https://robertsspaceindustries.com/community-hub/events",
+      "pricing_source_url": "https://stanton-beacon.com/en/upgrade/historico?dias=tudo",
+      "note": "活动窗口包括截止日以后的日期，此处仅归档截至11/05所见的三个目标档位。"
+    },
+    {
+      "start": "2026-06-17",
+      "end": "2026-07-06",
+      "event": "Alien Week 2956",
+      "source_url": "https://robertsspaceindustries.com/en/Alien-Week-2956-Xeno-Craft-Challenge",
+      "pricing_source_url": "https://www.reddit.com/r/starcitizen/comments/1u8hm0r/alien_week_2956_ship_sales/",
+      "note": "官方日期为比赛窗口；同日商店观察的整船/档位类别不可混写，水龟→Railen另由独立核查负责。"
+    }
+  ],
+  "standalone": [
+    {
+      "target": "Constellation Mk V Centaurus",
+      "observed_date": "2026-10-14",
+      "standard_usd": 300,
+      "wb_standalone_usd": 275,
+      "source_url": "https://robertsspaceindustries.com/en/pledge/Standalone-Ships/Constellation-Mk-V-Centaurus-Warbond"
+    },
+    {
+      "target": "Hull B",
+      "observed_date": "2026-04-08",
+      "standard_usd": 280,
+      "wb_standalone_usd": 260,
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1sg5g85/current_warbond_offerings_by_cig/"
+    },
+    {
+      "target": "Railen",
+      "standard_usd": 400,
+      "wb_standalone_usd": 360,
+      "observed_date": "2026-06-17",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1u8hm0r/alien_week_2956_ship_sales/",
+      "note": "社区商店观察的整船报价组，未为所有船逐项标明CCU价。不可作为起点升级费。"
+    },
+    {
+      "target": "Tyilui",
+      "standard_usd": 425,
+      "wb_standalone_usd": 385,
+      "observed_date": "2026-06-17",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1u8hm0r/alien_week_2956_ship_sales/",
+      "note": "社区商店观察的整船报价组，未为所有船逐项标明CCU价。不可作为起点升级费。"
+    },
+    {
+      "target": "Merchantman",
+      "standard_usd": 650,
+      "wb_standalone_usd": 600,
+      "observed_date": "2026-06-17",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1u8hm0r/alien_week_2956_ship_sales/",
+      "note": "社区商店观察的整船报价组，未为所有船逐项标明CCU价。不可作为起点升级费。"
+    },
+    {
+      "target": "Stinger",
+      "standard_usd": 315,
+      "wb_standalone_usd": 290,
+      "observed_date": "2026-06-17",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1u8hm0r/alien_week_2956_ship_sales/",
+      "note": "社区商店观察的整船报价组，未为所有船逐项标明CCU价。不可作为起点升级费。"
+    }
+  ],
+  "gaps": [
+    "多数小活动只有官方开始/结束或奖励资料，没有完整历史结账报价。",
+    "2026 IAE 至截止日没有发生，不补造价格。",
+    "档位观察时点与真实开售时间分开；不自动枚举起点。",
+    "Stanton Beacon 全部时段公共页面收录自2026-08-04的目标档位变化；不包含起点型号及具体升级费，早于开始观测的报价无开始时间。"
+  ],
+  "targeted_evidence_file": "sources/wb-2025-review-20261105/targeted-evidence.json"
+}

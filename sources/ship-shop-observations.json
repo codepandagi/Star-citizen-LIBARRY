@@ -1,0 +1,250 @@
+{
+  "live": {
+    "d1c3fa10-b2d9-421e-8301-97dbf4d0c115": {
+      "game_version": "4.10.2",
+      "checked_at": "2026-11-07",
+      "comparison_price": 7641648,
+      "source_url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle/49/"
+    },
+    "c42bf65e-f3f2-4234-8c19-8276bfd5de3a": {
+      "slug": "ironclad-ace5e848b1",
+      "game_version": "4.10.3",
+      "checked_at": "2026-11-15",
+      "source_url": "https://uexcorp.space/vehicles/home/list/in_game_sell/?category=cargo&is_kiosk=1",
+      "game_build": "4.10.3-LIVE.13165946",
+      "version_source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "rows": [
+        {
+          "terminal_id": 791,
+          "terminal": "Teach's Ship Shop",
+          "system": "Nyx",
+          "city": "Levski",
+          "price": 41773280
+        }
+      ]
+    },
+    "4481572d-66c8-4f7a-90c3-0150052fde10": {
+      "slug": "ironclad-assault-3f47dbbbd2",
+      "game_version": "4.10.3",
+      "checked_at": "2026-11-15",
+      "source_url": "https://uexcorp.space/vehicles/home/list/in_game_sell/?category=cargo&is_kiosk=1",
+      "game_build": "4.10.3-LIVE.13165946",
+      "version_source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "rows": [
+        {
+          "terminal_id": 494,
+          "terminal": "Buy and Fly",
+          "system": "Pyro",
+          "station": "Checkmate",
+          "price": 42880220
+        },
+        {
+          "terminal_id": 473,
+          "terminal": "Buy and Fly",
+          "system": "Pyro",
+          "station": "Ruin Station",
+          "price": 42880220
+        },
+        {
+          "terminal_id": 528,
+          "terminal": "Buy and Fly",
+          "system": "Pyro",
+          "station": "Orbituary",
+          "price": 42880220
+        }
+      ]
+    },
+    "m50-33e1f6a2b5": {
+      "slug": "m50-33e1f6a2b5",
+      "game_version": "4.10.3",
+      "checked_at": "2026-11-15",
+      "source_url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/186/",
+      "rows": [
+        {
+          "terminal_id": 149,
+          "terminal": "New Deal",
+          "system": "Stanton",
+          "planet": "Hurston",
+          "city": "Lorville",
+          "location": "Teasa Spaceport",
+          "price": 1424430
+        },
+        {
+          "terminal_id": 148,
+          "terminal": "Astro Armada",
+          "system": "Stanton",
+          "planet": "ArcCorp",
+          "city": "Area 18",
+          "price": 1499400
+        }
+      ]
+    },
+    "6585ae24-738f-42d2-8d3e-eff4a21eaca9": {
+      "slug": "pitbull-996df0bde8",
+      "game_version": "4.10.3",
+      "checked_at": "2026-11-15",
+      "source_url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/197/",
+      "game_build": "4.10.3-LIVE.13165946",
+      "version_source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "rows": [
+        {
+          "terminal_id": 494,
+          "terminal": "Buy and Fly",
+          "system": "Pyro",
+          "station": "Checkmate",
+          "price": 605982
+        },
+        {
+          "terminal_id": 473,
+          "terminal": "Buy and Fly",
+          "system": "Pyro",
+          "station": "Ruin Station",
+          "price": 605982
+        },
+        {
+          "terminal_id": 528,
+          "terminal": "Buy and Fly",
+          "system": "Pyro",
+          "station": "Orbituary",
+          "price": 605982
+        },
+        {
+          "terminal_id": 791,
+          "terminal": "Teach's Ship Shop",
+          "system": "Nyx",
+          "city": "Levski",
+          "price": 637875
+        }
+      ]
+    },
+    "starlite-80fc856530": {
+      "slug": "starlite-80fc856530",
+      "game_version": "4.10.3",
+      "checked_at": "2026-11-15",
+      "source_url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/232/?is_kiosk=1",
+      "game_build": "4.10.3-LIVE.13165946",
+      "version_source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "rows": [
+        {
+          "terminal_id": 149,
+          "terminal": "New Deal",
+          "system": "Stanton",
+          "planet": "Hurston",
+          "city": "Lorville",
+          "location": "Teasa Spaceport",
+          "price": 1058400
+        },
+        {
+          "terminal_id": 791,
+          "terminal": "Teach's Ship Shop",
+          "system": "Nyx",
+          "city": "Levski",
+          "price": 1058400
+        }
+      ]
+    },
+    "58544d8c-f000-47a4-9ec6-ad663dbd8ff0": {
+      "slug": "tiburon-5163a29569",
+      "game_version": "4.10.3",
+      "checked_at": "2026-11-15",
+      "source_url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/24/?is_kiosk=1&set_lang=en_US",
+      "game_build": "4.10.3-LIVE.13165946",
+      "version_source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "rows": [
+        {
+          "terminal_id": 149,
+          "terminal": "New Deal",
+          "system": "Stanton",
+          "planet": "Hurston",
+          "city": "Lorville",
+          "location": "Teasa Spaceport",
+          "price": 37001732
+        }
+      ]
+    },
+    "8c2730d4-52c1-43fb-9972-d9956fb7ea1f": {
+      "slug": "tyilui-c44db14060",
+      "game_version": "4.10.3",
+      "checked_at": "2026-11-15",
+      "source_url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/198/",
+      "game_build": "4.10.3-LIVE.13165946",
+      "version_source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "rows": [
+        {
+          "terminal_id": 148,
+          "terminal": "Astro Armada",
+          "system": "Stanton",
+          "planet": "ArcCorp",
+          "city": "Area 18",
+          "price": 9436328
+        }
+      ]
+    },
+    "01c24704-ae47-4b31-931c-d35655edaa05": {
+      "slug": "m80-f5b5d5e83b",
+      "game_version": "4.10.3",
+      "checked_at": "2026-11-15",
+      "source_url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/198/",
+      "game_build": "4.10.3-LIVE.13165946",
+      "version_source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "rows": [
+        {
+          "terminal_id": 148,
+          "terminal": "Astro Armada",
+          "system": "Stanton",
+          "planet": "ArcCorp",
+          "city": "Area 18",
+          "price": 7938000
+        }
+      ]
+    },
+    "0e11d3df-88cc-4e4a-8ba0-c2e6943a2802": {
+      "slug": "basher-9ed520edf8",
+      "game_version": "4.10.3",
+      "checked_at": "2026-11-15",
+      "source_url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/24/?is_kiosk=1&set_lang=en_US",
+      "game_build": "4.10.3-LIVE.13165946",
+      "version_source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "rows": [
+        {
+          "terminal_id": 494,
+          "terminal": "Buy and Fly",
+          "system": "Pyro",
+          "station": "Checkmate",
+          "price": 3174188
+        },
+        {
+          "terminal_id": 473,
+          "terminal": "Buy and Fly",
+          "system": "Pyro",
+          "station": "Ruin Station",
+          "price": 3174188
+        },
+        {
+          "terminal_id": 528,
+          "terminal": "Buy and Fly",
+          "system": "Pyro",
+          "station": "Orbituary",
+          "price": 3174188
+        }
+      ]
+    }
+  },
+  "ptu": {
+    "observed_at": "2026-11-06",
+    "game_version": null,
+    "source_url": "https://www.reddit.com/r/starcitizen/comments/1xom3uw/new_ships_available_to_buy_ingame_in_ptu/",
+    "corroboration_url": "https://www.reddit.com/r/starcitizen/comments/1xoh1jo/ships_added_to_ingame_shops_in_new_update/",
+    "ships": {
+      "c42bf65e-f3f2-4234-8c19-8276bfd5de3a": [
+        {"terminal": "Teach's Ship Shop", "system": "Nyx", "city": "Levski", "price": 11773279}
+      ],
+      "4481572d-66c8-4f7a-90c3-0150052fde10": [
+        {"terminal": "Buy & Fly", "system": "Pyro", "price": 15137073}
+      ],
+      "01c24704-ae47-4b31-931c-d35655edaa05": [
+        {"terminal": "Astro Armada", "system": "Stanton", "planet": "ArcCorp", "city": "Area 18", "price": 7938000}
+      ]
+    }
+  }
+}

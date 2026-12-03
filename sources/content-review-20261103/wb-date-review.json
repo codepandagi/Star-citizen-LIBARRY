@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-03",
+  "source": "https://sc-wb.wanleshe.com/",
+  "public_endpoints": [
+    "/api/config",
+    "/api/ships",
+    "/api/calculate",
+    "/api/prototype/graph-seed",
+    "/api/prototype/branch-candidates"
+  ],
+  "used_user_inventory": false,
+  "result": "响应有历史WB标记及金额，但未包含逐条发售日期；不能确认指定期限内完整覆盖。",
+  "accepted_dated_records": 0
+}

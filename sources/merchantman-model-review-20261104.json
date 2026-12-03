@@ -1,0 +1,72 @@
+{
+  "checked_on": "2026-11-04",
+  "subject": "Banu Merchantman / 巴努商船尺寸沙盒外形模型",
+  "status": "blocked",
+  "result": "未取得可校验、来源与复用条件明确的模型文件；本轮不能声称已恢复模型。",
+  "catalog_id": "merchantman",
+  "preserved_dimensions_m": { "length": 160, "width": 160, "height": 65 },
+  "dimension_scope": "保留现有 RSI 官网规划尺寸。模型缺失不构成更新尺寸、推算货舱或补造外形的依据。",
+  "sources": [
+    {
+      "name": "RSI Merchantman 船型页及公开模型索引",
+      "url": "https://robertsspaceindustries.com/en/pledge/ships/merchantman/Merchantman",
+      "evidence_file": "sources/wb-history-review-20261103/merchantman.html",
+      "status": "no_public_model_link_found",
+      "observation": "已保存的船型页没有可用 Holoviewer/CTM 模型下载链接。官方规划尺寸与模型获取是不同记录。"
+    },
+    {
+      "name": "scsh/sc-ships 公开模型库全部历史",
+      "url": "https://huggingface.co/datasets/scsh/sc-ships/tree/main/Merchantman",
+      "history_api": "https://huggingface.co/api/datasets/scsh/sc-ships/commits/main",
+      "evidence_directory": "sources/merchantman-review-20261104",
+      "status": "no_model_in_any_public_revision",
+      "observation": "仓库仅有 5 个公开提交。最初提交仅有 2 个元文件；首次模型上传及此后 3 次 README 更新均为 721 个文件，Merchantman 始终只有 image.webp，没有 model.glb 或其他网格文件。没有发现被删除的 Merchantman 历史模型可恢复。",
+      "revisions": [
+        { "commit": "0fa5bee59465cc36394d82541cbca50032130260", "source_updated_at": "2025-12-29T22:28:50.000Z", "file_count": 2, "merchantman_files": [] },
+        { "commit": "62ebeeae416540d2f393c9cf7f6cc488060db6fe", "source_updated_at": "2025-12-29T22:32:43.000Z", "file_count": 721, "merchantman_files": ["Merchantman/image.webp"] },
+        { "commit": "084982d3bd7c7b226885526775beada87a6fe5f6", "source_updated_at": "2025-12-29T22:46:18.000Z", "file_count": 721, "merchantman_files": ["Merchantman/image.webp"] },
+        { "commit": "a60722f73c46d87a548dd21b4f1140f9a1446055", "source_updated_at": "2025-12-29T22:49:11.000Z", "file_count": 721, "merchantman_files": ["Merchantman/image.webp"] },
+        { "commit": "aed8d04cbd036962787616a270d8130b6fa56fe2", "source_updated_at": "2025-12-29T22:49:24.000Z", "file_count": 721, "merchantman_files": ["Merchantman/image.webp"] }
+      ]
+    },
+    {
+      "name": "myfleet.gg",
+      "url": "https://myfleet.gg/ships/banu-merchantman",
+      "evidence_files": ["sources/wb-history-review-20261103/myfleet.html", "sources/wb-history-review-20261103/myfleet-lod-manifest.json"],
+      "status": "display_exists_no_public_reusable_download_verified",
+      "observation": "站点对 Merchantman 模型署名 sharpGamer。可确认该站有展示，不能据此宣称取得可再分发的源模型。本轮没有解密或绕过模型资源保护，也没有将第三方估计尺寸覆盖官网规划值。"
+    },
+    {
+      "name": "WestSage 原作者 Sketchfab 页面",
+      "url": "https://sketchfab.com/WestSage",
+      "evidence_file": "sources/merchantman-review-20261104/page-2.html",
+      "status": "no_public_models",
+      "observation": "正常公开页面返回 HTTP 200，页面 modelCount 为 0，没有可下载 Merchantman 模型。"
+    },
+    {
+      "name": "Thingiverse 的历史社区 Merchantman 模型",
+      "urls": ["https://www.thingiverse.com/thing:3952733", "https://www.thingiverse.com/thing:2066266"],
+      "discovery_urls": ["https://www.stlfinder.com/model/star-citizen-banu-merchantman/2558620", "https://robertsspaceindustries.com/community-hub/post/the-banu-merchantman-DiBQPUusnLQmJ"],
+      "status": "original_pages_and_downloads_unavailable",
+      "observation": "公开索引将 3952733 署名 doabigchees/WestSage，将 2066266 关联 Dawnstealer 的历史低模。原页及正常 /zip 下载均返回 HTTP 403；未取得模型二进制及可核验许可。不能把搜索缩略图或旧概念宣传图当作模型恢复。"
+    },
+    {
+      "name": "StarShip42 历史站点",
+      "url": "https://starship42.com/",
+      "status": "source_unavailable",
+      "observation": "HTTPS 请求发生 SSL 连接失败，HTTP 请求返回 502；没有取得公开源模型。"
+    },
+    {
+      "name": "Cults 社区模型",
+      "url": "https://cults3d.com/en/3d-model/game/banu-merchantman-star-citizen-billy043",
+      "status": "original_download_and_license_unverified",
+      "observation": "索引显示 Merchantman_New.3mf，原页请求返回 HTTP 403；无法核对文件、许可与造型版本，不纳入沙盒。"
+    }
+  ],
+  "completion_requirements": [
+    "取得由官方或明确允许复用的社区作者发布的真实网格文件。",
+    "校验型号、文件签名、网格拓扑、非空几何与本地 GLB 浏览器渲染。",
+    "保留作者、来源、概念版本、文件哈希和实际检查日期；历史概念外形必须显式标注。"
+  ],
+  "not_done": ["模型恢复", "现行实机外形确认", "实机货舱边界或容量确认"]
+}

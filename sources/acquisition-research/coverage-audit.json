@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-10-26",
+  "before_rows": 229,
+  "after_rows": 229,
+  "added_methods": 0,
+  "total_methods": 296,
+  "unmatched_names": [],
+  "method_types": {
+    "mission_reward": 5,
+    "loot": 4,
+    "currency_issue": 1,
+    "exchange": 147,
+    "contract_loot": 2,
+    "harvest": 11,
+    "mining": 106,
+    "site_loot": 16,
+    "npc_loot": 4
+  },
+  "gaps": [
+    "公开物品API及本地12617件物品原始数据无loot_locations/loot_tables字段；is_lootable不能作为具体场景或容器证据。",
+    "争夺区通用的Grade-A/Grade-B奖励说明不能确定某个组件UUID，未批量猜测组件来源。",
+    "声望解锁合约与达到声望后自动发放物品是不同机制；本批没有可核实的自动声望物品UUID，不伪造reputation_reward。",
+    "大部分地面POI没有逐物品固定掉落清单；未把可拾取装备全部归入地面站点。",
+    "蓝图解锁奖励不等于任务直接奖励制造产物，本扩展不作这种转换。"
+  ]
+}

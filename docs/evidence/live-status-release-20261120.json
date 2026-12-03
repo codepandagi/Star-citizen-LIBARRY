@@ -1,0 +1,90 @@
+{
+  "release": {
+    "status": "deployed-and-verified",
+    "origin": "https://scdsa.wiki/",
+    "release": "release-20261120-live-official-status",
+    "manifest": "498e51b09663cf5cc4e4ce87934a84ee4496c7c5cb26f80f8d0e3ad57fec4a44",
+    "rollbackRelease": "release-20261120-recent-updates",
+    "rollbackManifest": "6625d5ddc7fa1e08f50a7de6d4da8f8dc6fbfa2eba50ee16697fe2ffc08ae250",
+    "rollbackConfigurationDirectory": "/root/dsa-stage/dsa-live-status-release-20261120/config-backup",
+    "configuration": {
+      "operationsIdleBeforeRestart": true,
+      "environmentFileChanged": false,
+      "statusDropinCreated": true,
+      "effectiveLiveStatus": true,
+      "effectiveOfflinePreserved": true,
+      "dedicatedWritableDirectory": "/var/lib/dsa-wiki/official-status"
+    },
+    "files": 7,
+    "archiveBytes": 192512,
+    "archiveSHA256": "792fe0811a9299f2b0788f68cf6314b3311aa4a55b7524bdf4542ef019fada99",
+    "tests": {
+      "local": 14,
+      "serverCandidate": 14,
+      "loopbackRelease": 14,
+      "productionHttps": 14,
+      "failed": 0
+    },
+    "formalStatus": {
+      "mode": "live",
+      "stale": false,
+      "checked_at": "2026-11-20T12:33:59.339Z",
+      "last_success_at": "2026-11-20T12:33:59.339Z",
+      "sourceBuild": "2026-11-12",
+      "summary": "operational",
+      "systems": [
+        "Platform",
+        "Persistent Universe",
+        "Arena Commander"
+      ],
+      "allSystemsOperational": true,
+      "sourceConflict": false,
+      "shortCacheReusedWithoutTimestampChange": true
+    },
+    "maintenanceHistory": {
+      "previousManualRecordsPreserved": 75,
+      "manualRecordsAfter": 76,
+      "automaticRecords": 7,
+      "combinedRecords": 83,
+      "runtimeArchivePreserved": true
+    },
+    "browserVerified": false,
+    "limitations": [
+      "No new browser inspection or production browser readback was performed; actual production verification used HTTP and automated tests. Existing panel structure and layout remain unchanged."
+    ],
+    "opsFilesChanged": false,
+    "automationsChanged": false,
+    "collectionTriggeredByThisAgent": false
+  },
+  "formal": {
+    "ok": true,
+    "origin": "https://scdsa.wiki",
+    "mode": "live",
+    "stale": false,
+    "checked_at": "2026-11-20T12:33:59.339Z",
+    "last_success_at": "2026-11-20T12:33:59.339Z",
+    "sourceBuild": "2026-11-12",
+    "summary": "operational",
+    "systems": [
+      {
+        "name": "Platform",
+        "status": "operational"
+      },
+      {
+        "name": "Persistent Universe",
+        "status": "operational"
+      },
+      {
+        "name": "Arena Commander",
+        "status": "operational"
+      }
+    ],
+    "sourceConflict": false,
+    "shortCacheReused": true,
+    "manualBefore": 75,
+    "manualAfter": 76,
+    "runtimeArchivePreserved": true,
+    "updates": 83,
+    "automaticUpdates": 7
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "checked": "2026-10-25",
+  "notes": "保留官网英文名称与说明；中文为机器辅助译文与人工摘要，星系及天体命名用于站内检索，不代表官方中文本地化。",
+  "summaries": [
+    {
+      "name": "Ye'ton",
+      "original": "A gas dwarf with a thick atmosphere of hydrogen and helium used almost exclusively to refuel military ships. \n",
+      "zh": "这颗气体矮行星拥有浓厚的氢氦大气，主要用于军用飞船补给燃料。"
+    },
+    {
+      "name": "Bacchus II",
+      "original": "An ocean planet dotted by many populated islands and archipelagos featuring a wide variety of climates and biodiversity. Though the Banu have so far not confirmed if Bacchus II is their home-world like some in the UEE theorize, it is known that the planet hosts the ‘Gathering’; a special event where Banu congregate to make species-wide decisions.   ",
+      "zh": "海洋覆盖的星球，岛屿与群岛分布广泛，气候和生物多样性丰富。巴努未确认它是否为母星，但会在这里举行决定全族事务的重要集会。"
+    },
+    {
+      "name": "Caliban",
+      "original": "Caliban is a former UEE system lost during the Vanduul push. The Fall of Caliban in 2884 is famous for being the last time a Vanduul Kingship was in UEE space before the Battle of Vega II in 2945. The ensuing battle also featured the Lost Squad's last stand against overwhelming odds. Over six decades later, both worlds remain a feast for the harvesters of roaming Vanduul Clans. \n",
+      "zh": "卡利班曾属于人类联合帝国，后在剜度推进中失守。2884 年的卡利班之战见证了失落中队的最后抵抗；数十年后，当地世界仍遭剜度部族采掠。"
+    },
+    {
+      "name": "Caliban 4b",
+      "original": "A slight magnetic field suggests the presence of a metallic core.",
+      "zh": "微弱的磁场说明这颗卫星可能拥有金属内核。"
+    },
+    {
+      "name": "Caliban 4f",
+      "original": "A mixture of tholins, silicate rock, and carbon cause the surface of this moon to reflect very little light.",
+      "zh": "表面的托林类有机物、硅酸盐岩石与碳使这颗卫星反射的光线很少。"
+    },
+    {
+      "name": "Pox",
+      "original": "A large gas giant comprised of multiple bands of reds and browns. Surveys indicate that the planet suffers from massive storms, some as large as a thousand kilometers in diameter.\n",
+      "zh": "这颗巨大气态行星呈现红棕色条带，调查发现直径可达上千公里的强烈风暴。"
+    },
+    {
+      "name": "Cano Belt Alpha",
+      "original": "An asteroid belt that saw a significant amount of mining activity while terraforming companies were active on Carteyna. \n",
+      "zh": "卡尔泰纳进行地球化改造时，这条小行星带曾有大量采矿活动。"
+    },
+    {
+      "name": "Castra I",
+      "original": "Castra’s first planet lacks an atmosphere or any raw materials worth mining. The UEE Navy stationed in the system used the dead world for bombing runs, earning the nickname “Bullseye.”.",
+      "zh": "卡斯特拉第一颗行星没有大气，也缺乏值得开采的原料。海军曾把这颗荒芜星球作为轰炸训练场，因而称其为“靶心”。"
+    },
+    {
+      "name": "Centauri V",
+      "original": "A Super-Jupiter several times more massive than most typical gas giants.  ",
+      "zh": "这是一颗超级木星，质量是常见气态巨行星的数倍。"
+    },
+    {
+      "name": "Charon 2b",
+      "original": "This dead rock is littered with craters and ancient caves.",
+      "zh": "这颗荒芜卫星遍布撞击坑和古老洞穴。"
+    },
+    {
+      "name": "Corel I",
+      "original": "The crust and mantle of this planet have worn away, leaving its iron core exposed.\n",
+      "zh": "星球的地壳与地幔已经消失，铁质内核裸露在外。"
+    },
+    {
+      "name": "Corel II",
+      "original": "A coreless world with no atmosphere, UEE surveys of Corel II have shown potential mineable resources, though the cost of exploring the possibility further has so far been prohibitive. \n",
+      "zh": "这颗无核星球没有大气。调查发现潜在矿产，但进一步勘探的成本过高。"
+    },
+    {
+      "name": "Daedalus Cluster",
+      "original": "The Daedalus Cluster is one of the oldest active mining fields in the Empire.",
+      "zh": "代达罗斯星群是帝国历史最悠久、仍在作业的矿区之一。"
+    },
+    {
+      "name": "Davien III",
+      "original": "The planet’s highly acidic atmosphere makes it not suitable for visiting with most spacecraft. ",
+      "zh": "高度酸性的大气使多数飞船不适合接近这颗行星。"
+    },
+    {
+      "name": "Judecca",
+      "original": "A ball of ice, Ellis XII (also known as Judecca) is occasionally used for ice-mining expeditions.",
+      "zh": "埃利斯十二号又称朱迪卡，是一颗偶尔有采冰队造访的冰封世界。"
+    },
+    {
+      "name": "Ellis Belt Alpha",
+      "original": "Perhaps the best known asteroid belt in the UEE, the Ellis Belt became famous for being a  Murray Cup racetrack. Over the years, the Murray Cup has sought to acquire all rights to the belt, making mining strictly prohibited.     \n",
+      "zh": "埃利斯小行星带因默里杯赛道而闻名。赛事方多年间寻求取得整条小行星带的权利，采矿受到严格禁止。"
+    },
+    {
+      "name": "Fora Belt Alpha",
+      "original": "A known drop point for smugglers to transfer contraband for others to transport them into Banu territory. This illegal activity can make it a dangerous place to travel through, especially with outlaws using the belt as a staging ground to ambush haulers entering or leaving the system.\n",
+      "zh": "这里是向巴努领地转运违禁品的走私交接点。法外之徒也会以小行星带为据点伏击进出星系的货船，因此通行风险很高。"
+    },
+    {
+      "name": "Fora V",
+      "original": "An ice giant with a water and ammonia atmosphere. \n",
+      "zh": "一颗拥有水与氨大气的冰巨星。"
+    },
+    {
+      "name": "Garron II",
+      "original": "While the revolution removed the Messers before the terraforming had completed, the indigenous species were long dead. The new Imperator, Erin Toi, shut down the terraformers and declared the planet a natural habitat/preserve. UEE scientists have since worked to help the planet revert back to its original form.",
+      "zh": "梅瑟政权倒台时地球化尚未完成，但原生物种已经灭绝。新任元首埃琳·托伊叫停工程并设立保护区，科学家随后尝试恢复星球原貌。"
+    },
+    {
+      "name": "Gliese Belt Alpha",
+      "original": "With mining rights a little less than clear, many disputes have broken out between miners trying to stake claims for the available resources here. ",
+      "zh": "采矿权归属不明，争夺这里资源的矿工之间经常发生纠纷。"
+    },
+    {
+      "name": "Gliese Belt Beta",
+      "original": "Mostly depleted, the Belt has come to be known more as a salvaging site for the rigs left behind by earlier miners.  ",
+      "zh": "矿藏大多已枯竭，如今这里更以回收早期矿工遗留的采矿设施闻名。"
+    },
+    {
+      "name": "Lyris",
+      "original": "A collection of stations and permanently docked ships believed to have been established after the Banu abandoned Gliese IV. It has become the main hub of business and trade in Gliese, servicing the many miners, haulers, and travelers who move through the system.",
+      "zh": "这片空间站与永久停泊飞船群，被认为建于巴努离开格利泽四号之后。它已成为星系贸易中心，为矿工、货运人员和旅客提供服务。"
+    },
+    {
+      "name": "Hadrian I",
+      "original": "A gas planet with a rocky core, Hadrian I’s atmosphere is too volatile to terraform.\n",
+      "zh": "这颗行星有岩质内核，但气态大气过于不稳定，无法进行地球化。"
+    },
+    {
+      "name": "Helios III",
+      "original": "A large hydrogen-rich gas giant. \n",
+      "zh": "一颗富含氢的大型气态巨行星。"
+    },
+    {
+      "name": "Helios IV",
+      "original": "Helios IV has been completely reserved for military use by the UEE and houses numerous bases and classified facilities. \n",
+      "zh": "赫利俄斯四号完全保留作军用，设有多处基地和机密设施。"
+    },
+    {
+      "name": "Helios 2a",
+      "original": "A solitary moon with a dense nickel/iron core.",
+      "zh": "一颗孤立的卫星，内核由高密度镍铁组成。"
+    },
+    {
+      "name": "Horus Belt Beta",
+      "original": "Initial surveys of the belt revealed only minimal resources. \n",
+      "zh": "初期调查仅在这条小行星带发现少量资源。"
+    },
+    {
+      "name": "Serling",
+      "original": "This small tidally-locked planet has a narrow habitable band along the terminator line. Although the weather on the planet is perpetually stormy, the locals have worked out methods to accommodate for the lack of a day/night schedule.",
+      "zh": "这颗潮汐锁定的小行星球在晨昏线附近有狭窄宜居带。虽然常年风暴不断，居民仍发展出适应没有昼夜周期的生活方式。"
+    },
+    {
+      "name": "Horus II",
+      "original": "A massive planet-wide desert with no surface water bodies. The planet is currently not habitable by Humans, but it’s a condition that UEE surveyors and scientists are reviewing very carefully.",
+      "zh": "整颗星球几乎都是沙漠，没有地表水体，目前不适合人类居住。调查人员和科学家仍在仔细评估它。"
+    },
+    {
+      "name": "Idris I",
+      "original": "This planet’s iron core has solidified after its crust and mantle were worn away.\n",
+      "zh": "地壳和地幔消失后，这颗星球的铁核已经凝固。"
+    },
+    {
+      "name": "Locke",
+      "original": "Though it has made an impressive recovery in the centuries since, this terraformed world still bears the orbital bombardment scars it earned during the First Tevarin War. \n",
+      "zh": "这颗完成地球化的世界虽已在数世纪间大幅恢复，仍保留第一次泰瓦林战争中轨道轰炸的伤痕。"
+    },
+    {
+      "name": "Kallis VII",
+      "original": "Scientists are watching this burgeoning gas giant’s atmosphere closely to study storm formations.            ",
+      "zh": "科学家正在密切观察这颗形成中的气态巨行星，以研究大气风暴的形成。"
+    },
+    {
+      "name": "Kallis VIII",
+      "original": "Witnessing the formation of this ice giant is of great interest to the scientific community as there are still debates as to the exact process. Composed of heavier elements than normal gas giants, it is currently believed that Kallis VIII formed closer to the star before being gravitationally scattered outward to its current orbit.",
+      "zh": "这颗形成中的冰巨星吸引了科学界关注。它含有比一般气态巨行星更重的元素，可能最初形成于靠近恒星的位置，后来因引力散射迁移到当前轨道。"
+    },
+    {
+      "name": "Kellog",
+      "original": "Though it sits on the border of Vanduul space, the system is under heavy watch for two other reasons. The first is the discovery of life on Kellog II (Xis) which placed that planet under the protection of the Fair Chance Act. The second is that the UEE converted the system’s last planet into the prison world QuarterDeck (Kellog VI). However, frequent trips into the system by bounty hunters and haulers make it the busiest developing system in the UEE.        \n",
+      "zh": "凯洛格位于剜度空间边缘，同时因两件事受到严密关注：二号行星上的生命受《公平机会法案》保护，六号行星则成为监狱世界。赏金猎人与货运往来使这里成为繁忙的开发中星系。"
+    },
+    {
+      "name": "Kellog V",
+      "original": "A gas dwarf with a rocky core and a thick, expansive atmosphere that is not ideal for refueling.\n",
+      "zh": "这颗气体矮行星有岩质内核，浓厚而广阔的大气不适合补给燃料。"
+    },
+    {
+      "name": "JusticeStar Satellite",
+      "original": "Located in one of the QuarterDeck’s Lagrange points, this satellite is the central processing center for the prison world. \n",
+      "zh": "这颗卫星位于监狱世界的一处拉格朗日点，是囚犯入境处理的主要中心。"
+    },
+    {
+      "name": "MacArthur",
+      "original": "Claimed entirely for military purposes, Kilian V is home to the UEE Navy headquarters and has the distinction of housing the largest population of starmen in the Empire.",
+      "zh": "基利安五号完全用于军事，是人类联合帝国海军总部所在地，也拥有帝国规模最大的海军人员群体。"
+    },
+    {
+      "name": "Kilian XII",
+      "original": "A lifeless uninhabited terrestrial ice planet.",
+      "zh": "一颗没有生命、无人居住的岩质冰封行星。"
+    },
+    {
+      "name": "Kins Belt Alpha",
+      "original": "A very thin band of smaller asteroids.",
+      "zh": "由较小天体组成的一条稀薄小行星带。"
+    },
+    {
+      "name": "La'uo (Virtus)",
+      "original": "With an expanding red giant at its center, the UEE happily ceded this Perry Line system to the Xi'an. Today, it is best known for the officially-sanctioned piracy that occurs here. Accepting that crime will always exist, the Xi'an Empire authorizes select criminal gangs to operate under certain conditions. That does not mean it is a lawless system. Unauthorized criminals caught operating here will incur the wrath of both the Xi'an government and the system’s sanctioned gangs.",
+      "zh": "人类联合帝国把这片以膨胀红巨星为中心的佩里线星系移交给希安。希安允许指定犯罪团体在限定条件下活动；未经许可的罪犯会同时遭到政府和获准团体的打击。"
+    },
+    {
+      "name": "Leir I",
+      "original": "This small, mineral rich world is not terraformed, but has a paltry mining population, who are willing to trade with haulers.",
+      "zh": "这颗小型世界富含矿产，尚未完成地球化。少量矿工居住于此，并愿意与货运商人交易。"
+    },
+    {
+      "name": "Nul IV",
+      "original": "A gas giant suffering from a permanent electrical storm that makes refueling attempts deadly. \n",
+      "zh": "这颗气态巨行星长期遭受电暴，尝试补给燃料可能致命。"
+    },
+    {
+      "name": "Nyx I",
+      "original": "Nyx I is being terraformed with experimental technology.",
+      "zh": "ARK 资料记载，尼克斯一号正在使用实验性技术进行地球化改造。"
+    },
+    {
+      "name": "Delamar",
+      "original": "A large asteroid hidden deep within the Glaciem Ring. Anti-UEE activists, political radicals, and criminals now occupy a deserted mining facility built inside this asteroid. In an effort to keep out potential criminal elements, visitors are strictly forbidden from entering its residential areas. ",
+      "zh": "德拉玛是一颗隐藏在冰川环深处的大型小行星。反帝国活动者、激进人士与罪犯占据了内部废弃矿场，访客不得进入居住区。"
+    },
+    {
+      "name": "Oretani V",
+      "original": "A large churning ball of hydrogen and helium.\n",
+      "zh": "一颗由氢和氦组成、剧烈翻涌的大型行星。"
+    },
+    {
+      "name": "Oso II",
+      "original": "The planet has a lush biosphere and breathable atmosphere that would make it ideal for Human habitation if it weren’t for the discovery of the Osonians. This multi-limbed, primitive creature is one of many unusual species found to inhabit the Fair Chance Act protected world. ",
+      "zh": "这颗星球生态繁茂，大气可供人类呼吸，但因发现了原生智慧物种奥索人，受到《公平机会法案》保护。奥索人是当地诸多奇特物种之一。"
+    },
+    {
+      "name": "Oya IV",
+      "original": "A small distant planetoid.\n",
+      "zh": "一颗位于星系远端的小型行星体。"
+    },
+    {
+      "name": "Pyro I",
+      "original": "Orbiting very close to Pyro's volatile star, Pyro I has high atmospheric pressure and higher temperatures.",
+      "zh": "派罗一号紧邻不稳定的恒星，具有很高的大气压力和温度。"
+    },
+    {
+      "name": "Ruin Station",
+      "original": "A Gold Horizon platform orbiting Pyro VI. It was owned and operated by Pyrotechnic Amalgamated until it was abandoned and then overrun by outlaws. Feuds between factions have lead to frequent and deadly battles; making this location extremely dangerous for civilians and outlaws alike.\n",
+      "zh": "废墟空间站位于派罗六号轨道，原是金色地平线平台，后被废弃并由法外之徒占据。派系冲突频繁，对平民和法外者都十分危险。"
+    },
+    {
+      "name": "Ignis",
+      "original": "This innermost moon of Pyro V is covered in deep canyons and dried riverbeds. No other signs of water remain on its desiccated surface. ",
+      "zh": "派罗五号最内侧的卫星遍布深谷和干涸河床，干燥表面已没有其他水体迹象。"
+    },
+    {
+      "name": "P.uay'aha ",
+      "original": "A gas giant whose close proximity to the system's star results in high surface temperatures. Classified as a puffy planet, its atmosphere has a large radius and very low density.  ",
+      "zh": "这颗气态巨行星距离恒星很近，温度很高；其膨胀的大气半径大而密度低。"
+    },
+    {
+      "name": "Ping'leth",
+      "original": "A terrestrial world unlikely to be terraformed due to its surface of dense, jagged rocks. The planet also has a thin atmosphere and very rapid rotation. ",
+      "zh": "这颗岩质行星表面布满致密尖锐的岩石，加上稀薄大气与快速自转，不太可能进行地球化。"
+    },
+    {
+      "name": "Saturn",
+      "original": "A gas giant best known for its set of planetary rings.",
+      "zh": "以壮观行星环著称的气态巨行星。"
+    },
+    {
+      "name": "Uranus",
+      "original": "This ice giant has an unusual lopsided magnetic field due to a dramatic tilt of its axis that places its north and south poles where most other planets have their equator.",
+      "zh": "这颗冰巨星的自转轴严重倾斜，南北极位于多数行星赤道所在的位置，因此磁场也明显偏斜。"
+    },
+    {
+      "name": "Iapetus",
+      "original": "Tidally locked to Saturn, Iapetus is unusual because of its “two-tone” coloration. The side facing Saturn is constantly shrouded in shadow while the more distant side is illuminated. ",
+      "zh": "土卫八与土星潮汐锁定，因明暗分明的双色表面著称。ARK 记录对其受光差异作了描述。"
+    },
+    {
+      "name": "Ariel",
+      "original": "The surface of this moon is crisscrossed by an extensive network of scarps, canyons, and ridges. Scientists speculate some of these canyons were carved out by liquid ammonia, methane, or carbon monoxide.  ",
+      "zh": "这颗卫星表面交错分布着断崖、峡谷和山脊，部分峡谷可能由液氨、甲烷或一氧化碳侵蚀形成。"
+    },
+    {
+      "name": "TDD Kesner",
+      "original": "A major shipping hub where most cargo moving to Earth is first processed to help alleviate congestion on the Empire’s capital world. \n",
+      "zh": "这是重要的货运枢纽，大多数运往地球的货物先在此处理，以缓解帝国首都的交通压力。"
+    },
+    {
+      "name": "IMS Bolliver",
+      "original": "Though it is no longer in active service since the Marine forces stationed here were reassigned to Mars, the base remains strictly off limits. ",
+      "zh": "驻防陆战队改派火星后，这座基地已不再执行原任务，但仍严格禁止外人进入。"
+    },
+    {
+      "name": "CommArray SCC",
+      "original": "These communication stations are positioned around the area to help provide comm coverage.\n ",
+      "zh": "这些通讯站分布在区域各处，为附近提供通讯覆盖。"
+    },
+    {
+      "name": "Lyria",
+      "original": "This icy moon features active cryogeysers and cryovolcanoes.",
+      "zh": "这颗冰封卫星有活跃的冰间歇泉和冰火山。"
+    },
+    {
+      "name": "Lūng'xyi",
+      "original": "Lūng'xyi is the T.āl system's cultural heart. Considered the most Human-friendly planet in the system, its vibrant culinary scene and textile industry draws a steady stream of visitors and traders to the planet. The Xi'an also use this naturally habitable world as a major agricultural production planet. Lūng'xyi's precisely cultivated countryside is beautiful to see from space but off-limits to visitors. ",
+      "zh": "龙溪是塔尔星系的文化中心，以美食和纺织业吸引访客与商人，也是当地对人类最友好的星球之一。希安把这颗天然宜居世界作为农业生产地；精心耕作的乡村可从太空欣赏，但不向访客开放。"
+    },
+    {
+      "name": "Tanga",
+      "original": "The main-sequence star at the system's center has entered into a white dwarf phase. With Tanga's two planets located on the outer edges of the system, scientists believe its inner planets were destroyed when the star expanded. Miners have found a variety of precious and heavy metals in its asteroid belt and believe the resources to be the remnants of Tanga's inner planets. The star has ejected its outer layers and formed a picturesque planetary nebula, which draws some sightseers to the system.",
+      "zh": "坦噶的中央恒星已进入白矮星阶段。两颗行星位于外缘，内侧行星可能在恒星膨胀时被毁；矿工认为小行星带的贵金属和重金属来自它们的残骸。恒星抛出的外层形成了吸引游客的行星状星云。"
+    },
+    {
+      "name": "Broken Moon",
+      "original": "This moon was destroyed during a terraforming accident.",
+      "zh": "这颗卫星毁于一次地球化事故。"
+    },
+    {
+      "name": "Tohil II",
+      "original": "A mesoplanet lacking an atmosphere.\n",
+      "zh": "一颗没有大气的中型行星。"
+    },
+    {
+      "name": "Tohil Belt Alpha",
+      "original": "A dense asteroid belt that lacks resources but has a plethora of hiding spots. The military security assessment of the belt simply stated: frequented by pirates and smugglers more than miners.  \n",
+      "zh": "这条稠密小行星带缺少矿藏，却有大量藏身处。军事评估认为这里海盗和走私者多于矿工。"
+    },
+    {
+      "name": "Tyrol Belt Alpha",
+      "original": "A dense asteroid belt that has valuable minerals for those willing to extract them.\n",
+      "zh": "这条稠密小行星带含有值得开采的矿产。"
+    }
+  ]
+}

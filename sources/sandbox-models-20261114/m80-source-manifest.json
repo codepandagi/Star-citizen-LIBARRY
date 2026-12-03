@@ -1,0 +1,39 @@
+{
+  "id": "m80",
+  "source": {
+    "name": "flight_holo_lite.glb",
+    "contentType": "application/octet-stream",
+    "size": 3169204,
+    "url": "https://fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImJmYmQzMDkzLTM5MjQtNDljMC04ZWMxLTJlYjJiMTFmY2ZkNSIsInB1ciI6ImJsb2JfaWQifX0=--3fd31e9a06f418a1b94a3ee96b1fa5749525abb2/flight_holo_lite.glb/",
+    "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImJmYmQzMDkzLTM5MjQtNDljMC04ZWMxLTJlYjJiMTFmY2ZkNSIsInB1ciI6ImJsb2JfaWQifX0=--3fd31e9a06f418a1b94a3ee96b1fa5749525abb2",
+    "uploadedAt": "2026-10-30T22:33:45.385+01:00"
+  },
+  "sha256": "623360a39a43cca66b5e87f5cd6c0cc945334952f1c61db4f519a331da39cf27",
+  "bytes": 3169204,
+  "triangles": 797258,
+  "meshes": [
+    "ORIG_m80_body",
+    "ORIG_m80_window"
+  ],
+  "extensions": [
+    "KHR_draco_mesh_compression"
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "ORIG_m80_body"
+    },
+    {
+      "mesh": 1,
+      "name": "ORIG_m80_window"
+    },
+    {
+      "children": [
+        0,
+        1
+      ],
+      "name": "ORIG_m80"
+    }
+  ],
+  "external": []
+}

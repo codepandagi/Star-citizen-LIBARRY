@@ -1,0 +1,1442 @@
+{
+  "checked_at": "2026-10-24",
+  "game_version": "4.10.2",
+  "stations": [
+    {
+      "id": "checkmate",
+      "name": "Checkmate",
+      "zh": "死局空间站",
+      "region": "派罗",
+      "workload": "7K%",
+      "observation_age": "1mo",
+      "bonuses": {
+        "AGRI": -8,
+        "ALUM": -4,
+        "BERY": null,
+        "BEXA": -2,
+        "BORA": 1,
+        "COPP": -5,
+        "CORU": -5,
+        "GOLD": -3,
+        "HEPH": null,
+        "IRON": -5,
+        "LARA": 2,
+        "LIND": null,
+        "QUAN": 2,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": 4
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "levski",
+      "name": "Levski",
+      "zh": "列夫斯基",
+      "region": "尼克斯",
+      "workload": "1K%",
+      "observation_age": "4d",
+      "bonuses": {
+        "AGRI": 8,
+        "ALUM": 8,
+        "BERY": 8,
+        "BEXA": 8,
+        "BORA": 8,
+        "COPP": 8,
+        "CORU": 8,
+        "GOLD": 5,
+        "HEPH": 8,
+        "IRON": 8,
+        "LARA": 7,
+        "LIND": 4,
+        "QUAN": 5,
+        "QUAR": 8,
+        "SAVR": 1,
+        "TARA": 8,
+        "TITA": 8,
+        "TORI": 1,
+        "TUNG": 8
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "nyx-gateway-pyro",
+      "name": "Nyx Gateway (Pyro)",
+      "zh": "尼克斯星门（派罗侧）",
+      "region": "派罗",
+      "workload": "8%",
+      "observation_age": "4d",
+      "bonuses": {
+        "AGRI": -8,
+        "ALUM": -4,
+        "BERY": null,
+        "BEXA": -2,
+        "BORA": 1,
+        "COPP": -5,
+        "CORU": -5,
+        "GOLD": -3,
+        "HEPH": null,
+        "IRON": -5,
+        "LARA": 2,
+        "LIND": null,
+        "QUAN": 2,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": 4
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "orbituary",
+      "name": "Orbituary",
+      "zh": "轨道讣闻站",
+      "region": "派罗",
+      "workload": "192%",
+      "observation_age": "7d",
+      "bonuses": {
+        "AGRI": -8,
+        "ALUM": -4,
+        "BERY": null,
+        "BEXA": -2,
+        "BORA": 1,
+        "COPP": -5,
+        "CORU": -5,
+        "GOLD": -3,
+        "HEPH": null,
+        "IRON": -5,
+        "LARA": 2,
+        "LIND": null,
+        "QUAN": 2,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": 4
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "pyro-gateway-nyx",
+      "name": "Pyro Gateway (Nyx)",
+      "zh": "派罗星门（尼克斯侧）",
+      "region": "尼克斯",
+      "workload": "4K%",
+      "observation_age": "1mo",
+      "bonuses": {
+        "AGRI": -8,
+        "ALUM": -4,
+        "BERY": null,
+        "BEXA": -2,
+        "BORA": 1,
+        "COPP": -5,
+        "CORU": -5,
+        "GOLD": -3,
+        "HEPH": null,
+        "IRON": -5,
+        "LARA": 2,
+        "LIND": null,
+        "QUAN": 2,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": 4
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "ruin-station",
+      "name": "Ruin Station",
+      "zh": "废墟空间站",
+      "region": "派罗",
+      "workload": "9K%",
+      "observation_age": "1mo",
+      "bonuses": {
+        "AGRI": -8,
+        "ALUM": -4,
+        "BERY": null,
+        "BEXA": -2,
+        "BORA": 1,
+        "COPP": -5,
+        "CORU": -5,
+        "GOLD": -3,
+        "HEPH": null,
+        "IRON": -5,
+        "LARA": 2,
+        "LIND": null,
+        "QUAN": 2,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": 4
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "stanton-gateway-nyx",
+      "name": "Stanton Gateway (Nyx)",
+      "zh": "斯坦顿星门（尼克斯侧）",
+      "region": "尼克斯",
+      "workload": "18%",
+      "observation_age": "4d",
+      "bonuses": {
+        "AGRI": -8,
+        "ALUM": -4,
+        "BERY": null,
+        "BEXA": -2,
+        "BORA": 1,
+        "COPP": -5,
+        "CORU": -5,
+        "GOLD": -3,
+        "HEPH": null,
+        "IRON": -5,
+        "LARA": 2,
+        "LIND": null,
+        "QUAN": 2,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": 4
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "arc-l1",
+      "name": "ARC-L1",
+      "zh": "弧-L1 广袤森林站",
+      "region": "斯坦顿",
+      "workload": "32K%",
+      "observation_age": "2mo",
+      "bonuses": {
+        "AGRI": null,
+        "ALUM": -5,
+        "BERY": 7,
+        "BEXA": null,
+        "BORA": null,
+        "COPP": null,
+        "CORU": -4,
+        "GOLD": null,
+        "HEPH": -4,
+        "IRON": 1,
+        "LARA": -2,
+        "LIND": null,
+        "QUAN": 3,
+        "QUAR": 11,
+        "SAVR": null,
+        "TARA": -6,
+        "TITA": 5,
+        "TORI": null,
+        "TUNG": null
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "arc-l2",
+      "name": "ARC-L2",
+      "zh": "弧-L2 活力小径站",
+      "region": "斯坦顿",
+      "workload": "594%",
+      "observation_age": "2mo",
+      "bonuses": {
+        "AGRI": null,
+        "ALUM": null,
+        "BERY": null,
+        "BEXA": 2,
+        "BORA": 2,
+        "COPP": 6,
+        "CORU": -3,
+        "GOLD": 7,
+        "HEPH": -8,
+        "IRON": null,
+        "LARA": null,
+        "LIND": null,
+        "QUAN": 3,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": 3,
+        "TORI": null,
+        "TUNG": -6
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "arc-l4",
+      "name": "ARC-L4",
+      "zh": "弧-L4 黯淡幽谷站",
+      "region": "斯坦顿",
+      "workload": "4K%",
+      "observation_age": "2mo",
+      "bonuses": {
+        "AGRI": -4,
+        "ALUM": -3,
+        "BERY": -4,
+        "BEXA": null,
+        "BORA": null,
+        "COPP": -4,
+        "CORU": -9,
+        "GOLD": -4,
+        "HEPH": -5,
+        "IRON": null,
+        "LARA": null,
+        "LIND": null,
+        "QUAN": null,
+        "QUAR": -2,
+        "SAVR": null,
+        "TARA": 5,
+        "TITA": -2,
+        "TORI": null,
+        "TUNG": -5
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "cru-l1",
+      "name": "CRU-L1",
+      "zh": "十-L1 雄心伟梦站",
+      "region": "斯坦顿",
+      "workload": "283%",
+      "observation_age": "7d",
+      "bonuses": {
+        "AGRI": null,
+        "ALUM": null,
+        "BERY": 7,
+        "BEXA": -6,
+        "BORA": null,
+        "COPP": null,
+        "CORU": 7,
+        "GOLD": -6,
+        "HEPH": -2,
+        "IRON": 2,
+        "LARA": -8,
+        "LIND": null,
+        "QUAN": null,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": -1,
+        "TORI": null,
+        "TUNG": 2
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "hur-l1",
+      "name": "HUR-L1",
+      "zh": "赫-L1 绿色林地站",
+      "region": "斯坦顿",
+      "workload": "420%",
+      "observation_age": "4d",
+      "bonuses": {
+        "AGRI": -8,
+        "ALUM": -4,
+        "BERY": null,
+        "BEXA": -2,
+        "BORA": 1,
+        "COPP": -5,
+        "CORU": -5,
+        "GOLD": -3,
+        "HEPH": null,
+        "IRON": -5,
+        "LARA": 2,
+        "LIND": null,
+        "QUAN": 2,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": 4
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "hur-l2",
+      "name": "HUR-L2",
+      "zh": "赫-L2 坚贞梦想站",
+      "region": "斯坦顿",
+      "workload": "150%",
+      "observation_age": "4d",
+      "bonuses": {
+        "AGRI": -2,
+        "ALUM": null,
+        "BERY": 1,
+        "BEXA": null,
+        "BORA": null,
+        "COPP": -3,
+        "CORU": 1,
+        "GOLD": 1,
+        "HEPH": null,
+        "IRON": null,
+        "LARA": -1,
+        "LIND": null,
+        "QUAN": 2,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": -3,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": null
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "mic-l1",
+      "name": "MIC-L1",
+      "zh": "微-L1 浅边站",
+      "region": "斯坦顿",
+      "workload": "295%",
+      "observation_age": "4d",
+      "bonuses": {
+        "AGRI": 8,
+        "ALUM": 7,
+        "BERY": -6,
+        "BEXA": null,
+        "BORA": null,
+        "COPP": 4,
+        "CORU": 2,
+        "GOLD": 1,
+        "HEPH": null,
+        "IRON": null,
+        "LARA": 2,
+        "LIND": null,
+        "QUAN": null,
+        "QUAR": -3,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": null
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "mic-l2",
+      "name": "MIC-L2",
+      "zh": "微-L2 长林站",
+      "region": "斯坦顿",
+      "workload": "135%",
+      "observation_age": "7d",
+      "bonuses": {
+        "AGRI": null,
+        "ALUM": null,
+        "BERY": -8,
+        "BEXA": 9,
+        "BORA": -3,
+        "COPP": 2,
+        "CORU": 6,
+        "GOLD": 9,
+        "HEPH": null,
+        "IRON": null,
+        "LARA": -1,
+        "LIND": null,
+        "QUAN": 1,
+        "QUAR": -5,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": 6,
+        "TORI": null,
+        "TUNG": 9
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "mic-l5",
+      "name": "MIC-L5",
+      "zh": "微-L5 现代伊卡洛斯站",
+      "region": "斯坦顿",
+      "workload": "146%",
+      "observation_age": "7d",
+      "bonuses": {
+        "AGRI": null,
+        "ALUM": null,
+        "BERY": 7,
+        "BEXA": 12,
+        "BORA": 9,
+        "COPP": 9,
+        "CORU": null,
+        "GOLD": null,
+        "HEPH": 8,
+        "IRON": 8,
+        "LARA": null,
+        "LIND": 7,
+        "QUAN": null,
+        "QUAR": null,
+        "SAVR": 6,
+        "TARA": null,
+        "TITA": 13,
+        "TORI": 8,
+        "TUNG": null
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "nyx-gateway-stanton",
+      "name": "Nyx Gateway (Stanton)",
+      "zh": "尼克斯星门（斯坦顿侧）",
+      "region": "斯坦顿",
+      "workload": "13%",
+      "observation_age": "4d",
+      "bonuses": {
+        "AGRI": null,
+        "ALUM": -5,
+        "BERY": 7,
+        "BEXA": null,
+        "BORA": null,
+        "COPP": null,
+        "CORU": -4,
+        "GOLD": null,
+        "HEPH": -4,
+        "IRON": 1,
+        "LARA": -2,
+        "LIND": null,
+        "QUAN": 3,
+        "QUAR": 11,
+        "SAVR": null,
+        "TARA": -6,
+        "TITA": 5,
+        "TORI": null,
+        "TUNG": null
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "pyro-gateway-stanton",
+      "name": "Pyro Gateway (Stanton)",
+      "zh": "派罗星门（斯坦顿侧）",
+      "region": "斯坦顿",
+      "workload": "2K%",
+      "observation_age": "1mo",
+      "bonuses": {
+        "AGRI": null,
+        "ALUM": null,
+        "BERY": 7,
+        "BEXA": -6,
+        "BORA": null,
+        "COPP": null,
+        "CORU": 7,
+        "GOLD": -6,
+        "HEPH": -2,
+        "IRON": 2,
+        "LARA": -8,
+        "LIND": null,
+        "QUAN": null,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": -1,
+        "TORI": null,
+        "TUNG": 2
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "stanton-gateway-pyro",
+      "name": "Stanton Gateway (Pyro)",
+      "zh": "斯坦顿星门（派罗侧）",
+      "region": "派罗",
+      "workload": "840%",
+      "observation_age": "1mo",
+      "bonuses": {
+        "AGRI": -8,
+        "ALUM": -4,
+        "BERY": null,
+        "BEXA": -2,
+        "BORA": 1,
+        "COPP": -5,
+        "CORU": -5,
+        "GOLD": -3,
+        "HEPH": null,
+        "IRON": -5,
+        "LARA": 2,
+        "LIND": null,
+        "QUAN": 2,
+        "QUAR": null,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": 4
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    },
+    {
+      "id": "terra-gateway-stanton",
+      "name": "Terra Gateway (Stanton)",
+      "zh": "泰拉星门（斯坦顿侧）",
+      "region": "斯坦顿",
+      "workload": "4K%",
+      "observation_age": "2mo",
+      "bonuses": {
+        "AGRI": 8,
+        "ALUM": 7,
+        "BERY": -6,
+        "BEXA": null,
+        "BORA": null,
+        "COPP": 4,
+        "CORU": 2,
+        "GOLD": 1,
+        "HEPH": null,
+        "IRON": null,
+        "LARA": 2,
+        "LIND": null,
+        "QUAN": null,
+        "QUAR": -3,
+        "SAVR": null,
+        "TARA": null,
+        "TITA": null,
+        "TORI": null,
+        "TUNG": null
+      },
+      "source": "UEX",
+      "source_url": "https://uexcorp.space/mining/refineries/"
+    }
+  ],
+  "minerals": [
+    {
+      "code": "AGRI",
+      "name": "Agricium",
+      "zh": "艾格瑞金属",
+      "local_url": "/industry/material/mat-uex-1"
+    },
+    {
+      "code": "ALUM",
+      "name": "Aluminium",
+      "zh": "铝",
+      "local_url": "/industry/material/mat-uex-5"
+    },
+    {
+      "code": "BERY",
+      "name": "Beryl",
+      "zh": "绿柱石",
+      "local_url": "/industry/material/mat-uex-11"
+    },
+    {
+      "code": "BEXA",
+      "name": "Bexalite",
+      "zh": "贝沙电气石",
+      "local_url": "/industry/material/mat-uex-13"
+    },
+    {
+      "code": "BORA",
+      "name": "Borase",
+      "zh": "波射石",
+      "local_url": "/industry/material/mat-uex-15"
+    },
+    {
+      "code": "COPP",
+      "name": "Copper",
+      "zh": "铜",
+      "local_url": "/industry/material/mat-uex-20"
+    },
+    {
+      "code": "CORU",
+      "name": "Corundum",
+      "zh": "刚玉",
+      "local_url": "/industry/material/mat-uex-22"
+    },
+    {
+      "code": "GOLD",
+      "name": "Gold",
+      "zh": "金",
+      "local_url": "/industry/material/mat-uex-33"
+    },
+    {
+      "code": "HEPH",
+      "name": "Hephaestanite",
+      "zh": "火神石",
+      "local_url": "/industry/material/mat-uex-39"
+    },
+    {
+      "code": "IRON",
+      "name": "Iron",
+      "zh": "铁",
+      "local_url": "/industry/material/mat-uex-44"
+    },
+    {
+      "code": "LARA",
+      "name": "Laranite",
+      "zh": "砬兰石",
+      "local_url": "/industry/material/mat-uex-47"
+    },
+    {
+      "code": "LIND",
+      "name": "Lindinium",
+      "zh": "林登金",
+      "local_url": "/industry/material/mat-uex-184"
+    },
+    {
+      "code": "QUAN",
+      "name": "Quantainium",
+      "zh": "量子矿",
+      "local_url": "/industry/material/mat-uex-58"
+    },
+    {
+      "code": "QUAR",
+      "name": "Quartz",
+      "zh": "石英",
+      "local_url": "/industry/material/mat-uex-60"
+    },
+    {
+      "code": "SAVR",
+      "name": "Savrilium",
+      "zh": "萨维里金属",
+      "local_url": "/industry/material/mat-uex-188"
+    },
+    {
+      "code": "TARA",
+      "name": "Taranite",
+      "zh": "塔兰导电石",
+      "local_url": "/industry/material/mat-uex-73"
+    },
+    {
+      "code": "TITA",
+      "name": "Titanium",
+      "zh": "钛",
+      "local_url": "/industry/material/mat-uex-75"
+    },
+    {
+      "code": "TORI",
+      "name": "Torite",
+      "zh": "托瑞特金属",
+      "local_url": "/industry/material/mat-uex-190"
+    },
+    {
+      "code": "TUNG",
+      "name": "Tungsten",
+      "zh": "钨",
+      "local_url": "/industry/material/mat-uex-77"
+    },
+    {
+      "code": "TIN",
+      "name": "Tin",
+      "zh": "锡",
+      "local_url": "/industry/material/mat-uex-103",
+      "scminer_only": true
+    },
+    {
+      "code": "SILI",
+      "name": "Silicon",
+      "zh": "硅",
+      "local_url": "/industry/material/mat-uex-100",
+      "scminer_only": true
+    },
+    {
+      "code": "PICE",
+      "name": "Pressurized Ice",
+      "zh": "高压冰",
+      "local_url": "/industry/material/mat-uex-101",
+      "scminer_only": true
+    }
+  ],
+  "profiles": [
+    {
+      "station_id": "arc-l1",
+      "name": "ARC-L1",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/arc-l1",
+      "pads": "Small, Medium, Large, Extra-Large (Hangars 1–6)",
+      "medical": "Clinic (Tier 2 Regeneration Beds)",
+      "security": "High UEE Security",
+      "facility": "Lagrange Station",
+      "services": [
+        "Refinery Deck",
+        "Cargo Center",
+        "Ship Weapons / Dumper's Depot",
+        "Armor & Flightsuits",
+        "Food & Habitation"
+      ],
+      "bonuses": {
+        "Quartz": 11,
+        "Beryl": 7,
+        "Titanium": 5,
+        "Quantainium": 3,
+        "Iron": 1,
+        "Laranite": -2,
+        "Corundum": -4,
+        "Hephaestanite": -4,
+        "Aluminium": -5,
+        "Taranite": -6
+      }
+    },
+    {
+      "station_id": "arc-l2",
+      "name": "ARC-L2",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/arc-l2",
+      "pads": "Small, Medium, Large",
+      "medical": "Clinic (Tier 3 Care)",
+      "security": "High UEE Security",
+      "facility": "Lagrange Station",
+      "services": [
+        "Refinery Deck",
+        "Refuel & Repair",
+        "Mining Supplies Kiosks",
+        "Habitation"
+      ],
+      "bonuses": {
+        "Gold": 7,
+        "Copper": 6,
+        "Quantainium": 3,
+        "Titanium": 3,
+        "Bexalite": 2,
+        "Borase": 2,
+        "Corundum": -3,
+        "Tungsten": -6,
+        "Hephaestanite": -8
+      }
+    },
+    {
+      "station_id": "arc-l4",
+      "name": "ARC-L4",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/arc-l4",
+      "pads": "Small, Medium, Large",
+      "medical": "Emergency Medical Bay",
+      "security": "Medium Security",
+      "facility": "Lagrange Station",
+      "services": [
+        "Refinery Deck",
+        "Cargo Processing",
+        "Basic Outfitting"
+      ],
+      "bonuses": {
+        "Taranite": 5,
+        "Titanium": -2,
+        "Quartz": -2,
+        "Aluminium": -3,
+        "Copper": -4,
+        "Beryl": -4,
+        "Agricium": -4,
+        "Gold": -4,
+        "Tungsten": -5,
+        "Hephaestanite": -5,
+        "Corundum": -9
+      }
+    },
+    {
+      "station_id": "checkmate",
+      "name": "Checkmate",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/checkmate-station",
+      "pads": "Small, Medium, Large",
+      "medical": "Pirate Medical Bay",
+      "security": "Lawless Outlaw Zone",
+      "facility": "Lagrange Station",
+      "services": [
+        "Outlaw Refinery Deck",
+        "Smuggler's Market",
+        "Customs Evasion Dock"
+      ],
+      "bonuses": {
+        "Tungsten": 4,
+        "Laranite": 2,
+        "Quantainium": 2,
+        "Borase": 1,
+        "Bexalite": -2,
+        "Gold": -3,
+        "Aluminium": -4,
+        "Copper": -5,
+        "Corundum": -5,
+        "Iron": -5,
+        "Agricium": -8
+      }
+    },
+    {
+      "station_id": "cru-l1",
+      "name": "CRU-L1",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/cru-l1",
+      "pads": "Small, Medium, Large, Extra-Large",
+      "medical": "Crusader Care Clinic (Tier 2 Beds)",
+      "security": "High UEE Security",
+      "facility": "Lagrange Station",
+      "services": [
+        "Refinery Deck",
+        "Platinum Bay Components",
+        "Cargo Center",
+        "Rest & Relaxation Habitation"
+      ],
+      "bonuses": {
+        "Corundum": 7,
+        "Beryl": 7,
+        "Iron": 2,
+        "Tungsten": 2,
+        "Titanium": -1,
+        "Hephaestanite": -2,
+        "Bexalite": -6,
+        "Gold": -6,
+        "Laranite": -8
+      }
+    },
+    {
+      "station_id": "hur-l1",
+      "name": "HUR-L1",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/hur-l1",
+      "pads": "Small, Medium, Large, Extra-Large",
+      "medical": "Hurston Dynamics Clinic (Tier 2)",
+      "security": "High UEE Security",
+      "facility": "Lagrange Station",
+      "services": [
+        "Refinery Deck",
+        "Industrial Supply Deck",
+        "Cargo Freight Hub",
+        "Mining Heads & Modules Kiosk"
+      ],
+      "bonuses": {
+        "Tungsten": 4,
+        "Quantainium": 2,
+        "Laranite": 2,
+        "Borase": 1,
+        "Bexalite": -2,
+        "Gold": -3,
+        "Aluminium": -4,
+        "Corundum": -5,
+        "Copper": -5,
+        "Iron": -5,
+        "Agricium": -8
+      }
+    },
+    {
+      "station_id": "hur-l2",
+      "name": "HUR-L2",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/hur-l2",
+      "pads": "Small, Medium, Large",
+      "medical": "Clinic (Tier 3)",
+      "security": "High UEE Security",
+      "facility": "Lagrange Station",
+      "services": [
+        "Refinery Deck",
+        "Refuel / Rearm",
+        "General Merchandise"
+      ],
+      "bonuses": {
+        "Quantainium": 2,
+        "Beryl": 1,
+        "Corundum": 1,
+        "Gold": 1,
+        "Laranite": -1,
+        "Agricium": -2,
+        "Copper": -3,
+        "Taranite": -3
+      }
+    },
+    {
+      "station_id": "levski",
+      "name": "Levski",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/levski",
+      "pads": "Surface Hangars 1–6 (Up to Large/XL)",
+      "medical": "People's Alliance Medical Bay",
+      "security": "Medium Security",
+      "facility": "Surface City / Hub",
+      "services": [
+        "Surface Refinery Deck",
+        "Grand Barter Bazaar",
+        "Mining Consumables Kiosks",
+        "Ship Parts Kiosk"
+      ],
+      "bonuses": {
+        "Pressurized Ice": 10,
+        "Tin": 9,
+        "Taranite": 8,
+        "Iron": 8,
+        "Bexalite": 8,
+        "Corundum": 8,
+        "Titanium": 8,
+        "Borase": 8,
+        "Quartz": 8,
+        "Tungsten": 8,
+        "Hephaestanite": 8,
+        "Silicon": 8,
+        "Copper": 8,
+        "Aluminium": 8,
+        "Beryl": 8,
+        "Agricium": 8,
+        "Laranite": 7,
+        "Quantainium": 5,
+        "Gold": 5,
+        "Lindinium": 4,
+        "Torite": 1,
+        "Savrilium": 1
+      }
+    },
+    {
+      "station_id": "mic-l1",
+      "name": "MIC-L1",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/mic-l1",
+      "pads": "Small, Medium, Large, Extra-Large",
+      "medical": "microTech Medical Division (Tier 2)",
+      "security": "High UEE Security",
+      "facility": "Lagrange Station",
+      "services": [
+        "Refinery Deck",
+        "Dumper's Depot",
+        "Cargo Depot",
+        "Mining Tools Store"
+      ],
+      "bonuses": {
+        "Agricium": 8,
+        "Aluminium": 7,
+        "Copper": 4,
+        "Corundum": 2,
+        "Laranite": 2,
+        "Gold": 1,
+        "Quartz": -3,
+        "Beryl": -6
+      }
+    },
+    {
+      "station_id": "mic-l2",
+      "name": "MIC-L2",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/mic-l2",
+      "pads": "Small, Medium, Large",
+      "medical": "Clinic (Tier 3)",
+      "security": "High UEE Security",
+      "facility": "Lagrange Station",
+      "services": [
+        "Refinery Deck",
+        "Cargo Kiosks",
+        "Habitation Deck"
+      ],
+      "bonuses": {
+        "Tungsten": 9,
+        "Bexalite": 9,
+        "Gold": 9,
+        "Titanium": 6,
+        "Corundum": 6,
+        "Copper": 2,
+        "Quantainium": 1,
+        "Laranite": -1,
+        "Borase": -3,
+        "Quartz": -5,
+        "Beryl": -8
+      }
+    },
+    {
+      "station_id": "mic-l5",
+      "name": "MIC-L5",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/mic-l5",
+      "pads": "Small, Medium, Large",
+      "medical": "Emergency Clinic",
+      "security": "High UEE Security",
+      "facility": "Lagrange Station",
+      "services": [
+        "Refinery Deck (+12% Bexalite Bonus)",
+        "Cargo Terminal",
+        "Fuel Deck"
+      ],
+      "bonuses": {
+        "Titanium": 13,
+        "Bexalite": 12,
+        "Borase": 9,
+        "Copper": 9,
+        "Torite": 8,
+        "Iron": 8,
+        "Hephaestanite": 8,
+        "Lindinium": 7,
+        "Beryl": 7,
+        "Savrilium": 6
+      }
+    },
+    {
+      "station_id": "nyx-gateway-pyro",
+      "name": "Nyx Gateway (Pyro)",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/nyx-gateway-pyro",
+      "pads": "Large / Capital",
+      "medical": "Frontier Medical Kiosk",
+      "security": "Lawless Outlaw Zone",
+      "facility": "Jump Point Gateway",
+      "services": [
+        "Refinery Deck",
+        "Jump Point Smuggler Transit",
+        "Emergency Rations"
+      ],
+      "bonuses": {
+        "Tungsten": 4,
+        "Quantainium": 2,
+        "Laranite": 2,
+        "Borase": 1,
+        "Bexalite": -2,
+        "Gold": -3,
+        "Aluminium": -4,
+        "Iron": -5,
+        "Corundum": -5,
+        "Copper": -5,
+        "Agricium": -8
+      }
+    },
+    {
+      "station_id": "nyx-gateway-stanton",
+      "name": "Nyx Gateway (Stanton)",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/nyx-gateway-stanton",
+      "pads": "Capital / XL Docking Hub",
+      "medical": "Regeneration Suites",
+      "security": "High UEE Security",
+      "facility": "Jump Point Gateway",
+      "services": [
+        "Refinery Deck",
+        "Checkpoint Customs",
+        "Industrial Supply"
+      ],
+      "bonuses": {
+        "Quartz": 11,
+        "Beryl": 7,
+        "Titanium": 5,
+        "Quantainium": 3,
+        "Iron": 1,
+        "Laranite": -2,
+        "Corundum": -4,
+        "Hephaestanite": -4,
+        "Aluminium": -5,
+        "Taranite": -6
+      }
+    },
+    {
+      "station_id": "orbituary",
+      "name": "Orbituary",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/orbituary",
+      "pads": "Small, Medium, Large",
+      "medical": "Makeshift Cryo Suites",
+      "security": "Lawless Outlaw Zone",
+      "facility": "Lagrange Station",
+      "services": [
+        "Refinery Deck",
+        "Scavenger Salvage Depot",
+        "Refuel & Repair"
+      ],
+      "bonuses": {
+        "Tungsten": 4,
+        "Quantainium": 2,
+        "Laranite": 2,
+        "Borase": 1,
+        "Bexalite": -2,
+        "Gold": -3,
+        "Aluminium": -4,
+        "Copper": -5,
+        "Iron": -5,
+        "Corundum": -5,
+        "Agricium": -8
+      }
+    },
+    {
+      "station_id": "pyro-gateway-stanton",
+      "name": "Pyro Gateway (Stanton)",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/pyro-gateway",
+      "pads": "Capital / XL Docking Hub",
+      "medical": "UEE Frontier Medical Outpost",
+      "security": "High UEE Security",
+      "facility": "Jump Point Gateway",
+      "services": [
+        "Refinery Deck",
+        "Jump Point Checkpoint",
+        "Deep Space Cargo Transfer"
+      ],
+      "bonuses": {
+        "Corundum": 7,
+        "Beryl": 7,
+        "Iron": 2,
+        "Tungsten": 2,
+        "Titanium": -1,
+        "Hephaestanite": -2,
+        "Bexalite": -6,
+        "Gold": -6,
+        "Laranite": -8
+      }
+    },
+    {
+      "station_id": "ruin-station",
+      "name": "Ruin Station",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/ruin-station",
+      "pads": "Small, Medium, Large (Hazardous Approach)",
+      "medical": "Street Doc Clinic (Unregulated)",
+      "security": "Lawless Outlaw Zone",
+      "facility": "Lagrange Station",
+      "services": [
+        "Black Market Refinery Deck",
+        "Illegal Cargo Exchange",
+        "Contraband Arms"
+      ],
+      "bonuses": {
+        "Tungsten": 4,
+        "Laranite": 2,
+        "Quantainium": 2,
+        "Borase": 1,
+        "Bexalite": -2,
+        "Gold": -3,
+        "Aluminium": -4,
+        "Copper": -5,
+        "Corundum": -5,
+        "Iron": -5,
+        "Agricium": -8
+      }
+    },
+    {
+      "station_id": "stanton-gateway-pyro",
+      "name": "Stanton Gateway (Pyro)",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/stanton-gateway",
+      "pads": "Large / Capital",
+      "medical": "Border Clinic",
+      "security": "Medium Security",
+      "facility": "Jump Point Gateway",
+      "services": [
+        "Refinery Deck",
+        "Trans-System Cargo Processing",
+        "Fuel Depots"
+      ],
+      "bonuses": {
+        "Tungsten": 4,
+        "Quantainium": 2,
+        "Laranite": 2,
+        "Borase": 1,
+        "Bexalite": -2,
+        "Gold": -3,
+        "Aluminium": -4,
+        "Copper": -5,
+        "Iron": -5,
+        "Corundum": -5,
+        "Agricium": -8
+      }
+    },
+    {
+      "station_id": "terra-gateway-stanton",
+      "name": "Terra Gateway (Stanton)",
+      "source": "SCMINER",
+      "source_url": "https://scminer.rocks/data/refineries/terra-gateway",
+      "pads": "Capital / XL Docking Hub",
+      "medical": "Advanced Medical Suites",
+      "security": "High UEE Security",
+      "facility": "Jump Point Gateway",
+      "services": [
+        "Refinery Deck",
+        "High-Volume Cargo Interchange",
+        "Passenger / Pilot Lounge"
+      ],
+      "bonuses": {
+        "Agricium": 8,
+        "Aluminium": 7,
+        "Copper": 4,
+        "Corundum": 2,
+        "Laranite": 2,
+        "Gold": 1,
+        "Quartz": -3,
+        "Beryl": -6
+      }
+    }
+  ],
+  "methods": [
+    {
+      "name": "Cormack",
+      "zh": "科马克法",
+      "yield": "Low",
+      "cost": "Moderate",
+      "speed": "Fast",
+      "wiki": {
+        "speed": "High",
+        "cost": "Moderate",
+        "yield": "Low"
+      },
+      "model_recovery": 0.315,
+      "model_source": "SCMINER 4.10.2 社区估算模型",
+      "model_url": "https://scminer.rocks/data/refineries",
+      "source_url": "https://uexcorp.space/mining/methods/"
+    },
+    {
+      "name": "Dinyx Solventation",
+      "zh": "迪尼克斯溶剂法",
+      "yield": "High",
+      "cost": "Low",
+      "speed": "Slow",
+      "wiki": {
+        "speed": "Very low",
+        "cost": "Low",
+        "yield": "High"
+      },
+      "model_recovery": 0.45,
+      "model_source": "SCMINER 4.10.2 社区估算模型",
+      "model_url": "https://scminer.rocks/data/refineries",
+      "source_url": "https://uexcorp.space/mining/methods/"
+    },
+    {
+      "name": "Electrostarolysis",
+      "zh": "电解分离法",
+      "yield": "Moderate",
+      "cost": "Moderate",
+      "speed": "Moderate",
+      "wiki": {
+        "speed": "Moderate",
+        "cost": "Moderate",
+        "yield": "Moderate"
+      },
+      "model_recovery": 0.3825,
+      "model_source": "SCMINER 4.10.2 社区估算模型",
+      "model_url": "https://scminer.rocks/data/refineries",
+      "source_url": "https://uexcorp.space/mining/methods/"
+    },
+    {
+      "name": "Ferron Exchange",
+      "zh": "费隆交换法",
+      "yield": "High",
+      "cost": "Moderate",
+      "speed": "Slow",
+      "wiki": {
+        "speed": "Low",
+        "cost": "Moderate",
+        "yield": "High"
+      },
+      "model_recovery": 0.45,
+      "model_source": "SCMINER 4.10.2 社区估算模型",
+      "model_url": "https://scminer.rocks/data/refineries",
+      "source_url": "https://uexcorp.space/mining/methods/"
+    },
+    {
+      "name": "Gaskin Process",
+      "zh": "加斯金处理法",
+      "yield": "Moderate",
+      "cost": "High",
+      "speed": "Fast",
+      "wiki": {
+        "speed": "High",
+        "cost": "High",
+        "yield": "Moderate"
+      },
+      "model_recovery": 0.3825,
+      "model_source": "SCMINER 4.10.2 社区估算模型",
+      "model_url": "https://scminer.rocks/data/refineries",
+      "source_url": "https://uexcorp.space/mining/methods/"
+    },
+    {
+      "name": "Kazen Winnowing",
+      "zh": "卡赞风选法",
+      "yield": "Low",
+      "cost": "Moderate",
+      "speed": "Moderate",
+      "wiki": {
+        "speed": "Moderate",
+        "cost": "Low",
+        "yield": "Low"
+      },
+      "model_recovery": 0.315,
+      "model_source": "SCMINER 4.10.2 社区估算模型",
+      "model_url": "https://scminer.rocks/data/refineries",
+      "source_url": "https://uexcorp.space/mining/methods/"
+    },
+    {
+      "name": "Pyrometric Chromalysis",
+      "zh": "高温色析法",
+      "yield": "High",
+      "cost": "High",
+      "speed": "Slow",
+      "wiki": {
+        "speed": "Low",
+        "cost": "High",
+        "yield": "High"
+      },
+      "model_recovery": 0.45,
+      "model_source": "SCMINER 4.10.2 社区估算模型",
+      "model_url": "https://scminer.rocks/data/refineries",
+      "source_url": "https://uexcorp.space/mining/methods/"
+    },
+    {
+      "name": "Thermonatic Deposition",
+      "zh": "热沉积法",
+      "yield": "Moderate",
+      "cost": "Moderate",
+      "speed": "Slow",
+      "wiki": {
+        "speed": "Low",
+        "cost": "Low",
+        "yield": "Moderate"
+      },
+      "model_recovery": 0.3825,
+      "model_source": "SCMINER 4.10.2 社区估算模型",
+      "model_url": "https://scminer.rocks/data/refineries",
+      "source_url": "https://uexcorp.space/mining/methods/"
+    },
+    {
+      "name": "XCR Reaction",
+      "zh": "XCR 反应法",
+      "yield": "Low",
+      "cost": "High",
+      "speed": "Fast",
+      "wiki": {
+        "speed": "High",
+        "cost": "High",
+        "yield": "Low"
+      },
+      "model_recovery": 0.315,
+      "model_source": "SCMINER 4.10.2 社区估算模型",
+      "model_url": "https://scminer.rocks/data/refineries",
+      "source_url": "https://uexcorp.space/mining/methods/"
+    }
+  ],
+  "sources": [
+    {
+      "name": "UEX",
+      "url": "https://uexcorp.space/mining/refineries/",
+      "scope": "20 个精炼站 × 19 矿种观察表，空格为未记录；工作负载及加减益为近30天社区观察汇总。"
+    },
+    {
+      "name": "UEX 精炼方式",
+      "url": "https://uexcorp.space/mining/methods/",
+      "scope": "9 种方式的定性评级，原表更新时间较旧，不宣称本轮已实测。"
+    },
+    {
+      "name": "Star Citizen Wiki",
+      "url": "https://starcitizen.tools/Refining",
+      "scope": "9 种方式的交叉核对，页面修订 2026-10-14。"
+    },
+    {
+      "name": "SCMINER",
+      "url": "https://scminer.rocks/data/refineries",
+      "scope": "18 个站点的设施与独立矿物修正；方法百分比仅为该站社区模型。"
+    },
+    {
+      "name": "星际公民汉化盒子",
+      "url": "https://github.com/StarCitizenToolBox/LocalizationData/blob/7994dd1cac9453883c3297c03d7cb9c936a4692a/chinese_(simplified)/global.ini",
+      "scope": "4.10.2 LIVE 12881860 站点中文名。星门括号注明 UEX 所在侧。"
+    }
+  ]
+}

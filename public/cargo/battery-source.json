@@ -1,0 +1,78 @@
+{
+  "uuid": "1ac9abb1-dc3d-4e2a-aded-8470f83add22",
+  "slug": "gp-xp-industrial-battery",
+  "name": "GP-XP Industrial Battery",
+  "class_name": "Orbgn_Powerbank",
+  "classification": null,
+  "classification_label": null,
+  "description": {
+    "en_EN": "An extremely powerful battery used in industrial processes, like powering mining lasers. Its proprietary design generates significantly more energy than other batteries of its size but makes the GP-XP extremely heavy and unwieldy. Please use caution when attempting to move.",
+    "de_DE": "Eine äußerst leistungsstarke Batterie, die in industriellen Prozessen verwendet wird, wie zum Beispiel zum Betreiben von Mining-Laseranlagen. Ihr proprietäres Design erzeugt deutlich mehr Energie als andere Batterien gleicher Größe, macht die GP-XP jedoch extrem schwer und unhandlich. Bitte sei vorsichtig, wenn du versuchst, sie zu bewegen.",
+    "zh_CN": "一种用于工业过程的超强电池，例如为采矿激光器供电。其专有设计产生的能量比其他同等尺寸的电池要多得多，但也使得GP-XP极其笨重且难以操作。尝试移动时请小心。",
+    "fr_FR": "Une batterie extrêmement puissante utilisée dans les procédés industriels, comme l'alimentation des lasers miniers. Son design propriétaire génère nettement plus d'énergie que les autres batteries de sa taille, mais rend le GP-XP extrêmement lourd et peu maniable. Veuillez faire preuve de prudence lors du déplacement."
+  },
+  "size": 1,
+  "mass": 30000,
+  "event_source": [],
+  "is_base_variant": true,
+  "is_craftable": false,
+  "is_lootable": false,
+  "description_data": [],
+  "manufacturer_description": null,
+  "manufacturer": {
+    "name": "Unknown",
+    "code": "UNKN",
+    "uuid": "00000000-0000-0000-0000-000000000000",
+    "link": "https://api.star-citizen.wiki/api/manufacturers/UNKN"
+  },
+  "type": "Battery",
+  "type_label": "Battery",
+  "type_web_url": "https://api.star-citizen.wiki/items?filter%5Btype%5D=Battery",
+  "sub_type": "Cargo",
+  "sub_type_label": "Cargo",
+  "dimension": {
+    "width": 5,
+    "height": 0.78,
+    "length": 2.5,
+    "volume": 4,
+    "volume_converted": 4,
+    "volume_converted_unit": "SCU",
+    "dimensions": {
+      "width": 5,
+      "height": 0.78,
+      "length": 2.5
+    },
+    "cargo_dimension": {
+      "width": 5,
+      "height": 0.5,
+      "length": 2.5
+    }
+  },
+  "tags": [
+    "PowerBank"
+  ],
+  "required_tags": [],
+  "entity_tags": [],
+  "entity_tag_map": [],
+  "interactions": [],
+  "shops": [],
+  "images": [
+    {
+      "source": "cstone.space",
+      "original_url": "https://cstone.space/uifimages/1ac9abb1-dc3d-4e2a-aded-8470f83add22.png",
+      "thumbnail_url": "https://cstone.space/uifimages/1ac9abb1-dc3d-4e2a-aded-8470f83add22.png",
+      "original_width": 1920,
+      "original_height": 1080,
+      "thumbnail_width": 1920,
+      "thumbnail_height": 1080
+    }
+  ],
+  "uex_prices": {
+    "purchase": []
+  },
+  "variants": [],
+  "web_url": "https://api.star-citizen.wiki/items/gp-xp-industrial-battery",
+  "link": "https://api.star-citizen.wiki/api/items/1ac9abb1-dc3d-4e2a-aded-8470f83add22",
+  "updated_at": "2026-10-11T18:19:26.000000Z",
+  "version": "4.10.2-LIVE.12881860"
+}

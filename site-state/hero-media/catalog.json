@@ -1,0 +1,2300 @@
+{
+  "schema": 1,
+  "checked_at": "2026-11-21T04:52:47.561Z",
+  "videos": {
+    "explore": [
+      {
+        "id": "rsi-313477263339-42ad9fc4ffeb",
+        "type": "video",
+        "name": "GATAC MANUFACTURE",
+        "description": "",
+        "src": "/hero-media/rsi-313477263339-42ad9fc4ffeb.mp4",
+        "poster": "/hero-media/rsi-313477263339-42ad9fc4ffeb.jpg",
+        "source_url": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1920.mp4",
+        "poster_source": "https://robertsspaceindustries.com/i/4b45d9bd1e7fd818a7c0101746aea2bc7472f805/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.jpg",
+        "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+        "source_updated": null,
+        "credit": "RSI / Cloud Imperium Games",
+        "category": "官网活动与飞船宣传",
+        "identity_key": "https://media.robertsspaceindustries.com/nd87j70aql86d/",
+        "discovery": {
+          "method": "json-background-pair",
+          "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.desktop.mp4",
+          "checked_at": "2026-11-21T04:37:32.470Z",
+          "title_verified": true,
+          "title_source": "media",
+          "id_kind": "deterministic-asset-id",
+          "event_label": "GATAC MANUFACTURE",
+          "event_belt_label": "NOV 21-22",
+          "event_target_path": "/schedule/Gatac-Manufacture"
+        },
+        "provenance": [
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.desktop.mp4",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.desktop.source",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.tablet.mp4",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.tablet.source",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.mobile.mp4",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.mobile.source",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.desktop.mp4",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.desktop.source",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.tablet.mp4",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.tablet.source",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.mobile.mp4",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.mobile.source",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.desktop.mp4",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.desktop.source",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.tablet.mp4",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.tablet.source",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.mobile.mp4",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.mobile.source",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.desktop.mp4",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.desktop.source",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.tablet.mp4",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.tablet.source",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.mobile.mp4",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.mobile.source",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          }
+        ],
+        "event_current": true,
+        "homepage_current": false,
+        "verified": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-21T04:52:47.561Z"
+        },
+        "first_seen_at": "2026-11-21T04:52:47.561Z",
+        "width": 1920,
+        "height": 860,
+        "duration": 12.93,
+        "zh": "IAE 2956 · 盖塔克制造",
+        "event_ends_on": "2026-11-27"
+      },
+      {
+        "id": "rsi-3915036-ab22ce9c3f51",
+        "type": "video",
+        "name": "Intergalactic Aerospace Expo 2956",
+        "description": "The galaxy’s biggest ship show lands in the technological hub of New Babbage.",
+        "src": "/hero-media/rsi-3915036-ab22ce9c3f51.mp4",
+        "poster": "/hero-media/rsi-3915036-ab22ce9c3f51.jpg",
+        "source_url": "https://media.robertsspaceindustries.com/izho6ewcz2vxl/mp4_1920.mp4",
+        "poster_source": "https://media.robertsspaceindustries.com/x3czwbrnmgapm/source.jpg",
+        "source_page": "https://robertsspaceindustries.com/en/",
+        "source_updated": "2026-11-17 00:41:22",
+        "credit": "RSI / Cloud Imperium Games",
+        "category": "官网活动与飞船宣传",
+        "identity_key": "https://media.robertsspaceindustries.com/izho6ewcz2vxl/",
+        "discovery": {
+          "method": "rsi-slideshow",
+          "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.desktop.mp4",
+          "checked_at": "2026-11-21T04:37:34.367Z",
+          "title_verified": true,
+          "title_source": "media",
+          "id_kind": "official-media-id"
+        },
+        "provenance": [
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.desktop.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.desktop.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.tablet.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.tablet.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.mobile.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.mobile.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.desktop.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.desktop.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.tablet.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.tablet.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.mobile.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.mobile.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.desktop.mp4",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.desktop.source",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.tablet.mp4",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.tablet.source",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.mobile.mp4",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.mobile.source",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          }
+        ],
+        "event_current": false,
+        "homepage_current": true,
+        "verified": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-21T04:52:47.561Z"
+        },
+        "first_seen_at": "2026-11-21T04:52:47.561Z",
+        "width": 1920,
+        "height": 1080,
+        "duration": 14.47,
+        "zh": "IAE 2956 星际航空航天博览会"
+      },
+      {
+        "id": "rsi-481706986537-dc892c026c29",
+        "type": "video",
+        "name": "AEGIS DYNAMICS",
+        "description": "",
+        "src": "/hero-media/rsi-481706986537-dc892c026c29.mp4",
+        "poster": "/hero-media/rsi-481706986537-dc892c026c29.jpg",
+        "source_url": "https://media.robertsspaceindustries.com/j8zk92pdahz79/mp4_1920.mp4",
+        "poster_source": "https://robertsspaceindustries.com/i/2f6ce8bfeee1e0eb1ef22b81ed9513c8f0e0e8ca/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.jpg",
+        "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+        "source_updated": null,
+        "credit": "RSI / Cloud Imperium Games",
+        "category": "官网活动与飞船宣传",
+        "identity_key": "https://media.robertsspaceindustries.com/j8zk92pdahz79/",
+        "discovery": {
+          "method": "json-background-pair",
+          "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.desktop.mp4",
+          "checked_at": "2026-11-21T04:37:32.470Z",
+          "title_verified": true,
+          "title_source": "media",
+          "id_kind": "deterministic-asset-id",
+          "event_label": "AEGIS DYNAMICS",
+          "event_belt_label": "NOV 20-21",
+          "event_target_path": "/schedule/Aegis-Dynamics"
+        },
+        "provenance": [
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.desktop.mp4",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.desktop.source",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.tablet.mp4",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.tablet.source",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.mobile.mp4",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.mobile.source",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          }
+        ],
+        "event_current": true,
+        "homepage_current": false,
+        "verified": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-21T04:52:47.561Z"
+        },
+        "first_seen_at": "2026-11-21T04:52:47.561Z",
+        "width": 1920,
+        "height": 860,
+        "duration": 14.47,
+        "zh": "IAE 2956 · 圣盾动力",
+        "event_ends_on": "2026-11-27"
+      },
+      {
+        "id": "rsi-236953770619-a878d6d42a7b",
+        "type": "video",
+        "name": "MIRAI",
+        "description": "",
+        "src": "/hero-media/rsi-236953770619-a878d6d42a7b.mp4",
+        "poster": "/hero-media/rsi-236953770619-a878d6d42a7b.jpg",
+        "source_url": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_1920.mp4",
+        "poster_source": "https://robertsspaceindustries.com/i/50bcb4240c0ea4b7de978d56da6af020cafbfcb8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.jpg",
+        "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+        "source_updated": null,
+        "credit": "RSI / Cloud Imperium Games",
+        "category": "官网活动与飞船宣传",
+        "identity_key": "https://media.robertsspaceindustries.com/16rofavkl6m7f/",
+        "discovery": {
+          "method": "json-background-pair",
+          "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.desktop.mp4",
+          "checked_at": "2026-11-21T04:37:32.470Z",
+          "title_verified": true,
+          "title_source": "media",
+          "id_kind": "deterministic-asset-id",
+          "event_label": "MIRAI",
+          "event_belt_label": "NOV 19-20",
+          "event_target_path": "/schedule/Mirai"
+        },
+        "provenance": [
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.desktop.mp4",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.desktop.source",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.tablet.mp4",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.tablet.source",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.mobile.mp4",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.mobile.source",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.desktop.mp4",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.desktop.source",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.tablet.mp4",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.tablet.source",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.mobile.mp4",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.mobile.source",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.desktop.mp4",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.desktop.source",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.tablet.mp4",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.tablet.source",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.mobile.mp4",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.mobile.source",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          }
+        ],
+        "event_current": true,
+        "homepage_current": false,
+        "verified": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-21T04:52:47.561Z"
+        },
+        "first_seen_at": "2026-11-21T04:52:47.561Z",
+        "width": 1920,
+        "height": 860,
+        "duration": 17.37,
+        "zh": "IAE 2956 · MIRAI",
+        "event_ends_on": "2026-11-27"
+      },
+      {
+        "id": "rsi-3914716-64854ba10042",
+        "type": "video",
+        "name": "Drake Marauder",
+        "description": "Welcome to the Gun Show",
+        "src": "/hero-media/rsi-3914716-64854ba10042.mp4",
+        "poster": "/hero-media/rsi-3914716-64854ba10042.jpg",
+        "source_url": "https://media.robertsspaceindustries.com/zrgd69ed6z5rm/mp4_1920.mp4",
+        "poster_source": "https://media.robertsspaceindustries.com/1jkrcydcegmqb/source.jpg",
+        "source_page": "https://robertsspaceindustries.com/en/",
+        "source_updated": "2026-11-16 16:51:23",
+        "credit": "RSI / Cloud Imperium Games",
+        "category": "官网活动与飞船宣传",
+        "identity_key": "https://media.robertsspaceindustries.com/zrgd69ed6z5rm/",
+        "discovery": {
+          "method": "rsi-slideshow",
+          "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.desktop.mp4",
+          "checked_at": "2026-11-21T04:37:34.367Z",
+          "title_verified": true,
+          "title_source": "media",
+          "id_kind": "official-media-id"
+        },
+        "provenance": [
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.desktop.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.desktop.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.tablet.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.tablet.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.mobile.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.mobile.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.desktop.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.desktop.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.tablet.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.tablet.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.mobile.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.mobile.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.desktop.mp4",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.desktop.source",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.tablet.mp4",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.tablet.source",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.mobile.mp4",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.mobile.source",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          }
+        ],
+        "event_current": false,
+        "homepage_current": true,
+        "verified": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-21T04:52:47.561Z"
+        },
+        "first_seen_at": "2026-11-21T04:52:47.561Z",
+        "width": 1920,
+        "height": 1080,
+        "duration": 25,
+        "zh": "德雷克 劫掠者"
+      }
+    ],
+    "fleet": [
+      {
+        "id": "rsi-313477263339-42ad9fc4ffeb",
+        "type": "video",
+        "name": "GATAC MANUFACTURE",
+        "description": "",
+        "src": "/hero-media/rsi-313477263339-42ad9fc4ffeb.mp4",
+        "poster": "/hero-media/rsi-313477263339-42ad9fc4ffeb.jpg",
+        "source_url": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1920.mp4",
+        "poster_source": "https://robertsspaceindustries.com/i/4b45d9bd1e7fd818a7c0101746aea2bc7472f805/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.jpg",
+        "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+        "source_updated": null,
+        "credit": "RSI / Cloud Imperium Games",
+        "category": "官网活动与飞船宣传",
+        "identity_key": "https://media.robertsspaceindustries.com/nd87j70aql86d/",
+        "discovery": {
+          "method": "json-background-pair",
+          "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.desktop.mp4",
+          "checked_at": "2026-11-21T04:37:32.470Z",
+          "title_verified": true,
+          "title_source": "media",
+          "id_kind": "deterministic-asset-id",
+          "event_label": "GATAC MANUFACTURE",
+          "event_belt_label": "NOV 21-22",
+          "event_target_path": "/schedule/Gatac-Manufacture"
+        },
+        "provenance": [
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.desktop.mp4",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.desktop.source",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.tablet.mp4",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.tablet.source",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.mobile.mp4",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Gatac-Manufacture",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.15.videoViewports.mobile.source",
+            "name": "GATAC MANUFACTURE",
+            "discovery": {
+              "event_label": "GATAC MANUFACTURE",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Gatac-Manufacture"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.desktop.mp4",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.desktop.source",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.tablet.mp4",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.tablet.source",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.mobile.mp4",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aopoa",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.16.videoViewports.mobile.source",
+            "name": "AOPOA",
+            "discovery": {
+              "event_label": "AOPOA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Aopoa"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.desktop.mp4",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.desktop.source",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.tablet.mp4",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.tablet.source",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.mobile.mp4",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Banu",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.17.videoViewports.mobile.source",
+            "name": "BANU",
+            "discovery": {
+              "event_label": "BANU",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Banu"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.desktop.mp4",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.desktop.source",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.tablet.mp4",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.tablet.source",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.mobile.mp4",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Esperia",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.18.videoViewports.mobile.source",
+            "name": "ESPERIA",
+            "discovery": {
+              "event_label": "ESPERIA",
+              "event_belt_label": "NOV 21-22",
+              "event_target_path": "/schedule/Esperia"
+            }
+          }
+        ],
+        "event_current": true,
+        "homepage_current": false,
+        "verified": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-21T04:52:47.561Z"
+        },
+        "first_seen_at": "2026-11-21T04:52:47.561Z",
+        "width": 1920,
+        "height": 860,
+        "duration": 12.93,
+        "zh": "IAE 2956 · 盖塔克制造",
+        "event_ends_on": "2026-11-27"
+      },
+      {
+        "id": "rsi-3915036-ab22ce9c3f51",
+        "type": "video",
+        "name": "Intergalactic Aerospace Expo 2956",
+        "description": "The galaxy’s biggest ship show lands in the technological hub of New Babbage.",
+        "src": "/hero-media/rsi-3915036-ab22ce9c3f51.mp4",
+        "poster": "/hero-media/rsi-3915036-ab22ce9c3f51.jpg",
+        "source_url": "https://media.robertsspaceindustries.com/izho6ewcz2vxl/mp4_1920.mp4",
+        "poster_source": "https://media.robertsspaceindustries.com/x3czwbrnmgapm/source.jpg",
+        "source_page": "https://robertsspaceindustries.com/en/",
+        "source_updated": "2026-11-17 00:41:22",
+        "credit": "RSI / Cloud Imperium Games",
+        "category": "官网活动与飞船宣传",
+        "identity_key": "https://media.robertsspaceindustries.com/izho6ewcz2vxl/",
+        "discovery": {
+          "method": "rsi-slideshow",
+          "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.desktop.mp4",
+          "checked_at": "2026-11-21T04:37:34.367Z",
+          "title_verified": true,
+          "title_source": "media",
+          "id_kind": "official-media-id"
+        },
+        "provenance": [
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.desktop.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.desktop.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.tablet.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.tablet.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.mobile.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[0].video.mobile.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.desktop.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.desktop.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.tablet.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.tablet.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.mobile.mp4",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.mobile.source",
+            "name": "Intergalactic Aerospace Expo 2956"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.desktop.mp4",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.desktop.source",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.tablet.mp4",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.tablet.source",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.mobile.mp4",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.0.video.mobile.source",
+            "name": "IAE2613_Aegis-Day8_SSV_H264_1920x1080_30fps_261116.mp4"
+          }
+        ],
+        "event_current": false,
+        "homepage_current": true,
+        "verified": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-21T04:52:47.561Z"
+        },
+        "first_seen_at": "2026-11-21T04:52:47.561Z",
+        "width": 1920,
+        "height": 1080,
+        "duration": 14.47,
+        "zh": "IAE 2956 星际航空航天博览会"
+      },
+      {
+        "id": "rsi-481706986537-dc892c026c29",
+        "type": "video",
+        "name": "AEGIS DYNAMICS",
+        "description": "",
+        "src": "/hero-media/rsi-481706986537-dc892c026c29.mp4",
+        "poster": "/hero-media/rsi-481706986537-dc892c026c29.jpg",
+        "source_url": "https://media.robertsspaceindustries.com/j8zk92pdahz79/mp4_1920.mp4",
+        "poster_source": "https://robertsspaceindustries.com/i/2f6ce8bfeee1e0eb1ef22b81ed9513c8f0e0e8ca/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.jpg",
+        "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+        "source_updated": null,
+        "credit": "RSI / Cloud Imperium Games",
+        "category": "官网活动与飞船宣传",
+        "identity_key": "https://media.robertsspaceindustries.com/j8zk92pdahz79/",
+        "discovery": {
+          "method": "json-background-pair",
+          "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.desktop.mp4",
+          "checked_at": "2026-11-21T04:37:32.470Z",
+          "title_verified": true,
+          "title_source": "media",
+          "id_kind": "deterministic-asset-id",
+          "event_label": "AEGIS DYNAMICS",
+          "event_belt_label": "NOV 20-21",
+          "event_target_path": "/schedule/Aegis-Dynamics"
+        },
+        "provenance": [
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.desktop.mp4",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.desktop.source",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.tablet.mp4",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.tablet.source",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.mobile.mp4",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Aegis-Dynamics",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.14.videoViewports.mobile.source",
+            "name": "AEGIS DYNAMICS",
+            "discovery": {
+              "event_label": "AEGIS DYNAMICS",
+              "event_belt_label": "NOV 20-21",
+              "event_target_path": "/schedule/Aegis-Dynamics"
+            }
+          }
+        ],
+        "event_current": true,
+        "homepage_current": false,
+        "verified": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-21T04:52:47.561Z"
+        },
+        "first_seen_at": "2026-11-21T04:52:47.561Z",
+        "width": 1920,
+        "height": 860,
+        "duration": 14.47,
+        "zh": "IAE 2956 · 圣盾动力",
+        "event_ends_on": "2026-11-27"
+      },
+      {
+        "id": "rsi-236953770619-a878d6d42a7b",
+        "type": "video",
+        "name": "MIRAI",
+        "description": "",
+        "src": "/hero-media/rsi-236953770619-a878d6d42a7b.mp4",
+        "poster": "/hero-media/rsi-236953770619-a878d6d42a7b.jpg",
+        "source_url": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_1920.mp4",
+        "poster_source": "https://robertsspaceindustries.com/i/50bcb4240c0ea4b7de978d56da6af020cafbfcb8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.jpg",
+        "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+        "source_updated": null,
+        "credit": "RSI / Cloud Imperium Games",
+        "category": "官网活动与飞船宣传",
+        "identity_key": "https://media.robertsspaceindustries.com/16rofavkl6m7f/",
+        "discovery": {
+          "method": "json-background-pair",
+          "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.desktop.mp4",
+          "checked_at": "2026-11-21T04:37:32.470Z",
+          "title_verified": true,
+          "title_source": "media",
+          "id_kind": "deterministic-asset-id",
+          "event_label": "MIRAI",
+          "event_belt_label": "NOV 19-20",
+          "event_target_path": "/schedule/Mirai"
+        },
+        "provenance": [
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.desktop.mp4",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.desktop.source",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.tablet.mp4",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.tablet.source",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.mobile.mp4",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/MISC",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.11.videoViewports.mobile.source",
+            "name": "MISC",
+            "discovery": {
+              "event_label": "MISC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/MISC"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.desktop.mp4",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.desktop.source",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.tablet.mp4",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.tablet.source",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.mobile.mp4",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.12.videoViewports.mobile.source",
+            "name": "MIRAI",
+            "discovery": {
+              "event_label": "MIRAI",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Mirai"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.desktop.mp4",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.desktop.source",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.tablet.mp4",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.tablet.source",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.mobile.mp4",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/iae2956#/schedule/Kruger-Intergalactic",
+            "document_url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+            "checked_at": "2026-11-21T04:37:32.470Z",
+            "method": "json-background-pair",
+            "path": "html.g-navigation-posts[112].:menu-items.0.subs.13.videoViewports.mobile.source",
+            "name": "KRUGER INTERGALACTIC",
+            "discovery": {
+              "event_label": "KRUGER INTERGALACTIC",
+              "event_belt_label": "NOV 19-20",
+              "event_target_path": "/schedule/Kruger-Intergalactic"
+            }
+          }
+        ],
+        "event_current": true,
+        "homepage_current": false,
+        "verified": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-21T04:52:47.561Z"
+        },
+        "first_seen_at": "2026-11-21T04:52:47.561Z",
+        "width": 1920,
+        "height": 860,
+        "duration": 17.37,
+        "zh": "IAE 2956 · MIRAI",
+        "event_ends_on": "2026-11-27"
+      },
+      {
+        "id": "rsi-3914716-64854ba10042",
+        "type": "video",
+        "name": "Drake Marauder",
+        "description": "Welcome to the Gun Show",
+        "src": "/hero-media/rsi-3914716-64854ba10042.mp4",
+        "poster": "/hero-media/rsi-3914716-64854ba10042.jpg",
+        "source_url": "https://media.robertsspaceindustries.com/zrgd69ed6z5rm/mp4_1920.mp4",
+        "poster_source": "https://media.robertsspaceindustries.com/1jkrcydcegmqb/source.jpg",
+        "source_page": "https://robertsspaceindustries.com/en/",
+        "source_updated": "2026-11-16 16:51:23",
+        "credit": "RSI / Cloud Imperium Games",
+        "category": "官网活动与飞船宣传",
+        "identity_key": "https://media.robertsspaceindustries.com/zrgd69ed6z5rm/",
+        "discovery": {
+          "method": "rsi-slideshow",
+          "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.desktop.mp4",
+          "checked_at": "2026-11-21T04:37:34.367Z",
+          "title_verified": true,
+          "title_source": "media",
+          "id_kind": "official-media-id"
+        },
+        "provenance": [
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.desktop.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.desktop.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.tablet.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.tablet.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.mobile.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "rsi-slideshow",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides[1].video.mobile.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.desktop.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.desktop.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.tablet.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.tablet.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.mobile.mp4",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-background-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.mobile.source",
+            "name": "Drake Marauder"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.desktop.mp4",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.desktop.source",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.tablet.mp4",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.tablet.source",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.mobile.mp4",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          },
+          {
+            "source_page": "https://robertsspaceindustries.com/en/",
+            "document_url": "https://robertsspaceindustries.com/en/",
+            "checked_at": "2026-11-21T04:37:34.367Z",
+            "method": "json-video-pair",
+            "path": "html.g-platform-client-component[1455].:properties.componentProps.content.slides.1.video.mobile.source",
+            "name": "VEH2621_Marauder_SSV_H264_1920x1080_30fps_261116.mp4"
+          }
+        ],
+        "event_current": false,
+        "homepage_current": true,
+        "verified": true,
+        "verification": {
+          "status": "verified",
+          "checked_at": "2026-11-21T04:52:47.561Z"
+        },
+        "first_seen_at": "2026-11-21T04:52:47.561Z",
+        "width": 1920,
+        "height": 1080,
+        "duration": 25,
+        "zh": "德雷克 劫掠者"
+      }
+    ]
+  },
+  "assets": {
+    "/hero-media/rsi-313477263339-42ad9fc4ffeb.mp4": {
+      "source_url": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1920.mp4",
+      "type": "video",
+      "file": "rsi-313477263339-42ad9fc4ffeb.mp4",
+      "bytes": 6701150,
+      "sha256": "f7826ea8307658747cd863d76298f50ecdef186969235dc57eb4bc293418244c"
+    },
+    "/hero-media/rsi-313477263339-42ad9fc4ffeb.jpg": {
+      "source_url": "https://robertsspaceindustries.com/i/4b45d9bd1e7fd818a7c0101746aea2bc7472f805/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.jpg",
+      "type": "image",
+      "file": "rsi-313477263339-42ad9fc4ffeb.jpg",
+      "bytes": 245376,
+      "sha256": "f546957463cb5825dc8aa2c43d2e3468c41c5ed7b230efc09f9da55635345f8d"
+    },
+    "/hero-media/rsi-3915036-ab22ce9c3f51.mp4": {
+      "source_url": "https://media.robertsspaceindustries.com/izho6ewcz2vxl/mp4_1920.mp4",
+      "type": "video",
+      "file": "rsi-3915036-ab22ce9c3f51.mp4",
+      "bytes": 12269532,
+      "sha256": "fe45e07c83aad3fee3dc9e01f65ad0784ad92e100d61a8afe1d825433a87b2d9"
+    },
+    "/hero-media/rsi-3915036-ab22ce9c3f51.jpg": {
+      "source_url": "https://media.robertsspaceindustries.com/x3czwbrnmgapm/source.jpg",
+      "type": "image",
+      "file": "rsi-3915036-ab22ce9c3f51.jpg",
+      "bytes": 157199,
+      "sha256": "8271979b0c4bf2df82ec6a935cefad887c3f439c2406c1465dcbc30e3aa4dbb0"
+    },
+    "/hero-media/rsi-481706986537-dc892c026c29.mp4": {
+      "source_url": "https://media.robertsspaceindustries.com/j8zk92pdahz79/mp4_1920.mp4",
+      "type": "video",
+      "file": "rsi-481706986537-dc892c026c29.mp4",
+      "bytes": 9732277,
+      "sha256": "43177acef37943302342f2bda16ae246a53f48ac35aa8f52388e822628ad6eff"
+    },
+    "/hero-media/rsi-481706986537-dc892c026c29.jpg": {
+      "source_url": "https://robertsspaceindustries.com/i/2f6ce8bfeee1e0eb1ef22b81ed9513c8f0e0e8ca/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.jpg",
+      "type": "image",
+      "file": "rsi-481706986537-dc892c026c29.jpg",
+      "bytes": 237139,
+      "sha256": "cb96e4cd8bf4208295bd734d17129220becb5bba9146e7efcda0b7c916ba75b3"
+    },
+    "/hero-media/rsi-236953770619-a878d6d42a7b.mp4": {
+      "source_url": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_1920.mp4",
+      "type": "video",
+      "file": "rsi-236953770619-a878d6d42a7b.mp4",
+      "bytes": 9362016,
+      "sha256": "e2325f285ebf918915a074eaa27412c350e2b4c509c24630530594b7d654ae94"
+    },
+    "/hero-media/rsi-236953770619-a878d6d42a7b.jpg": {
+      "source_url": "https://robertsspaceindustries.com/i/50bcb4240c0ea4b7de978d56da6af020cafbfcb8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.jpg",
+      "type": "image",
+      "file": "rsi-236953770619-a878d6d42a7b.jpg",
+      "bytes": 217120,
+      "sha256": "eee2da3beaf7e0747297fd3af234f68f2160b30d701522490e4c06ed606cdca8"
+    },
+    "/hero-media/rsi-3914716-64854ba10042.mp4": {
+      "source_url": "https://media.robertsspaceindustries.com/zrgd69ed6z5rm/mp4_1920.mp4",
+      "type": "video",
+      "file": "rsi-3914716-64854ba10042.mp4",
+      "bytes": 20093002,
+      "sha256": "b043aac10b97e79f5f877a4a96821d1775ebfe1d6e7d475772fbcf7855c8dfc1"
+    },
+    "/hero-media/rsi-3914716-64854ba10042.jpg": {
+      "source_url": "https://media.robertsspaceindustries.com/1jkrcydcegmqb/source.jpg",
+      "type": "image",
+      "file": "rsi-3914716-64854ba10042.jpg",
+      "bytes": 313403,
+      "sha256": "032ed783c9d27b1490be9e37318358026f6ab113eb34065f8c57acbd878f4aba"
+    }
+  }
+}

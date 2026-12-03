@@ -1,0 +1,5177 @@
+{
+  "checked_at": "2026-10-26",
+  "scope_note": "针对用户指定物品核对；UUID仅来自本地精确英文名称匹配。来源优先采用游戏提取字段、结构化任务奖励及Wiki实地调查。每行只代表已核实方法，不暗示其它方法不存在；未核实购买价不填。",
+  "rows": [
+    {
+      "name": "ASD Secure Drive",
+      "uuid": "60a09784-0e4c-40f3-945e-daba453f81c8",
+      "slug": "asd-secure-drive",
+      "local_slug": "asd-secure-drive-4e8d018fe7",
+      "methods": [
+        {
+          "type": "mission_reward",
+          "label": "Jorrit dossier: Updated Power Usage Data",
+          "source_url": "https://starcitizen.tools/ASD_Secure_Drive",
+          "note": "完成玛瑙设施调查合约后奖励到主居住地；页面明确列出四个完成奖励任务。未取得任务 UUID，不能据此伪造 blueprint_task / task_item_reward 表内任务 ID。",
+          "task_name": "Jorrit dossier: Updated Power Usage Data",
+          "evidence_kind": "published_acquisition_section",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mission_reward",
+          "label": "Jorrit dossier: Updated Energy Anomaly Data",
+          "source_url": "https://starcitizen.tools/ASD_Secure_Drive",
+          "note": "完成玛瑙设施调查合约后奖励到主居住地；页面明确列出四个完成奖励任务。未取得任务 UUID，不能据此伪造 blueprint_task / task_item_reward 表内任务 ID。",
+          "task_name": "Jorrit dossier: Updated Energy Anomaly Data",
+          "evidence_kind": "published_acquisition_section",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mission_reward",
+          "label": "Jorrit dossier: Updated Security Data",
+          "source_url": "https://starcitizen.tools/ASD_Secure_Drive",
+          "note": "完成玛瑙设施调查合约后奖励到主居住地；页面明确列出四个完成奖励任务。未取得任务 UUID，不能据此伪造 blueprint_task / task_item_reward 表内任务 ID。",
+          "task_name": "Jorrit dossier: Updated Security Data",
+          "evidence_kind": "published_acquisition_section",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mission_reward",
+          "label": "Jorrit dossier: Updated Seismic Data",
+          "source_url": "https://starcitizen.tools/ASD_Secure_Drive",
+          "note": "完成玛瑙设施调查合约后奖励到主居住地；页面明确列出四个完成奖励任务。未取得任务 UUID，不能据此伪造 blueprint_task / task_item_reward 表内任务 ID。",
+          "task_name": "Jorrit dossier: Updated Seismic Data",
+          "evidence_kind": "published_acquisition_section",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Ace Interceptor Helmet",
+      "uuid": "c92273b0-2d7f-41b3-9fdd-af07e190a0f3",
+      "slug": "ace-interceptor-helmet",
+      "local_slug": "ace-interceptor-helmet-63247dbeb6",
+      "methods": [
+        {
+          "type": "loot",
+          "label": "PAF 据点护甲战利品箱",
+          "source_url": "https://starcitizen.tools/Ace_Interceptor_Helmet",
+          "note": "页面记录 Ruptura PAF-I 护甲箱；版本来源 Alpha 4.2.0。不是合约完成奖励。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "loot",
+          "label": "Ace 飞行员尸体",
+          "source_url": "https://starcitizen.tools/Ace_Interceptor_Helmet",
+          "note": "从 Ace Pilot 尸体搜取；不据此推断稳定刷新率。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "MG Scrip",
+      "uuid": "0df18692-2cc7-4d9d-af85-95b8a7a45419",
+      "slug": "mg-scrip",
+      "local_slug": "mg-scrip-9ab0ebc740",
+      "methods": [
+        {
+          "type": "mission_reward",
+          "label": "雇佣兵公会合约奖励",
+          "source_url": "https://starcitizen.tools/MG_Scrip",
+          "note": "来源概述明确为完成 Mercenary Guild 合约取得；未核实名单及各任务数量。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Council Scrip",
+      "uuid": "cea4af31-612e-4d1c-9a03-e358898b5691",
+      "slug": "council-scrip",
+      "local_slug": "council-scrip-b88c95b0e4",
+      "methods": [
+        {
+          "type": "currency_issue",
+          "label": "The Council 发行的实体凭证",
+          "source_url": "https://starcitizen.tools/Council_Scrip",
+          "note": "正文与游戏描述仅说明凭证由 The Council 发行并作为工作报酬；具体奖励任务未核实，不能仅凭描述并入精确任务奖励清单。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Wikelo Favor",
+      "uuid": "3b1cf59f-1e6b-4a91-9edb-f8c5ddf791ae",
+      "slug": "wikelo-favor",
+      "local_slug": "wikelo-favor-3088499357",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "堂会凭证换人情",
+          "source_url": "https://api.star-citizen.wiki/missions/trade-council-scrip-for-favors",
+          "task_id": "7dfd619c-9977-4788-80bb-5671d221c342",
+          "group_index": 0,
+          "group_weight": null,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "雇佣兵凭证换人情",
+          "source_url": "https://api.star-citizen.wiki/missions/trade-merc-scrip-for-favors",
+          "task_id": "f6717a7c-115e-4e27-8efe-ec8e01b56487",
+          "group_index": 0,
+          "group_weight": null,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "虫类部位换人情",
+          "source_url": "https://api.star-citizen.wiki/missions/trade-worm-parts-for-favors",
+          "task_id": "8743632c-fac2-4b7c-ae11-a48e683f11fa",
+          "group_index": 0,
+          "group_weight": null,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "物品换人情",
+          "source_url": "https://api.star-citizen.wiki/missions/turn-things-to-favor",
+          "task_id": "1141c381-b38d-47af-b8eb-9b8a35985a8e",
+          "group_index": 0,
+          "group_weight": null,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Polaris Bit",
+      "uuid": "4b697f15-c1e2-4b35-9b79-6bff5db9021b",
+      "slug": "polaris-bit",
+      "local_slug": "polaris-bit-f1076a9975",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "想要北极星？需要特别的东西",
+          "source_url": "https://api.star-citizen.wiki/missions/want-polaris-need-something-special",
+          "task_id": "82a0d506-def3-4ab5-b0e0-8833c7102f34",
+          "group_index": 0,
+          "group_weight": null,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Vanduul Metal",
+      "uuid": "9889fb6f-5ab7-4b8e-b553-8ad7e233741d",
+      "slug": "vanduul-metal",
+      "local_slug": "vanduul-metal-aa2a0d3047",
+      "methods": [
+        {
+          "type": "loot",
+          "label": "奈克斯剜度飞行员尸体",
+          "source_url": "https://starcitizen.tools/Vanduul_Metal",
+          "note": "页面正文明确为 Nyx Vanduul pilot bodies；任务内可拾取物不是任务完成奖励。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "contract_loot",
+          "label": "Vanduul tech smugglers",
+          "source_url": "https://starcitizen.tools/Vanduul_Metal",
+          "note": "Acquisition > Contract Lootables 列出此名称，仅表示任务场景拾取；无任务 UUID。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Vanduul Plating",
+      "uuid": "6d9192ac-dfc6-4eaa-bd2c-986e9a9c6ff2",
+      "slug": "vanduul-plating",
+      "local_slug": "vanduul-plating-4bd3a1d366",
+      "methods": [
+        {
+          "type": "loot",
+          "label": "奈克斯剜度飞行员尸体",
+          "source_url": "https://starcitizen.tools/Vanduul_Plating",
+          "note": "页面正文明确为 Nyx Vanduul pilot bodies；任务内可拾取物不是任务完成奖励。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "contract_loot",
+          "label": "Vanduul tech smugglers",
+          "source_url": "https://starcitizen.tools/Vanduul_Plating",
+          "note": "Acquisition > Contract Lootables 列出此名称，仅表示任务场景拾取；无任务 UUID。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Yormandi Eye",
+      "uuid": "124da32f-de8f-45f6-a2f1-81fd47752b2d",
+      "slug": "yormandi-eye",
+      "local_slug": "yormandi-eye-dcf4b53dbc",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "玛瑙设施 Site B · 倒下的约曼迪",
+          "source_url": "https://starcitizen.tools/Yormandi_Eye",
+          "note": "页面正文明确 harvested from a Yormandi downed in Site B；不同于数据 Loot 布尔值，按生物采收说明展示。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Yormandi Tongue",
+      "uuid": "2845e7ee-2f52-471b-a0a7-05ca11908fe6",
+      "slug": "yormandi-tongue",
+      "local_slug": "yormandi-tongue-d4b2fb4840",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "玛瑙设施 Site B · 倒下的约曼迪",
+          "source_url": "https://starcitizen.tools/Yormandi_Tongue",
+          "note": "页面正文明确 harvested from a Yormandi downed in Site B；不同于数据 Loot 布尔值，按生物采收说明展示。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Yormandi Tongue",
+      "uuid": "6d8c8c22-12ce-4433-af1e-5c38f54ced1b",
+      "slug": "yormandi-tongue-2",
+      "local_slug": "yormandi-tongue-bf2bf2c6be",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "玛瑙设施 Site B · 倒下的约曼迪",
+          "source_url": "https://starcitizen.tools/Yormandi_Tongue",
+          "note": "页面正文明确 harvested from a Yormandi downed in Site B；不同于数据 Loot 布尔值，按生物采收说明展示。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Irradiated Valakkar Fang (Adult)",
+      "uuid": "04075f35-2e63-4e35-a09a-5521a21909b4",
+      "slug": "irradiated-valakkar-fang-adult",
+      "local_slug": "irradiated-valakkar-fang-adult--7f03cce543",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "辐射瓦拉卡蠕虫 · 脱落或死亡后拔取尖牙",
+          "source_url": "https://starcitizen.tools/Irradiated_Valakkar_Fang_(Adult)",
+          "note": "物品游戏描述说明尖牙自然脱落，死亡后亦可从嘴部取出；不承诺特定合约直接结算奖励。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Irradiated Valakkar Fang (Apex)",
+      "uuid": "f8cb1253-585f-40fe-8359-6b5de284c47e",
+      "slug": "irradiated-valakkar-fang-apex",
+      "local_slug": "irradiated-valakkar-fang-apex--ead2a45e20",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "辐射瓦拉卡蠕虫 · 脱落或死亡后拔取尖牙",
+          "source_url": "https://starcitizen.tools/Irradiated_Valakkar_Fang_(Apex)",
+          "note": "物品游戏描述说明尖牙自然脱落，死亡后亦可从嘴部取出；不承诺特定合约直接结算奖励。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Irradiated Valakkar Fang (Juvenile)",
+      "uuid": "72eca4eb-23b8-43b0-94b0-72d31b6ba358",
+      "slug": "irradiated-valakkar-fang-juvenile",
+      "local_slug": "irradiated-valakkar-fang-juvenile--83cfd1d785",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "辐射瓦拉卡蠕虫 · 脱落或死亡后拔取尖牙",
+          "source_url": "https://starcitizen.tools/Irradiated_Valakkar_Fang_(Juvenile)",
+          "note": "物品游戏描述说明尖牙自然脱落，死亡后亦可从嘴部取出；不承诺特定合约直接结算奖励。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Irradiated Valakkar Pearl (Grade A)",
+      "uuid": "e738b605-8ef7-4238-8170-5db0c4f9c15d",
+      "slug": "irradiated-valakkar-pearl-grade-a",
+      "local_slug": "irradiated-valakkar-pearl-grade-a--72759599ae",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "辐射瓦拉卡蠕虫 · 皮肤采收",
+          "source_url": "https://api.star-citizen.wiki/items/irradiated-valakkar-pearl-grade-a",
+          "note": "精确 UUID 对应的游戏描述说明 pearl is harvested from the skin of the valakkar；不推断不同阶段掉率及具体召唤过程。",
+          "evidence_field": "description.en_EN",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Irradiated Valakkar Pearl (Grade AA)",
+      "uuid": "e738c605-8ef7-4238-8170-5db0c4c9c15d",
+      "slug": "irradiated-valakkar-pearl-grade-aa",
+      "local_slug": "irradiated-valakkar-pearl-grade-aa--090d656dc5",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "辐射瓦拉卡蠕虫 · 皮肤采收",
+          "source_url": "https://api.star-citizen.wiki/items/irradiated-valakkar-pearl-grade-aa",
+          "note": "精确 UUID 对应的游戏描述说明 pearl is harvested from the skin of the valakkar；不推断不同阶段掉率及具体召唤过程。",
+          "evidence_field": "description.en_EN",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Irradiated Valakkar Pearl (Grade AAA)",
+      "uuid": "e738c105-8ef7-4238-8170-5db0c4f9c15d",
+      "slug": "irradiated-valakkar-pearl-grade-aaa",
+      "local_slug": "irradiated-valakkar-pearl-grade-aaa--e2ee5f5937",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "辐射瓦拉卡蠕虫 · 皮肤采收",
+          "source_url": "https://api.star-citizen.wiki/items/irradiated-valakkar-pearl-grade-aaa",
+          "note": "精确 UUID 对应的游戏描述说明 pearl is harvested from the skin of the valakkar；不推断不同阶段掉率及具体召唤过程。",
+          "evidence_field": "description.en_EN",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Irradiated Valakkar Pearl (Grade B)",
+      "uuid": "e738c605-8ef7-4238-8170-5ab0c4f9c15d",
+      "slug": "irradiated-valakkar-pearl-grade-b",
+      "local_slug": "irradiated-valakkar-pearl-grade-b--e3e9f90799",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "辐射瓦拉卡蠕虫 · 皮肤采收",
+          "source_url": "https://api.star-citizen.wiki/items/irradiated-valakkar-pearl-grade-b",
+          "note": "精确 UUID 对应的游戏描述说明 pearl is harvested from the skin of the valakkar；不推断不同阶段掉率及具体召唤过程。",
+          "evidence_field": "description.en_EN",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Irradiated Valakkar Pearl (Grade C)",
+      "uuid": "e738c625-8ef7-4238-8170-5db0c4f9c15d",
+      "slug": "irradiated-valakkar-pearl-grade-c",
+      "local_slug": "irradiated-valakkar-pearl-grade-c--a4265208be",
+      "methods": [
+        {
+          "type": "harvest",
+          "label": "辐射瓦拉卡蠕虫 · 皮肤采收",
+          "source_url": "https://api.star-citizen.wiki/items/irradiated-valakkar-pearl-grade-c",
+          "note": "精确 UUID 对应的游戏描述说明 pearl is harvested from the skin of the valakkar；不推断不同阶段掉率及具体召唤过程。",
+          "evidence_field": "description.en_EN",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "2c5e97e1-a83a-4333-8846-dcfafc456d39",
+      "slug": "carinite",
+      "local_slug": "carinite-2a6f4e950f",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "b70d0ebd-3920-4d3c-b586-4793c76385ac",
+      "slug": "carinite-2",
+      "local_slug": "carinite-35553d5ba9",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "b7cea3c9-0c55-4fd0-8c2c-ef70245389c9",
+      "slug": "carinite-3",
+      "local_slug": "carinite-6b5626b984",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "f0e355ed-5f11-46b0-ae39-637343b48a52",
+      "slug": "carinite-4",
+      "local_slug": "carinite-6a649ac63c",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "36eb5935-b03c-414e-b767-38eebff0847d",
+      "slug": "carinite-5",
+      "local_slug": "carinite-1d2dce588c",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "ab7ca04f-0ea9-4b42-b48e-ec7c18df9075",
+      "slug": "carinite-6",
+      "local_slug": "carinite-2b8061f35d",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "867be618-ce21-4984-8203-3d69beda535d",
+      "slug": "carinite-7",
+      "local_slug": "carinite-bf30a59d4c",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "0b83f4b2-1d15-4843-aa94-29f2b40a5cbe",
+      "slug": "carinite-8",
+      "local_slug": "carinite-0e5db6c7eb",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "95c72e38-f456-491d-b244-551fc86bfbc6",
+      "slug": "carinite-9",
+      "local_slug": "carinite-afc267d8c4",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "8cbe96c4-9222-4241-9d57-3c6b0f1dba90",
+      "slug": "carinite-10",
+      "local_slug": "carinite-d7d59b6bbf",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "43090a6d-e2e4-4678-8be1-e893c3a96788",
+      "slug": "carinite-12",
+      "local_slug": "carinite-84178328b5",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite",
+      "uuid": "b59e5e61-398b-4664-829e-f1405f3db283",
+      "slug": "carinite-11",
+      "local_slug": "carinite-b63219ea81",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite (Pure)",
+      "uuid": "e8bb7b47-b62b-4a8f-99d6-7f65f3290b93",
+      "slug": "carinite-pure",
+      "local_slug": "carinite-pure--188b08e873",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite_(Pure)",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite (Pure)",
+      "uuid": "b218099b-bc4e-434f-ab32-591bd85c00af",
+      "slug": "carinite-pure-2",
+      "local_slug": "carinite-pure--70fbf593cd",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite_(Pure)",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite (Pure)",
+      "uuid": "1b42492c-2691-48e7-b101-5d2f862a42c3",
+      "slug": "carinite-pure-3",
+      "local_slug": "carinite-pure--9d0de2fad7",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite_(Pure)",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite (Pure)",
+      "uuid": "a4260be4-d1f6-4be9-9dea-8b38e50f7a9f",
+      "slug": "carinite-pure-4",
+      "local_slug": "carinite-pure--22426c2bd0",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite_(Pure)",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite (Pure)",
+      "uuid": "a2505f3d-550f-4f27-89e6-b4cd1ed81712",
+      "slug": "carinite-pure-5",
+      "local_slug": "carinite-pure--f0bfd55cc2",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite_(Pure)",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite (Pure)",
+      "uuid": "10e3cbb7-6fe9-43e3-8b1c-0a0116429e0a",
+      "slug": "carinite-pure-6",
+      "local_slug": "carinite-pure--ae278a4c44",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite_(Pure)",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite (Pure)",
+      "uuid": "d2c48b4a-eae5-423b-8677-f4c916cb4346",
+      "slug": "carinite-pure-7",
+      "local_slug": "carinite-pure--a30e3bee67",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite_(Pure)",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite (Pure)",
+      "uuid": "9904aaa2-9a13-48d2-a48d-7494e60d012f",
+      "slug": "carinite-pure-8",
+      "local_slug": "carinite-pure--bab4547c00",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite_(Pure)",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Carinite (Pure)",
+      "uuid": "2702a32b-3155-4e36-a329-1405eed73286",
+      "slug": "carinite-pure-9",
+      "local_slug": "carinite-pure--6bccba7d0d",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "阿伯丁 / 迪玛 · 采矿",
+          "source_url": "https://starcitizen.tools/Carinite_(Pure)",
+          "note": "Wiki Acquisition 标记 Mine Yes；纯矿另列轨道激光打开的洞穴内稀有产出。不同 SCU 包装共用矿种采集说明，不说明各包装会自然刷新。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        },
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Quantainium",
+      "uuid": "b83976c6-9580-4179-a3b7-54ac2f8bea23",
+      "slug": "quantainium",
+      "local_slug": "quantainium-293b69a12c",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "飞船采矿 · 量子矿",
+          "source_url": "https://starcitizen.tools/Quantainium",
+          "note": "Wiki标记Mine Yes；精炼后的量子矿与原矿需区分，不把矿石等同精炼货物。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Quantainium",
+      "uuid": "b84af979-4f10-481e-bd1c-280e3cd147fb",
+      "slug": "quantainium-2",
+      "local_slug": "quantainium-3ec878f9e4",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "飞船采矿 · 量子矿",
+          "source_url": "https://starcitizen.tools/Quantainium",
+          "note": "Wiki标记Mine Yes；精炼后的量子矿与原矿需区分，不把矿石等同精炼货物。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Quantainium",
+      "uuid": "62cb51fb-b94c-49c9-84a4-4c3673b29d1c",
+      "slug": "quantainium-3",
+      "local_slug": "quantainium-dfbe7e8674",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "飞船采矿 · 量子矿",
+          "source_url": "https://starcitizen.tools/Quantainium",
+          "note": "Wiki标记Mine Yes；精炼后的量子矿与原矿需区分，不把矿石等同精炼货物。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Quantainium",
+      "uuid": "0f4c2ea8-46a0-4d01-9f8c-3002455fb316",
+      "slug": "quantainium-4",
+      "local_slug": "quantainium-a19aecfe49",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "飞船采矿 · 量子矿",
+          "source_url": "https://starcitizen.tools/Quantainium",
+          "note": "Wiki标记Mine Yes；精炼后的量子矿与原矿需区分，不把矿石等同精炼货物。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Quantainium",
+      "uuid": "f01bcb58-15df-4211-a49e-2634caf5f559",
+      "slug": "quantainium-5",
+      "local_slug": "quantainium-9408625fb0",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "飞船采矿 · 量子矿",
+          "source_url": "https://starcitizen.tools/Quantainium",
+          "note": "Wiki标记Mine Yes；精炼后的量子矿与原矿需区分，不把矿石等同精炼货物。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Quantainium",
+      "uuid": "a86bb1be-08dc-4ee2-995a-0d83f7e75c4a",
+      "slug": "quantainium-6",
+      "local_slug": "quantainium-da5fc5f928",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "飞船采矿 · 量子矿",
+          "source_url": "https://starcitizen.tools/Quantainium",
+          "note": "Wiki标记Mine Yes；精炼后的量子矿与原矿需区分，不把矿石等同精炼货物。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Quantainium",
+      "uuid": "fa79d61c-06ef-414a-bfd0-d8c248edb76e",
+      "slug": "quantainium-7",
+      "local_slug": "quantainium-7b26bcad47",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "飞船采矿 · 量子矿",
+          "source_url": "https://starcitizen.tools/Quantainium",
+          "note": "Wiki标记Mine Yes；精炼后的量子矿与原矿需区分，不把矿石等同精炼货物。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Quantainium",
+      "uuid": "d20d7c4d-1156-4d75-8b06-7e49ec341400",
+      "slug": "quantainium-8",
+      "local_slug": "quantainium-b58367fa22",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "飞船采矿 · 量子矿",
+          "source_url": "https://starcitizen.tools/Quantainium",
+          "note": "Wiki标记Mine Yes；精炼后的量子矿与原矿需区分，不把矿石等同精炼货物。",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "DCHS-01 Executive Access Protocols Comp-Board",
+      "uuid": "393f44c1-b00e-400b-b1ee-765071735760",
+      "slug": "dchs-01-executive-access-protocols-comp-board",
+      "local_slug": "dchs-01-executive-access-protocols-comp-board-860a8942ff",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Checkmate · 保险丝门与红门之后",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "争夺区固定场景产出/打印，属于现场取得，不是合约完成后自动发放；不根据 is_lootable 推断。",
+          "site": "Checkmate",
+          "evidence_kind": "wiki_in_game_survey",
+          "source_section": "Contested Zones",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "DCHS-02 Security Encryption Comp-Board",
+      "uuid": "f0ea72bf-2da6-4d70-8ddf-3e369c29c83c",
+      "slug": "dchs-02-security-encryption-comp-board",
+      "local_slug": "dchs-02-security-encryption-comp-board-0451a04ee8",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Checkmate · 争夺区机库",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "争夺区固定场景产出/打印，属于现场取得，不是合约完成后自动发放；不根据 is_lootable 推断。",
+          "site": "Checkmate",
+          "evidence_kind": "wiki_in_game_survey",
+          "source_section": "Contested Zones",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "DCHS-03 Vehicle Management Comp-Board",
+      "uuid": "ac632bd1-78c9-4cac-b4e1-21fb197a09a6",
+      "slug": "dchs-03-vehicle-management-comp-board",
+      "local_slug": "dchs-03-vehicle-management-comp-board-436a1d6665",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Checkmate · 争夺区机库",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "争夺区固定场景产出/打印，属于现场取得，不是合约完成后自动发放；不根据 is_lootable 推断。",
+          "site": "Checkmate",
+          "evidence_kind": "wiki_in_game_survey",
+          "source_section": "Contested Zones",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "DCHS-04 Power Processing Comp-Board",
+      "uuid": "49b5e97b-6699-469e-8803-388a7553d7e4",
+      "slug": "dchs-04-power-processing-comp-board",
+      "local_slug": "dchs-04-power-processing-comp-board-767a7ab657",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Orbituary · 保险丝门、红门、第二道保险丝门之后",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "争夺区固定场景产出/打印，属于现场取得，不是合约完成后自动发放；不根据 is_lootable 推断。",
+          "site": "Orbituary",
+          "evidence_kind": "wiki_in_game_survey",
+          "source_section": "Contested Zones",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "DCHS-05 Orbital Positioning Comp-Board",
+      "uuid": "7f2786bf-bf9a-4115-a14c-9fc0506be204",
+      "slug": "dchs-05-orbital-positioning-comp-board",
+      "local_slug": "dchs-05-orbital-positioning-comp-board-93134eb58f",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Ruin Station · Ghost Arena · Vault 内 Crypt 门后",
+          "source_url": "https://starcitizen.tools/DCHS-05_Orbital_Positioning_Comp-Board",
+          "note": "争夺区固定场景产出/打印，属于现场取得，不是合约完成后自动发放；不根据 is_lootable 推断。",
+          "site": "Ruin Station",
+          "evidence_kind": "wiki_in_game_survey",
+          "source_section": "Acquisition",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "DCHS-06 Communication Comp-Board",
+      "uuid": "8f1cf8c5-705c-4326-acc5-c3cfd9211c07",
+      "slug": "dchs-06-communication-comp-board",
+      "local_slug": "dchs-06-communication-comp-board-97ebb162ef",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Ruin Station · Vault 第二房间入口层上方",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "争夺区固定场景产出/打印，属于现场取得，不是合约完成后自动发放；不根据 is_lootable 推断。",
+          "site": "Ruin Station",
+          "evidence_kind": "wiki_in_game_survey",
+          "source_section": "Contested Zones",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "DCHS-07 Engineering Maintenance Comp-Board",
+      "uuid": "e8bc26f1-fa5e-43cf-bb62-373b64ff756d",
+      "slug": "dchs-07-engineering-maintenance-comp-board",
+      "local_slug": "dchs-07-engineering-maintenance-comp-board-2c40d6c5d2",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Orbituary · 争夺区机库",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "争夺区固定场景产出/打印，属于现场取得，不是合约完成后自动发放；不根据 is_lootable 推断。",
+          "site": "Orbituary",
+          "evidence_kind": "wiki_in_game_survey",
+          "source_section": "Contested Zones",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "PYAM Supervisor Keycard",
+      "uuid": "7de8c10f-ec20-4044-9e01-2229ab9bce99",
+      "slug": "pyam-supervisor-keycard",
+      "local_slug": "pyam-supervisor-keycard-e1588e2bc2",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "PYAM-SUPVISR-3-4 / PYAM-SUPVISR-3-5 · 红卡打印机",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "来源为争夺区指南的对应门卡打印机，不代表任务奖励；服务器与版本可能影响刷新。",
+          "site": "Pyro asteroid bases",
+          "evidence_kind": "wiki_gameplay_guide",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "PYAM Security Keycard",
+      "uuid": "06abb013-c6da-4852-9185-61d4422f5da9",
+      "slug": "pyam-security-keycard",
+      "local_slug": "pyam-security-keycard-04a0415dfe",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Checkmate / Orbituary · 蓝卡打印机",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "来源为争夺区指南的对应门卡打印机，不代表任务奖励；服务器与版本可能影响刷新。",
+          "site": "Checkmate / Orbituary",
+          "evidence_kind": "wiki_gameplay_guide",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "PYAM Security Keycard",
+      "uuid": "2b0722ef-fa33-4448-b7f8-87ff3bc10346",
+      "slug": "pyam-security-keycard-2",
+      "local_slug": "pyam-security-keycard-34787afa77",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Checkmate / Orbituary · 蓝卡打印机",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "来源为争夺区指南的对应门卡打印机，不代表任务奖励；服务器与版本可能影响刷新。",
+          "site": "Checkmate / Orbituary",
+          "evidence_kind": "wiki_gameplay_guide",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Crypt Keycard",
+      "uuid": "e3c2c886-3fea-4480-954b-3c1d4a10596f",
+      "slug": "crypt-keycard",
+      "local_slug": "crypt-keycard-3efcbc65e0",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Ruin Station · The Crypt 打印机",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "来源为争夺区指南的对应门卡打印机，不代表任务奖励；服务器与版本可能影响刷新。",
+          "site": "Ruin Station",
+          "evidence_kind": "wiki_gameplay_guide",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Wasteland Keycard",
+      "uuid": "a9d70cb4-a444-4221-bf36-119219432d6f",
+      "slug": "wasteland-keycard",
+      "local_slug": "wasteland-keycard-2ad3a27fe4",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Ruin Station · Wasteland 打印机",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "来源为争夺区指南的对应门卡打印机，不代表任务奖励；服务器与版本可能影响刷新。",
+          "site": "Ruin Station",
+          "evidence_kind": "wiki_gameplay_guide",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Last Resort Keycard",
+      "uuid": "3dba9382-8f30-42f6-882b-0a3067a9d2b0",
+      "slug": "last-resort-keycard",
+      "local_slug": "last-resort-keycard-fb5a9e433f",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "Ruin Station · Last Resort 打印机",
+          "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+          "note": "来源为争夺区指南的对应门卡打印机，不代表任务奖励；服务器与版本可能影响刷新。",
+          "site": "Ruin Station",
+          "evidence_kind": "wiki_gameplay_guide",
+          "version": "Wiki 场景指南 · 核对2026-10-26",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Alignment Blade",
+      "uuid": "8d06c93a-976c-4038-9d2d-3349427d7dc0",
+      "slug": "alignment-blade",
+      "local_slug": "alignment-blade-70a9694401",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "PAF 对准设施 · 通讯盘建筑安全室",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "对准玩法指南明确要求从通讯盘建筑安全室收集；不把用于解锁某地点误记为产自该地点。",
+          "site": "Platform Alignment Facilities",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "PAF Security Keycard",
+      "uuid": "aeb27040-6120-4f1e-940a-439d088b1af5",
+      "slug": "paf-security-keycard",
+      "local_slug": "paf-security-keycard-64ebda19b6",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "PAF 对准设施 · 红色门卡打印机",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "对准设施各处的红色打印机提供安全门卡。",
+          "site": "Platform Alignment Facilities",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Laser Activation Keycard",
+      "uuid": "cad9a2c9-c419-4bb7-b7bd-363a4e7552a4",
+      "slug": "laser-activation-keycard",
+      "local_slug": "laser-activation-keycard-43e68ac184",
+      "methods": [
+        {
+          "type": "site_loot",
+          "label": "OLP 激光平台 · 激活台旁打印机",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "激光完成预备条件后打印；在地面激活掩体使用。取得地点与使用地点分别说明。",
+          "site": "Orbital Laser Platform",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Saldynium (Ore)",
+      "uuid": "af0b43f4-53fb-44e3-be4a-7695857810e3",
+      "slug": "saldynium-ore",
+      "local_slug": "saldynium-ore--d7f81e9646",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Saldynium (Ore)",
+      "uuid": "4edd1ed2-463e-480c-a1b3-39f8c4527289",
+      "slug": "saldynium-ore-2",
+      "local_slug": "saldynium-ore--dbaee714e7",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Saldynium (Ore)",
+      "uuid": "ba87badc-fb45-43a5-9256-705729f0c6c1",
+      "slug": "saldynium-ore-3",
+      "local_slug": "saldynium-ore--c158d091ad",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Saldynium (Ore)",
+      "uuid": "ea78ac2d-9bfb-4081-a770-90ac9e2293b5",
+      "slug": "saldynium-ore-4",
+      "local_slug": "saldynium-ore--c5fd9a7c85",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Saldynium (Ore)",
+      "uuid": "786f1e01-5169-4b27-a043-1fb1e53dfdd4",
+      "slug": "saldynium-ore-5",
+      "local_slug": "saldynium-ore--6a8f9e1d01",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Saldynium (Ore)",
+      "uuid": "ca2d525e-541f-4a93-950a-d17efaed3244",
+      "slug": "saldynium-ore-6",
+      "local_slug": "saldynium-ore--e3265ef17b",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Saldynium (Ore)",
+      "uuid": "9609b278-bf7b-4399-ac41-fd2a6148a592",
+      "slug": "saldynium-ore-7",
+      "local_slug": "saldynium-ore--0fca753bc9",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Saldynium (Ore)",
+      "uuid": "ee704f52-8794-434d-bcd7-47fec365ffbd",
+      "slug": "saldynium-ore-8",
+      "local_slug": "saldynium-ore--c465440391",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Jaclium (Ore)",
+      "uuid": "27b445e2-3f34-4796-8730-aadf6f019f6c",
+      "slug": "jaclium-ore",
+      "local_slug": "jaclium-ore--b14ad25496",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Jaclium (Ore)",
+      "uuid": "fef1557a-bd3e-44ab-a436-a561fced6e8f",
+      "slug": "jaclium-ore-2",
+      "local_slug": "jaclium-ore--97173e24a8",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Jaclium (Ore)",
+      "uuid": "ae182387-b03d-403d-845c-df05249fac5d",
+      "slug": "jaclium-ore-3",
+      "local_slug": "jaclium-ore--eee3fd6610",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Jaclium (Ore)",
+      "uuid": "ea79efd5-6eaf-49ae-bd9b-4f1a9f1993c0",
+      "slug": "jaclium-ore-4",
+      "local_slug": "jaclium-ore--071694b0ef",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Jaclium (Ore)",
+      "uuid": "59969a6a-76e7-4316-9893-6ddb50a7199c",
+      "slug": "jaclium-ore-5",
+      "local_slug": "jaclium-ore--64a2cf2d0a",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Jaclium (Ore)",
+      "uuid": "18fee6bf-81dd-475a-aeaa-3969613cca94",
+      "slug": "jaclium-ore-6",
+      "local_slug": "jaclium-ore--43a9d50554",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Jaclium (Ore)",
+      "uuid": "51e840e4-6b02-42bd-be46-af9a23a1ed4e",
+      "slug": "jaclium-ore-7",
+      "local_slug": "jaclium-ore--f86715643e",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Jaclium (Ore)",
+      "uuid": "118652a7-cc27-44ea-b362-96fcfeef8774",
+      "slug": "jaclium-ore-8",
+      "local_slug": "jaclium-ore--bf7eacb7ab",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "a18c77b6-1b67-4931-a57f-a0482e207ddb",
+      "slug": "aphorite",
+      "local_slug": "aphorite-cc0f8721fe",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "86c53bbf-adea-44af-924b-039a840ad703",
+      "slug": "aphorite-2",
+      "local_slug": "aphorite-3927b26406",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "fc2618b6-349a-43c6-8728-6d4f18d538f3",
+      "slug": "aphorite-3",
+      "local_slug": "aphorite-95a29f5d0c",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "23006dfc-aef1-45c8-8461-72bd5064526f",
+      "slug": "aphorite-4",
+      "local_slug": "aphorite-16c864ac0d",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "f9fffca1-5e12-4073-9a2e-f2b623e9f6a9",
+      "slug": "aphorite-5",
+      "local_slug": "aphorite-f1b04bcc75",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "8587f42b-7726-4ae7-8057-5586667425c9",
+      "slug": "aphorite-6",
+      "local_slug": "aphorite-f14381a4a4",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "2361fb12-d954-49ca-a094-67f7852e9578",
+      "slug": "aphorite-7",
+      "local_slug": "aphorite-061180274e",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "ff27f0b4-2293-430b-b90f-d8458dcdaae8",
+      "slug": "aphorite-8",
+      "local_slug": "aphorite-2d17f9096a",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "d0fcc11f-3bb9-425e-ba1e-d2546e952668",
+      "slug": "aphorite-9",
+      "local_slug": "aphorite-61135bcfc8",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "3f137385-dd8f-410b-b5f3-7b4d283c09cd",
+      "slug": "aphorite-10",
+      "local_slug": "aphorite-2826cea9d2",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Aphorite",
+      "uuid": "ac63f486-e582-473c-b08b-57e446092af0",
+      "slug": "aphorite-12",
+      "local_slug": "aphorite-c444b7f5a8",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Dolivine",
+      "uuid": "33377146-d4a7-4e68-8deb-41728b3ceb46",
+      "slug": "dolivine",
+      "local_slug": "dolivine-db4289b479",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Dolivine",
+      "uuid": "59cd6143-9103-4dfe-a130-d7fb08ba25ba",
+      "slug": "dolivine-2",
+      "local_slug": "dolivine-18361594bf",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Dolivine",
+      "uuid": "145e3a20-058e-46d7-83cc-143c9be2f18c",
+      "slug": "dolivine-3",
+      "local_slug": "dolivine-faad85f86c",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Dolivine",
+      "uuid": "8b1de3eb-534e-432b-b0bb-b505fa6f5b09",
+      "slug": "dolivine-4",
+      "local_slug": "dolivine-db6968b0d4",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Dolivine",
+      "uuid": "cedac811-4ef8-4867-8321-e8da8c046575",
+      "slug": "dolivine-5",
+      "local_slug": "dolivine-e7b2288d10",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Dolivine",
+      "uuid": "88fea7bd-29e2-46ad-9226-516854f3f503",
+      "slug": "dolivine-6",
+      "local_slug": "dolivine-8ac2d7dba5",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Dolivine",
+      "uuid": "9f7051cd-2e13-4abf-b38e-bbd7575f1d83",
+      "slug": "dolivine-7",
+      "local_slug": "dolivine-4db6700bc7",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Dolivine",
+      "uuid": "70e773a8-d44f-4e34-b9fa-14492845b12a",
+      "slug": "dolivine-8",
+      "local_slug": "dolivine-c566a6df5d",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Dolivine",
+      "uuid": "20094ded-ad04-46a3-b734-9e37aa3154b3",
+      "slug": "dolivine-9",
+      "local_slug": "dolivine-d6b164e3b2",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Dolivine",
+      "uuid": "d4130655-d1dd-4daa-8ac2-5aba1081b3ae",
+      "slug": "dolivine-10",
+      "local_slug": "dolivine-b8a19bb871",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Hadanite",
+      "uuid": "b9f3755d-125e-4af0-8876-5630fb5fcd9b",
+      "slug": "hadanite",
+      "local_slug": "hadanite-8425f5130d",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Hadanite",
+      "uuid": "5e34efbb-54df-4d3e-a12f-14c06675d1c8",
+      "slug": "hadanite-2",
+      "local_slug": "hadanite-89cebae567",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Hadanite",
+      "uuid": "d8126953-4007-4635-88ae-a3d8fb28fff7",
+      "slug": "hadanite-3",
+      "local_slug": "hadanite-a383cc4341",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Hadanite",
+      "uuid": "8b1d5d14-6bcc-40c7-828f-4808634d70f8",
+      "slug": "hadanite-4",
+      "local_slug": "hadanite-9e15be12f7",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Hadanite",
+      "uuid": "a239c05f-4536-4c9d-9455-bbc0fe4cc2c2",
+      "slug": "hadanite-5",
+      "local_slug": "hadanite-5d12c8357f",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Hadanite",
+      "uuid": "33051a8e-71fc-44ab-8f7d-f42ca07d9710",
+      "slug": "hadanite-6",
+      "local_slug": "hadanite-0701b2d4f2",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Hadanite",
+      "uuid": "4f313b53-cb7b-46cb-91ce-0e75ce7ab443",
+      "slug": "hadanite-7",
+      "local_slug": "hadanite-bd3c0306c1",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Hadanite",
+      "uuid": "ab2530ea-cd41-455e-b6bc-1033d7ca6f19",
+      "slug": "hadanite-8",
+      "local_slug": "hadanite-c3a6914621",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Hadanite",
+      "uuid": "125dd723-95ad-488d-830f-62c954445ca1",
+      "slug": "hadanite-9",
+      "local_slug": "hadanite-c5a25e30a1",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Hadanite",
+      "uuid": "3998d58a-4021-4697-9432-2162aff01c73",
+      "slug": "hadanite-10",
+      "local_slug": "hadanite-875d28a7b9",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Janalite",
+      "uuid": "1508a565-5488-43df-9de5-e2e27c619694",
+      "slug": "janalite",
+      "local_slug": "janalite-3e0a0c3903",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Janalite",
+      "uuid": "b3ec731d-30f9-4a6b-9277-ece19bd3c1cb",
+      "slug": "janalite-2",
+      "local_slug": "janalite-1ffccc879d",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Janalite",
+      "uuid": "160bf868-2f4c-49aa-a7b9-bc62c9d18523",
+      "slug": "janalite-3",
+      "local_slug": "janalite-002c47deb7",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Janalite",
+      "uuid": "8d39bfb6-6dcb-436f-8d1a-b9afcbae7408",
+      "slug": "janalite-4",
+      "local_slug": "janalite-7a06349ff4",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Janalite",
+      "uuid": "dcf09d52-2a84-49be-a42f-2d5c8c52ec8d",
+      "slug": "janalite-5",
+      "local_slug": "janalite-277eee31f6",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Janalite",
+      "uuid": "7270a7e6-7823-42b4-8619-774e81fefc5f",
+      "slug": "janalite-6",
+      "local_slug": "janalite-1557f559a2",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Janalite",
+      "uuid": "1a448dd5-bd68-465b-bd4e-7f7ed6d40807",
+      "slug": "janalite-7",
+      "local_slug": "janalite-02419ffa5a",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Janalite",
+      "uuid": "e954d75e-fb1e-487e-90a8-170f0284b502",
+      "slug": "janalite-8",
+      "local_slug": "janalite-50bcab99d5",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Janalite",
+      "uuid": "41d363ad-d135-4493-9b77-a75f40a74ce4",
+      "slug": "janalite-9",
+      "local_slug": "janalite-627fe098da",
+      "methods": [
+        {
+          "type": "mining",
+          "label": "Align & Mine · 激光打开的资源洞穴",
+          "source_url": "https://starcitizen.tools/Align_%26_Mine",
+          "note": "指南 Mining 阶段明确列出此矿种；不同货箱包装共用矿种说明，不保证某一包装自然生成，也不声明固定刷新概率。",
+          "site": "Hathor laser-opened resource caves",
+          "evidence_kind": "wiki_gameplay_guide",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Artimex Helmet Hurston Dynamics Executive Security",
+      "uuid": "1766a362-90a2-45a0-a9de-ee3825ed2adc",
+      "slug": "artimex-helmet-hurston-dynamics-executive-security",
+      "local_slug": "artimex-helmet-hurston-dynamics-executive-security-68b553d3bf",
+      "methods": [
+        {
+          "type": "npc_loot",
+          "label": "赫斯顿安保精英守卫 · 装备搜取",
+          "source_url": "https://starcitizen.tools/Artimex_Helmet_Hurston_Dynamics_Executive_Security",
+          "note": "对应物品 Acquisition 文字明确可从 Hurston Security elite guards 取得；未核实名单到具体地面站点，不添加猜测POI。",
+          "evidence_kind": "wiki_item_acquisition",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Artimex Core Hurston Dynamics Executive Security",
+      "uuid": "445ab204-d97a-4745-9cf5-8006f2da7005",
+      "slug": "artimex-core-hurston-dynamics-executive-security",
+      "local_slug": "artimex-core-hurston-dynamics-executive-security-536ad85914",
+      "methods": [
+        {
+          "type": "npc_loot",
+          "label": "赫斯顿安保精英守卫 · 装备搜取",
+          "source_url": "https://starcitizen.tools/Artimex_Core_Hurston_Dynamics_Executive_Security",
+          "note": "对应物品 Acquisition 文字明确可从 Hurston Security elite guards 取得；未核实名单到具体地面站点，不添加猜测POI。",
+          "evidence_kind": "wiki_item_acquisition",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Artimex Arms Hurston Dynamics Executive Security",
+      "uuid": "22e68459-2580-4e44-bb4e-269e0a428953",
+      "slug": "artimex-arms-hurston-dynamics-executive-security",
+      "local_slug": "artimex-arms-hurston-dynamics-executive-security-a84bcc5b7c",
+      "methods": [
+        {
+          "type": "npc_loot",
+          "label": "赫斯顿安保精英守卫 · 装备搜取",
+          "source_url": "https://starcitizen.tools/Artimex_Arms_Hurston_Dynamics_Executive_Security",
+          "note": "对应物品 Acquisition 文字明确可从 Hurston Security elite guards 取得；未核实名单到具体地面站点，不添加猜测POI。",
+          "evidence_kind": "wiki_item_acquisition",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Artimex Legs Hurston Dynamics Executive Security",
+      "uuid": "ed19edd5-888b-48bf-b8dc-35e27c6c7e86",
+      "slug": "artimex-legs-hurston-dynamics-executive-security",
+      "local_slug": "artimex-legs-hurston-dynamics-executive-security-b2e9da1a9b",
+      "methods": [
+        {
+          "type": "npc_loot",
+          "label": "赫斯顿安保精英守卫 · 装备搜取",
+          "source_url": "https://starcitizen.tools/Artimex_Legs_Hurston_Dynamics_Executive_Security",
+          "note": "对应物品 Acquisition 文字明确可从 Hurston Security elite guards 取得；未核实名单到具体地面站点，不添加猜测POI。",
+          "evidence_kind": "wiki_item_acquisition",
+          "checked_at": "2026-10-26",
+          "version": "4.10.2-LIVE.12881860"
+        }
+      ]
+    },
+    {
+      "name": "Ana Arms Endro",
+      "uuid": "a76b255e-e7d3-4171-bfd7-aa5ac6a21da7",
+      "slug": "ana-arms-endro",
+      "local_slug": "ana-arms-endro-f594e0a8f0",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "角饰与绳结护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/armor-with-horn-and-string",
+          "task_id": "eda899b9-c58b-48df-88d9-6b34368af2f2",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Ana Legs Endro",
+      "uuid": "b73ab0ef-5a5e-44f7-b74c-d686297d5bb5",
+      "slug": "ana-legs-endro",
+      "local_slug": "ana-legs-endro-06884f0adc",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "角饰与绳结护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/armor-with-horn-and-string",
+          "task_id": "eda899b9-c58b-48df-88d9-6b34368af2f2",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Ana Core Endro",
+      "uuid": "b461e2c0-5f5a-4f1f-b119-4e92bbb3df1c",
+      "slug": "ana-core-endro",
+      "local_slug": "ana-core-endro-3e9a51b36b",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "角饰与绳结护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/armor-with-horn-and-string",
+          "task_id": "eda899b9-c58b-48df-88d9-6b34368af2f2",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Ana Helmet Endro",
+      "uuid": "53741591-226f-4a5f-ab96-f091f1d60d37",
+      "slug": "ana-helmet-endro",
+      "local_slug": "ana-helmet-endro-e440a136d2",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "角饰与绳结护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/armor-with-horn-and-string",
+          "task_id": "eda899b9-c58b-48df-88d9-6b34368af2f2",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Testudo Helmet Clanguard",
+      "uuid": "e5e93d7e-28e6-487b-8920-38734a27d071",
+      "slug": "testudo-helmet-clanguard",
+      "local_slug": "testudo-helmet-clanguard-d79d30cc9d",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "范杜尔风格护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/armor-with-vanduul",
+          "task_id": "372b0eff-0e55-4654-a3ca-542058cb84cf",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Testudo Arms Clanguard",
+      "uuid": "6300f7b8-e8af-487c-8df3-4f73929aa9a0",
+      "slug": "testudo-arms-clanguard",
+      "local_slug": "testudo-arms-clanguard-1b4cafd19e",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "范杜尔风格护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/armor-with-vanduul",
+          "task_id": "372b0eff-0e55-4654-a3ca-542058cb84cf",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Testudo Core Clanguard",
+      "uuid": "6384133d-4fc0-49e5-9481-0e5160c0e383",
+      "slug": "testudo-core-clanguard",
+      "local_slug": "testudo-core-clanguard-18a4dc5c0a",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "范杜尔风格护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/armor-with-vanduul",
+          "task_id": "372b0eff-0e55-4654-a3ca-542058cb84cf",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Testudo Legs Clanguard",
+      "uuid": "d9602c31-f133-44bc-a749-3e6bf77c5815",
+      "slug": "testudo-legs-clanguard",
+      "local_slug": "testudo-legs-clanguard-c03b63f0a6",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "范杜尔风格护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/armor-with-vanduul",
+          "task_id": "372b0eff-0e55-4654-a3ca-542058cb84cf",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Testudo Backpack Clanguard",
+      "uuid": "a5327582-23fb-43db-a5ec-f3961e1761a3",
+      "slug": "testudo-backpack-clanguard",
+      "local_slug": "testudo-backpack-clanguard-d61cabbdf2",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "范杜尔风格护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/armor-with-vanduul",
+          "task_id": "372b0eff-0e55-4654-a3ca-542058cb84cf",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "F55 \"Shadowflux\" LMG",
+      "uuid": "ddb8eb6e-a55d-4846-90f3-5adda9ea8e9d",
+      "slug": "f55-shadowflux-lmg",
+      "local_slug": "f55-shadowflux-lmg-2fa79de84a",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "大风格轻机枪",
+          "source_url": "https://api.star-citizen.wiki/missions/big-style-lmg",
+          "task_id": "b46612e0-4eae-4827-8038-e460e00f8967",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "F55 LMG Magazine (150 cap)",
+      "uuid": "daa0fe47-d6f7-44eb-a3d6-e3e13724a6ba",
+      "slug": "f55-lmg-magazine-150-cap",
+      "local_slug": "f55-lmg-magazine-150-cap--3e855664ff",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "大风格轻机枪",
+          "source_url": "https://api.star-citizen.wiki/missions/big-style-lmg",
+          "task_id": "b46612e0-4eae-4827-8038-e460e00f8967",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Boomtube \"Clanguard\" Rocket Launcher",
+      "uuid": "90dc57a7-7377-4956-9d25-152a6c59d873",
+      "slug": "boomtube-clanguard-rocket-launcher",
+      "local_slug": "boomtube-clanguard-rocket-launcher-615df803eb",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "奇异武器",
+          "source_url": "https://api.star-citizen.wiki/missions/curious-weapon",
+          "task_id": "9c4459ac-2527-4024-b8f1-a08081df252a",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Boomtube Rocket",
+      "uuid": "2f4ed822-21bb-4b47-8d9b-ef75114222f6",
+      "slug": "boomtube-rocket",
+      "local_slug": "boomtube-rocket-b199dabd87",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "奇异武器",
+          "source_url": "https://api.star-citizen.wiki/missions/curious-weapon",
+          "task_id": "9c4459ac-2527-4024-b8f1-a08081df252a",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Strata Core Heatwave",
+      "uuid": "4d2ecda6-83dc-4236-9e54-bdd0afd2056a",
+      "slug": "strata-core-heatwave",
+      "local_slug": "strata-core-heatwave-1ff997ce61",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "熔岩护甲套装",
+          "source_url": "https://api.star-citizen.wiki/missions/do-lava-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e4154f5",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Strata Arms Heatwave",
+      "uuid": "9159d31d-b3ad-418d-9503-0093c440ac1f",
+      "slug": "strata-arms-heatwave",
+      "local_slug": "strata-arms-heatwave-c7b595444c",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "熔岩护甲套装",
+          "source_url": "https://api.star-citizen.wiki/missions/do-lava-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e4154f5",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Strata Legs Heatwave",
+      "uuid": "feb84493-af0e-49e3-b638-462bfef25856",
+      "slug": "strata-legs-heatwave",
+      "local_slug": "strata-legs-heatwave-0599007c0f",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "熔岩护甲套装",
+          "source_url": "https://api.star-citizen.wiki/missions/do-lava-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e4154f5",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Strata Helmet Heatwave",
+      "uuid": "e78b6f08-3f9c-4a0c-89ad-a7f2e1fa73bd",
+      "slug": "strata-helmet-heatwave",
+      "local_slug": "strata-helmet-heatwave-f681d6f978",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "熔岩护甲套装",
+          "source_url": "https://api.star-citizen.wiki/missions/do-lava-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e4154f5",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Strata Backpack Heatwave",
+      "uuid": "7524df82-4578-464b-a917-d3b6c31462f6",
+      "slug": "strata-backpack-heatwave",
+      "local_slug": "strata-backpack-heatwave-0c32690567",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "熔岩护甲套装",
+          "source_url": "https://api.star-citizen.wiki/missions/do-lava-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e4154f5",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Parallax \"Fun Kopion Skull\" Energy Assault Rifle",
+      "uuid": "c57281a9-b879-47f5-b7b5-16929d79ee5d",
+      "slug": "parallax-fun-kopion-skull-energy-assault-rifle",
+      "local_slug": "parallax-fun-kopion-skull-energy-assault-rifle-2bf0e69ee8",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "趣味寇骈犬头骨枪",
+          "source_url": "https://api.star-citizen.wiki/missions/fun-kopion-skull-gun",
+          "task_id": "31f004c2-9b77-4a0f-a500-89f89b606a96",
+          "group_index": 0,
+          "group_weight": null,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Parallax Rifle Battery (80 Cap)",
+      "uuid": "3efb1be1-8935-4124-8bf0-aec410297785",
+      "slug": "parallax-rifle-battery-80-cap",
+      "local_slug": "parallax-rifle-battery-80-cap--a68b7da023",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "趣味寇骈犬头骨枪",
+          "source_url": "https://api.star-citizen.wiki/missions/fun-kopion-skull-gun",
+          "task_id": "31f004c2-9b77-4a0f-a500-89f89b606a96",
+          "group_index": 0,
+          "group_weight": null,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "趣味军用头骨枪",
+          "source_url": "https://api.star-citizen.wiki/missions/fun-military-skull-gun",
+          "task_id": "4341c2d8-85b4-4623-8271-eff4480ec674",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Parallax \"Fun Military Skull\" Energy Assault Rifle",
+      "uuid": "c384575f-a3f8-4a1d-84a4-1fe467093004",
+      "slug": "parallax-fun-military-skull-energy-assault-rifle",
+      "local_slug": "parallax-fun-military-skull-energy-assault-rifle-096a14edab",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "趣味军用头骨枪",
+          "source_url": "https://api.star-citizen.wiki/missions/fun-military-skull-gun",
+          "task_id": "4341c2d8-85b4-4623-8271-eff4480ec674",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "BUL-H4 Helmet Snow Camo",
+      "uuid": "a15e8a38-f90c-47e8-b68c-c81a700c47a5",
+      "slug": "bul-h4-helmet-snow-camo",
+      "local_slug": "bul-h4-helmet-snow-camo-c18ad6aba3",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "又重又亮",
+          "source_url": "https://api.star-citizen.wiki/missions/heavy-and-bright",
+          "task_id": "88bb3702-e20a-42e3-8ba3-328f2333e30c",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "BUL-H4 Armor Snow Camo",
+      "uuid": "f2a15cd0-ada8-4b8a-ae25-18b7a6986fd1",
+      "slug": "bul-h4-armor-snow-camo",
+      "local_slug": "bul-h4-armor-snow-camo-bd91b558b2",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "又重又亮",
+          "source_url": "https://api.star-citizen.wiki/missions/heavy-and-bright",
+          "task_id": "88bb3702-e20a-42e3-8ba3-328f2333e30c",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "H4-PBF Ammo Carrier Snow Camo",
+      "uuid": "8f17c496-c12b-4f2e-93e2-c7b5c4ce9524",
+      "slug": "h4-pbf-ammo-carrier-snow-camo",
+      "local_slug": "h4-pbf-ammo-carrier-snow-camo-5a003c83a2",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "又重又亮",
+          "source_url": "https://api.star-citizen.wiki/missions/heavy-and-bright",
+          "task_id": "88bb3702-e20a-42e3-8ba3-328f2333e30c",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Geist Armor Arms Snow Camo",
+      "uuid": "bfc2d914-873d-45a3-866d-c5757fb20c7b",
+      "slug": "geist-armor-arms-snow-camo",
+      "local_slug": "geist-armor-arms-snow-camo-8b9b458221",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "雪地隐蔽套装",
+          "source_url": "https://api.star-citizen.wiki/missions/hide-snow-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e413743",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Geist Armor Core Snow Camo",
+      "uuid": "a15e9077-c94b-4123-9179-1eeb20c1b10a",
+      "slug": "geist-armor-core-snow-camo",
+      "local_slug": "geist-armor-core-snow-camo-51c91c1e3f",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "雪地隐蔽套装",
+          "source_url": "https://api.star-citizen.wiki/missions/hide-snow-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e413743",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Geist Armor Helmet Snow Camo",
+      "uuid": "c2bc9db2-8317-4ace-9480-a822c15b39e5",
+      "slug": "geist-armor-helmet-snow-camo",
+      "local_slug": "geist-armor-helmet-snow-camo-dc74aa98f6",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "雪地隐蔽套装",
+          "source_url": "https://api.star-citizen.wiki/missions/hide-snow-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e413743",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Geist Armor Legs Snow Camo",
+      "uuid": "a0518e3b-8d71-44d6-a153-05f4e0a4184b",
+      "slug": "geist-armor-legs-snow-camo",
+      "local_slug": "geist-armor-legs-snow-camo-43a0f07ab0",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "雪地隐蔽套装",
+          "source_url": "https://api.star-citizen.wiki/missions/hide-snow-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e413743",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Geist Backpack Snow Camo",
+      "uuid": "5d4fc095-7a9f-44a6-b9e6-adbd124fcc9c",
+      "slug": "geist-backpack-snow-camo",
+      "local_slug": "geist-backpack-snow-camo-4c29c176bf",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "雪地隐蔽套装",
+          "source_url": "https://api.star-citizen.wiki/missions/hide-snow-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e413743",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Tripledown \"Heatwave\" Pistol",
+      "uuid": "eb2d2091-6f53-4f7c-b8d7-ebfae4e78c15",
+      "slug": "tripledown-heatwave-pistol",
+      "local_slug": "tripledown-heatwave-pistol-6f4fac266a",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "神射手",
+          "source_url": "https://api.star-citizen.wiki/missions/hot-shot",
+          "task_id": "ba4e3db4-0f7d-4692-8b9d-8efe3085e84d",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Tripledown Pistol Magazine (12 Cap)",
+      "uuid": "02f5904f-62ef-48e7-b63c-4ea3d4a7385f",
+      "slug": "tripledown-pistol-magazine-12-cap",
+      "local_slug": "tripledown-pistol-magazine-12-cap--e6d8cdae1b",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "神射手",
+          "source_url": "https://api.star-citizen.wiki/missions/hot-shot",
+          "task_id": "ba4e3db4-0f7d-4692-8b9d-8efe3085e84d",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Bokto Core",
+      "uuid": "e5145460-e74b-4997-995c-bc322e6cf95d",
+      "slug": "bokto-core",
+      "local_slug": "bokto-core-62fe206a93",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "制作发光护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/make-glowy-armor",
+          "task_id": "b4a0ba2d-a5f6-496b-bc04-5f0bce49067a",
+          "group_index": 0,
+          "group_weight": 0,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Bokto Arms",
+      "uuid": "8bbb69d3-9233-4a6d-b23c-53694de7e08b",
+      "slug": "bokto-arms",
+      "local_slug": "bokto-arms-78ae07027c",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "制作发光护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/make-glowy-armor",
+          "task_id": "b4a0ba2d-a5f6-496b-bc04-5f0bce49067a",
+          "group_index": 0,
+          "group_weight": 0,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Bokto Legs",
+      "uuid": "a3d71588-8963-48a2-841e-26271ebe23dc",
+      "slug": "bokto-legs",
+      "local_slug": "bokto-legs-6c013558a0",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "制作发光护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/make-glowy-armor",
+          "task_id": "b4a0ba2d-a5f6-496b-bc04-5f0bce49067a",
+          "group_index": 0,
+          "group_weight": 0,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Bokto Helmet",
+      "uuid": "ce095413-724c-492b-8e25-7ec2cb532988",
+      "slug": "bokto-helmet",
+      "local_slug": "bokto-helmet-00aa25b37b",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "制作发光护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/make-glowy-armor",
+          "task_id": "b4a0ba2d-a5f6-496b-bc04-5f0bce49067a",
+          "group_index": 0,
+          "group_weight": 0,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Prism \"Irradiated\" Laser Shotgun",
+      "uuid": "979be032-a7e7-472c-9322-dbde7537ac25",
+      "slug": "prism-irradiated-laser-shotgun",
+      "local_slug": "prism-irradiated-laser-shotgun-7c9673f50a",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "强化 VOLT 霰弹枪",
+          "source_url": "https://api.star-citizen.wiki/missions/make-volt-shotgun-angrier",
+          "task_id": "e404f6c6-997d-4195-8e48-1a8f859398c9",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Prism Laser Shotgun Battery (20 cap)",
+      "uuid": "14e12fed-37fd-4c75-b61e-1b21d1bbade7",
+      "slug": "prism-laser-shotgun-battery-20-cap",
+      "local_slug": "prism-laser-shotgun-battery-20-cap--07de9a440c",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "强化 VOLT 霰弹枪",
+          "source_url": "https://api.star-citizen.wiki/missions/make-volt-shotgun-angrier",
+          "task_id": "e404f6c6-997d-4195-8e48-1a8f859398c9",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Monolith Armor Legs Shadowflux",
+      "uuid": "736a7125-d45d-4c54-8daf-aacad83fb021",
+      "slug": "monolith-armor-legs-shadowflux",
+      "local_slug": "monolith-armor-legs-shadowflux-1fa33ed8ee",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "巨石护甲特别版",
+          "source_url": "https://api.star-citizen.wiki/missions/monolith-armor-very-smooth",
+          "task_id": "c99e22e9-643c-4822-9f06-8c119722caee",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Monolith Armor Core Shadowflux",
+      "uuid": "3c7c48f2-0c4c-4b1f-9a6c-4f340dee6017",
+      "slug": "monolith-armor-core-shadowflux",
+      "local_slug": "monolith-armor-core-shadowflux-915439aa62",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "巨石护甲特别版",
+          "source_url": "https://api.star-citizen.wiki/missions/monolith-armor-very-smooth",
+          "task_id": "c99e22e9-643c-4822-9f06-8c119722caee",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Monolith Backpack Shadowflux",
+      "uuid": "20656be4-506f-4e4c-8db7-a813a9fd757d",
+      "slug": "monolith-backpack-shadowflux",
+      "local_slug": "monolith-backpack-shadowflux-524a913828",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "巨石护甲特别版",
+          "source_url": "https://api.star-citizen.wiki/missions/monolith-armor-very-smooth",
+          "task_id": "c99e22e9-643c-4822-9f06-8c119722caee",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Monolith Armor Arms Shadowflux",
+      "uuid": "b930194d-391e-48db-aa08-3b0e089e7273",
+      "slug": "monolith-armor-arms-shadowflux",
+      "local_slug": "monolith-armor-arms-shadowflux-b5e46f0fac",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "巨石护甲特别版",
+          "source_url": "https://api.star-citizen.wiki/missions/monolith-armor-very-smooth",
+          "task_id": "c99e22e9-643c-4822-9f06-8c119722caee",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Monolith Helmet Shadowflux",
+      "uuid": "9d2f06d6-44c7-49d9-a4d6-ee74bfcd299f",
+      "slug": "monolith-helmet-shadowflux",
+      "local_slug": "monolith-helmet-shadowflux-4b5d259995",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "巨石护甲特别版",
+          "source_url": "https://api.star-citizen.wiki/missions/monolith-armor-very-smooth",
+          "task_id": "c99e22e9-643c-4822-9f06-8c119722caee",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Antium Helmet Midnight Sun",
+      "uuid": "6e0b78ef-3bab-49d1-abb0-aa8f092918de",
+      "slug": "antium-helmet-midnight-sun",
+      "local_slug": "antium-helmet-midnight-sun-fcfddc39d2",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "最特别的狼",
+          "source_url": "https://api.star-citizen.wiki/missions/most-special-wolf",
+          "task_id": "3c839c32-d313-4c13-ade0-eb45b5bdea4b",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Antium Core Midnight Sun",
+      "uuid": "f78d7ac5-5e6d-43e1-9256-d30c0bb4a316",
+      "slug": "antium-core-midnight-sun",
+      "local_slug": "antium-core-midnight-sun-7afd82949e",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "最特别的狼",
+          "source_url": "https://api.star-citizen.wiki/missions/most-special-wolf",
+          "task_id": "3c839c32-d313-4c13-ade0-eb45b5bdea4b",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Antium Arms Midnight Sun",
+      "uuid": "46400a70-d299-4fd9-8d7a-285538740bb4",
+      "slug": "antium-arms-midnight-sun",
+      "local_slug": "antium-arms-midnight-sun-c1243d05ef",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "最特别的狼",
+          "source_url": "https://api.star-citizen.wiki/missions/most-special-wolf",
+          "task_id": "3c839c32-d313-4c13-ade0-eb45b5bdea4b",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Antium Legs Midnight Sun",
+      "uuid": "8e4c40b3-f9eb-40f3-811d-01a5099fdcd6",
+      "slug": "antium-legs-midnight-sun",
+      "local_slug": "antium-legs-midnight-sun-b442c22351",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "最特别的狼",
+          "source_url": "https://api.star-citizen.wiki/missions/most-special-wolf",
+          "task_id": "3c839c32-d313-4c13-ade0-eb45b5bdea4b",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Fresnel \"Deepwater\" Energy LMG",
+      "uuid": "123f7dff-f340-48f9-af35-86f986ec86d2",
+      "slug": "fresnel-deepwater-energy-lmg",
+      "local_slug": "fresnel-deepwater-energy-lmg-6882784f49",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "最特别的狼",
+          "source_url": "https://api.star-citizen.wiki/missions/most-special-wolf",
+          "task_id": "3c839c32-d313-4c13-ade0-eb45b5bdea4b",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Monde Helmet Crimson Camo",
+      "uuid": "532de455-b2c5-460e-b1a2-216641b9bc32",
+      "slug": "monde-helmet-crimson-camo",
+      "local_slug": "monde-helmet-crimson-camo-1ea500298b",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "红色战斗护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/red-fight-armor",
+          "task_id": "05bb00fc-bb90-40a5-bcff-214ff876662b",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Monde Core Crimson Camo",
+      "uuid": "ae2616c4-766f-4cf0-ac88-fc392c7a85cc",
+      "slug": "monde-core-crimson-camo",
+      "local_slug": "monde-core-crimson-camo-3b03c2240a",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "红色战斗护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/red-fight-armor",
+          "task_id": "05bb00fc-bb90-40a5-bcff-214ff876662b",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Monde Arms Crimson Camo",
+      "uuid": "6c826b04-85b7-4972-8380-d73aa8e3a560",
+      "slug": "monde-arms-crimson-camo",
+      "local_slug": "monde-arms-crimson-camo-ce490c787a",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "红色战斗护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/red-fight-armor",
+          "task_id": "05bb00fc-bb90-40a5-bcff-214ff876662b",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Monde Legs Crimson Camo",
+      "uuid": "20c72bc9-00df-4a8d-b433-45c2217523da",
+      "slug": "monde-legs-crimson-camo",
+      "local_slug": "monde-legs-crimson-camo-87951755c4",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "红色战斗护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/red-fight-armor",
+          "task_id": "05bb00fc-bb90-40a5-bcff-214ff876662b",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Warden Backpack Crimson Camo",
+      "uuid": "66b4cbc7-3e47-4902-a30d-ad502259bf80",
+      "slug": "warden-backpack-crimson-camo",
+      "local_slug": "warden-backpack-crimson-camo-37f8f9a01c",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "红色战斗护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/red-fight-armor",
+          "task_id": "05bb00fc-bb90-40a5-bcff-214ff876662b",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "R97 \"Crimson Camo\" Shotgun",
+      "uuid": "cf0864b2-687c-4f1a-b722-974dcb5d29df",
+      "slug": "r97-crimson-camo-shotgun",
+      "local_slug": "r97-crimson-camo-shotgun-ee08d4bffd",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "红色战斗霰弹枪",
+          "source_url": "https://api.star-citizen.wiki/missions/red-fight-shotgun",
+          "task_id": "cc80cd24-2ed0-4e9c-aa10-766e6bbdf3d1",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "R97 Shotgun Magazine (18 cap)",
+      "uuid": "b4ef17b2-60b9-4617-a6a4-60dd053a9e73",
+      "slug": "r97-shotgun-magazine-18-cap",
+      "local_slug": "r97-shotgun-magazine-18-cap--5dac7d6fdf",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "红色战斗霰弹枪",
+          "source_url": "https://api.star-citizen.wiki/missions/red-fight-shotgun",
+          "task_id": "cc80cd24-2ed0-4e9c-aa10-766e6bbdf3d1",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Corbel Helmet Crush",
+      "uuid": "a94304be-1967-428a-94d9-48f9f16bb808",
+      "slug": "corbel-helmet-crush",
+      "local_slug": "corbel-helmet-crush-847b9e6872",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "闪亮的工程套装",
+          "source_url": "https://api.star-citizen.wiki/missions/shiny-builder-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e413745",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Corbel Core Crush",
+      "uuid": "f6de17fd-cacf-4841-b1b3-412151558e88",
+      "slug": "corbel-core-crush",
+      "local_slug": "corbel-core-crush-bcf7c30b37",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "闪亮的工程套装",
+          "source_url": "https://api.star-citizen.wiki/missions/shiny-builder-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e413745",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Corbel Arms Crush",
+      "uuid": "ad41bd3f-b1a6-4b01-84e5-6cf2f7bab8a4",
+      "slug": "corbel-arms-crush",
+      "local_slug": "corbel-arms-crush-7b05a34541",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "闪亮的工程套装",
+          "source_url": "https://api.star-citizen.wiki/missions/shiny-builder-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e413745",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Corbel Legs Crush",
+      "uuid": "922b899e-9464-4411-9a6b-09785f744605",
+      "slug": "corbel-legs-crush",
+      "local_slug": "corbel-legs-crush-1b3ef249eb",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "闪亮的工程套装",
+          "source_url": "https://api.star-citizen.wiki/missions/shiny-builder-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e413745",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Novikov Backpack Crush",
+      "uuid": "eeaec661-8544-4554-947a-e685fbe6c418",
+      "slug": "novikov-backpack-crush",
+      "local_slug": "novikov-backpack-crush-068348aba4",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "闪亮的工程套装",
+          "source_url": "https://api.star-citizen.wiki/missions/shiny-builder-suit",
+          "task_id": "9d32ff6d-6b62-43d4-8b71-85d50e413745",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Zenith \"Snow Camo\" Laser Sniper Rifle",
+      "uuid": "601a0c77-6e96-4bbd-ae76-15c0fa1e5928",
+      "slug": "zenith-snow-camo-laser-sniper-rifle",
+      "local_slug": "zenith-snow-camo-laser-sniper-rifle-562703ca58",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "雪地狙击枪",
+          "source_url": "https://api.star-citizen.wiki/missions/snow-snipe",
+          "task_id": "ab52c274-a29e-4730-a311-917a271917a8",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Zenith Laser Sniper Rifle Battery (22 Cap)",
+      "uuid": "fa12a7a5-6fdd-4e7b-9237-1f2e131a43c4",
+      "slug": "zenith-laser-sniper-rifle-battery-22-cap",
+      "local_slug": "zenith-laser-sniper-rifle-battery-22-cap--2d5b55255c",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "雪地狙击枪",
+          "source_url": "https://api.star-citizen.wiki/missions/snow-snipe",
+          "task_id": "ab52c274-a29e-4730-a311-917a271917a8",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Tailwind Flight Suit Dominion Camo",
+      "uuid": "af097f7a-9c3c-4ba9-8155-54f71cd49d73",
+      "slug": "tailwind-flight-suit-dominion-camo",
+      "local_slug": "tailwind-flight-suit-dominion-camo-0bbeb2ddd0",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "整装起飞",
+          "source_url": "https://api.star-citizen.wiki/missions/suit-up-take-off",
+          "task_id": "eae3334f-310a-4213-88e5-b84d248cc083",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Tailwind Flight Helmet Dominion Camo",
+      "uuid": "42176077-e614-4bdf-8cce-24383458f875",
+      "slug": "tailwind-flight-helmet-dominion-camo",
+      "local_slug": "tailwind-flight-helmet-dominion-camo-6c053fd025",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "整装起飞",
+          "source_url": "https://api.star-citizen.wiki/missions/suit-up-take-off",
+          "task_id": "eae3334f-310a-4213-88e5-b84d248cc083",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Palatino Helmet Mark I",
+      "uuid": "bd63d750-e7ba-4670-8948-1d89fbe633bb",
+      "slug": "palatino-helmet-mark-i",
+      "local_slug": "palatino-helmet-mark-i-b6a38b602c",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "测试护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/test-armor",
+          "task_id": "318bc17e-1b97-4ba5-a527-0c81076ef811",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Palatino Arms Mark I",
+      "uuid": "e0d886f5-a721-4f1d-ae5a-ac8d14d2415c",
+      "slug": "palatino-arms-mark-i",
+      "local_slug": "palatino-arms-mark-i-f33f139067",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "测试护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/test-armor",
+          "task_id": "318bc17e-1b97-4ba5-a527-0c81076ef811",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Palatino Legs Mark I",
+      "uuid": "fe1f3199-6680-4929-b511-7a85dc73437f",
+      "slug": "palatino-legs-mark-i",
+      "local_slug": "palatino-legs-mark-i-8de9d4f765",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "测试护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/test-armor",
+          "task_id": "318bc17e-1b97-4ba5-a527-0c81076ef811",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Palatino Core Mark I",
+      "uuid": "1458af3d-cdbd-4ad0-862c-e2bc0de06958",
+      "slug": "palatino-core-mark-i",
+      "local_slug": "palatino-core-mark-i-7217569082",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "测试护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/test-armor",
+          "task_id": "318bc17e-1b97-4ba5-a527-0c81076ef811",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Palatino Backpack Mark I",
+      "uuid": "877290d3-a275-414f-9eb1-7d2fce3c4fdb",
+      "slug": "palatino-backpack-mark-i",
+      "local_slug": "palatino-backpack-mark-i-bd46e59bf6",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "测试护甲",
+          "source_url": "https://api.star-citizen.wiki/missions/test-armor",
+          "task_id": "318bc17e-1b97-4ba5-a527-0c81076ef811",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Vendetta \"Snow Camo\" HMG",
+      "uuid": "2445465a-d906-4e06-9a02-7eaead122bf7",
+      "slug": "vendetta-snow-camo-hmg",
+      "local_slug": "vendetta-snow-camo-hmg-26addea73e",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "重火力机枪",
+          "source_url": "https://api.star-citizen.wiki/missions/too-much-gun",
+          "task_id": "a026b45d-6726-4a86-898c-e0207f2880c4",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Vendetta HMG Magazine (1000 Cap)",
+      "uuid": "b601c979-1a7e-41a9-b4f4-7e74d954d186",
+      "slug": "vendetta-hmg-magazine-1000-cap",
+      "local_slug": "vendetta-hmg-magazine-1000-cap--e53f12281f",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "重火力机枪",
+          "source_url": "https://api.star-citizen.wiki/missions/too-much-gun",
+          "task_id": "a026b45d-6726-4a86-898c-e0207f2880c4",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2951 Hat Blue",
+      "uuid": "1e8c8486-7a7e-433a-9c44-81e10f611370",
+      "slug": "iae-2951-hat-blue",
+      "local_slug": "iae-2951-hat-blue-ca3c4c0507",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2951 T-Shirt Blue",
+      "uuid": "d01bb888-e787-463a-8d9c-68fcaae49826",
+      "slug": "iae-2951-t-shirt-blue",
+      "local_slug": "iae-2951-t-shirt-blue-ec5ae65fc3",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2951 T-Shirt White",
+      "uuid": "71bdf45a-a250-4417-85c0-634185808d6a",
+      "slug": "iae-2951-t-shirt-white",
+      "local_slug": "iae-2951-t-shirt-white-968d0656a5",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 1,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 1,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2951 Hat White",
+      "uuid": "61877a59-553f-495e-84a2-9655bcdd5a46",
+      "slug": "iae-2951-hat-white",
+      "local_slug": "iae-2951-hat-white-e7a7de222e",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 1,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 1,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2951 Hat Blue",
+      "uuid": "f83214d0-3abf-4f1f-98ef-0e53ec30fcb3",
+      "slug": "iae-2951-hat-blue-2",
+      "local_slug": "iae-2951-hat-blue-e06090afe9",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 2,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 2,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2952 T-shirt Black",
+      "uuid": "934b6be5-af09-41bc-a804-c0857200548e",
+      "slug": "iae-2952-t-shirt-black",
+      "local_slug": "iae-2952-t-shirt-black-98fac76a9f",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 2,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 2,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2952 T-shirt Red",
+      "uuid": "5d09f182-57a0-456f-a263-36634d76744d",
+      "slug": "iae-2952-t-shirt-red",
+      "local_slug": "iae-2952-t-shirt-red-a98407422d",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 3,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 3,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2952 Hat Red",
+      "uuid": "850439d1-2689-44d0-872f-86e06d437ff9",
+      "slug": "iae-2952-hat-red",
+      "local_slug": "iae-2952-hat-red-75c6e121aa",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 3,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 3,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2953 Hat Purple",
+      "uuid": "46f648b2-d6a2-4c9c-82a4-9dd1ee5f516b",
+      "slug": "iae-2953-hat-purple",
+      "local_slug": "iae-2953-hat-purple-fc80e856be",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 4,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 4,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2953 Shirt Purple",
+      "uuid": "45823952-1cad-458f-a8a3-02cb83ad548d",
+      "slug": "iae-2953-shirt-purple",
+      "local_slug": "iae-2953-shirt-purple-88837f8b10",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 4,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 4,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2953 Shirt White",
+      "uuid": "13f24921-b9c2-4d3d-9231-86e97bd95c01",
+      "slug": "iae-2953-shirt-white",
+      "local_slug": "iae-2953-shirt-white-7d64050648",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 5,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 5,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2953 Hat White",
+      "uuid": "0d385856-b8fc-46b7-b0e6-4a242c7c9c67",
+      "slug": "iae-2953-hat-white",
+      "local_slug": "iae-2953-hat-white-7d6181048f",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 5,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 5,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2954 T-Shirt Purple",
+      "uuid": "437d5974-713c-4384-bafd-8b2149f727ea",
+      "slug": "iae-2954-t-shirt-purple",
+      "local_slug": "iae-2954-t-shirt-purple-28d07d84c1",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 6,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 6,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2954 Hat Purple",
+      "uuid": "29a75b64-4a86-423c-98e8-feccd35e6809",
+      "slug": "iae-2954-hat-purple-3",
+      "local_slug": "iae-2954-hat-purple-077694531a",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 6,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 6,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2954 T-Shirt White",
+      "uuid": "d6807e5b-232a-4974-af0c-038499f96977",
+      "slug": "iae-2954-t-shirt-white-3",
+      "local_slug": "iae-2954-t-shirt-white-10e4102116",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 7,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 8,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 7,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 8,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "IAE 2954 Hat White",
+      "uuid": "26887e82-4683-4ef2-b7e7-9e308911b069",
+      "slug": "iae-2954-hat-white",
+      "local_slug": "iae-2954-hat-white-c31a7fddfb",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 7,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 8,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 7,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 8,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Coda \"Ascension\" Pistol",
+      "uuid": "1c3b19d9-6e60-4ec6-8fe2-968079e6edbc",
+      "slug": "coda-ascension-pistol",
+      "local_slug": "coda-ascension-pistol-c4acf28d30",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 9,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 9,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Coda Pistol Magazine (6 cap)",
+      "uuid": "90b873da-1d15-48ba-86f5-f5633e958c33",
+      "slug": "coda-pistol-magazine-6-cap",
+      "local_slug": "coda-pistol-magazine-6-cap--a2e4530960",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 9,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 9,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Karna \"Ascension\" Rifle",
+      "uuid": "ddda1704-45d6-4db8-8e66-4cbb588dfdbe",
+      "slug": "karna-ascension-rifle",
+      "local_slug": "karna-ascension-rifle-d9837c62d0",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 10,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 10,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Karna Rifle Battery (35 cap)",
+      "uuid": "91cfb7dc-660b-4505-b86a-6028c9a3f54d",
+      "slug": "karna-rifle-battery-35-cap",
+      "local_slug": "karna-rifle-battery-35-cap--8dade9a482",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 10,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 10,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Demeco \"Red Alert\" LMG",
+      "uuid": "78300945-3145-4747-9b71-893a37152048",
+      "slug": "demeco-red-alert-lmg",
+      "local_slug": "demeco-red-alert-lmg-5c64eae8fb",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 11,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 11,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Demeco LMG Battery (100 cap)",
+      "uuid": "b62224ba-5c56-4306-857a-70de7d570767",
+      "slug": "demeco-lmg-battery-100-cap",
+      "local_slug": "demeco-lmg-battery-100-cap--81bc1464bf",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 11,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 11,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Gallant \"Red Alert\" Rifle",
+      "uuid": "4a1b92d4-103b-42b5-97b1-8dee5479e770",
+      "slug": "gallant-red-alert-rifle",
+      "local_slug": "gallant-red-alert-rifle-5094ce3f50",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 12,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 12,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Gallant Rifle Battery (45 cap)",
+      "uuid": "0988e9ce-5f5d-4eb8-83a7-dc70f187579d",
+      "slug": "gallant-rifle-battery-45-cap",
+      "local_slug": "gallant-rifle-battery-45-cap--bbacf3b38b",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 12,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 12,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Ravager-212 \"Red Alert\" Twin Shotgun",
+      "uuid": "ab479579-efda-45e3-b2f5-a08650708cf7",
+      "slug": "ravager-212-red-alert-twin-shotgun",
+      "local_slug": "ravager-212-red-alert-twin-shotgun-e4459cf734",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 13,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 13,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Ravager-212 Twin Shotgun Magazine (16 cap)",
+      "uuid": "3326f182-d089-45d5-b090-f438d6f65f17",
+      "slug": "ravager-212-twin-shotgun-magazine-16-cap",
+      "local_slug": "ravager-212-twin-shotgun-magazine-16-cap--1f703a91aa",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 13,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 13,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "P8-SC \"Red Alert\" SMG",
+      "uuid": "7a81b598-ce83-44e0-88f9-482e528c3747",
+      "slug": "p8-sc-red-alert-smg",
+      "local_slug": "p8-sc-red-alert-smg-917b89c51d",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 14,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 14,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "P8-SC SMG Magazine (45 cap)",
+      "uuid": "90adb28a-049e-4357-8000-a4bb75bb7f6f",
+      "slug": "p8-sc-smg-magazine-45-cap",
+      "local_slug": "p8-sc-smg-magazine-45-cap--80380e5abf",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 14,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 14,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "A03 \"Red Alert\" Sniper Rifle",
+      "uuid": "89a070b3-4abc-466e-915c-55a6bd2fd441",
+      "slug": "a03-red-alert-sniper-rifle",
+      "local_slug": "a03-red-alert-sniper-rifle-d94a13ae5a",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 15,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 15,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "A03 Sniper Rifle Magazine (15 cap)",
+      "uuid": "c12a76b1-80b2-4db5-9648-20a1cd0f4d67",
+      "slug": "a03-sniper-rifle-magazine-15-cap",
+      "local_slug": "a03-sniper-rifle-magazine-15-cap--a7f237e0b7",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 15,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 15,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Citrus Beef Burrito",
+      "uuid": "1dfebe81-c6b7-4102-9b5e-0ebe2faa44d3",
+      "slug": "citrus-beef-burrito",
+      "local_slug": "citrus-beef-burrito-5e4f02b72c",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 16,
+          "group_weight": 0,
+          "amount": 69,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 16,
+          "group_weight": 0,
+          "amount": 69,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Snaggle Stick (Smoke Daddy)",
+      "uuid": "99123640-9527-46f6-8fb2-e7eaf2e60a42",
+      "slug": "snaggle-stick-smoke-daddy",
+      "local_slug": "snaggle-stick-smoke-daddy--e2a7642e2e",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "非常饿",
+          "source_url": "https://api.star-citizen.wiki/missions/very-hungry",
+          "task_id": "2597ef18-f1d5-4d97-bba4-8b6f900ded50",
+          "group_index": 17,
+          "group_weight": 0,
+          "amount": 420,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        },
+        {
+          "type": "exchange",
+          "label": "维克洛来到星系",
+          "source_url": "https://api.star-citizen.wiki/missions/wikelo-arrive-to-system",
+          "task_id": "028d7a46-bd97-4e32-a5bf-0b1775f05e1c",
+          "group_index": 17,
+          "group_weight": 0,
+          "amount": 420,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Fresnel \"Yormandi\" Energy LMG",
+      "uuid": "1e860b7b-cfcc-4b94-9e87-f4052a5f68f6",
+      "slug": "fresnel-yormandi-energy-lmg",
+      "local_slug": "fresnel-yormandi-energy-lmg-b343d622b2",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "约曼迪机枪",
+          "source_url": "https://api.star-citizen.wiki/missions/yormandi-gun",
+          "task_id": "8df7d9a9-c887-4302-b93c-863788bdca01",
+          "group_index": 0,
+          "group_weight": null,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Killshot \"Dominion Camo\" Rifle",
+      "uuid": "0eec337e-d8e4-402c-98dd-c7c16bea2e1d",
+      "slug": "killshot-dominion-camo-rifle",
+      "local_slug": "killshot-dominion-camo-rifle-61aa4a615a",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "你的最佳一击",
+          "source_url": "https://api.star-citizen.wiki/missions/your-best-shot",
+          "task_id": "dcc744eb-e9c5-4364-a1d2-9b39864baecf",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 1,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "Killshot Rifle Magazine (45 Cap)",
+      "uuid": "c40b7e8e-0f04-43d7-ac3a-7ffb8df071d8",
+      "slug": "killshot-rifle-magazine-45-cap",
+      "local_slug": "killshot-rifle-magazine-45-cap--a3da384993",
+      "methods": [
+        {
+          "type": "exchange",
+          "label": "你的最佳一击",
+          "source_url": "https://api.star-citizen.wiki/missions/your-best-shot",
+          "task_id": "dcc744eb-e9c5-4364-a1d2-9b39864baecf",
+          "group_index": 0,
+          "group_weight": 1,
+          "amount": 20,
+          "evidence_field": "reward_groups[].items[].uuid",
+          "version": "4.10.2-LIVE.12881860",
+          "note": "结构化任务实物奖励，UUID精确匹配；维克洛属于交付交换。不同组不保证同时取得，未知权重不补概率。",
+          "checked_at": "2026-10-26"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "checked_at": "2026-10-26",
+    "before_rows": 229,
+    "after_rows": 229,
+    "added_methods": 0,
+    "total_methods": 296,
+    "unmatched_names": [],
+    "method_types": {
+      "mission_reward": 5,
+      "loot": 4,
+      "currency_issue": 1,
+      "exchange": 147,
+      "contract_loot": 2,
+      "harvest": 11,
+      "mining": 106,
+      "site_loot": 16,
+      "npc_loot": 4
+    },
+    "gaps": [
+      "公开物品API及本地12617件物品原始数据无loot_locations/loot_tables字段；is_lootable不能作为具体场景或容器证据。",
+      "争夺区通用的Grade-A/Grade-B奖励说明不能确定某个组件UUID，未批量猜测组件来源。",
+      "声望解锁合约与达到声望后自动发放物品是不同机制；本批没有可核实的自动声望物品UUID，不伪造reputation_reward。",
+      "大部分地面POI没有逐物品固定掉落清单；未把可拾取装备全部归入地面站点。",
+      "蓝图解锁奖励不等于任务直接奖励制造产物，本扩展不作这种转换。"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "checkedOn": "2026-11-05",
+  "ship": {
+    "id": "liberator",
+    "name": "Liberator",
+    "permalink": "liberator-20c9f67a25",
+    "dimensionsM": {
+      "width": 67,
+      "length": 119,
+      "height": 25
+    },
+    "status": "in-concept"
+  },
+  "source": {
+    "filename": "Anvil-Lib.ctm",
+    "sha256": "2fce1f569a2d60d538ad2aa5e678ebeecff05a30402a7530b9a5586dfd2ac4ce",
+    "bytes": 5241761,
+    "kind": "user-provided-ctm",
+    "sameBytesAsPreviousCachedSource": true
+  },
+  "output": {
+    "path": "public/models/liberator.glb",
+    "sha256": "1e80dcdb12fc8392a521ac885c5f753e55439d7eb203cd71d9aa59ade392e9ea",
+    "bytes": 50211280,
+    "vertices": 1057185,
+    "triangles": 2069798,
+    "embeddedOnly": true,
+    "externalTextures": 0
+  },
+  "geometry": {
+    "axisOrder": [
+      0,
+      1,
+      2
+    ],
+    "bounds": {
+      "min": [
+        -3342.78271484375,
+        -1257.4833984375,
+        -5913.033203125
+      ],
+      "max": [
+        3345.306640625,
+        1262.4217529296875,
+        5916.51904296875
+      ]
+    },
+    "finitePositions": true,
+    "finiteUnitNormals": true,
+    "validIndexRange": true,
+    "zeroAreaSourceTriangles": 20761,
+    "zeroNormalFallbackVertices": 1517,
+    "positionsAndIndicesIdenticalToPreviousModel": true,
+    "previousModelSha256": "6ad4ba4d4cd587e940a44d852113c749d05a97a86ad0c99d8183060723023c20"
+  },
+  "scope": "用户提供的解放者概念外形。与之前缓存源为同一几何，无精度提升声明。沿用资料目录的规划尺寸；不代表4.10实机、内舱、碰撞或货格数据。"
+}

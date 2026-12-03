@@ -1,0 +1,54 @@
+{
+  "selected": [
+    365,
+    364,
+    363,
+    362,
+    361,
+    360,
+    359,
+    358,
+    357,
+    356,
+    355,
+    354,
+    353,
+    351,
+    350,
+    349,
+    348,
+    345,
+    340,
+    332,
+    320,
+    300,
+    280,
+    260
+  ],
+  "scenes": {
+    "home": 356,
+    "fleet": 348,
+    "library": 358,
+    "industry": 362,
+    "ccu": 349,
+    "sandbox": 363,
+    "photography": 280,
+    "creators": 300
+  },
+  "feature": {
+    "cover": 353,
+    "pair": [
+      356,
+      357
+    ],
+    "exhibition_cover": 280
+  },
+  "include_all": true,
+  "rotation": {
+    "interval_ms": 24000,
+    "transition_ms": 2200,
+    "min_width": 1000,
+    "min_ratio": 1.35,
+    "max_ratio": 4.2
+  }
+}

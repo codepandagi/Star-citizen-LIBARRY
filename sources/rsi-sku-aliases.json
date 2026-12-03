@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-10-24",
+  "data": [
+    {
+      "alias": "Sabre Firebird Imperator Subscribers Edition",
+      "ship": "Sabre Firebird",
+      "cig_upgrade_sku": 18854,
+      "msrp": 185,
+      "source": "当前已存档车辆原始 purchase/upgrade_api SKU 映射",
+      "source_url": "https://api.star-citizen.wiki/vehicles/aegs-sabre-firebird?version=4.10.1-LIVE.12660092",
+      "official_context": "https://robertsspaceindustries.com/en/comm-link/transmission/20913-January-2026-Subscriber-Promotions",
+      "policy": "仅型号精确对应；保留订阅者 SKU 原文，不推断 WB、保险或当前在售。"
+    }
+  ]
+}

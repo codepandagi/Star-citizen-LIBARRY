@@ -1,0 +1,314 @@
+{
+  "checked_at": "2026-11-14T03:42:30.669Z",
+  "reduction": "FleetYards flight_holo_lite decoded and simplified with Meshoptimizer 1.3.0, preserving material and node identities, original pose and normals; re-encoded with Draco 1.5.7 (position 17 bits, normal 12 bits). No added geometry.",
+  "models": [
+    {
+      "id": "galaxy",
+      "path": "public/models/galaxy-fleetyards-20261113.glb",
+      "sha256": "7460dcabeabbccd8bce5a32aed2c44c1b8375d80967b60d9b4c591782f810c86",
+      "bytes": 2597272,
+      "triangles": 459154,
+      "geometry": [
+        {
+          "name": "RSI_Galaxy_body",
+          "sourceVertices": 2349837,
+          "sourceTriangles": 1999543,
+          "nonzeroTriangles": 1873180,
+          "outputVertices": 659836,
+          "outputTriangles": 449761,
+          "sourceBounds": {
+            "min": [
+              -31.246244430541992,
+              -9.205596923828125,
+              -67.37655639648438
+            ],
+            "max": [
+              31.247018814086914,
+              11.588932037353516,
+              52.411338806152344
+            ]
+          },
+          "outputBounds": {
+            "min": [
+              -31.238933563232422,
+              -9.205596923828125,
+              -67.37655639648438
+            ],
+            "max": [
+              31.247337341308594,
+              11.588735580444336,
+              52.411338806152344
+            ]
+          },
+          "boundsDeltaMeters": 0.0073108673095703125,
+          "simplificationErrorMeters": 0.037185562534443495
+        },
+        {
+          "name": "RSI_Galaxy_window",
+          "sourceVertices": 8733,
+          "sourceTriangles": 10577,
+          "nonzeroTriangles": 9393,
+          "outputVertices": 7920,
+          "outputTriangles": 9393,
+          "sourceBounds": {
+            "min": [
+              -16.40511703491211,
+              -3.0521399974823,
+              -34.803836822509766
+            ],
+            "max": [
+              16.342357635498047,
+              7.019862174987793,
+              33.073421478271484
+            ]
+          },
+          "outputBounds": {
+            "min": [
+              -16.40511703491211,
+              -3.0521399974823,
+              -34.803836822509766
+            ],
+            "max": [
+              16.342159271240234,
+              7.019842147827148,
+              33.073421478271484
+            ]
+          },
+          "boundsDeltaMeters": 0.0001983642578125,
+          "simplificationErrorMeters": 0
+        }
+      ]
+    },
+    {
+      "id": "liberator",
+      "path": "public/models/liberator-fleetyards-20261113.glb",
+      "sha256": "971b38aac342b07be81f7d14fb0218d46dc8dd4cfc3cc9f7fb74fdba2cccbf28",
+      "bytes": 2617112,
+      "triangles": 457629,
+      "geometry": [
+        {
+          "name": "ANVL_Liberator_body",
+          "sourceVertices": 1928500,
+          "sourceTriangles": 1598580,
+          "nonzeroTriangles": 1508784,
+          "outputVertices": 695554,
+          "outputTriangles": 449554,
+          "sourceBounds": {
+            "min": [
+              -34.39200210571289,
+              -11.430166244506836,
+              -62.63673782348633
+            ],
+            "max": [
+              34.39425277709961,
+              12.776451110839844,
+              60.75374221801758
+            ]
+          },
+          "outputBounds": {
+            "min": [
+              -34.39200210571289,
+              -11.430166244506836,
+              -62.63673782348633
+            ],
+            "max": [
+              34.394344329833984,
+              12.76856803894043,
+              60.75374221801758
+            ]
+          },
+          "boundsDeltaMeters": 0.007883071899414062,
+          "simplificationErrorMeters": 0.03969135313505556
+        },
+        {
+          "name": "ANVL_Liberator_window",
+          "sourceVertices": 6430,
+          "sourceTriangles": 8778,
+          "nonzeroTriangles": 8075,
+          "outputVertices": 6264,
+          "outputTriangles": 8075,
+          "sourceBounds": {
+            "min": [
+              -22.483213424682617,
+              -10.169462203979492,
+              -56.913734436035156
+            ],
+            "max": [
+              25.91008949279785,
+              12.317350387573242,
+              27.08112335205078
+            ]
+          },
+          "outputBounds": {
+            "min": [
+              -22.483213424682617,
+              -10.169462203979492,
+              -56.913734436035156
+            ],
+            "max": [
+              25.910066604614258,
+              12.31743049621582,
+              27.08112335205078
+            ]
+          },
+          "boundsDeltaMeters": 0.000080108642578125,
+          "simplificationErrorMeters": 0
+        }
+      ]
+    },
+    {
+      "id": "skylark",
+      "path": "public/models/skylark-fleetyards-20261113.glb",
+      "sha256": "639512fdc133f82ee02e2ecfdf232b4a3014523f83371440067aa9fbcc5718d9",
+      "bytes": 1385076,
+      "triangles": 324441,
+      "geometry": [
+        {
+          "name": "RSI_Skylark_body",
+          "sourceVertices": 403860,
+          "sourceTriangles": 324079,
+          "nonzeroTriangles": 323985,
+          "outputVertices": 403753,
+          "outputTriangles": 323985,
+          "sourceBounds": {
+            "min": [
+              -3.0362982749938965,
+              -1.7417329549789429,
+              -4.038662910461426
+            ],
+            "max": [
+              3.0364842414855957,
+              0.9727367162704468,
+              2.7841596603393555
+            ]
+          },
+          "outputBounds": {
+            "min": [
+              -3.0362982749938965,
+              -1.7417329549789429,
+              -4.038662910461426
+            ],
+            "max": [
+              3.0364723205566406,
+              0.9727479219436646,
+              2.7841596603393555
+            ]
+          },
+          "boundsDeltaMeters": 0.000011920928955078125,
+          "simplificationErrorMeters": 0
+        },
+        {
+          "name": "RSI_Skylark_window",
+          "sourceVertices": 606,
+          "sourceTriangles": 456,
+          "nonzeroTriangles": 456,
+          "outputVertices": 606,
+          "outputTriangles": 456,
+          "sourceBounds": {
+            "min": [
+              -3.049635648727417,
+              -0.7553668022155762,
+              -3.299166440963745
+            ],
+            "max": [
+              3.049654245376587,
+              0.5480339527130127,
+              2.0060207843780518
+            ]
+          },
+          "outputBounds": {
+            "min": [
+              -3.049635648727417,
+              -0.7553668022155762,
+              -3.299166440963745
+            ],
+            "max": [
+              3.049654245376587,
+              0.5480108261108398,
+              2.006016969680786
+            ]
+          },
+          "boundsDeltaMeters": 0.000023126602172851562,
+          "simplificationErrorMeters": 0
+        }
+      ]
+    },
+    {
+      "id": "m80",
+      "path": "public/models/m80-fleetyards-20261113.glb",
+      "sha256": "0a3a78b7fdbd9aee457a3110f300a3ce8007f5ffbbeb6219fbaecea4c38ea4eb",
+      "bytes": 1956884,
+      "triangles": 463058,
+      "geometry": [
+        {
+          "name": "ORIG_m80_body",
+          "sourceVertices": 744596,
+          "sourceTriangles": 784033,
+          "nonzeroTriangles": 776764,
+          "outputVertices": 506034,
+          "outputTriangles": 449833,
+          "sourceBounds": {
+            "min": [
+              -8.782292366027832,
+              -2.4645962715148926,
+              -15.884604454040527
+            ],
+            "max": [
+              8.802119255065918,
+              2.60404634475708,
+              16.029144287109375
+            ]
+          },
+          "outputBounds": {
+            "min": [
+              -8.782292366027832,
+              -2.4645962715148926,
+              -15.884604454040527
+            ],
+            "max": [
+              8.802155494689941,
+              2.6040196418762207,
+              16.029144287109375
+            ]
+          },
+          "boundsDeltaMeters": 0.0000362396240234375,
+          "simplificationErrorMeters": 0.00315584433303151
+        },
+        {
+          "name": "ORIG_m80_window",
+          "sourceVertices": 10031,
+          "sourceTriangles": 13225,
+          "nonzeroTriangles": 13225,
+          "outputVertices": 10035,
+          "outputTriangles": 13225,
+          "sourceBounds": {
+            "min": [
+              -2.5113096237182617,
+              -0.3337385654449463,
+              -11.782804489135742
+            ],
+            "max": [
+              2.5109429359436035,
+              2.38431978225708,
+              1.4859533309936523
+            ]
+          },
+          "outputBounds": {
+            "min": [
+              -2.5113096237182617,
+              -0.3337385654449463,
+              -11.782804489135742
+            ],
+            "max": [
+              2.5109786987304688,
+              2.3842759132385254,
+              1.4859533309936523
+            ]
+          },
+          "boundsDeltaMeters": 0.0000438690185546875,
+          "simplificationErrorMeters": 0
+        }
+      ]
+    }
+  ]
+}

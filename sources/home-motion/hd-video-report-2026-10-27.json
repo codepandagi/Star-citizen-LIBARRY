@@ -1,0 +1,80 @@
+[
+  {
+    "id": "rsi-3899203",
+    "url": "https://media.robertsspaceindustries.com/fqahewf3l5px8/mp4_1920.mp4",
+    "name": "Day of the Vara 2956",
+    "tracks": [
+      [
+        1920.0,
+        1080.0
+      ]
+    ],
+    "bytes": 32219003,
+    "src": "/hero-media/rsi-38992031920.mp4"
+  },
+  {
+    "id": "rsi-3895272",
+    "url": "https://media.robertsspaceindustries.com/wx96iv38alexc/mp4_1920.mp4",
+    "name": "RSI Constellation Mk V Centaurus",
+    "tracks": [
+      [
+        1920.0,
+        1080.0
+      ]
+    ],
+    "bytes": 14158929,
+    "src": "/hero-media/rsi-38952721920.mp4"
+  },
+  {
+    "id": "rsi-3893732",
+    "url": "https://media.robertsspaceindustries.com/l5dxhevtkt934/mp4_1920.mp4",
+    "name": "Runic Store Bundle",
+    "tracks": [
+      [
+        1920.0,
+        1080.0
+      ]
+    ],
+    "bytes": 25261379,
+    "src": "/hero-media/rsi-38937321920.mp4"
+  },
+  {
+    "id": "rsi-3891257",
+    "url": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/mp4_1920.mp4",
+    "name": "RSI Discovery Month",
+    "tracks": [
+      [
+        1920.0,
+        1080.0
+      ]
+    ],
+    "bytes": 25926183,
+    "src": "/hero-media/rsi-38912571920.mp4"
+  },
+  {
+    "id": "rsi-3891267",
+    "url": "https://media.robertsspaceindustries.com/oy8enyvm899eo/mp4_1920.mp4",
+    "name": "RSI Constellation Mk IV Celebration",
+    "tracks": [
+      [
+        1920.0,
+        1080.0
+      ]
+    ],
+    "bytes": 24931030,
+    "src": "/hero-media/rsi-38912671920.mp4"
+  },
+  {
+    "id": "rsi-3872120",
+    "url": "https://media.robertsspaceindustries.com/5enjla0ebn3js/mp4_1920.mp4",
+    "name": "Alpha 4.10: Siege of Orison",
+    "tracks": [
+      [
+        1920.0,
+        1080.0
+      ]
+    ],
+    "bytes": 18432447,
+    "src": "/hero-media/rsi-38721201920.mp4"
+  }
+]

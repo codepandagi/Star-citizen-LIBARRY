@@ -1,0 +1,89 @@
+
+Build Info
+Long Term Persistence: 
+LTP Preserved
+Starting aUEC: 
+20,000
+New Missions: Supporting Recco Battaglia Contracts
+Implementing a new set of repeatable missions from Recco Battaglia, an independent mining logistics coordinator based in Levski. Take on a variety of contracts including prospecting, mining, recovery, salvage, investigations, ship reclamation, and more, while building your reputation with Recco to unlock additional opportunities in Alpha 4.9 and beyond. Contracts can be accepted through your mobiGlas.
+// Rewards
+Mission reputation rewards include exclusive blueprints for People's Alliance armor pieces and Klescher Laser Repeater weapon components as well as unique variants of the Drake Golem, MISC Prospector, and Argo MOLE delivered to your home location at higher reputation tiers.
+Ordnance Cargo Holder
+Missiles and torpedoes placed on a cargo grid will now display a bounding box frame around them, making it easy to adjust placement, stack, and see the footprint each piece of ordnance occupies. The frame is visible anywhere a cargo grid appears, including ship interiors and freight elevators. When snapping ordnance into position, both the missile/torp and its frame are now shown in the hologram placement preview, and players can choose which direction the ordnance snaps before confirming placement.
+Freight Elevator Kiosk Updates
+The Local and External toggle buttons in the Freight Elevator Kiosk have been replaced with a single "Show External" checkbox, making it easier to switch between viewing items stored locally in your hangar and items stored in external warehouses.
+The Claim button now displays a tooltip when it cannot be used, explaining the reason. Possible states include insufficient funds, too many items selected, items currently on cooldown, or no items selected.
+The message displayed when a cargo transfer only partially completes has been updated to more clearly communicate what happened. When the elevator platform cannot accommodate all selected items, it will transfer as many as it can fit and leave the remainder in the warehouse. The updated message now reflects this, and the button to dismiss the popup now correctly closes it.
+General Ship Combat Mission Updates
+With the addition of armor on ships into the game, we have rebalanced the entire ship roster for missions and are working on going through all combat missions and making adjustments and tweaks. No more Industrial ships should spawn in combat missions unless explicitly told to spawn. Rebalanced all the Defend Ship missions to spawn a lower class attacker on the ship to defend to give players more of a fair opportunity to save the ships
+Additional Gameplay Updates
+Experimental Scanning Updates have been put into 4.9 that will allow easier scanning of materials throughout the PU. We will be monitoring LIVE to make sure this update isn't having any negative effects on stability.
+Ship mining laser power has been increased across the board by about 20%
+Added Behring CQ7 Bullpup Rifle and ammo to shops across multiple locations
+Tractor beams can now be used inside armistice zones at Distribution Centers
+Ship Attenuation and Flyby Audio playback rules adjusted across all ships for better audio falloff at range along with flyby audio mix polish
+Grenade HUD Markers: Live grenades will now display a warning marker on the HUD
+Bombing Run Missions: Bombing Run missions are now regional and will only appear in the area of space where the mission takes place, rather than being visible system-wide
+Named waypoints added to key locations across Nyx
+Nyx Resource Distribution: Common resource distribution adjusted at Glacium and Keeger HPP locations in Nyx
+Destroy Satellite Missions: Missions are now regional, preventing players from seeing and accepting satellite missions across all of Stanton
+Salvage mission unlock chain implemented for Adagio paid salvage contracts
+Commodity kiosks removed from Dumper's Depot and Platinum Bay and replaced with item kiosks.
+Jump drives added to Dumper's Depot Area18 shelving
+Food and drink added to Dumper's Depot inventory
+Additional shop kiosks added to New Deal ship dealership in Lorville
+Vehicle Combat Hit Markers
+Ships now provide visual and audio feedback on your reticle each time a shot connects, telling you exactly what your weapons are doing to a target in real time. Previously, ship combat provided no meaningful feedback on how shots were having an effect. Hit markers now change state based on the result of each shot, with a distinct audio cue for each outcome.
+// Hit Marker States
+No Damage / Deflected:
+ your shot reached the target but was deflected by the armor and dealt no damage
+Shield Hit:
+ your shot connected with an active shield
+Armor Hit:
+ your shot damaged the armor layer
+Hull Hit:
+ your shot reached the hull, either by penetrating through armor or because the armor was already depleted
+Component Hit:
+ your shot struck an internal component such as a power plant, cooler, or weapon
+Component Destroyed:
+ your shot destroyed an internal component
+// Audio
+Each hit marker state is accompanied by a distinct audio cue, allowing pilots to assess shot results by ear without watching the reticle closely. After director feedback, the initial six-layer audio palette was refined down to three core layers for clarity: Armor Hit, Component Hit, and Component Destroyed. The hit marker audio has been fully decoupled from the legacy Ships Computer audio system and replaced with a new, higher-fidelity sound palette built specifically for combat feedback.
+Vehicle Weapon Rebalance
+ We have done a balance pass on Ballistic Repeater weapons to greatly reduce their damage.
+BEHR Ballistic Cannon S4: damage increased from 325 to 1090 physical per shot. armor penetration distance reduced, and fire rate delay increased.
+  BEHR Ballistic Gatling S5: damage reduced from 126.5 to 102.5 physical per shot
+  Esperia Deadbolt Cannon S4: damage reduced from 683.1 to 610 physical per shot
+  Esperia Deadbolt Cannon S5: damage reduced from 1024.2 to 950 physical per shot
+  Vanduul Plasma Cannon S5: damage reduced from 1000 to 970 energy per shot
+Additional Ship Updates
+Vanduul shields updated with improved glow and hexagon visual effects
+Capital ships can now access hangar services when any portion of the ship overlaps a servicing zone, rather than requiring the ship's center pivot point to be fully inside the zone.
+New Player Hairstyles
+Implementing two new hairstyles, along with an update to one hairstyle to bring it up to current quality standards.
+Juvenile and Adult Valakkar Behavior Updates
+Updates to Valakar behaviors have been made to further distinguish types as well as fix issues previously encountered. Sentry Valakkars will not Bite and will instead hide if you get too close. Mobile Valakkars will move in combat to chase you down or reposition. Juvenile Valakkars now have a Bite Attack. Ensured that Valakkars always have a purpose in being above ground (reduces idle wiggling). Fixed bugs with some Valakkar attacks not doing damage.
+New FPS Weapon: Behring "CQ7" Bullpup Rifle
+Design Notes from Zac: After a year of very interesting sci-fi weapons (and some very rusty ones), we heard a lot of feedback of wanting a nice standard lower RPM rifle to be added into the mix. So what better missing 'standard' than a bullpup? that and the amount of times I got sent the old concept art for the behring bullpup on spectrum over my time working here, I knew it had to be this.
+To make this stand out this weapon has a nice sharp TTK for a rifle but having a consistent and followable Y recoil shaped pattern, to those who learn it will be able to consistent land shots on target, Behring weapons typically always have very consistent and readable recoil and this weapon is no different, having a bit of 'bite' to its power but still in the 'feels smooth to use' that you expect from behring. Overall this is a great, all rounder daily driver type of rifle that won't let you down.
+The weapon can be found in Ship In Distress missions as well as Moraine Data Retrieval and Moraine Movements both take you to the base where you can find the QB7.
+  Weight: Average
+  Firemodes: Automatic / Burst
+  Damage: 16.5
+  Projectile Velocity: 550
+  Aim down Sight Time: 0.25
+  RPM: 650
+  Mag size: 40
+New FPS Clothing: Bellator Combat Suit
+A new tailored civilian suit is now available in the Persistent Universe, inspired by the refined but dangerous look of high-end professional clothing. Despite its formal appearance, the suit consisting of a jacket, trousers, dress shirt, and shoes, provides a small degree of damage mitigation and weapon attachments not found in standard civilian clothing, making it a practical choice for players who want to blend in without going completely unprotected.
+The jacket features 2 magazine slots and 1 stocked weapon slot. The stocked weapon remains visible on the outside of the jacket at all times. A sidearm and knife can each be carried concealed, becoming hidden when the matching jacket is worn. The trousers include 2 medpen slots and a knife slot.
+Flyby Audio Updates
+Ship flyby audio has been overhauled in 4.9.0. The audio that plays when a ship passes near you or another vessel is now driven by a new procedural system that triggers consistently and with better audio attenuation, addressing a long-standing issue where flyby sounds would fail to play or fall silent.
+Virtual Reality Updates (Experimental)
+  Stereo cursor is now fully body-aligned and no longer shifts position when affected by external forces such as water, elevators, or trains
+  Fixed stereo cursor being invisible when hovering over radar UI elements
+  Fixed a performance issue caused by an optimization that was submitted in a previous PTU build
+Abandoned Vehicle Cleanup Updates
+Added updated cleanup code for abandoned ships around locations in the PU. This new code adds ship cleanup rules that will cleanup ships in an abandoned state after 5 hours to better reduce ship clutter around high impact locations. This code will affect all major landing zones and space stations in Stanton and Nyx, as well as Grim Hex, Levski, and other social stations across Nyx.
+Additional Tech Updates
+Updates to ASOP terminal code to help ships that are currently spawning in transit to a pad to now correctly suppress the claim button, preventing a false claimable state during delivery. Further update have also been done to make it so the terminal can now correctly query vehicles stored in hangar inventory, preventing incorrect "Claim only" status on stored ships

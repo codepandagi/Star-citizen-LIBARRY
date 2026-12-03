@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "version": "4.10.3-LIVE.13165946",
+  "checked_at": "2026-11-14T05:30:01.533Z",
+  "last_success_at": "2026-11-14T05:30:01.533Z",
+  "status": "ready",
+  "records": {
+    "4c391efe-5591-404b-8da9-45a32c6e483a": {
+      "id": "4c391efe-5591-404b-8da9-45a32c6e483a",
+      "version": "4.10.3-LIVE.13165946",
+      "checked_at": "2026-11-14T05:30:01.533Z",
+      "source_url": "https://api.star-citizen.wiki/api/missions/4c391efe-5591-404b-8da9-45a32c6e483a?version=4.10.3-LIVE.13165946",
+      "web_url": "https://api.star-citizen.wiki/missions/target-shattered-blade-missiontargetname?version=4.10.3-LIVE.13165946",
+      "title": "Target Shattered Blade: [TargetName]",
+      "type": "Mercenary",
+      "mission_giver": "InterSec Defense Solutions",
+      "description": "MISSION SPECS\n\nArea of Operation: Nyx System \nHostile Forces: Shattered Blade\nEquipment Specs: Combat Ready\nBriefing: \n\nLooking for operatives to raid a recently-located Shattered Blade base at QV Logistics Station and target one of their key members, [TargetName]. Shattered Blade have been using this auxiliary base as a launch pad for numerous missions and it is hoped that strikes against this critical target will limit their ability to launch future criminal operations.\n\nRespectfully,   \n\nDeacon Tobin \nOperations Manager \nInterSec Defense Solutions  \n\nThis communication consists of confidential information solely intended for the recipient. Please disregard if received in error and notify the sender. All operations are conducted at the contractor’s own personal risk and must adhere to UEE and system law where applicable.",
+      "systems": [
+        "Nyx"
+      ],
+      "once_only": false,
+      "extracted_status": "released",
+      "standing": {
+        "name": "Jr. Contractor",
+        "min": 800
+      },
+      "reputation": [
+        {
+          "scope": "FactionReputation",
+          "amount": 150,
+          "faction": "InterSec Defense Solutions"
+        }
+      ],
+      "currency_reward": {
+        "min": null,
+        "max": null,
+        "currency": null
+      },
+      "prerequisites": [],
+      "reward_groups": [],
+      "blueprint_pools": [
+        {
+          "uuid": "f4e8255c-4543-4520-b941-51947637516c",
+          "chance": 1,
+          "ids": [
+            "f784e808-1962-4751-9abb-a0d681e6a618"
+          ]
+        },
+        {
+          "uuid": "909180a9-2e15-4243-8900-29bf24a4e8f3",
+          "chance": 1,
+          "ids": [
+            "6ee1ad6f-2c93-48f8-ba75-f6ad83f4f5a4"
+          ]
+        }
+      ]
+    }
+  },
+  "pending": {}
+}

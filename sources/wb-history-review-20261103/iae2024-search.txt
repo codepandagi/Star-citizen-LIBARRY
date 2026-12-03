@@ -1,0 +1,412 @@
+IAE 2954 WB CCU Watch | TEST Squadron - Premier Star Citizen Organization (https://testsquadron.com/threads/iae-2954-wb-ccu-watch.21503/)
+citeturn209search0 [wordlim: 200] Published: 1.9 years ago; Crawled: 3 months ago; IAE 2952 https://testsquadron.com/threads/iae-2952-wb-ccu-watch.20063/ ... ILW 2954 https://testsquadron.com/threads/ilw-2954-wb-ccu-watch.21205/ ... TEST Squadron is basically this big research organization, studying various ways to work "Beer" into any conversation.
+
+# IAE 2954 WB CCU Watch
+
+  * Thread starter FZD
+  * Start date Nov 22, 2024
+
+  * 1
+  * 2
+Next
+
+1 of 2
+
+#### Go to page
+
+[Input]
+
+Go
+
+Next Last
+
+#### FZD
+
+##### Space Marshal
+
+    Nov 22, 2016
+
+    1,470
+
+    5,456
+
+    2,750
+
+RSI Handle
+    FZD
+
+Nov 22, 2024
+
+  *   * #1
+
+Also check Bictoria's more detailed tables below!
+
+Spoiler: Information for new members & links to previous years
+
+Translation of the title:
+IAE = Intergalactic Aerospace Expo
+2954 = 2024
+WB = Warbond
+CCU = Cross Chassis Upgrade
+watch = keep a beady eye on
+What are WB CCUs?
+They're how CIG does discounts. They require new money (so no store credit) but you can get $5, $10, $15, $20 or more knocked off the price of a regular CCU.
+"$5 dollars? Why bother" I hear you ask.
+Well the cool thing about these is that you can combine the discounts if you can fit multiple WB CCUs in the same CCU chain. It's basically make your own discount. Now, you have to pay at least $5 for a CCU, so the smallest WB CCU you can buy is a $10 CCU discounted to $5, or a 50% discount. Not too shabby.
+The thing to keep in mind here, is to always select the ship closest in value to the WB CCU discount point. So for example, let's say Arrow ($75 melt value normally) has a $5 discount WB CCU on it. You can't pick 325A to Arrow CCU, as that'd be $0 CCU and CIG doesn't do those. For obvious reasons. Instead, you could, and probably should, pick 315p ($65 melt value) for a $5 off, and pay $5 at 50% discount. Of course you could pick 300i ($60 melt), possibly because you own a 300i, and pay $10 at 33% discount. But you really shouldn't. This is for two reasons. Firstly, because WB CCUs are new money, so you'd have to put in $10 new money, when you could've just used $5 store credit for 300i to 315p and then used $5 fresh money for 315p to Arrow. Secondly, and more importantly, the smaller CCUs you use the better chances you have to fit some new future CCUs into the chain. Thirdly, specific to this and some other cases, 315p is permanently available. So even if you don't have store credits right now, you can get that normal 300i to 315p CCU whenever.
+"Okey, but it's still just $5 dollars, like what are you going to do, keep doing this for years and, then what, get ships for next to nothing?"
+Yes. Absolutely yes. This really is "build your own discount." If you have the patience to do this over several sale events, you can get something like my $155 Banu Merchantman CCU chain. That's quite a steal. Or if you got more money than patience, you can do this over like one event and walk away with perhaps a 30% total discount depending on the target ship and your luck. That's not bad either.
+"But isn't the goal to support the development! Why not just pay the full price of ships?"
+Well, if you get a ship for 50% off, you still got the option to buy a second ship also for 50% off. You'll still fund with the same amount, only you got twice the amount of ships now. Cool, right?
+For historical data, see
+ILW 2952 https://testsquadron.com/threads/friendly-reminder-that-warbond-ccus-are-a-thing.19713/
+IAE 2952 https://testsquadron.com/threads/iae-2952-wb-ccu-watch.20063/
+ILW 2953 https://testsquadron.com/threads/ilw-2953-wb-ccu-watch.20422/
+Alien Week 2953 https://testsquadron.com/threads/alienweek-warbond-ccus.20484/
+IAE 2953 https://testsquadron.com/threads/iae-2953-wb-ccu-watch.20705/
+ILW 2954 https://testsquadron.com/threads/ilw-2954-wb-ccu-watch.21205/
+"Didn't you just copy-paste this info blurt from your previous post?" x2
+Shhh! You're not supposed to notice! This is just for new members anyhow, if you've already been around ILW or IAE, why are you here reading 'information for new members' in the first place?
+
+Todays Ship(s)  | Warbond CCU Price  | Normal price  | Permanently available starting point  | Closest available starting point
+--- | --- | --- | --- | ---
+Finale:  |  |  |  | 
+Spartan  | $75  | $80  |  | 
+Hawk  | $95  | $100  |  | 
+600i  | $445  | $475  |  | 
+Perseus  | $615  | $675  |  | 
+ |  |  |  | 
+BIS  |  |  |  | 
+C1 Spirit  | $115  | $125  |  | 
+Terrapin  | $200  | $220  |  | 
+Reclaimer  | $375  | $400  |  | 
+The ones below are also available, but not part of the daily rotation:  |  |  |  | 
+F7C-R Hornet Tracker MK II  | $165  | $185  |  | 
+F7C-S Hornet Ghost MK II  | $165  | $185  |  | 
+Terrapin Medic  | $200  | $220  |  | 
+Polaris (Likely for 4 weeks or so, flight ready)  | $850  | $975  | Constellation Aquila, Mole ($315)  | A2 Hercules, Hull E ($750)
+Zeus MK II ES  | $160  | $175  | Prospector ($155)  | Prospector, Razor EX ($155)
+Zeus MK II CL  | $160  | $175  | Prospector ($155)  | Prospector, Razor EX ($155)
+Starlancer MAX  | $225  | $250  | Constellation Taurus ($200)  | Defender, Terrapin ($220)
+~~Prowler~~  | ~~$410~~  | ~~$440~~  | ~~Constellation Aquila, Mole ($315)~~  | ~~C2 Hercules Starlifter, Genesis Starliner, Reclaimer ($400)~~
+
+Oh, an excellent batch of WB CCUs to finish off the event!
+
+Date  | Ship  | Warbond CCU Price  | Normal price
+--- | --- | --- | ---
+22nd  | Zeus MK II ES  | $160  | $175
+ | Zeus MK II CL  | $160  | $175
+ | Starlancer MAX  | $225  | $250
+ | Prowler  | $410  | $440
+ | M2 Hercules  | $485  | $520
+23rd  | Eclipse  | $275  | $300
+24th  | Freelancer MIS  | $165  | $175
+25th  | Merchantman  | $600  | $650
+26th  | Constellation Aquila  | $290  | $315
+ | Polaris  | $850  | $975
+27th  | RAFT  | $115  | $125
+28th  | Vulture  | $165  | $175
+29th  | 400i  | $230  | $250
+30th  | Valkyrie  | $350  | $375
+ | F7C-R Hornet Tracker MK II  | $165  | $185
+ | F7C-S Hornet Ghost MK II  | $165  | $185
+ | Terrapin Medic  | $200  | $220
+1st  | C1 Spirit  | $115  | $125
+ | Terrapin  | $200  | $220
+ | Reclaimer  | $375  | $400
+2nd (Finale)  | Cutlass Blue  | $165  | $175
+ | A1 Spirit  | $185  | $200
+ | Starfarer Gemini  | $315  | €340
+ | Hammerhead  | $675  | $725
+3rd  | Nothing!? Just the flight ready sales continuing  |  | 
+4th  | Spartan  | $75  | $80
+ | Hawk  | $95  | $100
+ | 600i  | $445  | $475
+ | Perseus  | $615  | $675
+
+$10 (Limited)
+$95 (Permanent)  | 75% (Concept)
+75% (Limited
+24% (Permanent)
+22nd-22nd  | M2 Hercules  | $520  | $485  | $35  | $475 (Limited) 600i Explorer
+$315 (Permanent) MOLE, Constellation Aquila  | $10 (Limited)
+$170 (Permanent)  | 77% (Limited
+17% (Permanent)
+23rd-23rd  | Eclipse  | $300  | $275  | $25  | $260 (Limited) Mercury Star Runner, Vanguard Warden
+$240 (Permanent) Constellation Andromeda  | $15 (Limited)
+$35 (Permanent)  | 62% (Limited
+41% (Permanent)
+24th-24th  | Freelancer MIS  | $175  | $165  | $10  | $155 (Limited) Razor EX
+$155 (Permanent) Prospector  | $10 (Limited)
+$10 (Permanent)  | 50% (Limited
+50% (Permanent)
+25th-25th  | Merchantman  | $650  | $600  | $50  | $575 (Concept) Arrastra, Liberator
+$520 (Limited) M2 Hercules
+$315 (Permanent) MOLE, Constellation Aquila  | $25 (Concept)
+$80 (Limited)
+$285 (Permanent)  | 66% (Concept)
+38% (Limited
+14% (Permanent)
+26th-  | Polaris  | $975  | $850  | $125  | $750 (Limited) A2 Hercules
+$315 (Permanent) MOLE, Constellation Aquila  | $100 (Limited)
+$535 (Permanent)  | 55% (Limited
+18% (Permanent)
+26th-26th  | Constellation Aquila  | $315  | $295  | $25  | $290 (Limited) Vanguard Harbinger
+$240 (Permanent) Constellation Andromeda  | $5 (Limited)
+$55 (Permanent)  | 83% (Limited
+31% (Permanent)
+27th-27th  | RAFT  | $125  | $115  | $10  | $110 (Limited) Buccaneer, Cutlass Black Best in show edition, Gladius Valiant, Pirate Gladius
+$110 (Permanent) Centurion, Cutlass Black, Freelancer  | $5 (Limited)
+$5 (Permanent)  | 66% (Limited
+66% (Permanent)
+28th-28th  | Vulture  | $175  | $165  | $10  | $155 (Limited) Razor EX
+$155 (Permanent) Prospector  | $10 (Limited)
+$10 (Permanent)  | 50% (Limited
+50% (Permanent)
+29th-29th  | 400i  | $250  | $230  | $20  | $225 (Concept) Railen
+$220 (Limited) Defender, Terrapin
+$200 (Permanent) Constellation Taurus  | $5 (Concept)
+$10 (Limited)
+$30 (Permanent)  | 80% (Concept)
+66% (Limited
+40% (Permanent)
+30th-  | Terrapin Medic  | $220  | $200  | $20  | $190 (Concept) Zeus MK II MR
+$185 (Limited) F7C-R Hornet Tracker Mk II, F7C-S Hornet Ghost Mk II, Sabre Comet, Sabre Firebird, Sabre Peregrine
+$175 (Permanent) Vulture  | $10 (Concept)
+$15 (Limited)
+$25 (Permanent)  | 66% (Concept)
+57% (Limited
+44% (Permanent)
+30th-  | F7C-R Hornet Tracker Mk II  | $185  | $165  | $20  | $155 (Limited) Razor EX
+$155 (Permanent) Prospector  | $10 (Limited)
+$10 (Permanent)  | 66% (Limited
+66% (Permanent)
+30th-  | F7C-S Hornet Ghost Mk II  | $185  | $165  | $20  | $155 (Limited) Razor EX
+$155 (Permanent) Prospector  | $10 (Limited)
+$10 (Permanent)  | 66% (Limited
+66% (Permanent)
+30th-30th  | Valkyrie  | $375  | $350  | $25  | $340 (Limited) Starfarer Gemini
+$315 (Permanent) MOLE, Constellation Aquila  | $10 (Limited)
+$35 (Permanent)  | 71% (Limited
+41% (Permanent)
+1st-  | Spirit C1 (BIS)  | $125  | $115  | $10  | $110 (Limited) Buccaneer, Cutlass Black Best in show edition, Gladius Valiant, Pirate Gladius
+$110 (Permanent) Centurion, Cutlass Black, Freelancer  | $5 (Limited)
+$5 (Permanent)  | 66% (Limited
+66% (Permanent)
+1st-  | Terrapin (BIS)  | $220  | $200  | $20  | $190 (Concept) Zeus MK II MR
+$185 (Limited) F7C-R Hornet Tracker Mk II, F7C-S Hornet Ghost Mk II, Sabre Comet, Sabre Firebird, Sabre Peregrine
+$175 (Permanent) Vulture  | $10 (Concept)
+$15 (Limited)
+$25 (Permanent)  | 66% (Concept)
+57% (Limited
+44% (Permanent)
+1st-  | Reclaimer (BIS)  | $400  | $375  | $25  | $350 (Concept) Crucible, Endeavor
+$340 (Limited) Starfarer Gemini
+$315 (Permanent) MOLE, Constellation Aquila  | $25 (Concept)
+$35 (Limited)
+$60 (Permanent)  | 50% (Concept)
+41% (Limited
+29% (Permanent)
+2nd - 2nd  | Cutlass Blue  | $175  | $165  | $10  | $155 (Limited) Razor EX
+$155 (Permanent) Prospector  | $10 (Limited)
+$10 (Permanent)  | 50% (Limited
+50% (Permanent)
+2nd - 2nd  | Hammerhead  | $725  | $675  | $50  | $650 (Concept) Merchantman, Orion
+$600 (Limited) Carrack
+$315 (Permanent) MOLE, Constellation Aquila  | $25 (Concept)
+$75 (Limited)
+$460 (Permanent)  | 66% (Concept)
+40% (Limited
+9% (Permanent)
+2nd - 2nd  | Spirit A1  | $200  | $185  | $15  | $175 (Limited) Cutlass Blue, F7C Hornet MK II, Freelancer MIS, Khartu-Al, Retaliator, Sabre, Zeus MK II CL, Zeus MK II ES
+$175 (Permanent) Vulture  | $10 (Limited)
+$10 (Permanent)  | 40% (Limited
+40% (Permanent)
+2nd - 2nd  | Starfarer Gemini  | $340  | $315  | $25  | $300 (Concept) Paladin
+$300 (Limited) Eclipse, F8C, Starfarer
+$240 (Permanent) Constellation Andromeda  | $15 (Concept)
+Updates may be delayed a few hours as staying up until 3AM each day for the change of ships isn't possible this year.
+
+ 
+
+Last edited: Dec 4, 2024
+
+  *   * Reactions: Talonsbane, Sky Captain, FZD and 3 others
+
+
+ 
+
+I will take no sides.
+I will take no bribes.
+The warrant is all.
+
+  *   * Reactions: Talonsbane, Sky Captain and Ayeteeone
+
+#### Richard Bong
+
+##### Space Marshal
+
+    Jul 29, 2017
+
+    2,479
+
+    6,800
+
+    2,850
+
+RSI Handle
+    McHale
+
+Nov 24, 2024
+
+  *   * #8
+
+And the Freelancer MIS just let me replace the Sabre in my chain to the Zeus MR, to save an extra $5.
+
+ 
+
+I will take no sides.
+I will take no bribes.
+The warrant is all.
+
+  *   * Reactions: Talonsbane, Sky Captain and Ayeteeone
+
+#### Blind Owl
+
+##### Hallucinogenic Owl
+
+Donor
+
+    Nov 27, 2015
+
+    21,015
+
+    74,501
+
+    3,160
+
+RSI Handle
+    BlindOwl
+
+Nov 26, 2024
+
+  *   * #9
+
+What's with the Prowler showing "special upgrade offer" but not having a special upgrade offer? Lol. Gimme that sweet sweet CCU, dammit!
+Image: Rolling on the floor laughing :rofl:
+
+ 
+
+Image
+
+  *   *   * Reactions: Talonsbane, Ayeteeone, FZD and 1 other person
+
+#### FZD
+
+##### Space Marshal
+
+    Nov 22, 2016
+
+    1,470
+
+    5,456
+
+    2,750
+
+RSI Handle
+    FZD
+
+Nov 27, 2024
+
+  *   * #15
+
+> Brictoria said:
+> 
+> Most new ship releases and concepts get 4 weeks (or more) on sale (as do the packs and Warbond CCU's that are part of the "launch" sale, if any) before being removed from the store. The fellowship of the monocle gives an extra 1 week on top of that. The SRV, which was released to Flyable at last year's IAE (from memory), was on sale from November 23 last year until Jan 9 this year, for example (With an extra ICYMI from Jan 19-30 for the ship and Warbond CCU).
+> 
+> Click to expand...
+
+Oh, I see. Good to be updated on this, thank you!
+
+ 
+
+Image
+
+----------------------
+TEST Squadron is basically this big research organization, studying various ways to work "Beer" into any conversation.
+
+  *   * Reactions: Talonsbane, Sky Captain and Ayeteeone
+
+#### FZD
+--------------------------------------------------------------------------------
+IAE 2954 WB CCU Watch | TEST Squadron - Premier Star Citizen Organization (https://testsquadron.com/threads/iae-2954-wb-ccu-watch.21503/?cc=320104660388)
+citeturn209search1 [wordlim: 200] Published: 10.0 years ago; Crawled: 3 months ago; TEST Squadron is basically this big research organization, studying various ways to work "Beer" into any conversation. ... 4th-  | Perseus  | $675  | $615  | $60  | $600 (Limited) Carrack ... Predictably, we're getting the Polaris WB CCU with the ship becoming flight ready. ... During this IAE, I decided to see what I could do about upgrading my old Freelancer MAX & Freelancer MIS into their big brother versions, the Starlancer MAX & Starlancer TAC.
+--------------------------------------------------------------------------------
+IAE 2954 WB CCU Watch | TEST Squadron - Premier Star Citizen Organization (https://testsquadron.com/threads/iae-2954-wb-ccu-watch.21503/page-2)
+citeturn209search2 [wordlim: 200] Published: 10.0 years ago; Crawled: 3 months ago; # IAE 2954 WB CCU Watch ... TEST Squadron is basically this big research organization, studying various ways to work "Beer" into any conversation.
+--------------------------------------------------------------------------------
+̶I̶L̶W̶ DRAKE DEFENCE CON 2956 WB CCU Watch | TEST Squadron - Premier Star Citizen Organization (https://testsquadron.com/threads/i-l-w-drake-defence-con-2956-wb-ccu-watch.22038/)
+citeturn209search3 [wordlim: 200] Published: 5 months ago; Crawled: 3 months ago; IAE 2953 https://testsquadron.com/threads/iae-2953-wb-ccu-watch.20705/ ... IAE 2954 https://testsquadron.com/threads/iae-2954-wb-ccu-watch.21503/
+--------------------------------------------------------------------------------
+IAE 2955 WB CCU Watch | TEST Squadron - Premier Star Citizen Organization (https://testsquadron.com/threads/iae-2955-wb-ccu-watch.21888/?dd=691848680313)
+citeturn209search4 [wordlim: 200] Published: last year; Crawled: 3 months ago; IAE 2953 https://testsquadron.com/threads/iae-2953-wb-ccu-watch.20705/ ... IAE 2954 https://testsquadron.com/threads/iae-2954-wb-ccu-watch.21503/
+--------------------------------------------------------------------------------
+IAE 2955 WB CCU Watch | TEST Squadron - Premier Star Citizen Organization (https://testsquadron.com/threads/iae-2955-wb-ccu-watch.21888/?cc=464050931788)
+citeturn209search5 [wordlim: 200] Published: last year; Crawled: 3 months ago; $185 (Limited) - F7C-R Hornet Tracker Mk II, F7C-S Hornet Ghost Mk II, Sabre Comet, Sabre Firebird, Sabre Peregrine ... Note: While valid sources for CCU's, it is not recommended to use any of the following (due to upcoming advertised price changes, or being in active development) for long-term chains as their price is liable to increase, which will lower overall savings for a chain:
+--------------------------------------------------------------------------------
+IAE 2955 WB CCU Watch | TEST Squadron - Premier Star Citizen Organization (https://testsquadron.com/threads/iae-2955-wb-ccu-watch.21888/?cc=568615670107)
+citeturn209search6 [wordlim: 200] Published: last year; Crawled: 3 months ago; $600 (Limited) - Carrack
+--------------------------------------------------------------------------------
+Intergalactic Aerospace Expo 2954 - Star Citizen Wiki (https://starcitizen.tools/Intergalactic_Aerospace_Expo_2954)
+citeturn209search7 [wordlim: 200] Published: last week; Crawled: 6 days ago;   * IAE 2954 T-Shirt White ... ↑ ^{1.00} ^{1.01} ^{1.02} ^{1.03} ^{1.04} ^{1.05} ^{1.06} ^{1.07} ^{1.08} ^{1.09} ^{1.10} ^{1.11} Image Spectrum: IAE 2954 FAQ.
+--------------------------------------------------------------------------------
+ILW 2955 WB CCU Watch | TEST Squadron - Premier Star Citizen Organization (https://testsquadron.com/threads/ilw-2955-wb-ccu-watch.21692/)
+citeturn209search8 [wordlim: 200] Published: 1.5 years ago; Crawled: 3 months ago; Ship  | Price  | Potential flight ready bump  | Chance to release/price bump before/at IAE  | Rationale ... TEST Squadron is basically this big research organization, studying various ways to work "Beer" into any conversation.
+--------------------------------------------------------------------------------
+Maybe the wrong thread for this question (https://www.reddit.com/r/starcitizen/comments/1qeyfly/maybe_the_wrong_thread_for_this_question/)
+citeturn209reddit12 [wordlim: 200] Published: 9 months ago; During IAE, while the "BIS" editions of ships were being sold... ... I verified this by checking a C1 Spirit BIS CCU from last year, and the icon in the hangar on the website for the CCU is the purple C1 Spirit (that's the BIS paint scheme for 2954). ...     Normally I just look at the CCUs in the CCU Game app, which lists the entire contents of every item in your hangar.
+--------------------------------------------------------------------------------
+IAE Academy (Kostenlose Rüstung) - SN-LAN / GSI (https://www.sn-lan.de/phpBB3/viewtopic.php?t=2302)
+citeturn209search9 [wordlim: 200] Published: 1.9 years ago; Crawled: 6 months ago; IAE 2954 In-Game Event Shirt (White) ... https://robertsspaceindustries.com/comm ... ademy-2954
+--------------------------------------------------------------------------------
+Star Citizen – Telegram (https://t.me/s/star_citizen/23384)
+citeturn209search10 [wordlim: 200] Crawled: last month; ​https://robertsspaceindustries.com/comm-link/transmission/20197-IAE-2954-Anvil-Aerospace #commlink
+
+IAE 2954 Anvil Aerospace - Roberts Space Industries | Follow the development of Star Citizen and Squadron 42 IAE 2954 Anvil Aerospace - Roberts Space Industries | Follow the development of Star Citizen and Squadron 42 Roberts Space Industries is the official go-to website for all news about Star Citizen and Squadron 42. It also hosts the online store for game items and merch, as well as all the community tools used by our fans.
+--------------------------------------------------------------------------------
+This IAE so far is a big ol’ stinker. I haven’t spent a dime yet. (https://www.reddit.com/r/starcitizen/comments/1gznra8)
+citeturn209reddit13 [wordlim: 200] Published: 1.9 years ago; Crawled: 1.9 years ago; \- poor WB offers ... It feels like they are doing the absolute minimum just to tick the "IAE 2954" box and generate some income.
+--------------------------------------------------------------------------------
+IAE 2954 Day 8 Ship Sales (https://www.reddit.com/r/starcitizen/comments/1h2p811)
+citeturn209reddit14 [wordlim: 200] Published: 1.9 years ago; Crawled: 1.9 years ago; One of the lamest IAE i have ever seen, spend so far not one single Dollar, need only one Upgrade tomorrow for my Ironclad Chain, for all other Chains, not one single f\*\*\* Warbond which fits, because i already had the alternatives. ... That works for someone who needs their orders of soap and deodorant every month / quarter, but not for JPEGs and video game ships. ...       [Tuesday December 03 2024] [+1 votes] ... By fucking with chains or giving crap WB CCU options they just hurt their income. ... Good for them, and I suppose, the project as well, but bad for anyone who preferred to play the CCU game.
+--------------------------------------------------------------------------------
+IAE 2954 interesting for noobs? (https://www.reddit.com/r/starcitizen/comments/1gu1zim)
+citeturn209reddit15 [wordlim: 200] Published: 2.0 years ago; Crawled: 2.0 years ago; During huge ship promotions like ILW & IAE, there will be discount Warbound CCU upgrades available for new cash. ... I and many others use https://ccugame.app to help us figure out our chains and what works best. ... I originally backed in 2018 but hadn't really picked it up since last year, which happened to be IAE 2953 and which I happened to stumble on by accident. ... There are also videos on youtube detailing how it works if you’re curious to save some money but potentially upgrade to a more expensive ship. ... You can test out all of the new and old ships in game for free.
+--------------------------------------------------------------------------------
+2954 IAE Schedule - Polaris price/Warbond CCUs – Community Hub (https://robertsspaceindustries.com/community-hub/post/2954-iae-schedule-polaris-price-warbond-cc-us-VRdLUI5u1onLf)
+citeturn209search11 [wordlim: 200] Crawled: last month; # 2954 IAE Schedule - Polaris price/Warbond CCUs
+--------------------------------------------------------------------------------
+Stacking BIS CCUs in IAE 2954. Is it possible? (https://www.reddit.com/r/starcitizen/comments/1h4lt3d)
+citeturn209reddit16 [wordlim: 200] Published: 1.9 years ago; Crawled: 1.9 years ago; Any tricks or watchouts? ... That's the basic concept of CCU Chaining or CCUGame. ... There is a chain of new ships at this year's IAE 2954 that can get you there effectively. ... There's currently no warbond below 155 aside from the C1 BIS (WB $115/125), so the gap would need to wait for hopefully a sale in the next three days, or filled with cash or store credit.
+--------------------------------------------------------------------------------
+IAE 2954 Schedule (https://www.reddit.com/r/starcitizen/comments/1glukiw/iae_2954_schedule/)
+citeturn209reddit17 [wordlim: 200] Published: 2.0 years ago; IAE 2954 EVENT PROGRAM ... Does the phoenix have a limited ccu release over IAE? ...   [Tuesday December 03 2024] [+1 votes]
+--------------------------------------------------------------------------------
+No warbond Valkyrie > Reclaimer  ccu? (https://www.reddit.com/r/starcitizen/comments/1h4mzuo)
+citeturn209reddit18 [wordlim: 200] Published: 1.9 years ago; Crawled: 1.9 years ago; Even though the reclaimer is BIS and got a warbond offer i loose the warbond option selecting the Valkyrie for the Reclaimer CCU (i see it dropping to 2, selecting the reclaimer the warbond ccu option is faded out and it says "Sorry, this upgrade is not available" above it). ... The Warbond for the BIS Reclaimer (IAE 2954) is $375, the Valkyrie is also regularly priced at $375. ...   [Tuesday December 03 2024] [+1 votes]
+--------------------------------------------------------------------------------
+CCU game help? (https://www.reddit.com/r/starcitizen/comments/1x8il4i/ccu_game_help/)
+citeturn209reddit19 [wordlim: 200] Published: 2 weeks ago; Not wanting to miss out on the warbond, I was going to go ahead and pick up a CCU, looking at the CCU game site it looks like the MSR is the most likely to get a warbond discount soon ... Just keep an eye out on the news and your email for when they say the Mk V sale is ending and if it's before IAE grab the cheapest CCU to whatever you think is most likely to get a warbond during IAE (IMO Meteor is a possibility due to the RSI focus currently). ... However, that's unlikely IMO; they almost always leave gaps between the "Cheapest CCU" and what the next WB is.
+--------------------------------------------------------------------------------
+IAE 2954 Daily Funding Tracker - Day 11 (Finale Day 1) (https://www.reddit.com/r/starcitizen/comments/1h5s2ql)
+citeturn209reddit20 [wordlim: 200] Published: 1.9 years ago; Crawled: 1.9 years ago;     [Tuesday December 03 2024] [+9 votes] ...   Worst part is that if CIG had offered decent warbond CCUs this IAE, they'd be swimming in cash. ...   It was pretty telling to watch them delete many dozens of comments on the official announcement thread on Spectrum suggesting this. ... No new WB CCU 'daily deals' today. ... With current trend of BS wb ccus in the end and warbond standalones with just 5 bucks saved, they really hit themself in the knee (maybe even headshotted themself) and will maybe end up closer to 2952.
+--------------------------------------------------------------------------------
+IAE 2954 Day 7 Ship Sales (https://www.reddit.com/r/starcitizen/comments/1h1z9ju)
+citeturn209reddit21 [wordlim: 200] Published: 1.9 years ago; Crawled: 1.9 years ago; Drake complete pack 6100 wb 5525 ... I don't normally play the CCU game but I finally *get* why you are all pissed off this IAE. ... During previous IAE's I'd pick up warbond CCU's just in case, or create a chain to a larger ships.
+--------------------------------------------------------------------------------
+IAE 2954 Finale Day 3 Ship Sales (https://www.reddit.com/r/starcitizen/comments/1h6jrtd)
+citeturn209reddit22 [wordlim: 200] Published: 1.9 years ago; Crawled: 1.9 years ago; Best in Show 2954 Runners Up Pack - $710 or $635 Warbond [includes Reclaimer, Reclaimer Name Reservation, C1 Spirit and Terrapin along with their respective BIS paints and posters for hangar decoration] ... Can we finally CCU to these sub $100 WB? :O ...       I do think they're trying to phase out the 'CCU game' some, though.
+--------------------------------------------------------------------------------
+Will I be able to get a better CCU chain at IAE? (https://www.reddit.com/r/starcitizen/comments/1gfvnto)
+citeturn209reddit23 [wordlim: 200] Published: 2.0 years ago; Crawled: 2.0 years ago; Secure both warbonds now and wait until IAE2954 and take further wb that you can add to your chain. ... The actual ccu warbound will be expired before IAE and we don’t really know which wb will be available at IAE, not in advance but day by day during the event.
+

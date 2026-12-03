@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {industryApi} from './industry-api.mjs';
+const db=new DatabaseSync('storage/library.sqlite',{readOnly:true});const get=p=>industryApi(db,new URL('http://localhost'+p));
+test('完整配方列表及材料分布已导入',async()=>{const s=await get('/api/industry/stats');assert.equal(s.recipes,1617);assert(s.linked_outputs>1600);assert(s.distribution_links>400);});
+test('配方通过产物 UUID 与物品双向关联；材料数量保留单位',async()=>{const r=await get('/api/industry/node/recipe-280f47b7-8434-410c-b854-380768fdccec');assert.equal(r.node.name,'Omnisky III Cannon');const ingredients=r.outgoing.filter(x=>x.relation==='requires');assert.equal(ingredients.length,3);assert.equal(ingredients.find(x=>x.payload.name==='Agricium').payload.quantity_scu,0.36);assert.equal(ingredients.find(x=>x.payload.name==='Hadanite').payload.quantity,7);const entry=await get('/api/industry/item/'+r.node.output.slug);assert(entry.recipes.some(x=>x.id===r.node.id));});
+test('矿物、原矿和分布地点相互关联且不混入商店',async()=>{const x=await get('/api/industry/node/mat-uex-2');const locations=x.outgoing.filter(e=>e.relation==='occurs_at');assert(locations.length>0);assert(x.outgoing.some(e=>e.relation==='refines_to'&&e.target.id==='mat-uex-1'));const location=await get('/api/industry/node/'+locations[0].target.id);assert(location.incoming.some(e=>e.relation==='occurs_at'&&e.target.id==='mat-uex-2'));});
+test('关系不悬空，SCU 与件数不混算，异常搜索不注入 SQL',async()=>{for(const row of db.prepare('SELECT src,dst FROM industry_edges').all()){for(const id of [row.src,row.dst]){if(id.startsWith('item-'))assert(db.prepare('SELECT uuid FROM industry_items WHERE uuid=?').get(id.slice(5)));else assert(db.prepare('SELECT id FROM industry_nodes WHERE id=?').get(id));}}const s=await get('/api/industry?kind=recipe&q=%27%20OR%201%3D1--');assert.equal(s.total,0);});
+test.after(()=>db.close());

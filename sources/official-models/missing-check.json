@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Odin",
+    "data": {
+      "errors": [
+        {
+          "message": "Internal server error",
+          "extensions": {
+            "details": null
+          },
+          "code": "CFUException",
+          "kind": null,
+          "category": null
+        }
+      ]
+    }
+  },
+  {
+    "name": "Merchantman",
+    "data": {
+      "errors": [
+        {
+          "message": "Internal server error",
+          "extensions": {
+            "details": null
+          },
+          "code": "CFUException",
+          "kind": null,
+          "category": null
+        }
+      ]
+    }
+  }
+]

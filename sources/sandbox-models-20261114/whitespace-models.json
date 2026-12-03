@@ -1,0 +1,89 @@
+{
+  "checked_at": "2026-11-14T03:50:39.282Z",
+  "basis": "Exact trimmed variant name and pre-existing source LFS SHA256; no substitute variants and no model extraction version inferred.",
+  "records": [
+    {
+      "id": "f7c-m-super-hornet-mk-ii",
+      "url": "https://huggingface.co/datasets/scsh/sc-ships/resolve/main/F7C-M%20Super%20Hornet%20Mk%20II/model.glb",
+      "status": "pending",
+      "reason": "One bounded original-source download attempt failed at network fetch; no model bytes were acquired or published. Whitespace identity fix is covered by an isolated import fixture.",
+      "name": "F7C-M Super Hornet Mk II ",
+      "expected_source_path": "F7C-M Super Hornet Mk II/model.glb",
+      "expected_sha256": "f32d5b76e7bacf4ed4751269941f82060ce1ff94d25a593912072c763a64a6c2",
+      "expected_bytes": 11192000,
+      "model_game_version": null,
+      "local_asset_published": false,
+      "catalog_reference_unchanged": true
+    },
+    {
+      "id": "ballista",
+      "url": "https://huggingface.co/datasets/scsh/sc-ships/resolve/main/Ballista/model.glb",
+      "status": "pending",
+      "reason": "One bounded original-source download attempt failed at network fetch; no model bytes were acquired or published. Whitespace identity fix is covered by an isolated import fixture.",
+      "name": "Ballista ",
+      "expected_source_path": "Ballista/model.glb",
+      "expected_sha256": "c351e01f9ec667a81a896d696cca99ae8e3a01036039c6c78cf2f2de9fb12a52",
+      "expected_bytes": 9446484,
+      "model_game_version": null,
+      "local_asset_published": false,
+      "catalog_reference_unchanged": true
+    },
+    {
+      "id": "lynx",
+      "url": "https://huggingface.co/datasets/scsh/sc-ships/resolve/main/Lynx/model.glb",
+      "status": "pending",
+      "reason": "One bounded original-source download attempt failed at network fetch; no model bytes were acquired or published. Whitespace identity fix is covered by an isolated import fixture.",
+      "name": "Lynx ",
+      "expected_source_path": "Lynx/model.glb",
+      "expected_sha256": "4dde7d5c9b301b5737d7656d410a0c1feb09b078023d56811b536df51feeaa29",
+      "expected_bytes": 3741376,
+      "model_game_version": null,
+      "local_asset_published": false,
+      "catalog_reference_unchanged": true
+    },
+    {
+      "id": "c8x-pisces-expedition",
+      "url": "https://huggingface.co/datasets/scsh/sc-ships/resolve/main/C8X%20Pisces%20Expedition/model.glb",
+      "status": "pending",
+      "reason": "One bounded original-source download attempt failed at network fetch; no model bytes were acquired or published. Whitespace identity fix is covered by an isolated import fixture.",
+      "name": "C8X Pisces Expedition ",
+      "expected_source_path": "C8X Pisces Expedition/model.glb",
+      "expected_sha256": "ad35c31a6963c53ef426d95666802d6646e49d4aae3c7c98f57562e9a8b27d22",
+      "expected_bytes": 4851968,
+      "model_game_version": null,
+      "local_asset_published": false,
+      "catalog_reference_unchanged": true
+    },
+    {
+      "id": "a1-spirit",
+      "url": "https://huggingface.co/datasets/scsh/sc-ships/resolve/main/A1%20Spirit/model.glb",
+      "status": "pending",
+      "reason": "One bounded original-source download attempt failed at network fetch; no model bytes were acquired or published. Whitespace identity fix is covered by an isolated import fixture.",
+      "name": "A1 Spirit ",
+      "expected_source_path": "A1 Spirit/model.glb",
+      "expected_sha256": "bee0bc522bd47af04b77951fa176969a8847def8e022a51211b017fa8244af6e",
+      "expected_bytes": 30075564,
+      "model_game_version": null,
+      "local_asset_published": false,
+      "catalog_reference_unchanged": true
+    },
+    {
+      "id": "ares-inferno",
+      "url": "https://huggingface.co/datasets/scsh/sc-ships/resolve/main/Ares%20Inferno/model.glb",
+      "status": "pending",
+      "reason": "One bounded original-source download attempt failed at network fetch; no model bytes were acquired or published. Whitespace identity fix is covered by an isolated import fixture.",
+      "name": "Ares Inferno ",
+      "expected_source_path": "Ares Inferno/model.glb",
+      "expected_sha256": "d2259cf103c3db2b2cc9d5d5909c86bfe8a460b6f70e9505ddb94276f8df946a",
+      "expected_bytes": 7651708,
+      "model_game_version": null,
+      "local_asset_published": false,
+      "catalog_reference_unchanged": true
+    }
+  ],
+  "import_fix": {
+    "path": "sandbox-import.mjs",
+    "basis": "Trim leading/trailing whitespace for exact case-insensitive model identity; preserve variant names, source paths and explicit overrides.",
+    "test": "sandbox.test.mjs: isolated SQLite import fixture verifies all six mappings, distinct variant rejection and manual override retention."
+  }
+}

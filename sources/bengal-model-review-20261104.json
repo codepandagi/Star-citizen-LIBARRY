@@ -1,0 +1,143 @@
+{
+  "checked_on": "2026-11-04",
+  "subject": "RSI Bengal fleet carrier exterior model",
+  "status": "downloaded-and-converted",
+  "identity": {
+    "catalog_previous_id": "bengal-length",
+    "suggested_id": "bengal",
+    "model_name": "RSI Bengal Carrier",
+    "owner": "Roberts Space Industries International Ltd.",
+    "model_source_date": "2016-10-24",
+    "source_scope": "Historical publicly distributed exterior mesh; not current Alpha 4.10 collision/interior/cargo geometry"
+  },
+  "sources": [
+    {
+      "name": "Star Citizen Wiki public file page",
+      "url": "https://star-citizen.wiki/Datei:RSI_Bengal_Carrier.ctm",
+      "download_url": "https://cdn.star-citizen.wiki/images/3/32/RSI_Bengal_Carrier.ctm",
+      "metadata_api": "https://star-citizen.wiki/api.php?action=query&titles=Datei%3ARSI_Bengal_Carrier.ctm&prop=imageinfo&iiprop=url%7Cextmetadata&format=json",
+      "http_status": 200,
+      "source_metadata_original_date": "2016-10-24",
+      "wiki_upload_timestamp": "2022-12-16 17:08:09",
+      "attribution": "Roberts Space Industries International Ltd.",
+      "license": "Cloud Imperium Games Fan Use License; attributed non-commercial fansite use",
+      "license_url": "https://robertsspaceindustries.com/tos#fansite_use",
+      "evidence_files": [
+        "sources/bengal-review-20261104/source-0.txt",
+        "sources/bengal-review-20261104/source-1.txt"
+      ]
+    },
+    {
+      "name": "Original RSI model URL cited by the Wiki file page",
+      "url": "https://robertsspaceindustries.com/rsi/static/ctm/Bengal.ctm",
+      "status": "not_currently_available",
+      "http_error": "NoSuchKey; HTTP error from normal public GET",
+      "note": "The usable bytes were downloaded from the public Wiki cache. Do not claim this original URL currently downloads successfully."
+    },
+    {
+      "name": "Public length reference",
+      "url": "https://starcitizen.tools/Bengal",
+      "length_m": 990,
+      "scope": "Length only; width and height not asserted as independently confirmed game dimensions."
+    },
+    {
+      "name": "Existing local recovery audit",
+      "status": "no_prior_mesh_found",
+      "scope": "workspace model inputs, current/backup catalogs and eight existing historical sharing ZIP file tables",
+      "note": "Existing local Bengal records were length-only. No existing Bengal GLB/STL/CTM was found in those scoped copies."
+    },
+    {
+      "name": "scsh/sc-ships model dataset",
+      "url": "https://huggingface.co/datasets/scsh/sc-ships",
+      "status": "no_bengal_mesh_in_inspected_file_list",
+      "evidence_file": "sources/ship-model-tree.json"
+    }
+  ],
+  "conversion": {
+    "source": "sources/bengal-review-20261104/Bengal-wiki.ctm",
+    "source_sha256": "9db055d0a5f7fc3d9b76cb83e4b342bed0de01ffeae847508b5c2313b478dc67",
+    "source_bytes": 26977524,
+    "source_vertices": 3878598,
+    "source_triangles": 7297785,
+    "source_bounds": {
+      "min": [
+        -26332.98046875,
+        -41253.40234375,
+        -15747.0966796875
+      ],
+      "max": [
+        26235.619140625,
+        60092.27734375,
+        14241.4765625
+      ]
+    },
+    "source_axes": "X=width, Y=length, Z=up",
+    "conversion_axes": "X=width, Y=up, Z=length",
+    "uniform_length_calibration_m": 990,
+    "uniform_scale": 0.00976854665194087,
+    "simplification": {
+      "library": "meshoptimizer 1.3.0",
+      "target_triangles": 600000,
+      "relative_error_limit": 0.0003,
+      "result_relative_error": 0.0002999411663040519,
+      "estimated_error_m": 0.29694175464101136,
+      "flags": [
+        "Prune"
+      ],
+      "note": "Topology-aware simplification, source positions retained; untextured exterior display only"
+    },
+    "output": "public/models/bengal.glb",
+    "output_bytes": 23976988,
+    "output_sha256": "e53b8648ad16a2a57bec411951d898b97390cf63259320587c369d431ad9ea85",
+    "output_vertices": 524738,
+    "output_triangles": 948492,
+    "removed_degenerate_triangles": 3700,
+    "output_bounds": {
+      "min": [
+        -256.7593994140625,
+        0.08524583280086517,
+        -495
+      ],
+      "max": [
+        256.7593994140625,
+        292.94476318359375,
+        495
+      ]
+    },
+    "display_dimensions_m": {
+      "width": 513.518798828125,
+      "height": 292.8595173507929,
+      "length": 990
+    }
+  },
+  "render_scope": {
+    "material": "Neutral untextured display material; original file has no UV maps.",
+    "axis_transform": "Source X-width/Y-length/Z-up to X-width/Y-up/Z-length, reverse triangle winding after handedness change.",
+    "calibration": "Single uniform scale uses public 990m length. Output width and height are visual model bounds only, never a claimed current ship/cargo measurement.",
+    "simplification": "Topology-aware simplification with preserved source positions and bounded relative error; 3,700 zero-area faces removed, no procedural replacement geometry."
+  },
+  "validation": {
+    "glb_header": true,
+    "declared_byte_length_matches": true,
+    "nonempty_geometry": true,
+    "finite_positions": true,
+    "index_range": true,
+    "removed_degenerate_faces": 3700,
+    "browser_render": "2026-11-05: integrated at original bengal-length catalog ID; actual GLB rendered in local sandbox, Y-up carrier exterior visually inspected.",
+    "finite_normals": true,
+    "unit_normals": true,
+    "nondegenerate_faces": true,
+    "geometry_projection": "Above, port-side and isometric software projections inspected; carrier exterior identity and Y-up orientation confirmed."
+  },
+  "deployment": {
+    "catalog_changed_by_subtask": false,
+    "catalog_patch": "work/bengal-catalog-patch-20261104.json",
+    "model": "public/models/bengal.glb",
+    "backup_directory": "work/before-bengal-model-20261104"
+  },
+  "limitations": [
+    "2016 historical exterior, not a verified current game model.",
+    "No interior, cargo boundary, functional landing-pad, collision or overload data inferred.",
+    "Wiki file page records the original RSI source URL, but that URL is currently unavailable."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "source": "https://lapernum.site/",
+  "author": "Bilibili 拉邦那Lapernum",
+  "bilibili": "https://space.bilibili.com/57234212",
+  "checked_at": "2026-10-23T17:23:47.052Z",
+  "usage": "原站声明：署名、链接回原站、请勿商用。",
+  "photos": [
+    {
+      "index": 358,
+      "name": "Star_Citizen_00358",
+      "date": "2026-07-04",
+      "image": "https://img.lapernum.site/jpg/Star_Citizen_00358.jpg",
+      "url": "https://lapernum.site/?targetId=358"
+    },
+    {
+      "index": 361,
+      "name": "Star_Citizen_00361",
+      "date": "2026-07-12",
+      "image": "https://img.lapernum.site/jpg/Star_Citizen_00361.jpg",
+      "url": "https://lapernum.site/?targetId=361"
+    },
+    {
+      "index": 363,
+      "name": "Star_Citizen_00363",
+      "date": "2026-07-18",
+      "image": "https://img.lapernum.site/jpg/Star_Citizen_00363.jpg",
+      "url": "https://lapernum.site/?targetId=363"
+    }
+  ]
+}

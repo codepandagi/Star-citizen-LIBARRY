@@ -1,0 +1,19 @@
+import {DatabaseSync} from 'node:sqlite';
+import {classifyAppearance,findBase,cosmeticCategories} from './cosmetics-classify.mjs';
+const db=new DatabaseSync('storage/library.sqlite');const details=db.prepare("SELECT slug,payload FROM details WHERE kind='items'").all().map(r=>({...JSON.parse(r.payload),slug:r.slug}));
+const unique=new Map();for(const x of details)if(x.raw?.uuid&&!unique.has(x.raw.uuid))unique.set(x.raw.uuid,x);const items=[...unique.values()];
+const ships=db.prepare("SELECT slug,payload FROM details WHERE kind='ships'").all().map(r=>({...JSON.parse(r.payload),slug:r.slug}));
+function paintTags(s){const tags=new Set();function walk(ports){for(const p of ports||[]){for(const t of [...p.tags||[],...p.required_tags||[],...p.port_tags||[]])if(/^Paint_/i.test(t))tags.add(t);walk(p.ports);}}walk(s.raw?.ports);return tags;}
+const shipTags=ships.map(s=>({ship:s,tags:paintTags(s)}));
+db.exec('CREATE TABLE IF NOT EXISTS cosmetics(slug TEXT PRIMARY KEY,uuid TEXT UNIQUE,category TEXT,family TEXT,base_slug TEXT,manufacturer TEXT,search TEXT,payload TEXT);CREATE INDEX IF NOT EXISTS cosmetics_category ON cosmetics(category,family);CREATE INDEX IF NOT EXISTS cosmetics_base ON cosmetics(base_slug);CREATE TABLE IF NOT EXISTS cosmetic_members(slug TEXT PRIMARY KEY,canonical TEXT);DELETE FROM cosmetics;DELETE FROM cosmetic_members;BEGIN;');
+const insert=db.prepare('INSERT INTO cosmetics VALUES(?,?,?,?,?,?,?,?)'),member=db.prepare('INSERT INTO cosmetic_members VALUES(?,?)');const indexed=new Map();
+const byType=Object.groupBy(items,x=>x.raw.type);for(const x of items){const r=x.raw,base=findBase(x,byType[r.type]),classification=classifyAppearance(x,base);if(!classification)continue;let family=base?.raw.name||base?.n||null,targetShips=[];
+ if(classification.category==='ship'){const tags=(r.required_tags||[]).filter(t=>/^Paint_/i.test(t));family=tags.length?tags.map(t=>t.replace(/^Paint_/i,'').replaceAll('_',' ')).join(' / '):'适用船型未标注';targetShips=shipTags.filter(s=>tags.length&&tags.every(t=>s.tags.has(t))).map(({ship:s})=>({slug:s.slug,name:s.name,zh:s.zh}));}
+ if(classification.category==='mobiglas')family='mobiGlas';
+ family=family||r.name||x.n||'基础型号待关联';
+ const images=(r.images||[]).filter(i=>/^https:\/\//.test(i.thumbnail_url||i.original_url||'')).map(i=>({thumbnail:i.thumbnail_url||i.original_url,original:i.original_url||i.thumbnail_url,source:i.source}));
+ const value={slug:x.slug,uuid:r.uuid,name:r.name||x.n,zh:x.zh,category:classification.category,category_label:cosmeticCategories[classification.category],form:classification.form,evidence:classification.evidence,family,base:base?{slug:base.slug,name:base.raw.name||base.n,zh:base.zh}:null,target_ships:targetShips,manufacturer:/PLACEHOLDER/i.test(x.mfr||r.manufacturer?.name||'')?'':x.mfr||r.manufacturer?.name||'',thumbnail:x.thumbnail||images[0]?.thumbnail||null,images,description:r.description?.zh_CN||x.desc||r.description?.en_EN||'',events:r.event_source||[],craftable:r.is_craftable===true,source_url:x.source_url,version:r.version,updated_at:r.updated_at,source_class:r.class_name};
+ const search=[value.name,value.zh,value.family,value.manufacturer,...value.events,...targetShips.map(s=>s.name+' '+s.zh)].join(' ').toLowerCase();insert.run(x.slug,r.uuid,value.category,family,base?.slug||null,value.manufacturer,search,JSON.stringify(value));indexed.set(r.uuid,x.slug);
+}
+for(const x of details){const canonical=indexed.get(x.raw?.uuid);if(canonical)member.run(x.slug,canonical);}
+const counts=db.prepare('SELECT category,count(*) n FROM cosmetics GROUP BY category').all();const report={total:indexed.size,categories:counts,record_aliases:db.prepare('SELECT count(*) n FROM cosmetic_members').get().n,snapshot:'2026-10-23'};db.prepare('INSERT OR REPLACE INTO meta VALUES(?,?)').run('cosmetics',JSON.stringify(report));db.exec('COMMIT');db.close();console.log(JSON.stringify(report));

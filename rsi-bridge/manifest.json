@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "DSA RSI 只读机库同步",
+  "version": "2.3.6",
+  "minimum_chrome_version": "106",
+  "incognito": "not_allowed",
+  "description": "点击 DSA 同步后，从同一浏览器中已打开的 RSI 机库只读读取机库与回购。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://robertsspaceindustries.com/*",
+    "http://127.0.0.1:8080/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://robertsspaceindustries.com/account/pledges*",
+        "https://robertsspaceindustries.com/en/account/pledges*"
+      ],
+      "js": [
+        "scanner.js",
+        "rsi.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "http://127.0.0.1:8080/ccu*",
+        "https://scdsa.wiki/ccu*",
+        "http://39.96.114.134:8089/ccu",
+        "http://39.96.114.134:8089/ccu?*"
+      ],
+      "js": [
+        "dsa.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "在 DSA CCU 页面同步 RSI 机库"
+  }
+}

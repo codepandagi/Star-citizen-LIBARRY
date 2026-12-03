@@ -1,0 +1,46 @@
+{
+  "checked_on": "2026-11-11",
+  "subject": "RSI Galaxy exterior for the scale sandbox",
+  "identity": {
+    "catalog_id": "galaxy",
+    "name": "Galaxy",
+    "manufacturer": "Roberts Space Industries",
+    "rsi_id": 244,
+    "sc_identifier": "rsi_galaxy",
+    "fleetyards_slug": "rsi-galaxy"
+  },
+  "fleet_yards": {
+    "page": "https://fleetyards.net/ships/rsi-galaxy/",
+    "metadata_url": "https://api.fleetyards.net/v1/models/rsi-galaxy",
+    "model_url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY5OTBlMDc0LTgwYWYtNDU5MC05NzFkLWFhZjRmY2QwZTZiYSIsInB1ciI6ImJsb2JfaWQifX0=--487962430b83190171c49d3d4013b6917b5f78b6/flight_holo.glb/",
+    "last_updated_at": "2026-11-02T20:12:00Z",
+    "record_updated_at": "2026-11-09T16:53:48Z",
+    "flight_views_uploaded_at": "2026-11-04T08:37:45+08:00",
+    "holo_to_scale": true,
+    "in_game": false,
+    "production_status": "in-concept",
+    "reported_dimensions_m": {"length": 119.99, "width": 62.89, "height": 20.83}
+  },
+  "official_context": {
+    "original_concept_url": "https://robertsspaceindustries.com/en/comm-link/transmission/18836-RSI-Galaxy",
+    "updated_design_video_url": "https://robertsspaceindustries.com/en/comm-link/transmission/21447-Star-Citizen-Behind-The-Ships-RSI-Galaxy",
+    "store_url": "https://robertsspaceindustries.com/en/pledge/ships/galaxy/Galaxy",
+    "retained_concept_ctm": "sources/official-models/galaxy.ctm",
+    "retained_concept_ctm_sha256": "0122a5b12e904d059c24f2408032929c3304d5c3940c0f8229096800ac39085e",
+    "retained_concept_glb": "public/models/galaxy.glb",
+    "retained_concept_glb_sha256": "2857a8025ed09d4acd994a778a0f38571d9adb18df9ae39f08ad250de941611e",
+    "concept_catalog_dimensions_m": {"length": 110, "width": 60, "height": 22},
+    "sc_ships_ctm_metadata_url": "https://huggingface.co/api/datasets/scsh/sc-ships/tree/main/Galaxy?expand=true",
+    "sc_ships_ctm_commit": "62ebeeae416540d2f393c9cf7f6cc488060db6fe"
+  },
+  "output": {
+    "path": "public/models/galaxy-fleetyards.glb",
+    "sha256": "3cf13fdab21579cd62249a3bba82dc1742e7af223e4528c643edc53eee2b3664",
+    "bytes": 1910712,
+    "triangles": 302153,
+    "meshes": ["RSI_Galaxy_body", "RSI_Galaxy_window"],
+    "geometry_encoding": "glTF 2.0 / KHR_draco_mesh_compression",
+    "geometry_bounds_m": {"length": 119.99405670166016, "width": 62.88897705078125, "height": 20.830679893493652}
+  },
+  "scope": "Public FleetYards display mesh with measured exterior reference dimensions. No game version, flight status, interior, cargo grid or collision data is derived from the file."
+}

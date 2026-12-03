@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DiscussionForumPosting",
+  "@id": "#thread",
+  "name": "[Wave 1] Star Citizen Alpha 5.0 PTU Patch Notes 13215521",
+  "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1-1",
+  "datePublished": "2026-11-17T16:56:24+00:00",
+  "dateModified": "2026-11-17T23:25:37+00:00",
+  "author": {
+    "@type": "Person",
+    "@id": "#author-Wakapedia-CIG",
+    "name": "Wakapedia-CIG",
+    "identifier": "Wakapedia-CIG",
+    "url": "https://robertsspaceindustries.com/en/citizens/Wakapedia-CIG"
+  },
+  "interactionStatistic": [
+    {
+      "@type": "InteractionCounter",
+      "interactionType": "https://schema.org/ReplyAction",
+      "userInteractionCount": 25
+    },
+    {
+      "@type": "InteractionCounter",
+      "interactionType": "https://schema.org/ViewAction",
+      "userInteractionCount": 1497
+    },
+    {
+      "@type": "InteractionCounter",
+      "interactionType": "https://schema.org/LikeAction",
+      "userInteractionCount": 46
+    }
+  ],
+  "articleBody": "Alpha Patch 5.0 has been released and is now available to test on the PTU environment! Patch should now show: VERSION 5.0.0-PTU.13215521\nAudience: Wave 1 testers\nServer Info: PTU Channel - US Only\nLong Term Persistence: Enabled\nTesting/Feedback Focus\nStability, Bugfixes, LTP between PTU releases\nGenesis (Planet Tech V5)\nNyx 1\nStarchitect Points of Interest\nMission Boards and Local Missions\nIntraplanetary Server Meshing\nTime To Kill (TTK) Ship Balance\nMissile Lock Interface Update\n\n\nFeature Updates\nReputation and Contracts\nReputation and reward setup is now complete across the remaining guilds operating on Nyx I. The notice board artwork and tooltip layout have been finalized alongside this.\nPotential Fix: Some Interstellar Transport Guild contracts being impossible to find on any mission board despite existing in the world\nPotential Fix: Notice board courier contracts and their follow-ups failing to generate because a mission item was missing\nPotential Fix: Resource gathering contracts completing without awarding their rewards\n\nStarchitect Locations\nThe main focus this build has been traversal. Ledge markup now covers the remaining tile types across depot, campsite, habitation, logistics and surveillance, so climbing routes should behave consistently wherever you find them, and a broad pass has gone through props, chairs and AI placement to remove the spots where players were getting stuck. New lighting flares around locations have been introduced and surveillance towers now respond to their own power state, with their lighting tied to whether the tower is running. Those towers can also be brought back online as contract objectives.\n\nElsewhere, guild halls have had signage, branding, and navigation passes with new signage materials, minimap location labels have been added, set dressing continues through habitation interiors and lobbies and with updated  navigation meshes so AI can path around it.\nPotential Fix: A section of terrain at one location where players would clip through the surface of the planet (STARC-223636)\nPotential Fix: An office chair in a guild hall that players were unable to stand up from, and another that threw players through a wall when they left it\nPotential Fix: A railing clipping through the left side of the guild hall steps\nPotential Fix: Abandoned ships accumulating at locations across Nyx I, which were receiving little to no cleanup\n\nGenesis and Nyx I\nBiome transitions and species dominance have been re-tuned across the planet, changing how foliage shifts and which plants hold ground in each region. Rain ripple strength has been reduced on wet surfaces, which had been reading too strongly, and there is further work on water and wetting visuals generally. Terrain rendering has also been optimized, including skipping tessellation entirely on distant terrain.\n\nOne notable change for anyone flying the system: the Nyx I Lagrange point has been moved. The old position left the planet poorly lit from Delta Station with the sun directly overhead, so it now sits where the planet reads better from the station.\nPotential Fix: Lighting missing from the extractor\n\nTactical Strike Groups\nThe temporary fix applied to Tactical Strike Group interactions has been replaced with a full implementation. The Assist Ship In Combat contract has been temporarily disabled, as recent combat balance changes left it unwinnable rather than merely difficult; it will return once the balance settles.\nPotential Fix: Tactical Strike Group interaction reset (STARC-215762)\n\nServer Meshing\nThe territory configuration format has been updated with a robustness pass over how territory boxes and grids are loaded. The replication layer now batches entity removal commands rather than issuing them individually, splitting the batch above a configurable limit.\n\n\n\nBug Fixes & Technical\nPotential Fix: Remote turret self status MFD not displaying (STARC-94177)\nPotential Fix: Squashed buttons on the Mirai Guardian configuration MFD\nPotential Fix: The Xanthule flight suit and its variants incorrectly describing backpack compatibility (STARC-224277)\n\nCrash Fixes\nA substantial server stability pass has been done for today's build. Three of these were causing dedicated game server crashes or memory exhaustion, including a leak where physics fences were never released when an entity was deleted, which grew for the lifetime of every server.\nPotential Fix: Server crash when building collision proxies across multiple threads\nPotential Fix: Client and server crash from cross-entity writes during parallel area processing\nPotential Fix: Server memory exhaustion from physics fences never being released on entity deletion\nPotential Fix: Server crash retrieving a physics controller\nPotential Fix: Client crash in the user interface when attaching to a freed node\nPotential Fix: Client crash during texture defragmentation\nPotential Fix: Client buffer overrun crash (STARC-194468)\nPotential Fix: Fatal error caused by scaling on rear landing gear\nAdditional diagnostics added to Vulkan crash reports covering shader cache state and processor details"
+}

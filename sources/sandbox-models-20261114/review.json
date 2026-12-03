@@ -1,0 +1,612 @@
+{
+  "checked_at": "2026-11-14T03:43:41.965Z",
+  "scope": "Exact public exterior model identity, flight pose, verified geometry and local caching. Exterior meshes do not establish game collision geometry, interior clearance or cargo positions.",
+  "statusEvidence": {
+    "url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+    "local": "sources/releases/21429-Star-Citizen-Alpha-4103.html",
+    "version": "4.10.3-LIVE.13165946",
+    "ships": [
+      "RSI Galaxy",
+      "Anvil Liberator"
+    ],
+    "basis": "Official LIVE patch announcement lists both ships as new."
+  },
+  "models": [
+    {
+      "id": "galaxy",
+      "name": "Galaxy",
+      "sc_identifier": "rsi_galaxy",
+      "fleetyards_id": "f199fb40-82bc-407b-858d-3ae74fcf2171",
+      "rsi_id": 244,
+      "metadata_url": "https://api.fleetyards.net/v1/models/rsi-galaxy",
+      "checked_at": "2026-11-14T03:38:38.757Z",
+      "record_updated_at": "2026-11-13T23:52:16Z",
+      "source_uploaded_at": "2026-11-13T02:02:07.565+01:00",
+      "source": {
+        "id": "galaxy",
+        "source": {
+          "name": "flight_holo_lite.glb",
+          "contentType": "application/octet-stream",
+          "size": 9051188,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjFhODYyZmE2LTc0ZWYtNDM1Ny05ZTgwLTk5NWNhN2Q4Mzg5MCIsInB1ciI6ImJsb2JfaWQifX0=--7548b3e09f494f53a72838ee45b959f646e6ae06/flight_holo_lite.glb/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjFhODYyZmE2LTc0ZWYtNDM1Ny05ZTgwLTk5NWNhN2Q4Mzg5MCIsInB1ciI6ImJsb2JfaWQifX0=--7548b3e09f494f53a72838ee45b959f646e6ae06",
+          "uploadedAt": "2026-11-13T02:02:07.565+01:00"
+        },
+        "sha256": "9b58bbfe16ac6fecafdf46fee929f060b52b8d8b4afcf90ad7ef0e9ce6f8b05d",
+        "bytes": 9051188,
+        "triangles": 2010120,
+        "meshes": [
+          "RSI_Galaxy_body",
+          "RSI_Galaxy_window"
+        ],
+        "extensions": [
+          "KHR_draco_mesh_compression"
+        ],
+        "nodes": [
+          {
+            "mesh": 0,
+            "name": "RSI_Galaxy_body"
+          },
+          {
+            "mesh": 1,
+            "name": "RSI_Galaxy_window"
+          },
+          {
+            "children": [
+              0,
+              1
+            ],
+            "name": "RSI_Galaxy"
+          }
+        ],
+        "external": []
+      },
+      "output": {
+        "id": "galaxy",
+        "path": "public/models/galaxy-fleetyards-20261113.glb",
+        "sha256": "7460dcabeabbccd8bce5a32aed2c44c1b8375d80967b60d9b4c591782f810c86",
+        "bytes": 2597272,
+        "triangles": 459154,
+        "geometry": [
+          {
+            "name": "RSI_Galaxy_body",
+            "sourceVertices": 2349837,
+            "sourceTriangles": 1999543,
+            "nonzeroTriangles": 1873180,
+            "outputVertices": 659836,
+            "outputTriangles": 449761,
+            "sourceBounds": {
+              "min": [
+                -31.246244430541992,
+                -9.205596923828125,
+                -67.37655639648438
+              ],
+              "max": [
+                31.247018814086914,
+                11.588932037353516,
+                52.411338806152344
+              ]
+            },
+            "outputBounds": {
+              "min": [
+                -31.238933563232422,
+                -9.205596923828125,
+                -67.37655639648438
+              ],
+              "max": [
+                31.247337341308594,
+                11.588735580444336,
+                52.411338806152344
+              ]
+            },
+            "boundsDeltaMeters": 0.0073108673095703125,
+            "simplificationErrorMeters": 0.037185562534443495
+          },
+          {
+            "name": "RSI_Galaxy_window",
+            "sourceVertices": 8733,
+            "sourceTriangles": 10577,
+            "nonzeroTriangles": 9393,
+            "outputVertices": 7920,
+            "outputTriangles": 9393,
+            "sourceBounds": {
+              "min": [
+                -16.40511703491211,
+                -3.0521399974823,
+                -34.803836822509766
+              ],
+              "max": [
+                16.342357635498047,
+                7.019862174987793,
+                33.073421478271484
+              ]
+            },
+            "outputBounds": {
+              "min": [
+                -16.40511703491211,
+                -3.0521399974823,
+                -34.803836822509766
+              ],
+              "max": [
+                16.342159271240234,
+                7.019842147827148,
+                33.073421478271484
+              ]
+            },
+            "boundsDeltaMeters": 0.0001983642578125,
+            "simplificationErrorMeters": 0
+          }
+        ]
+      },
+      "dimensions": {
+        "width": 62.49,
+        "length": 119.79,
+        "height": 20.79
+      },
+      "dimension_basis": "FleetYards 飞行姿态展示模型实测尺寸；非碰撞或内部净尺寸",
+      "model_game_version": null,
+      "previous": {
+        "model_url": "/models/galaxy-fleetyards.glb",
+        "model_sha256": "3cf13fdab21579cd62249a3bba82dc1742e7af223e4528c643edc53eee2b3664",
+        "model_source": "FleetYards · 银河新版公开展示外形",
+        "dimensions": {
+          "width": 62.89,
+          "length": 119.99,
+          "height": 20.83
+        },
+        "status": "in-concept"
+      },
+      "previous_file_preserved": true
+    },
+    {
+      "id": "liberator",
+      "name": "Liberator",
+      "sc_identifier": "anvl_liberator",
+      "fleetyards_id": "4808785a-94fe-4535-9351-7906334f19f0",
+      "rsi_id": 224,
+      "metadata_url": "https://api.fleetyards.net/v1/models/anvl-liberator",
+      "checked_at": "2026-11-14T03:38:43.230Z",
+      "record_updated_at": "2026-11-13T19:18:10Z",
+      "source_uploaded_at": "2026-11-13T12:01:10.670+01:00",
+      "source": {
+        "id": "liberator",
+        "source": {
+          "name": "flight_holo_lite.glb",
+          "contentType": "application/octet-stream",
+          "size": 7752044,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU4N2U1ZDNhLWJmNjMtNGI4NC04MzE0LTgyMzU1M2ViZTNmZCIsInB1ciI6ImJsb2JfaWQifX0=--51ffb1191fe92610cde728c29eb866bc3c4f6e95/flight_holo_lite.glb/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImU4N2U1ZDNhLWJmNjMtNGI4NC04MzE0LTgyMzU1M2ViZTNmZCIsInB1ciI6ImJsb2JfaWQifX0=--51ffb1191fe92610cde728c29eb866bc3c4f6e95",
+          "uploadedAt": "2026-11-13T12:01:10.670+01:00"
+        },
+        "sha256": "7ebd99b24753cc5f4a75c48cb946c4ae6ba1142de76f937c30bec1a2ad142246",
+        "bytes": 7752044,
+        "triangles": 1607358,
+        "meshes": [
+          "ANVL_Liberator_body",
+          "ANVL_Liberator_window"
+        ],
+        "extensions": [
+          "KHR_draco_mesh_compression"
+        ],
+        "nodes": [
+          {
+            "mesh": 0,
+            "name": "ANVL_Liberator_body"
+          },
+          {
+            "mesh": 1,
+            "name": "ANVL_Liberator_window"
+          },
+          {
+            "children": [
+              0,
+              1
+            ],
+            "name": "ANVL_Liberator"
+          }
+        ],
+        "external": []
+      },
+      "output": {
+        "id": "liberator",
+        "path": "public/models/liberator-fleetyards-20261113.glb",
+        "sha256": "971b38aac342b07be81f7d14fb0218d46dc8dd4cfc3cc9f7fb74fdba2cccbf28",
+        "bytes": 2617112,
+        "triangles": 457629,
+        "geometry": [
+          {
+            "name": "ANVL_Liberator_body",
+            "sourceVertices": 1928500,
+            "sourceTriangles": 1598580,
+            "nonzeroTriangles": 1508784,
+            "outputVertices": 695554,
+            "outputTriangles": 449554,
+            "sourceBounds": {
+              "min": [
+                -34.39200210571289,
+                -11.430166244506836,
+                -62.63673782348633
+              ],
+              "max": [
+                34.39425277709961,
+                12.776451110839844,
+                60.75374221801758
+              ]
+            },
+            "outputBounds": {
+              "min": [
+                -34.39200210571289,
+                -11.430166244506836,
+                -62.63673782348633
+              ],
+              "max": [
+                34.394344329833984,
+                12.76856803894043,
+                60.75374221801758
+              ]
+            },
+            "boundsDeltaMeters": 0.007883071899414062,
+            "simplificationErrorMeters": 0.03969135313505556
+          },
+          {
+            "name": "ANVL_Liberator_window",
+            "sourceVertices": 6430,
+            "sourceTriangles": 8778,
+            "nonzeroTriangles": 8075,
+            "outputVertices": 6264,
+            "outputTriangles": 8075,
+            "sourceBounds": {
+              "min": [
+                -22.483213424682617,
+                -10.169462203979492,
+                -56.913734436035156
+              ],
+              "max": [
+                25.91008949279785,
+                12.317350387573242,
+                27.08112335205078
+              ]
+            },
+            "outputBounds": {
+              "min": [
+                -22.483213424682617,
+                -10.169462203979492,
+                -56.913734436035156
+              ],
+              "max": [
+                25.910066604614258,
+                12.31743049621582,
+                27.08112335205078
+              ]
+            },
+            "boundsDeltaMeters": 0.000080108642578125,
+            "simplificationErrorMeters": 0
+          }
+        ]
+      },
+      "dimensions": {
+        "width": 68.78,
+        "length": 123.39,
+        "height": 24.21
+      },
+      "dimension_basis": "FleetYards 飞行姿态展示模型实测尺寸；非碰撞或内部净尺寸",
+      "model_game_version": null,
+      "previous": {
+        "model_url": "/models/liberator.glb",
+        "model_sha256": "1e80dcdb12fc8392a521ac885c5f753e55439d7eb203cd71d9aa59ade392e9ea",
+        "model_source": "用户提供 Anvil-Lib.ctm · 单色概念外形",
+        "dimensions": {
+          "width": 67,
+          "length": 119,
+          "height": 25
+        },
+        "status": "in-concept"
+      },
+      "previous_file_preserved": true
+    },
+    {
+      "id": "skylark",
+      "name": "Skylark",
+      "sc_identifier": "rsi_skylark",
+      "fleetyards_id": "b0956d09-637a-4629-9252-233f6b61a882",
+      "rsi_id": 326,
+      "metadata_url": "https://api.fleetyards.net/v1/models/rsi-skylark",
+      "checked_at": "2026-11-14T03:38:44.358Z",
+      "record_updated_at": "2026-11-13T23:54:42Z",
+      "source_uploaded_at": "2026-10-30T22:34:06.618+01:00",
+      "source": {
+        "id": "skylark",
+        "source": {
+          "name": "flight_holo_lite.glb",
+          "contentType": "application/octet-stream",
+          "size": 1858004,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI1OGM0NGEzLTg4ODYtNGEyZC05MWVjLTlkMWYwNmEwMmIyNiIsInB1ciI6ImJsb2JfaWQifX0=--b62a1d7bc1ac80b92146e1755700db9d6513d1f5/flight_holo_lite.glb/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjI1OGM0NGEzLTg4ODYtNGEyZC05MWVjLTlkMWYwNmEwMmIyNiIsInB1ciI6ImJsb2JfaWQifX0=--b62a1d7bc1ac80b92146e1755700db9d6513d1f5",
+          "uploadedAt": "2026-10-30T22:34:06.618+01:00"
+        },
+        "sha256": "5922318dc58e54b78a6cb4bed271cd246cbb8b02cfa9adeb063b7423e08b3cee",
+        "bytes": 1858004,
+        "triangles": 324535,
+        "meshes": [
+          "RSI_Skylark_body",
+          "RSI_Skylark_window"
+        ],
+        "extensions": [
+          "KHR_draco_mesh_compression"
+        ],
+        "nodes": [
+          {
+            "mesh": 0,
+            "name": "RSI_Skylark_body"
+          },
+          {
+            "mesh": 1,
+            "name": "RSI_Skylark_window"
+          },
+          {
+            "children": [
+              0,
+              1
+            ],
+            "name": "RSI_Skylark"
+          }
+        ],
+        "external": []
+      },
+      "output": {
+        "id": "skylark",
+        "path": "public/models/skylark-fleetyards-20261113.glb",
+        "sha256": "639512fdc133f82ee02e2ecfdf232b4a3014523f83371440067aa9fbcc5718d9",
+        "bytes": 1385076,
+        "triangles": 324441,
+        "geometry": [
+          {
+            "name": "RSI_Skylark_body",
+            "sourceVertices": 403860,
+            "sourceTriangles": 324079,
+            "nonzeroTriangles": 323985,
+            "outputVertices": 403753,
+            "outputTriangles": 323985,
+            "sourceBounds": {
+              "min": [
+                -3.0362982749938965,
+                -1.7417329549789429,
+                -4.038662910461426
+              ],
+              "max": [
+                3.0364842414855957,
+                0.9727367162704468,
+                2.7841596603393555
+              ]
+            },
+            "outputBounds": {
+              "min": [
+                -3.0362982749938965,
+                -1.7417329549789429,
+                -4.038662910461426
+              ],
+              "max": [
+                3.0364723205566406,
+                0.9727479219436646,
+                2.7841596603393555
+              ]
+            },
+            "boundsDeltaMeters": 0.000011920928955078125,
+            "simplificationErrorMeters": 0
+          },
+          {
+            "name": "RSI_Skylark_window",
+            "sourceVertices": 606,
+            "sourceTriangles": 456,
+            "nonzeroTriangles": 456,
+            "outputVertices": 606,
+            "outputTriangles": 456,
+            "sourceBounds": {
+              "min": [
+                -3.049635648727417,
+                -0.7553668022155762,
+                -3.299166440963745
+              ],
+              "max": [
+                3.049654245376587,
+                0.5480339527130127,
+                2.0060207843780518
+              ]
+            },
+            "outputBounds": {
+              "min": [
+                -3.049635648727417,
+                -0.7553668022155762,
+                -3.299166440963745
+              ],
+              "max": [
+                3.049654245376587,
+                0.5480108261108398,
+                2.006016969680786
+              ]
+            },
+            "boundsDeltaMeters": 0.000023126602172851562,
+            "simplificationErrorMeters": 0
+          }
+        ]
+      },
+      "dimensions": {
+        "width": 6.1,
+        "length": 6.82,
+        "height": 2.71
+      },
+      "dimension_basis": "FleetYards 飞行姿态展示模型实测尺寸；非碰撞或内部净尺寸",
+      "model_game_version": null,
+      "previous": {
+        "model_url": null,
+        "model_source": null,
+        "dimensions": {
+          "width": 6.5,
+          "length": 7,
+          "height": 3.5
+        },
+        "status": "flight-ready"
+      },
+      "previous_file_preserved": null
+    },
+    {
+      "id": "m80",
+      "name": "M80",
+      "sc_identifier": "orig_m80",
+      "fleetyards_id": "30a4f13f-0b8e-49b5-a877-fe2b2db40849",
+      "rsi_id": 315,
+      "metadata_url": "https://api.fleetyards.net/v1/models/orig-m80",
+      "checked_at": "2026-11-14T03:38:45.824Z",
+      "record_updated_at": "2026-11-13T16:12:57Z",
+      "source_uploaded_at": "2026-10-30T22:33:45.385+01:00",
+      "source": {
+        "id": "m80",
+        "source": {
+          "name": "flight_holo_lite.glb",
+          "contentType": "application/octet-stream",
+          "size": 3169204,
+          "url": "https://fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImJmYmQzMDkzLTM5MjQtNDljMC04ZWMxLTJlYjJiMTFmY2ZkNSIsInB1ciI6ImJsb2JfaWQifX0=--3fd31e9a06f418a1b94a3ee96b1fa5749525abb2/flight_holo_lite.glb/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImJmYmQzMDkzLTM5MjQtNDljMC04ZWMxLTJlYjJiMTFmY2ZkNSIsInB1ciI6ImJsb2JfaWQifX0=--3fd31e9a06f418a1b94a3ee96b1fa5749525abb2",
+          "uploadedAt": "2026-10-30T22:33:45.385+01:00"
+        },
+        "sha256": "623360a39a43cca66b5e87f5cd6c0cc945334952f1c61db4f519a331da39cf27",
+        "bytes": 3169204,
+        "triangles": 797258,
+        "meshes": [
+          "ORIG_m80_body",
+          "ORIG_m80_window"
+        ],
+        "extensions": [
+          "KHR_draco_mesh_compression"
+        ],
+        "nodes": [
+          {
+            "mesh": 0,
+            "name": "ORIG_m80_body"
+          },
+          {
+            "mesh": 1,
+            "name": "ORIG_m80_window"
+          },
+          {
+            "children": [
+              0,
+              1
+            ],
+            "name": "ORIG_m80"
+          }
+        ],
+        "external": []
+      },
+      "output": {
+        "id": "m80",
+        "path": "public/models/m80-fleetyards-20261113.glb",
+        "sha256": "0a3a78b7fdbd9aee457a3110f300a3ce8007f5ffbbeb6219fbaecea4c38ea4eb",
+        "bytes": 1956884,
+        "triangles": 463058,
+        "geometry": [
+          {
+            "name": "ORIG_m80_body",
+            "sourceVertices": 744596,
+            "sourceTriangles": 784033,
+            "nonzeroTriangles": 776764,
+            "outputVertices": 506034,
+            "outputTriangles": 449833,
+            "sourceBounds": {
+              "min": [
+                -8.782292366027832,
+                -2.4645962715148926,
+                -15.884604454040527
+              ],
+              "max": [
+                8.802119255065918,
+                2.60404634475708,
+                16.029144287109375
+              ]
+            },
+            "outputBounds": {
+              "min": [
+                -8.782292366027832,
+                -2.4645962715148926,
+                -15.884604454040527
+              ],
+              "max": [
+                8.802155494689941,
+                2.6040196418762207,
+                16.029144287109375
+              ]
+            },
+            "boundsDeltaMeters": 0.0000362396240234375,
+            "simplificationErrorMeters": 0.00315584433303151
+          },
+          {
+            "name": "ORIG_m80_window",
+            "sourceVertices": 10031,
+            "sourceTriangles": 13225,
+            "nonzeroTriangles": 13225,
+            "outputVertices": 10035,
+            "outputTriangles": 13225,
+            "sourceBounds": {
+              "min": [
+                -2.5113096237182617,
+                -0.3337385654449463,
+                -11.782804489135742
+              ],
+              "max": [
+                2.5109429359436035,
+                2.38431978225708,
+                1.4859533309936523
+              ]
+            },
+            "outputBounds": {
+              "min": [
+                -2.5113096237182617,
+                -0.3337385654449463,
+                -11.782804489135742
+              ],
+              "max": [
+                2.5109786987304688,
+                2.3842759132385254,
+                1.4859533309936523
+              ]
+            },
+            "boundsDeltaMeters": 0.0000438690185546875,
+            "simplificationErrorMeters": 0
+          }
+        ]
+      },
+      "dimensions": {
+        "width": 17.59,
+        "length": 31.92,
+        "height": 5.07
+      },
+      "dimension_basis": "FleetYards 飞行姿态展示模型实测尺寸；非碰撞或内部净尺寸",
+      "model_game_version": null,
+      "previous": {
+        "model_url": null,
+        "model_source": null,
+        "dimensions": {
+          "width": 11,
+          "length": 11.5,
+          "height": 3.5
+        },
+        "status": "flight-ready"
+      },
+      "previous_file_preserved": null
+    }
+  ],
+  "pending": [
+    {
+      "name": "Drake Marauder",
+      "metadata_url": "https://api.fleetyards.net/v1/models/drak-marauder",
+      "status": "not-added",
+      "reason": "Public model candidate found, but official flyable release/sale unlock not independently verified in this pass."
+    },
+    {
+      "name": "Gatac Hyun",
+      "metadata_url": "https://api.fleetyards.net/v1/models/gama-hyun",
+      "status": "not-added",
+      "reason": "Public model candidate found, but official flyable release/sale unlock not independently verified in this pass."
+    }
+  ]
+}

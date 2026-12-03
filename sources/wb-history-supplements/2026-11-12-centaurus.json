@@ -1,0 +1,92 @@
+{
+  "checked_at": "2026-11-12",
+  "scope": "RSI Discovery Month 的具体升级配对报价和相邻活动的待核线索。日期为公开报价观察日，精度到日。",
+  "offers": [
+    {
+      "id": "wb-1189d228b4bf28b75f",
+      "from": "45",
+      "to": "325",
+      "from_name": "Constellation Mk IV Andromeda",
+      "to_name": "Constellation Mk V Centaurus",
+      "kind": "history",
+      "type": "WB",
+      "isUpgrade": true,
+      "price": 35,
+      "quantity": null,
+      "currency": "USD",
+      "taxIncluded": null,
+      "sale_date": "2026-10-14",
+      "date_basis": "same_day_community_firsthand",
+      "history_expired": false,
+      "from_msrp_at_sale": 240,
+      "to_msrp_at_sale": 300,
+      "wb_upgrade_value_at_sale": 275,
+      "source": "同日玩家购买报告与独立报价 · RSI Discovery Month",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1x5wtym/i_cant_get_over_this/",
+      "corroborating_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1x61pv0/it_is_tempting/",
+        "https://www.reddit.com/r/LowSodiumStarCitizen/comments/1x5wvf8/rsi_constellation_mk_v_centaurus/",
+        "https://robertsspaceindustries.com/en/comm-link/transmission/21335-RSI-Constellation-Mk-V-Centaurus"
+      ],
+      "evidence_row": "2026-10-14，玩家明确报告自己从 Mk IV Andromeda 升级到 Mk V Centaurus，支付 35 美元的 Warbond 升级费。同日其他玩家独立报出相同配对和金额。官网活动资料用于核对目标型号。",
+      "review_status": "candidate_corroborated_purchase",
+      "verification": "community_documented",
+      "acquired_at": "2026-11-12",
+      "checked_at": "2026-11-12",
+      "availableNow": false,
+      "conditions": "历史玩家报价，结算税费和实际开售时间未核实。"
+    },
+    {
+      "id": "wb-86a9aee4ff65f25875",
+      "from": "75",
+      "to": "325",
+      "from_name": "Vanguard Warden",
+      "to_name": "Constellation Mk V Centaurus",
+      "kind": "history",
+      "type": "WB",
+      "isUpgrade": true,
+      "price": 15,
+      "quantity": null,
+      "currency": "USD",
+      "taxIncluded": null,
+      "sale_date": "2026-10-22",
+      "date_basis": "dated_corroborated_community_quote",
+      "history_expired": false,
+      "from_msrp_at_sale": 260,
+      "to_msrp_at_sale": 300,
+      "wb_upgrade_value_at_sale": 275,
+      "source": "有日期的玩家报价与交叉记录 · RSI Discovery Month",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1xccyq5/first_time_ship_buyer/",
+      "source_comment_url": "https://www.reddit.com/r/starcitizen/comments/1xccyq5/comment/19rh5wvas9x41/",
+      "corroborating_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1x99hs2/im_torn_and_have_fomo/",
+        "https://www.reddit.com/r/starcitizen/comments/1xgpj7o/can_i_buy_starter_pack_and_lti_constellation_mk_v/",
+        "https://robertsspaceindustries.com/en/comm-link/transmission/21335-RSI-Constellation-Mk-V-Centaurus"
+      ],
+      "evidence_row": "2026-10-22，玩家明确报出从 260 美元的 Vanguard Warden 到 300 美元的 Centaurus，Warbond CCU 升级费为 15 美元。10 月 18 日和 27 日的独立讨论也报出这个配对和金额。",
+      "review_status": "candidate_exact_pair",
+      "verification": "community_documented",
+      "acquired_at": "2026-11-12",
+      "checked_at": "2026-11-12",
+      "availableNow": false,
+      "conditions": "历史玩家报价，结算税费和实际开售时间未核实。"
+    }
+  ],
+  "pending": [
+    {
+      "id": "pending-2026-10-17-razor-ex-sabre-raven-ex",
+      "source": "RSI Ship Upgrades 玩家报价 · Sabre Raven EX",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1x8il4i/ccu_game_help/",
+      "checked_at": "2026-11-12",
+      "reason": "10 月 17 日有玩家提到 Razor EX 至 Sabre Raven EX 的 Warbond 升级费为 10 美元。还缺独立的同活动报价或对应购买记录。"
+    },
+    {
+      "id": "pending-2026-10-21-day-of-the-vara-tiers",
+      "source": "Stanton Beacon 的 RSI 升级商店监测 · Day of the Vara 2956",
+      "source_url": "https://stanton-beacon.com/en/upgrade/historico",
+      "official_event_url": "https://robertsspaceindustries.com/community-hub/post/day-of-the-vara-2956-biohazard-Sfc9B0uur2oCl",
+      "checked_at": "2026-11-12",
+      "reason": "10 月 21 日至 11 月 9 日观察到 Eclipse 270 美元、L-22 Alpha Wolf 110 美元和 Vulture 165 美元的 Warbond 目标档位。具体升级配对和单次报价待核。"
+    }
+  ]
+}

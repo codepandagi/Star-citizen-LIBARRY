@@ -1,0 +1,115 @@
+{
+  "ambiguous": {
+    "BV1QNnL62Esc": [
+      "3461580127734560",
+      "57234212"
+    ],
+    "BV1XcnL6JE2K": [
+      "3461580127734560",
+      "57234212"
+    ],
+    "BV1XwnL6UEnf": [
+      "3461580127734560",
+      "57234212"
+    ]
+  },
+  "removed": [
+    {
+      "account": "57234212",
+      "order": "latest",
+      "video": {
+        "bvid": "BV1QNnL62Esc",
+        "cover": "/creators/videos/BV1QNnL62Esc.jpg",
+        "play_label": "2382",
+        "published_label": "10月19日",
+        "title": "【星际公民电台#018】公民提问：中队里的新飞控实际上手如何？试玩会后深度采访特别篇（下）！",
+        "source_cover": "https://i1.hdslb.com/bfs/archive/15b98327e9a048f1ebf7c197d8f62de08b7c3cd2.jpg",
+        "url": "https://www.bilibili.com/video/BV1QNnL62Esc/",
+        "plays": 2382,
+        "sc_verified": true
+      },
+      "reason": "cross-account ownership unverified"
+    },
+    {
+      "account": "57234212",
+      "order": "latest",
+      "video": {
+        "bvid": "BV1XcnL6JE2K",
+        "cover": "/creators/videos/BV1XcnL6JE2K.jpg",
+        "play_label": "2775",
+        "published_label": "10月19日",
+        "title": "【星际公民电台#018】公民提问：42中队会是划时代游戏吗？关于汉化问题 / 试玩会后深度采访特别篇（中）！",
+        "source_cover": "https://i1.hdslb.com/bfs/archive/fee92e89633c6b0a8f65ade0897aae3744984648.jpg",
+        "url": "https://www.bilibili.com/video/BV1XcnL6JE2K/",
+        "plays": 2775,
+        "sc_verified": true
+      },
+      "reason": "cross-account ownership unverified"
+    },
+    {
+      "account": "57234212",
+      "order": "latest",
+      "video": {
+        "bvid": "BV1XwnL6UEnf",
+        "cover": "/creators/videos/BV1XwnL6UEnf.jpg",
+        "play_label": "2470",
+        "published_label": "10月19日",
+        "title": "【星际公民电台#018】42中队现在还有BUG吗？活动流程是什么？试玩会后深度采访特别篇（上）！",
+        "source_cover": "https://i1.hdslb.com/bfs/archive/4deb010b310d425f3eb60c6aac859043b586532a.jpg",
+        "url": "https://www.bilibili.com/video/BV1XwnL6UEnf/",
+        "plays": 2470,
+        "sc_verified": true
+      },
+      "reason": "cross-account ownership unverified"
+    },
+    {
+      "account": "3461580127734560",
+      "order": "latest",
+      "video": {
+        "bvid": "BV1QNnL62Esc",
+        "cover": "/creators/videos/BV1QNnL62Esc.jpg",
+        "play_label": "2382",
+        "published_label": "10月19日",
+        "title": "【星际公民电台#018】公民提问：中队里的新飞控实际上手如何？试玩会后深度采访特别篇（下）！",
+        "source_cover": "https://i1.hdslb.com/bfs/archive/15b98327e9a048f1ebf7c197d8f62de08b7c3cd2.jpg",
+        "url": "https://www.bilibili.com/video/BV1QNnL62Esc/",
+        "plays": 2382,
+        "sc_verified": true
+      },
+      "reason": "cross-account ownership unverified"
+    },
+    {
+      "account": "3461580127734560",
+      "order": "latest",
+      "video": {
+        "bvid": "BV1XcnL6JE2K",
+        "cover": "/creators/videos/BV1XcnL6JE2K.jpg",
+        "play_label": "2775",
+        "published_label": "10月19日",
+        "title": "【星际公民电台#018】公民提问：42中队会是划时代游戏吗？关于汉化问题 / 试玩会后深度采访特别篇（中）！",
+        "source_cover": "https://i1.hdslb.com/bfs/archive/fee92e89633c6b0a8f65ade0897aae3744984648.jpg",
+        "url": "https://www.bilibili.com/video/BV1XcnL6JE2K/",
+        "plays": 2775,
+        "sc_verified": true
+      },
+      "reason": "cross-account ownership unverified"
+    },
+    {
+      "account": "3461580127734560",
+      "order": "latest",
+      "video": {
+        "bvid": "BV1XwnL6UEnf",
+        "cover": "/creators/videos/BV1XwnL6UEnf.jpg",
+        "play_label": "2470",
+        "published_label": "10月19日",
+        "title": "【星际公民电台#018】42中队现在还有BUG吗？活动流程是什么？试玩会后深度采访特别篇（上）！",
+        "source_cover": "https://i1.hdslb.com/bfs/archive/4deb010b310d425f3eb60c6aac859043b586532a.jpg",
+        "url": "https://www.bilibili.com/video/BV1XwnL6UEnf/",
+        "plays": 2470,
+        "sc_verified": true
+      },
+      "reason": "cross-account ownership unverified"
+    }
+  ],
+  "verification": "Bilibili public API returned HTTP 412; do not infer uploader from cover or collaboration"
+}

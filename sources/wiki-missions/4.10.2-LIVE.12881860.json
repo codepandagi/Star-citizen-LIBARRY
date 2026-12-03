@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "version": "4.10.2-LIVE.12881860",
+  "checked_at": "2026-11-12T01:58:52.718Z",
+  "last_success_at": "2026-11-12T01:58:52.718Z",
+  "status": "ready",
+  "records": {
+    "179813aa-4e7b-47a4-b499-a2817846eeb9": {
+      "id": "179813aa-4e7b-47a4-b499-a2817846eeb9",
+      "version": "4.10.2-LIVE.12881860",
+      "checked_at": "2026-11-12T01:58:52.718Z",
+      "source_url": "https://api.star-citizen.wiki/api/missions/179813aa-4e7b-47a4-b499-a2817846eeb9?version=4.10.2-LIVE.12881860",
+      "web_url": "https://api.star-citizen.wiki/missions/eliminate-fuel-stores-2?version=4.10.2-LIVE.12881860",
+      "title": "Eliminate Fuel Stores",
+      "type": "Mercenary",
+      "mission_giver": "Citizens for Prosperity",
+      "description": "We've been having escalating issues with the outlaws at [Location|Address] and can no longer stand by and watch as their aggressive actions hurt our community. \n\nWe are wary of launching a full scale assault, but believe that if their fuel stores are wiped out, it would deter them from further hostile actions. \n\nIf you're able, I'd appreciate you handling the destruction of the fuel personally. A ship capable of launching missiles would probably make the most sense, but I leave that up to you.\n\nThanks,\n \nLima Endicott\nLead Dispatcher\nCitizens for Prosperity",
+      "systems": [
+        "Pyro"
+      ],
+      "once_only": false,
+      "extracted_status": "released",
+      "standing": {
+        "name": "Contractor",
+        "min": 2200
+      },
+      "reputation": [
+        {
+          "scope": "FactionReputation",
+          "amount": 200,
+          "faction": "Citizens For Prosperity"
+        },
+        {
+          "scope": "Affinity",
+          "amount": 50,
+          "faction": "Citizens For Prosperity"
+        }
+      ],
+      "currency_reward": {
+        "min": null,
+        "max": null,
+        "currency": null
+      },
+      "prerequisites": [],
+      "reward_groups": [],
+      "blueprint_pools": [
+        {
+          "uuid": "cf847b27-bf3b-4d50-87c0-de3c68e4e387",
+          "chance": 1,
+          "ids": [
+            "b627e348-29b5-44c8-a836-258df60bcd08",
+            "017bb372-2fe2-4615-8bcb-e18020baaa4f",
+            "52bf8b6a-b795-4c03-aedd-80d60945ff42",
+            "e191cc6b-bc91-4a06-a410-c8e0cfee3f61",
+            "005d95db-96ca-45b7-9647-7e7537b8fac8",
+            "c63cd790-9741-47f4-aba0-718077ccdcce",
+            "33c91dc9-c6fe-4f38-ac17-4e5ebefcc7b9",
+            "f65a6b00-2c0b-4ee8-b76d-17713c56b36f",
+            "1244f177-7b33-4f16-8e63-8d19e87f2a48",
+            "e5af6fcb-b69c-42ae-859d-462ec2d78782",
+            "39480ccf-608c-4e41-ab7b-d8821aef3b96",
+            "5aaa1189-c6a9-4154-8ae4-1fe34ac3c70e",
+            "5c6fa3ff-5913-4d74-aa4c-8a1f0b40bc23",
+            "d0c3285f-0779-4120-9dec-85e7cf5bd5af"
+          ]
+        }
+      ]
+    },
+    "4deb9d7d-908e-47f6-a031-7c7045f981f7": {
+      "id": "4deb9d7d-908e-47f6-a031-7c7045f981f7",
+      "version": "4.10.2-LIVE.12881860",
+      "checked_at": "2026-11-12T01:58:52.718Z",
+      "source_url": "https://api.star-citizen.wiki/api/missions/4deb9d7d-908e-47f6-a031-7c7045f981f7?version=4.10.2-LIVE.12881860",
+      "web_url": "https://api.star-citizen.wiki/missions/clear-outlaw-data-center?version=4.10.2-LIVE.12881860",
+      "title": "Clear Outlaw Data Center",
+      "type": "Mercenary",
+      "mission_giver": "Citizens for Prosperity",
+      "description": "After several attempts at convincing the outlaws at Remote Outpost near [NearbyLocation] to stop their assaults on Citizens for Prosperity aligned settlements, we have decided on a new course of action.\n\nWe want you to wipe out all the records they are storing on their servers. This setback should force them to reconsider their actions, or at the very least, give us time to assess further options.\n\nThanks,\n \nLima Endicott\nLead Dispatcher\nCitizens for Prosperity",
+      "systems": [
+        "Pyro"
+      ],
+      "once_only": false,
+      "extracted_status": "not_for_release",
+      "standing": {
+        "name": "Neutral",
+        "min": 0
+      },
+      "reputation": [
+        {
+          "scope": "FactionReputation",
+          "amount": 75,
+          "faction": "Citizens For Prosperity"
+        },
+        {
+          "scope": "Affinity",
+          "amount": 50,
+          "faction": "Citizens For Prosperity"
+        }
+      ],
+      "currency_reward": {
+        "min": null,
+        "max": null,
+        "currency": null
+      },
+      "prerequisites": [],
+      "reward_groups": [],
+      "blueprint_pools": [
+        {
+          "uuid": "cf847b27-bf3b-4d50-87c0-de3c68e4e387",
+          "chance": 1,
+          "ids": [
+            "b627e348-29b5-44c8-a836-258df60bcd08",
+            "017bb372-2fe2-4615-8bcb-e18020baaa4f",
+            "52bf8b6a-b795-4c03-aedd-80d60945ff42",
+            "e191cc6b-bc91-4a06-a410-c8e0cfee3f61",
+            "005d95db-96ca-45b7-9647-7e7537b8fac8",
+            "c63cd790-9741-47f4-aba0-718077ccdcce",
+            "33c91dc9-c6fe-4f38-ac17-4e5ebefcc7b9",
+            "f65a6b00-2c0b-4ee8-b76d-17713c56b36f",
+            "1244f177-7b33-4f16-8e63-8d19e87f2a48",
+            "e5af6fcb-b69c-42ae-859d-462ec2d78782",
+            "39480ccf-608c-4e41-ab7b-d8821aef3b96",
+            "5aaa1189-c6a9-4154-8ae4-1fe34ac3c70e",
+            "5c6fa3ff-5913-4d74-aa4c-8a1f0b40bc23",
+            "d0c3285f-0779-4120-9dec-85e7cf5bd5af"
+          ]
+        }
+      ]
+    },
+    "89376110-728c-40f1-b489-8ef4ff95e4f9": {
+      "id": "89376110-728c-40f1-b489-8ef4ff95e4f9",
+      "version": "4.10.2-LIVE.12881860",
+      "checked_at": "2026-11-12T01:58:52.718Z",
+      "source_url": "https://api.star-citizen.wiki/api/missions/89376110-728c-40f1-b489-8ef4ff95e4f9?version=4.10.2-LIVE.12881860",
+      "web_url": "https://api.star-citizen.wiki/missions/jorrit-dossier-updated-seismic-data?version=4.10.2-LIVE.12881860",
+      "title": "Jorrit Dossier: Updated Seismic Data",
+      "type": "Investigation",
+      "mission_giver": "Hockrow Agency",
+      "description": "Hockrow Agency \nCase File #JD10285\nLead Investigator: Arken Mallor\n\nCase Update: \nOne of the biggest issue when it comes to ongoing investigations is intel growing stale. To help alleviate that, I’m going to have you head back into Onyx and grab the latest seismic sensor data. Would be good to see what the latest readings say.\n\nContract Investigator Actions:\nExplore the Research wing and retrieve the Seismic data and deliver it to [Destination|Address].\n\nAdditional Notes:\nBe wary of possible hostile forces on site.\n \nTravel to Onyx in a vehicle that can be stored in a large hangar.\n\nOnce you hand off this data, I'll send you a ASD Secure Drive that you can collect at your home location.",
+      "systems": [
+        "Stanton"
+      ],
+      "once_only": false,
+      "extracted_status": "released",
+      "standing": null,
+      "reputation": [],
+      "currency_reward": {
+        "min": null,
+        "max": null,
+        "currency": null
+      },
+      "prerequisites": [
+        {
+          "count": 1,
+          "missions": [
+            {
+              "id": "593436a5-eff9-40b2-801a-6b0e31e3ce59",
+              "title": "Jorrit Dossier: Onyx Personnel Files",
+              "source_url": "https://api.star-citizen.wiki/missions/jorrit-dossier-onyx-personnel-files?version=4.10.2-LIVE.12881860"
+            },
+            {
+              "id": "454b2e3a-c775-4ef0-b9e8-6bcd5aa9ca37",
+              "title": "Jorrit Dossier: Access Engineering Files",
+              "source_url": "https://api.star-citizen.wiki/missions/jorrit-dossier-access-engineering-files?version=4.10.2-LIVE.12881860"
+            },
+            {
+              "id": "eb69f7e0-1355-4bfb-a5c6-0b0b107a4ac0",
+              "title": "Jorrit Dossier: Access Research Files",
+              "source_url": "https://api.star-citizen.wiki/missions/jorrit-dossier-access-research-files?version=4.10.2-LIVE.12881860"
+            },
+            {
+              "id": "a96c80a3-55ae-4d2a-8fbe-44e3da1342bf",
+              "title": "Jorrit Dossier: Retrieve Energy Anomaly Data",
+              "source_url": "https://api.star-citizen.wiki/missions/facility-delve-p2m1-stanton4?version=4.10.2-LIVE.12881860"
+            },
+            {
+              "id": "d3df40ab-bd0c-4614-85f3-fa742e3a585b",
+              "title": "Jorrit Dossier: Retrieve Security Data",
+              "source_url": "https://api.star-citizen.wiki/missions/facility-delve-p2m2-stanton4?version=4.10.2-LIVE.12881860"
+            },
+            {
+              "id": "417aa5a1-e87e-4495-b694-5c9f83dd264b",
+              "title": "Jorrit Dossier: Retrieve Seismic Data",
+              "source_url": "https://api.star-citizen.wiki/missions/facility-delve-p2m3-stanton4?version=4.10.2-LIVE.12881860"
+            },
+            {
+              "id": "9583e420-a4ea-4183-8064-90684dc4afc7",
+              "title": "Jorrit Dossier: Power Usage Data",
+              "source_url": "https://api.star-citizen.wiki/missions/facility-delve-p2m4-stanton4?version=4.10.2-LIVE.12881860"
+            }
+          ],
+          "required_tags": [
+            "Mission1",
+            "Mission2",
+            "Mission3",
+            "Mission1",
+            "Mission2",
+            "Mission3",
+            "Mission4"
+          ],
+          "excluded_tags": []
+        }
+      ],
+      "reward_groups": [
+        {
+          "group_index": 0,
+          "weight": null,
+          "owner_only": true,
+          "items": [
+            {
+              "uuid": "60a09784-0e4c-40f3-945e-daba453f81c8",
+              "name": "ASD Secure Drive",
+              "amount": 1,
+              "send_to_home": true,
+              "source_url": "https://api.star-citizen.wiki/items/asd-secure-drive?version=4.10.2-LIVE.12881860"
+            }
+          ]
+        }
+      ],
+      "blueprint_pools": [
+        {
+          "uuid": "a79a915d-5186-4f87-8140-69bca9fc335e",
+          "chance": 1,
+          "ids": [
+            "cabc040d-fd20-4bc6-a882-ed1c590c5fe8",
+            "82d57708-0949-44b6-9362-ac73617c9e0f",
+            "73206738-149b-490d-b012-26f2e8c14e7b",
+            "abc676cc-7608-4a59-8f02-15686b13d813",
+            "f4ad03d5-e6c8-4d44-9c9a-3a5650d5fc42",
+            "aceefa85-206b-4bc5-a7cd-3202b2474e6c",
+            "2017fa82-1eab-412d-b9cf-7bf8d0e14ed5",
+            "e1b7cbc7-9a68-4d4a-bcdb-e4d03863637b",
+            "018bf78d-bc6c-4194-a204-a1230e1aab89",
+            "aa836492-91d5-4123-a5cd-6eb7268d09e0",
+            "9d6aafae-5ada-40ae-9fc5-9b42bc79d234",
+            "407ccdd7-d6f4-4b87-9d9d-8397095aa541",
+            "23e786cf-de89-41f2-903d-9d0ac80c5b8d",
+            "7ba122fe-2879-47f5-a424-c5f9a21c516a",
+            "55f51eb4-b71e-4048-8dcf-039bc5034be5"
+          ]
+        }
+      ]
+    },
+    "9a92d449-f8d1-4766-bae1-462e1a2cab71": {
+      "id": "9a92d449-f8d1-4766-bae1-462e1a2cab71",
+      "version": "4.10.2-LIVE.12881860",
+      "checked_at": "2026-11-12T01:58:52.718Z",
+      "source_url": "https://api.star-citizen.wiki/api/missions/9a92d449-f8d1-4766-bae1-462e1a2cab71?version=4.10.2-LIVE.12881860",
+      "web_url": "https://api.star-citizen.wiki/missions/orison-relief-large-fabrication-order?version=4.10.2-LIVE.12881860",
+      "title": "Orison Relief: Large Fabrication Order",
+      "type": "Priority",
+      "mission_giver": "Cornerstone Developments",
+      "description": "Alright,\n\nThe damage reports are still rolling in from the Nine Tails' attack on Orison and the folks at Crusader are saying they might have to repair a significant proportion of the propulsors on those platforms. That's why this one's a massive order.\n\nLarger quantity, but same as before otherwise. Either manufacturer them yourself using an Item Fabricator or source them some other way.\n\nWhen you're done, drop the propulsors off at August Dunlow Spaceport. Be a big payout with this one.\n\nTa very much,\nHal Grimsby\nContracts Manager\n\nCORNERSTONE DEVELOPMENTS\n\"Building on the Foundations of our Past.\"",
+      "systems": [
+        "Stanton"
+      ],
+      "once_only": false,
+      "extracted_status": "released",
+      "standing": null,
+      "reputation": [],
+      "currency_reward": {
+        "min": null,
+        "max": null,
+        "currency": null
+      },
+      "prerequisites": [],
+      "reward_groups": [],
+      "blueprint_pools": [
+        {
+          "uuid": "5ffb46ce-929d-488e-b3a2-94af33e5db78",
+          "chance": 1,
+          "ids": [
+            "00eabb01-d628-49f5-a1f6-7c9df4ad9259"
+          ]
+        }
+      ]
+    }
+  },
+  "pending": {
+    "012adaaf-7a50-49e6-90f2-5bbc62604ee8": {
+      "status": "request_timeout",
+      "checked_at": "2026-11-12T01:58:52.718Z",
+      "source_url": "https://api.star-citizen.wiki/api/missions/012adaaf-7a50-49e6-90f2-5bbc62604ee8?version=4.10.2-LIVE.12881860"
+    },
+    "0b3b9b85-ef42-4dcd-8c5f-d644d8e691f6": {
+      "status": "request_timeout",
+      "checked_at": "2026-11-12T01:58:52.718Z",
+      "source_url": "https://api.star-citizen.wiki/api/missions/0b3b9b85-ef42-4dcd-8c5f-d644d8e691f6?version=4.10.2-LIVE.12881860"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "alpha-5-0-ptu-13215521",
+  "version": "5.0",
+  "channel": "PTU",
+  "state": "testing",
+  "wave": "Wave 1",
+  "date": "2026-11-17",
+  "announced_at": "2026-11-17T16:56:24+00:00",
+  "source_modified_at": "2026-11-17T23:25:37+00:00",
+  "checked_at": "2026-11-17T23:27:51.985Z",
+  "test_window_ends_at": null,
+  "renamed_from": "4.11",
+  "build": "13215521",
+  "label": "公开测试服 · Wave 1",
+  "label_en": "Public Test Universe · Wave 1",
+  "title": "Alpha 5.0 PTU 13215521 · Nyx I 与稳定性更新",
+  "title_en": "Alpha 5.0 PTU 13215521 · Nyx I and Stability Updates",
+  "sections": [
+    {
+      "title": "测试环境与构建",
+      "body": "官方补丁帖确认 5.0.0-PTU.13215521 面向 Wave 1 测试者，服务器暂仅开放美国区，长期持久化启用。本条为 PTU 测试内容，尚未实装 LIVE。",
+      "title_en": "Test environment and build",
+      "body_en": "The official notes confirm 5.0.0-PTU.13215521 for Wave 1 testers, with US-only PTU servers and long-term persistence enabled. This is PTU test content and has not been promoted to LIVE."
+    },
+    {
+      "title": "声望、任务板与奖励",
+      "body": "Nyx I 其余公会的声望与奖励设置已完成，任务板美术和提示布局定稿。官方列出针对运输公会合同缺失、快递合同及后续合同无法生成、采集合同不发奖励的候选修复，仍需测试验证。",
+      "title_en": "Reputation, mission boards, and rewards",
+      "body_en": "Reputation and reward setup is complete for the remaining Nyx I guilds, with finalized notice-board art and tooltips. Potential fixes address missing transport-guild contracts, courier contracts and follow-ups failing to generate, and resource-gathering contracts not awarding rewards; these remain subject to testing."
+    },
+    {
+      "title": "Starchitect 地点",
+      "body": "补齐仓储、营地、住宅、物流与监视地点的攀爬标记，并调整道具、座椅与 AI 布置。新增灯光耀斑，监视塔灯光随电力状态变化，合同可要求恢复供电。公会大厅继续完善标识、导航、内饰与 AI 寻路。",
+      "title_en": "Starchitect locations",
+      "body_en": "Ledge markup now covers depot, campsite, habitation, logistics, and surveillance tiles, alongside prop, chair, and AI-placement updates. New lighting flares and power-dependent surveillance-tower lighting are added; contracts can require restoring tower power. Guild halls receive further signage, navigation, interior, and AI-pathing work."
+    },
+    {
+      "title": "Genesis 与 Nyx I",
+      "body": "重新调整生态群落过渡和植物优势分布，减弱湿表面的雨滴涟漪，并优化远景地形渲染。Nyx I 拉格朗日点已调整位置，以改善从 Delta Station 观察行星时的光照。",
+      "title_en": "Genesis and Nyx I",
+      "body_en": "Biome transitions and species dominance are retuned, rain ripples on wet surfaces are reduced, and distant terrain rendering is optimized. The Nyx I Lagrange point has moved to improve the planet’s lighting as seen from Delta Station."
+    },
+    {
+      "title": "战术打击小队",
+      "body": "战术打击小队交互的临时修正已替换为完整实现。由于近期战斗平衡导致无法完成，Assist Ship In Combat 合同暂时停用，待平衡稳定后再恢复。",
+      "title_en": "Tactical Strike Groups",
+      "body_en": "The temporary Tactical Strike Group interaction fix is replaced by a full implementation. The Assist Ship In Combat contract is temporarily disabled because recent combat-balance changes made it unwinnable, with a return planned after balance settles."
+    },
+    {
+      "title": "服务器网格与稳定性",
+      "body": "更新区域配置加载，复制层改为批量处理实体移除。候选修复覆盖服务器崩溃与内存耗尽、并行处理、界面节点、纹理整理和起落架缩放问题；Vulkan 崩溃报告加入更多诊断信息。",
+      "title_en": "Server meshing and stability",
+      "body_en": "Territory-configuration loading is updated, and the replication layer batches entity removals. Potential fixes address server crashes and memory exhaustion, parallel processing, UI nodes, texture defragmentation, and landing-gear scaling. Vulkan crash reports gain additional diagnostics."
+    },
+    {
+      "title": "装备说明与候选修复",
+      "body": "官方列出遥控炮塔状态 MFD、Mirai Guardian 配置 MFD 按钮及 Xanthule 飞行服背包兼容性说明的候选修复。候选修复不等同于已确认彻底解决。",
+      "title_en": "Equipment text and potential fixes",
+      "body_en": "Potential fixes cover remote-turret status MFDs, Mirai Guardian configuration-MFD buttons, and Xanthule flight-suit backpack-compatibility text. A potential fix is not confirmation that an issue is fully resolved."
+    },
+    {
+      "title": "测试结束时间",
+      "body": "官方补丁帖未给出本轮测试的结束时刻，继续保留待确认。旧 PTU 构建与核验记录保留供对照。",
+      "title_en": "Test end time",
+      "body_en": "The official notes do not specify an end time for this test. It remains unconfirmed, and previous PTU builds and verification records are retained for comparison."
+    }
+  ],
+  "source_title": "RSI Spectrum · Alpha 5.0 PTU 13215521 官方补丁",
+  "source_title_en": "RSI Spectrum · Alpha 5.0 PTU 13215521 Official Patch Notes",
+  "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1-1/9240527",
+  "source_scope": "已读取并保存官方 DiscussionForumPosting 正文，核对构建、测试批次、发布时间及各节变更。",
+  "source_scope_en": "The official DiscussionForumPosting body was read and saved, verifying the build, testing wave, publication time, and section-level changes.",
+  "sources": [
+    {
+      "title": "RSI · 官方原文核验存档",
+      "title_en": "RSI · Verified official source snapshot",
+      "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1-1/9240527"
+    }
+  ]
+}

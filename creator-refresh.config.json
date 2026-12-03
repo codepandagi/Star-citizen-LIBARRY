@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "interval_hours": 24,
+  "minimum_related_videos": 10,
+  "sorts": [
+    "latest",
+    "popular"
+  ],
+  "videos_per_creator": 5,
+  "activation": "星河灯塔任务每日核对一次，有新投稿通过核验时更新对应的最新发布。可选公开 feed 当前关闭。平台访问受限时保留核验缓存。",
+  "failure_policy": "公开来源不可用、无候选或归属核验失败时保留最后成功缓存和核对日期。"
+}

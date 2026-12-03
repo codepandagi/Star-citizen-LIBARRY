@@ -1,0 +1,39 @@
+{
+  "id": "galaxy",
+  "source": {
+    "name": "flight_holo_lite.glb",
+    "contentType": "application/octet-stream",
+    "size": 9051188,
+    "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjFhODYyZmE2LTc0ZWYtNDM1Ny05ZTgwLTk5NWNhN2Q4Mzg5MCIsInB1ciI6ImJsb2JfaWQifX0=--7548b3e09f494f53a72838ee45b959f646e6ae06/flight_holo_lite.glb/",
+    "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjFhODYyZmE2LTc0ZWYtNDM1Ny05ZTgwLTk5NWNhN2Q4Mzg5MCIsInB1ciI6ImJsb2JfaWQifX0=--7548b3e09f494f53a72838ee45b959f646e6ae06",
+    "uploadedAt": "2026-11-13T02:02:07.565+01:00"
+  },
+  "sha256": "9b58bbfe16ac6fecafdf46fee929f060b52b8d8b4afcf90ad7ef0e9ce6f8b05d",
+  "bytes": 9051188,
+  "triangles": 2010120,
+  "meshes": [
+    "RSI_Galaxy_body",
+    "RSI_Galaxy_window"
+  ],
+  "extensions": [
+    "KHR_draco_mesh_compression"
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "RSI_Galaxy_body"
+    },
+    {
+      "mesh": 1,
+      "name": "RSI_Galaxy_window"
+    },
+    {
+      "children": [
+        0,
+        1
+      ],
+      "name": "RSI_Galaxy"
+    }
+  ],
+  "external": []
+}

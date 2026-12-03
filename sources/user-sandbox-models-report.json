@@ -1,0 +1,60 @@
+{
+  "checked": "2026-10-26",
+  "note": "GLB textures stripped, damaged variants omitted, vertices welded at 0.12 source units; display normalized to catalog dimensions. Original attachments untouched.",
+  "models": [
+    {
+      "id": "javelin-d499d91ffc",
+      "input_filename": "AEGIS_JAVELIN(1).stl",
+      "input_sha256": "139f937e23ff37da08dfbe7b8a74c48047192387cd0403cf4354419537083bb9",
+      "input_triangles": 995000,
+      "skipped_damage_nodes": 0,
+      "removed_textures": 0,
+      "output_bytes": 25182144,
+      "output_triangles": 992599,
+      "output_vertices": 552917,
+      "source_bounds": [
+        22611.40234375,
+        8648.2734375,
+        46905.35546875
+      ],
+      "normalized_axes": [
+        0,
+        1,
+        2
+      ],
+      "catalog_dimensions": {
+        "length": 475,
+        "width": 210,
+        "height": 85
+      },
+      "output_sha256": "c51011a90a135a4b99225be0850ce41c9de2c2bf14ba544dae5361d86dab3ce1"
+    },
+    {
+      "id": "vanduul-mauler",
+      "input_filename": "EntityClassDefinition.VNCL_Mauler.glb",
+      "input_sha256": "86169b85e29ad83ecbf95c0deadba401a27f2e28675c235d8c1c652b979a6d4d",
+      "input_triangles": 3436364,
+      "skipped_damage_nodes": 48,
+      "removed_textures": 9582,
+      "output_bytes": 40071300,
+      "output_triangles": 1735110,
+      "output_vertices": 802042,
+      "source_bounds": [
+        214.78213271312467,
+        107.27041336063046,
+        486.60553904336143
+      ],
+      "normalized_axes": [
+        0,
+        1,
+        2
+      ],
+      "catalog_dimensions": {
+        "length": 425,
+        "width": 125,
+        "height": 112
+      },
+      "output_sha256": "8fb1708cf8367e50b91610c4e5de46021b12d4ef42f2b9a6dcde0ba6726289f4"
+    }
+  ]
+}

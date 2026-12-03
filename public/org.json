@@ -1,0 +1,306 @@
+{
+  "name": "定向防务联盟",
+  "sid": "DIRCSECALI",
+  "source": "https://robertsspaceindustries.com/en/orgs/DIRCSECALI",
+  "members_source": "https://robertsspaceindustries.com/en/orgs/DIRCSECALI/members",
+  "fetched_at": "2026-10-23T12:39:38.058Z",
+  "snapshot_date": "2026-10-23",
+  "member_count": 49,
+  "model": "PMC",
+  "commitment": "Hardcore",
+  "roleplay": true,
+  "focus": [
+    "Security",
+    "Piracy"
+  ],
+  "banner": "https://cdn.robertsspaceindustries.com/static/images/organization/defaults/banner/pmc.jpg",
+  "logo": "https://robertsspaceindustries.com/media/rvb6hwuthhjetr/logo/DIRCSECALI-Logo.jpg",
+  "cover": "https://robertsspaceindustries.com/media/2pdgr5xa6qa5zr/cover/DIRCSECALI-Cover.jpg",
+  "intro": "数据为血肉、子弹为权柄，法律失效时，我们以机魂为誓，替你亮剑。",
+  "history": null,
+  "manifesto": null,
+  "charter": null,
+  "members": [
+    {
+      "handle": "Vaidurya",
+      "name": "Vaidurya",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/Vaidurya",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "01_Miku",
+      "name": "01_Miku",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/01_Miku",
+      "avatar": "https://theverse.robertsspaceindustries.com/tfltyrv2pmuv4/avatar.jfif",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "nooMehT",
+      "name": "nooMehT",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/nooMehT",
+      "avatar": "https://theverse.robertsspaceindustries.com/dhotz02ajiiom/avatar.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "Aiiiiii",
+      "name": "XIAOAI",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/Aiiiiii",
+      "avatar": "https://robertsspaceindustries.com/media/1z9pt9cmev2z9r/avatar/Ae874efd-4da6-4a2e-84c3-92fd2f1ab7ec.png",
+      "membership": "Affiliate",
+      "roles": []
+    },
+    {
+      "handle": "JakeTheGenji",
+      "name": "Jason",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/JakeTheGenji",
+      "avatar": "https://theverse.robertsspaceindustries.com/a11mpr6ze993a/avatar.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "XiaoMing2025",
+      "name": "xiaoming808",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/XiaoMing2025",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Affiliate",
+      "roles": []
+    },
+    {
+      "handle": "Gork-FX",
+      "name": "Fuxin",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/Gork-FX",
+      "avatar": "https://theverse.robertsspaceindustries.com/0c203ny0ryxs9/avatar.jpg",
+      "membership": "Affiliate",
+      "roles": []
+    },
+    {
+      "handle": "HELI05",
+      "name": "HELI05",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/HELI05",
+      "avatar": "https://theverse.robertsspaceindustries.com/v7vhqfl8xji9j/avatar.png",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "balder_ovo",
+      "name": "balder",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/balder_ovo",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "Chris-ZyChenG",
+      "name": "Chris-ZyChenG",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/Chris-ZyChenG",
+      "avatar": "https://robertsspaceindustries.com/media/fi619ycujzp2br/avatar/B54f6b24-3316-451f-85cd-029110cfcbea.jpg",
+      "membership": "Affiliate",
+      "roles": []
+    },
+    {
+      "handle": "xiaoye1",
+      "name": "xiaoye",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/xiaoye1",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Affiliate",
+      "roles": []
+    },
+    {
+      "handle": "Xuan_DE",
+      "name": "Xuan_DE",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/Xuan_DE",
+      "avatar": "https://robertsspaceindustries.com/media/jxcxjl6gsfha6r/avatar/Backiee-96330.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "Angelo0130",
+      "name": "Angelo0130",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/Angelo0130",
+      "avatar": "https://robertsspaceindustries.com/media/ipvg2zeih254fr/avatar/B86cd5a2-Ca4e-425d-B8f5-6852417e96e5.png",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "Raistlinyu0103",
+      "name": "Raistlinyu0103",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/Raistlinyu0103",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Affiliate",
+      "roles": []
+    },
+    {
+      "handle": "AlbertChen3036",
+      "name": "AlbertChen3036",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/AlbertChen3036",
+      "avatar": "https://robertsspaceindustries.com/media/0g1jsfh4z35zzr/avatar/F8d0cb14-9927-417a-B2d8-3db422c79049.png",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "MashiroQAQ",
+      "name": "MashiroQAQ",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/MashiroQAQ",
+      "avatar": "https://robertsspaceindustries.com/media/3tk9ju8tiqdxnr/avatar/Image.png",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "DEEPGROUND",
+      "name": "DEEPGROUND",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/DEEPGROUND",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Affiliate",
+      "roles": []
+    },
+    {
+      "handle": "ABS-xintai",
+      "name": "ABS-xintai",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/ABS-xintai",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "x2x2n",
+      "name": "x2x2n",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/x2x2n",
+      "avatar": "https://theverse.robertsspaceindustries.com/i1h8qdumpltji/avatar.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "Naaan",
+      "name": "Naaan",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/Naaan",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "a1322",
+      "name": "a1322",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/a1322",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "coolwind666",
+      "name": "coolwind666",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/coolwind666",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "theyang0322",
+      "name": "theyang0322",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/theyang0322",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "Mosung",
+      "name": "Mosa",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/Mosung",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "DragonKing18",
+      "name": "DragonKing18",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/DragonKing18",
+      "avatar": "https://robertsspaceindustries.com/media/qnwsewf5upkf8r/avatar/2fee76af-3164-4715-91a9-B3201d2e8c6c.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "cshnr957",
+      "name": "cshnr957",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/cshnr957",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "freestarmas",
+      "name": "freestarmas",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/freestarmas",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "BD-ALPHA",
+      "name": "BD-ALPHA",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/BD-ALPHA",
+      "avatar": "https://robertsspaceindustries.com/media/thwr83z2o4qddr/avatar/F63cdf1a-6b0b-4ef5-82de-E23fb570cfe9.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "simonsco4",
+      "name": "simonsco4",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/simonsco4",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "kbx4399",
+      "name": "kbx4399",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/kbx4399",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/account/avatar_default_big.jpg",
+      "membership": "Main",
+      "roles": []
+    },
+    {
+      "handle": "Leon94",
+      "name": "Leon94",
+      "rank": "Recruit",
+      "profile": "https://robertsspaceindustries.com/citizens/Leon94",
+      "avatar": "https://cdn.robertsspaceindustries.com/static/images/modal_blue_line.png",
+      "membership": "Main",
+      "roles": []
+    }
+  ],
+  "roster_complete": false,
+  "roster_note": "仅展示来源页面本次返回的公开成员；人数可能包含未展示、隐藏或需继续加载的成员，不推断隐藏身份。"
+}

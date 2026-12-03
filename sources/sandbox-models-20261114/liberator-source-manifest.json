@@ -1,0 +1,39 @@
+{
+  "id": "liberator",
+  "source": {
+    "name": "flight_holo_lite.glb",
+    "contentType": "application/octet-stream",
+    "size": 7752044,
+    "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU4N2U1ZDNhLWJmNjMtNGI4NC04MzE0LTgyMzU1M2ViZTNmZCIsInB1ciI6ImJsb2JfaWQifX0=--51ffb1191fe92610cde728c29eb866bc3c4f6e95/flight_holo_lite.glb/",
+    "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImU4N2U1ZDNhLWJmNjMtNGI4NC04MzE0LTgyMzU1M2ViZTNmZCIsInB1ciI6ImJsb2JfaWQifX0=--51ffb1191fe92610cde728c29eb866bc3c4f6e95",
+    "uploadedAt": "2026-11-13T12:01:10.670+01:00"
+  },
+  "sha256": "7ebd99b24753cc5f4a75c48cb946c4ae6ba1142de76f937c30bec1a2ad142246",
+  "bytes": 7752044,
+  "triangles": 1607358,
+  "meshes": [
+    "ANVL_Liberator_body",
+    "ANVL_Liberator_window"
+  ],
+  "extensions": [
+    "KHR_draco_mesh_compression"
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "ANVL_Liberator_body"
+    },
+    {
+      "mesh": 1,
+      "name": "ANVL_Liberator_window"
+    },
+    {
+      "children": [
+        0,
+        1
+      ],
+      "name": "ANVL_Liberator"
+    }
+  ],
+  "external": []
+}

@@ -1,0 +1,149 @@
+{
+  "schema": "dsa.wb-history-supplement.v1",
+  "checked_at": "2026-11-12",
+  "source_data_updated_at": null,
+  "purpose": "补录 IAE 2955 期间社区买家与公开讨论能够互证的普通 CCU 报价。日期为可查证的报价观察日。",
+  "offers": [
+    {
+      "id": "iae2955-2025-11-24-31-85-ccu",
+      "from": "31",
+      "to": "85",
+      "from_name": "Freelancer DUR",
+      "to_name": "Hull B",
+      "type": "CCU",
+      "kind": "history",
+      "isUpgrade": true,
+      "price": 5,
+      "currency": "USD",
+      "taxIncluded": null,
+      "tax_basis": "社区以美元商店额度报价，未提供地区税费或结账明细。",
+      "sale_date": "2025-11-24",
+      "date_basis": "dated_community_quote_and_purchase_report",
+      "from_msrp_at_sale": 135,
+      "to_msrp_at_sale": 140,
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1p5qygk/reminder_that_shell_be_more_expensive_after_iae/",
+      "source_evidence_id": "reddit-1p5qygk-nqlpg8a",
+      "evidence_row": "11 月 24 日讨论明确给出 Freelancer DUR 至 Hull B 的 5 USD 普通升级费，并有另一位买家在当天回复确认买到这一方向。12 月 1 日独立讨论再次明确为 5 USD 商店额度。",
+      "corroboration_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1pba0bn/first_ccu_chain_built_for_my_perseus/",
+        "https://www.reddit.com/r/starcitizen/comments/1pcyerw/final_reminder_if_you_have_not_picked_up_hull_b/"
+      ],
+      "verification": "community_explicit_pair_and_classification",
+      "review_status": "candidate_corroborated_purchase",
+      "availableNow": false,
+      "requires_existing_historical_package": true,
+      "acquired_at": "2026-11-12",
+      "checked_at": "2026-11-12"
+    },
+    {
+      "id": "iae2955-2025-11-24-57-85-ccu",
+      "from": "57",
+      "to": "85",
+      "from_name": "Cutlass Red",
+      "to_name": "Hull B",
+      "type": "CCU",
+      "kind": "history",
+      "isUpgrade": true,
+      "price": 5,
+      "currency": "USD",
+      "taxIncluded": null,
+      "tax_basis": "社区以美元商店额度报价，未提供地区税费或结账明细。",
+      "sale_date": "2025-11-24",
+      "date_basis": "dated_community_quote_and_purchase_report",
+      "from_msrp_at_sale": 135,
+      "to_msrp_at_sale": 140,
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1p5qygk/reminder_that_shell_be_more_expensive_after_iae/",
+      "source_evidence_id": "reddit-1p5qygk-nql1p03",
+      "evidence_row": "11 月 24 日买家在 Hull B 讨论中报出 Cutlass Red 起始型号和 5 USD 购买金额，同日回复确认普通 CCU。独立讨论列出当时两端 135 与 140 USD，并明确为 5 USD 商店额度。",
+      "corroboration_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1pcyerw/final_reminder_if_you_have_not_picked_up_hull_b/"
+      ],
+      "verification": "community_explicit_pair_and_classification",
+      "review_status": "candidate_corroborated_purchase",
+      "availableNow": false,
+      "requires_existing_historical_package": true,
+      "acquired_at": "2026-11-12",
+      "checked_at": "2026-11-12"
+    },
+    {
+      "id": "iae2955-2025-12-01-61-84-ccu",
+      "from": "61",
+      "to": "84",
+      "from_name": "Herald",
+      "to_name": "Hull A",
+      "type": "CCU",
+      "kind": "history",
+      "isUpgrade": true,
+      "price": 5,
+      "currency": "USD",
+      "taxIncluded": null,
+      "tax_basis": "社区美元基础报价，未提供地区税费或结账明细。",
+      "sale_date": "2025-12-01",
+      "date_basis": "dated_community_quote_corroborated_by_same_event_purchase_report",
+      "from_msrp_at_sale": 85,
+      "to_msrp_at_sale": 90,
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1pba0bn/first_ccu_chain_built_for_my_perseus/",
+      "source_evidence_id": "reddit-1pba0bn-herald-hull-a",
+      "evidence_row": "12 月 1 日评论明确列出当时 Herald 85 USD、Hull A 90 USD 及这一方向 5 USD 的普通 CCU，独立活动日帖的买家确认买到同一配对。",
+      "corroboration_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1p4qmye/iae_2955_day_4_ship_sales/"
+      ],
+      "verification": "community_explicit_pair_and_classification",
+      "review_status": "candidate_corroborated_purchase",
+      "availableNow": false,
+      "requires_existing_historical_package": true,
+      "acquired_at": "2026-11-12",
+      "checked_at": "2026-11-12"
+    },
+    {
+      "id": "iae2955-2025-12-02-115-222-ccu",
+      "from": "115",
+      "to": "222",
+      "from_name": "Terrapin",
+      "to_name": "Railen",
+      "type": "CCU",
+      "kind": "history",
+      "isUpgrade": true,
+      "price": 5,
+      "currency": "USD",
+      "taxIncluded": null,
+      "tax_basis": "社区美元基础报价，未提供地区税费或结账明细。",
+      "sale_date": "2025-12-02",
+      "date_basis": "dated_community_daily_sales_post_with_purchase_report",
+      "from_msrp_at_sale": 220,
+      "to_msrp_at_sale": 225,
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1pcchkj/iae_2955_finale_day_3_ship_sales/",
+      "source_evidence_id": "reddit-1pcchkj-nrxndxe",
+      "evidence_row": "12 月 2 日展会尾声逐日销售帖中，买家明确报出 Terrapin 至 Railen 的 5 USD 升级。11 月 30 日的同活动普通 CCU 报价独立证实两端当时为 220 与 225 USD。",
+      "corroboration_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1paq3t3/railen_price_increase/"
+      ],
+      "verification": "community_explicit_pair_and_classification",
+      "review_status": "candidate_corroborated_purchase",
+      "availableNow": false,
+      "requires_existing_historical_package": true,
+      "acquired_at": "2026-11-12",
+      "checked_at": "2026-11-12"
+    }
+  ],
+  "pending": [
+    {
+      "id": "ordinary-2025-nova-raft-exact-sale-date",
+      "source": "r/starcitizen 玩家报价与持有记录",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1k1lki4/",
+      "corroboration_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1pcyerw/final_reminder_if_you_have_not_picked_up_hull_b/"
+      ],
+      "checked_at": "2026-11-12",
+      "reason": "4 月 17 日的讨论给出 Nova 至 RAFT 的 5 USD 普通 CCU 报价，12 月的展会讨论有玩家列出已持有该配对。仍需能确认该配对在特定日期可购买的报价或购买记录。"
+    },
+    {
+      "id": "wb-2025-pirate-week-m2-exact-origin",
+      "source": "StarZen 收录的 Zi-Tek Gaming 海盗周 WB 报价视频摘要",
+      "source_url": "https://www.starzen.space/t/star-citizen-pirate-week-2025-warbonds/28398",
+      "official_event_url": "https://robertsspaceindustries.com/en/comm-link/transmission/20733-Pirate-Week-2025",
+      "checked_at": "2026-11-12",
+      "reason": "9 月 10 日发布的视频摘要提到 M2 Hercules 的 Warbond 折扣为 35 USD，并提及 45 USD 支出。仍缺能够把该金额对应到确切起始型号的报价证据。"
+    }
+  ]
+}

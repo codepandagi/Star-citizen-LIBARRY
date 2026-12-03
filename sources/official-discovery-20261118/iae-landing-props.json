@@ -1,0 +1,1752 @@
+[
+  {
+    "prop": "inject-mini-cart",
+    "value": true
+  },
+  {
+    "prop": "default-footer-logo",
+    "value": {
+      "url": "/i/c36778aa402c484b4b5648088f03fd4a5336ccea/resize(2500,761,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.webp",
+      "alt": "Iae_2956_logo_hrztl_b_4k.png",
+      "image": {
+        "originalFormat": {
+          "desktop": "/i/c36778aa402c484b4b5648088f03fd4a5336ccea/resize(2500,761,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.png",
+          "tablet": "/i/775ddc9b4a2e5a4694b5f90c2c3a354ed3369ddb/resize(1500,457,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.png",
+          "mobile": "/i/a1dca1f94bae208c37a95fc709535d10ae45efca/resize(1000,305,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.png",
+          "max": "/i/b86d6bee7b7d4552098ccebac145b4ea616f8d84/resize(4609,1402,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.png",
+          "__typename": "ImageURIs"
+        },
+        "webp": {
+          "desktop": "/i/c36778aa402c484b4b5648088f03fd4a5336ccea/resize(2500,761,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.webp",
+          "tablet": "/i/775ddc9b4a2e5a4694b5f90c2c3a354ed3369ddb/resize(1500,457,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.webp",
+          "mobile": "/i/a1dca1f94bae208c37a95fc709535d10ae45efca/resize(1000,305,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.webp",
+          "max": "/i/b86d6bee7b7d4552098ccebac145b4ea616f8d84/resize(4609,1402,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.webp",
+          "__typename": "ImageURIs"
+        },
+        "__typename": "GenerateURIsResponseDto",
+        "placeholder": {
+          "desktop": "/i/393eaaffb748809d730722dfefe0eb8b05f7d43e/resize(4,10,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.webp",
+          "tablet": "/i/393eaaffb748809d730722dfefe0eb8b05f7d43e/resize(4,10,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.webp",
+          "mobile": "/i/393eaaffb748809d730722dfefe0eb8b05f7d43e/resize(4,10,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.webp",
+          "max": "/i/393eaaffb748809d730722dfefe0eb8b05f7d43e/resize(4,10,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskfENtW9RCDw9E3kYoiHC1YgwBnN2dP21t)/75/iae-2956-logo-hrztl-b-4k.webp",
+          "__typename": "ImageURIs"
+        }
+      }
+    }
+  },
+  {
+    "prop": "default-logo",
+    "value": {
+      "url": "/i/bdccf70f2253c9503f2d313ecedec7a72f7aaf42/resize(622,1151,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.webp",
+      "alt": "Iae2956_logo_vrtcl_flush.png",
+      "image": {
+        "originalFormat": {
+          "desktop": "/i/bdccf70f2253c9503f2d313ecedec7a72f7aaf42/resize(622,1151,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.png",
+          "tablet": "/i/bdccf70f2253c9503f2d313ecedec7a72f7aaf42/resize(622,1151,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.png",
+          "mobile": "/i/bdccf70f2253c9503f2d313ecedec7a72f7aaf42/resize(622,1151,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.png",
+          "max": "/i/bdccf70f2253c9503f2d313ecedec7a72f7aaf42/resize(622,1151,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.png",
+          "__typename": "ImageURIs"
+        },
+        "webp": {
+          "desktop": "/i/bdccf70f2253c9503f2d313ecedec7a72f7aaf42/resize(622,1151,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.webp",
+          "tablet": "/i/bdccf70f2253c9503f2d313ecedec7a72f7aaf42/resize(622,1151,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.webp",
+          "mobile": "/i/bdccf70f2253c9503f2d313ecedec7a72f7aaf42/resize(622,1151,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.webp",
+          "max": "/i/bdccf70f2253c9503f2d313ecedec7a72f7aaf42/resize(622,1151,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.webp",
+          "__typename": "ImageURIs"
+        },
+        "__typename": "GenerateURIsResponseDto",
+        "placeholder": {
+          "desktop": "/i/a8f5cefb41ab372684c360192a6487a5f4e9ef35/resize(4,60,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.webp",
+          "tablet": "/i/a8f5cefb41ab372684c360192a6487a5f4e9ef35/resize(4,60,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.webp",
+          "mobile": "/i/a8f5cefb41ab372684c360192a6487a5f4e9ef35/resize(4,60,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.webp",
+          "max": "/i/a8f5cefb41ab372684c360192a6487a5f4e9ef35/resize(4,60,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN3LmT94aBFWguagTsiWQns943xM2T1gr)/75/iae2956-logo-vrtcl-flush.webp",
+          "__typename": "ImageURIs"
+        }
+      }
+    }
+  },
+  {
+    "prop": "loading-logo",
+    "value": {
+      "url": "/i/e04603348c8ddaf896c1f77a9facd38533cda8e3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResip6XjuMrYYJWf7QNzxMtHQaxYHUrSdCKx/iae-logo-animation.webp",
+      "alt": "Iae-Logo-Animation.png",
+      "image": {
+        "originalFormat": {
+          "desktop": "/i/e04603348c8ddaf896c1f77a9facd38533cda8e3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResip6XjuMrYYJWf7QNzxMtHQaxYHUrSdCKx/iae-logo-animation.png",
+          "tablet": "/i/e04603348c8ddaf896c1f77a9facd38533cda8e3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResip6XjuMrYYJWf7QNzxMtHQaxYHUrSdCKx/iae-logo-animation.png",
+          "mobile": "/i/e04603348c8ddaf896c1f77a9facd38533cda8e3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResip6XjuMrYYJWf7QNzxMtHQaxYHUrSdCKx/iae-logo-animation.png",
+          "max": "/i/e04603348c8ddaf896c1f77a9facd38533cda8e3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResip6XjuMrYYJWf7QNzxMtHQaxYHUrSdCKx/iae-logo-animation.png",
+          "__typename": "ImageURIs"
+        },
+        "webp": {
+          "desktop": "/i/e04603348c8ddaf896c1f77a9facd38533cda8e3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResip6XjuMrYYJWf7QNzxMtHQaxYHUrSdCKx/iae-logo-animation.webp",
+          "tablet": "/i/e04603348c8ddaf896c1f77a9facd38533cda8e3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResip6XjuMrYYJWf7QNzxMtHQaxYHUrSdCKx/iae-logo-animation.webp",
+          "mobile": "/i/e04603348c8ddaf896c1f77a9facd38533cda8e3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResip6XjuMrYYJWf7QNzxMtHQaxYHUrSdCKx/iae-logo-animation.webp",
+          "max": "/i/e04603348c8ddaf896c1f77a9facd38533cda8e3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResip6XjuMrYYJWf7QNzxMtHQaxYHUrSdCKx/iae-logo-animation.webp",
+          "__typename": "ImageURIs"
+        },
+        "__typename": "GenerateURIsResponseDto"
+      }
+    }
+  },
+  {
+    "prop": "menu-items",
+    "value": [
+      {
+        "label": "SCHEDULE",
+        "targetPath": "/schedule",
+        "position": "left",
+        "isInFooter": false,
+        "isInHeader": true,
+        "displayBelt": true,
+        "isButton": false,
+        "displayFooterNavigation": false,
+        "subs": [
+          {
+            "heapSlug": "2pfn51yuaerkt",
+            "targetPath": "/schedule/About",
+            "label": "ABOUT THE EXPO",
+            "beltLabel": "WELCOME",
+            "logos": [],
+            "videoViewports": {
+              "desktop": {
+                "source": "https://media.robertsspaceindustries.com/9l607vmulornn/source.mp4",
+                "webm": ""
+              },
+              "tablet": {
+                "source": "https://media.robertsspaceindustries.com/9l607vmulornn/source.mp4",
+                "webm": ""
+              },
+              "mobile": {
+                "source": "https://media.robertsspaceindustries.com/9l607vmulornn/source.mp4",
+                "webm": ""
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/8adefd0a419601125fdf7ec52577544046eaf517/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW)/85/starcitizen-aboutpage-thumbnail.jpg",
+                "tablet": "/i/fdf89bdd033142c4be0377c4d2e20b44f51435d8/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW)/85/starcitizen-aboutpage-thumbnail.jpg",
+                "mobile": "/i/1bbda450a77f45ac646fdf86d2e7e6b932003741/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW)/85/starcitizen-aboutpage-thumbnail.jpg",
+                "max": "/i/68173b0ddc68c4297550dde1348f1f6113f23406/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW/starcitizen-aboutpage-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/8adefd0a419601125fdf7ec52577544046eaf517/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW)/85/starcitizen-aboutpage-thumbnail.webp",
+                "tablet": "/i/fdf89bdd033142c4be0377c4d2e20b44f51435d8/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW)/85/starcitizen-aboutpage-thumbnail.webp",
+                "mobile": "/i/1bbda450a77f45ac646fdf86d2e7e6b932003741/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW)/85/starcitizen-aboutpage-thumbnail.webp",
+                "max": "/i/68173b0ddc68c4297550dde1348f1f6113f23406/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW/starcitizen-aboutpage-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/af0d24b8bf3ef4202718d1c6befe775aef5ff7e2/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW)/85/starcitizen-aboutpage-thumbnail.webp",
+                "tablet": "/i/19eaa666ace6b405c5e1546d6505b1adcc12826f/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW)/85/starcitizen-aboutpage-thumbnail.webp",
+                "mobile": "/i/19eaa666ace6b405c5e1546d6505b1adcc12826f/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW)/85/starcitizen-aboutpage-thumbnail.webp",
+                "max": "/i/68173b0ddc68c4297550dde1348f1f6113f23406/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZqri9f5iyLeRFesbdtYbt2Pi7iB1LWkW/starcitizen-aboutpage-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "IAE heads to New Babbage for the biggest ship show in the 'verse!"
+          },
+          {
+            "heapSlug": "a5dds9kryk7nv",
+            "targetPath": "/schedule/RSI",
+            "label": "ROBERTS SPACE INDUSTRIES",
+            "beltLabel": "NOV 13-14",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/39c4e5acdeaa58eb240850d0117730078e5619f8/resize(128,128,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/39c4e5acdeaa58eb240850d0117730078e5619f8/resize(128,128,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.png",
+                    "tablet": "/i/39c4e5acdeaa58eb240850d0117730078e5619f8/resize(128,128,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.png",
+                    "mobile": "/i/39c4e5acdeaa58eb240850d0117730078e5619f8/resize(128,128,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.png",
+                    "max": "/i/39c4e5acdeaa58eb240850d0117730078e5619f8/resize(128,128,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/39c4e5acdeaa58eb240850d0117730078e5619f8/resize(128,128,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.webp",
+                    "tablet": "/i/39c4e5acdeaa58eb240850d0117730078e5619f8/resize(128,128,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.webp",
+                    "mobile": "/i/39c4e5acdeaa58eb240850d0117730078e5619f8/resize(128,128,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.webp",
+                    "max": "/i/39c4e5acdeaa58eb240850d0117730078e5619f8/resize(128,128,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/cec926a9f762a89c14f310de8edbf01b4e0e4891/resize(4,32,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.webp",
+                    "tablet": "/i/cec926a9f762a89c14f310de8edbf01b4e0e4891/resize(4,32,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.webp",
+                    "mobile": "/i/cec926a9f762a89c14f310de8edbf01b4e0e4891/resize(4,32,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.webp",
+                    "max": "/i/cec926a9f762a89c14f310de8edbf01b4e0e4891/resize(4,32,cover,2923mN3pnd7Pr6Csun982mrLUQSzHs9PJTv1z7E3sHUKasXUmht1qrJSGya1H1ZZGuc5H8aCC2i3ULWqwqcuFBCZJsqZ4R6LaEMuL3wuWkmiJS)/75/rsi-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/aedzvjfju4xmt/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/aedzvjfju4xmt/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/aedzvjfju4xmt/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/aedzvjfju4xmt/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/aedzvjfju4xmt/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/aedzvjfju4xmt/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/aedzvjfju4xmt/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/aedzvjfju4xmt/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/aedzvjfju4xmt/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/bf42fb3eb8a468f73f368ee8933bf2c2c4b0b6cf/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt)/85/starcitizen-rsi-thumbnail.jpg",
+                "tablet": "/i/ea2f87d47aa9902b462e1a9327dcbcb6d58ebf31/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt)/85/starcitizen-rsi-thumbnail.jpg",
+                "mobile": "/i/2f8c37443192b3d743bfef3e8312ed961fe4615b/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt)/85/starcitizen-rsi-thumbnail.jpg",
+                "max": "/i/c915331797e735f8af39652102516ebe4148d2b9/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt/starcitizen-rsi-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/bf42fb3eb8a468f73f368ee8933bf2c2c4b0b6cf/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt)/85/starcitizen-rsi-thumbnail.webp",
+                "tablet": "/i/ea2f87d47aa9902b462e1a9327dcbcb6d58ebf31/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt)/85/starcitizen-rsi-thumbnail.webp",
+                "mobile": "/i/2f8c37443192b3d743bfef3e8312ed961fe4615b/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt)/85/starcitizen-rsi-thumbnail.webp",
+                "max": "/i/c915331797e735f8af39652102516ebe4148d2b9/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt/starcitizen-rsi-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/d3ab71f6d9190c7441258f78a5402734feff0734/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt)/85/starcitizen-rsi-thumbnail.webp",
+                "tablet": "/i/806c28f282fc774f68f94cca770315ec8ffbb236/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt)/85/starcitizen-rsi-thumbnail.webp",
+                "mobile": "/i/806c28f282fc774f68f94cca770315ec8ffbb236/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt)/85/starcitizen-rsi-thumbnail.webp",
+                "max": "/i/c915331797e735f8af39652102516ebe4148d2b9/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskTTWxvDm98KhKNavzvKD1bLBtX8GnUYyt/starcitizen-rsi-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "IAE-sponsor RSI launches the modular Galaxy."
+          },
+          {
+            "heapSlug": "mc9k7127cfv1j",
+            "targetPath": "/schedule/Origin-Jumpworks",
+            "label": "ORIGIN JUMPWORKS",
+            "beltLabel": "NOV 14-15",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/1714230774294b99648e29f744783a509403c786/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/1714230774294b99648e29f744783a509403c786/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.png",
+                    "tablet": "/i/1714230774294b99648e29f744783a509403c786/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.png",
+                    "mobile": "/i/1714230774294b99648e29f744783a509403c786/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.png",
+                    "max": "/i/1714230774294b99648e29f744783a509403c786/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/1714230774294b99648e29f744783a509403c786/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.webp",
+                    "tablet": "/i/1714230774294b99648e29f744783a509403c786/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.webp",
+                    "mobile": "/i/1714230774294b99648e29f744783a509403c786/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.webp",
+                    "max": "/i/1714230774294b99648e29f744783a509403c786/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/677654e91834986510652f3a15861f4c124a5c7f/resize(4,32,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.webp",
+                    "tablet": "/i/677654e91834986510652f3a15861f4c124a5c7f/resize(4,32,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.webp",
+                    "mobile": "/i/677654e91834986510652f3a15861f4c124a5c7f/resize(4,32,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.webp",
+                    "max": "/i/677654e91834986510652f3a15861f4c124a5c7f/resize(4,32,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc7ZtoWGRsiUgcjPx6NoyTBT4s6AmNy6TaWZfc4ohE15vGDoG3PQydmY526)/75/origin-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/mzfh7d5f0r6tq/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/mzfh7d5f0r6tq/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/mzfh7d5f0r6tq/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/mzfh7d5f0r6tq/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/mzfh7d5f0r6tq/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/mzfh7d5f0r6tq/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/mzfh7d5f0r6tq/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/mzfh7d5f0r6tq/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/mzfh7d5f0r6tq/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/ae843555177c6fda7b5184ed5ef6f0bf23bca6d8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6)/85/starcitizen-orign-thumbnail.jpg",
+                "tablet": "/i/6caf76f0284d378a8c22a6c8e082757a6246cdd5/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6)/85/starcitizen-orign-thumbnail.jpg",
+                "mobile": "/i/42f32c6cef49a2b7f9d12fc9ac13351f42c48109/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6)/85/starcitizen-orign-thumbnail.jpg",
+                "max": "/i/41ac931656013da3cbdedff73ff5d6c50dd4d941/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6/starcitizen-orign-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/ae843555177c6fda7b5184ed5ef6f0bf23bca6d8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6)/85/starcitizen-orign-thumbnail.webp",
+                "tablet": "/i/6caf76f0284d378a8c22a6c8e082757a6246cdd5/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6)/85/starcitizen-orign-thumbnail.webp",
+                "mobile": "/i/42f32c6cef49a2b7f9d12fc9ac13351f42c48109/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6)/85/starcitizen-orign-thumbnail.webp",
+                "max": "/i/41ac931656013da3cbdedff73ff5d6c50dd4d941/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6/starcitizen-orign-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/1fce26814254fc88445ba896e3fe0717852be038/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6)/85/starcitizen-orign-thumbnail.webp",
+                "tablet": "/i/719e80688232e92208d33a300964836317926919/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6)/85/starcitizen-orign-thumbnail.webp",
+                "mobile": "/i/719e80688232e92208d33a300964836317926919/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6)/85/starcitizen-orign-thumbnail.webp",
+                "max": "/i/41ac931656013da3cbdedff73ff5d6c50dd4d941/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskqk5FF3gjmQ8QEya378g7uLLyqAdZR9N6/starcitizen-orign-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "High-tech vehicles with the ultimate in luxury."
+          },
+          {
+            "heapSlug": "sc7y5vtypk6uz",
+            "targetPath": "/schedule/Anvil-Aerospace",
+            "label": "ANVIL AEROSPACE",
+            "beltLabel": "NOV 15-16",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/69c534cc4e2e8f59073248f939dc00c0e7364954/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/69c534cc4e2e8f59073248f939dc00c0e7364954/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.png",
+                    "tablet": "/i/69c534cc4e2e8f59073248f939dc00c0e7364954/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.png",
+                    "mobile": "/i/69c534cc4e2e8f59073248f939dc00c0e7364954/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.png",
+                    "max": "/i/69c534cc4e2e8f59073248f939dc00c0e7364954/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/69c534cc4e2e8f59073248f939dc00c0e7364954/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.webp",
+                    "tablet": "/i/69c534cc4e2e8f59073248f939dc00c0e7364954/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.webp",
+                    "mobile": "/i/69c534cc4e2e8f59073248f939dc00c0e7364954/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.webp",
+                    "max": "/i/69c534cc4e2e8f59073248f939dc00c0e7364954/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/15884cb1354155d1bcfa8d98ad710f885dc0797d/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.webp",
+                    "tablet": "/i/15884cb1354155d1bcfa8d98ad710f885dc0797d/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.webp",
+                    "mobile": "/i/15884cb1354155d1bcfa8d98ad710f885dc0797d/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.webp",
+                    "max": "/i/15884cb1354155d1bcfa8d98ad710f885dc0797d/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J17oScv3tW7wy5bKd36JuZ9BTVUDZVozk8QRNDnYnsw3DCxxtB3N7pTLS)/75/anvil-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/zwe6kieu17dqg/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/zwe6kieu17dqg/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/zwe6kieu17dqg/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/zwe6kieu17dqg/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/zwe6kieu17dqg/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/zwe6kieu17dqg/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/zwe6kieu17dqg/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/zwe6kieu17dqg/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/zwe6kieu17dqg/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/f002645a260f2749fd4aba19ef9e45d0efb32984/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC)/85/starcitizen-anvil-thumbnail.jpg",
+                "tablet": "/i/b0dfed2438275c68ba3b700aeb32af8aebf7587d/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC)/85/starcitizen-anvil-thumbnail.jpg",
+                "mobile": "/i/6634ad1e638dc085d520929213431dbc7968dfc0/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC)/85/starcitizen-anvil-thumbnail.jpg",
+                "max": "/i/1d1c6d5c2cec5f581e8f052530b6b1980120c580/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC/starcitizen-anvil-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/f002645a260f2749fd4aba19ef9e45d0efb32984/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC)/85/starcitizen-anvil-thumbnail.webp",
+                "tablet": "/i/b0dfed2438275c68ba3b700aeb32af8aebf7587d/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC)/85/starcitizen-anvil-thumbnail.webp",
+                "mobile": "/i/6634ad1e638dc085d520929213431dbc7968dfc0/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC)/85/starcitizen-anvil-thumbnail.webp",
+                "max": "/i/1d1c6d5c2cec5f581e8f052530b6b1980120c580/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC/starcitizen-anvil-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/78b7c1b1b5b70fb887b8a31f0bcf102d0e15309c/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC)/85/starcitizen-anvil-thumbnail.webp",
+                "tablet": "/i/1ceb6fbd8eaecf582f1c7bd49358baf8cc3d7350/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC)/85/starcitizen-anvil-thumbnail.webp",
+                "mobile": "/i/1ceb6fbd8eaecf582f1c7bd49358baf8cc3d7350/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC)/85/starcitizen-anvil-thumbnail.webp",
+                "max": "/i/1d1c6d5c2cec5f581e8f052530b6b1980120c580/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNTGAXs12YwEh5WBumusP6chJdCu7o7bC/starcitizen-anvil-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "The Liberator makes its anticipated debut."
+          },
+          {
+            "heapSlug": "q9cj6vyixhka5",
+            "targetPath": "/schedule/Crusader-Industries",
+            "label": "CRUSADER INDUSTRIES",
+            "beltLabel": "NOV 16-17",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/a0ceb24f4c66edd6bb5df52edf5830f9d0bf45e0/resize(128,128,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/a0ceb24f4c66edd6bb5df52edf5830f9d0bf45e0/resize(128,128,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.png",
+                    "tablet": "/i/a0ceb24f4c66edd6bb5df52edf5830f9d0bf45e0/resize(128,128,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.png",
+                    "mobile": "/i/a0ceb24f4c66edd6bb5df52edf5830f9d0bf45e0/resize(128,128,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.png",
+                    "max": "/i/a0ceb24f4c66edd6bb5df52edf5830f9d0bf45e0/resize(128,128,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/a0ceb24f4c66edd6bb5df52edf5830f9d0bf45e0/resize(128,128,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.webp",
+                    "tablet": "/i/a0ceb24f4c66edd6bb5df52edf5830f9d0bf45e0/resize(128,128,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.webp",
+                    "mobile": "/i/a0ceb24f4c66edd6bb5df52edf5830f9d0bf45e0/resize(128,128,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.webp",
+                    "max": "/i/a0ceb24f4c66edd6bb5df52edf5830f9d0bf45e0/resize(128,128,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/8e958d6385a022382e7dd152f35a8f8c45f639bd/resize(4,32,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.webp",
+                    "tablet": "/i/8e958d6385a022382e7dd152f35a8f8c45f639bd/resize(4,32,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.webp",
+                    "mobile": "/i/8e958d6385a022382e7dd152f35a8f8c45f639bd/resize(4,32,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.webp",
+                    "max": "/i/8e958d6385a022382e7dd152f35a8f8c45f639bd/resize(4,32,cover,Zskj9C56UoncskS48t7ujg5FV7MCYHgbrGGAbv3UTiWJQ1BafP4voWmZyeRvRkUJLhSZ23nwyJfp1XaxVR9NyN9jGTh3igi6aw79r2Fq6y4nbcJgR6hL)/75/crusader-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/1170e67a0caa70a9c52251b99c1d81bbe3a4e55b/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE)/85/starcitizen-crusader-thumbnail.jpg",
+                "tablet": "/i/045eb4b43c2257827935d1628c93bb1e2c792224/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE)/85/starcitizen-crusader-thumbnail.jpg",
+                "mobile": "/i/0e27023aada540a5d4a4faec2f70233b3dffa428/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE)/85/starcitizen-crusader-thumbnail.jpg",
+                "max": "/i/9e273cc10dd78823cba7313fbba5245a0a47e9a9/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE/starcitizen-crusader-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/1170e67a0caa70a9c52251b99c1d81bbe3a4e55b/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE)/85/starcitizen-crusader-thumbnail.webp",
+                "tablet": "/i/045eb4b43c2257827935d1628c93bb1e2c792224/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE)/85/starcitizen-crusader-thumbnail.webp",
+                "mobile": "/i/0e27023aada540a5d4a4faec2f70233b3dffa428/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE)/85/starcitizen-crusader-thumbnail.webp",
+                "max": "/i/9e273cc10dd78823cba7313fbba5245a0a47e9a9/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE/starcitizen-crusader-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/ba93a99ed5bb12d998e609d91a65dc6952de69be/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE)/85/starcitizen-crusader-thumbnail.webp",
+                "tablet": "/i/ea32831a257aa095867384e8efd157bc77a69d6e/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE)/85/starcitizen-crusader-thumbnail.webp",
+                "mobile": "/i/ea32831a257aa095867384e8efd157bc77a69d6e/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE)/85/starcitizen-crusader-thumbnail.webp",
+                "max": "/i/9e273cc10dd78823cba7313fbba5245a0a47e9a9/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCsoRDPPhCJeuzSLZ3sAoeZ79RoTj7aGE/starcitizen-crusader-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "A journey of progress."
+          },
+          {
+            "heapSlug": "n6jvlapvugx1s",
+            "targetPath": "/schedule/Tumbril-Land-Systems",
+            "label": "TUMBRIL LAND SYSTEMS",
+            "beltLabel": "NOV 16-17",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/0cadd99b9b931508953f1cc57fa4d863feda3ba7/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/0cadd99b9b931508953f1cc57fa4d863feda3ba7/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.png",
+                    "tablet": "/i/0cadd99b9b931508953f1cc57fa4d863feda3ba7/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.png",
+                    "mobile": "/i/0cadd99b9b931508953f1cc57fa4d863feda3ba7/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.png",
+                    "max": "/i/0cadd99b9b931508953f1cc57fa4d863feda3ba7/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/0cadd99b9b931508953f1cc57fa4d863feda3ba7/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.webp",
+                    "tablet": "/i/0cadd99b9b931508953f1cc57fa4d863feda3ba7/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.webp",
+                    "mobile": "/i/0cadd99b9b931508953f1cc57fa4d863feda3ba7/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.webp",
+                    "max": "/i/0cadd99b9b931508953f1cc57fa4d863feda3ba7/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/87df586ad2cc231e7df25ccfbbf7b04c13423587/resize(4,32,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.webp",
+                    "tablet": "/i/87df586ad2cc231e7df25ccfbbf7b04c13423587/resize(4,32,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.webp",
+                    "mobile": "/i/87df586ad2cc231e7df25ccfbbf7b04c13423587/resize(4,32,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.webp",
+                    "max": "/i/87df586ad2cc231e7df25ccfbbf7b04c13423587/resize(4,32,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3xhVf3yHGYvPYatbQVNgvgwKPS6D52drLrXAaGBvhDZntTDu57mCmJ38JuxA)/75/tumbril-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/rvq6xyb5a2li6/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/bc2dcdde3ef9af578cf356b4181fdc3a89dec884/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE)/85/starcitizen-tumbril-thumbnail.jpg",
+                "tablet": "/i/f8bcdea46a7edc9acdd42d12c0d6b9a25fa68352/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE)/85/starcitizen-tumbril-thumbnail.jpg",
+                "mobile": "/i/ca7a541bf321571f55bfbe5bdbba5dadd96fd226/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE)/85/starcitizen-tumbril-thumbnail.jpg",
+                "max": "/i/86bacf2af2dc4b3bcb21d3c7ec44d1d8ecd40ff9/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE/starcitizen-tumbril-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/bc2dcdde3ef9af578cf356b4181fdc3a89dec884/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE)/85/starcitizen-tumbril-thumbnail.webp",
+                "tablet": "/i/f8bcdea46a7edc9acdd42d12c0d6b9a25fa68352/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE)/85/starcitizen-tumbril-thumbnail.webp",
+                "mobile": "/i/ca7a541bf321571f55bfbe5bdbba5dadd96fd226/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE)/85/starcitizen-tumbril-thumbnail.webp",
+                "max": "/i/86bacf2af2dc4b3bcb21d3c7ec44d1d8ecd40ff9/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE/starcitizen-tumbril-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/e0fcba3efb7d938ef202546ce219f4480d119eb5/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE)/85/starcitizen-tumbril-thumbnail.webp",
+                "tablet": "/i/15dced4041ba1644bbcb7390a84d40a3292b59a1/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE)/85/starcitizen-tumbril-thumbnail.webp",
+                "mobile": "/i/15dced4041ba1644bbcb7390a84d40a3292b59a1/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE)/85/starcitizen-tumbril-thumbnail.webp",
+                "max": "/i/86bacf2af2dc4b3bcb21d3c7ec44d1d8ecd40ff9/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivcrj6KGKrhv4Ln42MQZHYRtmrULYXXeE/starcitizen-tumbril-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Geared up and ready."
+          },
+          {
+            "heapSlug": "bgeji8ri8vnlb",
+            "targetPath": "/schedule/Drake-Interplanetary",
+            "label": "DRAKE INTERPLANETARY",
+            "beltLabel": "NOV 17-18",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/7c0eeb5e76af9a7ca950e466ebe2dce81752004e/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/7c0eeb5e76af9a7ca950e466ebe2dce81752004e/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.png",
+                    "tablet": "/i/7c0eeb5e76af9a7ca950e466ebe2dce81752004e/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.png",
+                    "mobile": "/i/7c0eeb5e76af9a7ca950e466ebe2dce81752004e/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.png",
+                    "max": "/i/7c0eeb5e76af9a7ca950e466ebe2dce81752004e/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/7c0eeb5e76af9a7ca950e466ebe2dce81752004e/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.webp",
+                    "tablet": "/i/7c0eeb5e76af9a7ca950e466ebe2dce81752004e/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.webp",
+                    "mobile": "/i/7c0eeb5e76af9a7ca950e466ebe2dce81752004e/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.webp",
+                    "max": "/i/7c0eeb5e76af9a7ca950e466ebe2dce81752004e/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/09aa161efa95391a1596850a1e1c894836dbbf5b/resize(4,32,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.webp",
+                    "tablet": "/i/09aa161efa95391a1596850a1e1c894836dbbf5b/resize(4,32,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.webp",
+                    "mobile": "/i/09aa161efa95391a1596850a1e1c894836dbbf5b/resize(4,32,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.webp",
+                    "max": "/i/09aa161efa95391a1596850a1e1c894836dbbf5b/resize(4,32,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpLW8Ae8whVQjXjPBYKhjcPRUU5DjDCwY)/75/drake-x4.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/lfqvq39rg2qgv/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/lfqvq39rg2qgv/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/lfqvq39rg2qgv/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/lfqvq39rg2qgv/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/lfqvq39rg2qgv/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/lfqvq39rg2qgv/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/lfqvq39rg2qgv/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/lfqvq39rg2qgv/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/lfqvq39rg2qgv/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/5490a80c6ff2d5d9c6c23ff333d0c22e8222fbf8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn)/85/starcitizen-drake-thumbnail.jpg",
+                "tablet": "/i/0dd1d05636a2d4ae346b205a5cc99d81780fa384/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn)/85/starcitizen-drake-thumbnail.jpg",
+                "mobile": "/i/716b8ee8c6d68d2970f3ea20e60c4b67216e9d84/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn)/85/starcitizen-drake-thumbnail.jpg",
+                "max": "/i/44e1f0d1012d6ca23a79e34895e3e14d82dd7e72/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn/starcitizen-drake-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/5490a80c6ff2d5d9c6c23ff333d0c22e8222fbf8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn)/85/starcitizen-drake-thumbnail.webp",
+                "tablet": "/i/0dd1d05636a2d4ae346b205a5cc99d81780fa384/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn)/85/starcitizen-drake-thumbnail.webp",
+                "mobile": "/i/716b8ee8c6d68d2970f3ea20e60c4b67216e9d84/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn)/85/starcitizen-drake-thumbnail.webp",
+                "max": "/i/44e1f0d1012d6ca23a79e34895e3e14d82dd7e72/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn/starcitizen-drake-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/8eaf047982b9ba1a5dfa85bf72d4d716b5498716/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn)/85/starcitizen-drake-thumbnail.webp",
+                "tablet": "/i/9296e0e7325c5bcecbfeb70190f5c8f4db5f39ee/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn)/85/starcitizen-drake-thumbnail.webp",
+                "mobile": "/i/9296e0e7325c5bcecbfeb70190f5c8f4db5f39ee/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn)/85/starcitizen-drake-thumbnail.webp",
+                "max": "/i/44e1f0d1012d6ca23a79e34895e3e14d82dd7e72/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskGpcc2RvSmrqvuoLUoEw2A9sB4p59pWtn/starcitizen-drake-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Duck and cover, the Marauder’s taking aim."
+          },
+          {
+            "heapSlug": "xyhptua8a2r6r",
+            "targetPath": "/schedule/Argo-Astronautics",
+            "label": "ARGO ASTRONAUTICS",
+            "beltLabel": "NOV 18-19",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/f2c02ffc9ffc0afeffcea597259508d6a574d1b2/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/f2c02ffc9ffc0afeffcea597259508d6a574d1b2/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.png",
+                    "tablet": "/i/f2c02ffc9ffc0afeffcea597259508d6a574d1b2/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.png",
+                    "mobile": "/i/f2c02ffc9ffc0afeffcea597259508d6a574d1b2/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.png",
+                    "max": "/i/f2c02ffc9ffc0afeffcea597259508d6a574d1b2/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/f2c02ffc9ffc0afeffcea597259508d6a574d1b2/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.webp",
+                    "tablet": "/i/f2c02ffc9ffc0afeffcea597259508d6a574d1b2/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.webp",
+                    "mobile": "/i/f2c02ffc9ffc0afeffcea597259508d6a574d1b2/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.webp",
+                    "max": "/i/f2c02ffc9ffc0afeffcea597259508d6a574d1b2/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/5765e0f885ef943ac53c1cf2a7016538975af43a/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.webp",
+                    "tablet": "/i/5765e0f885ef943ac53c1cf2a7016538975af43a/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.webp",
+                    "mobile": "/i/5765e0f885ef943ac53c1cf2a7016538975af43a/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.webp",
+                    "max": "/i/5765e0f885ef943ac53c1cf2a7016538975af43a/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWXky4LPsqwwKDDtDUoM77xGSzbBY3rbo46bxihKNNdK3aJ7sxxtNZwL)/75/argo-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/1be1d5dfb45bc54593ecfb9d005ffb77e1ab0ce4/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU)/85/starcitizen-argo-thumbnail.jpg",
+                "tablet": "/i/2eadc10a19f5c83aa60d9a85b7f1104c5e7a6f9d/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU)/85/starcitizen-argo-thumbnail.jpg",
+                "mobile": "/i/d4e85cf4015b3bb94e57abdfc52a455e7acee71c/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU)/85/starcitizen-argo-thumbnail.jpg",
+                "max": "/i/a7cf370722537f25837e43fa6270c6a7e9eb70a5/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU/starcitizen-argo-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/1be1d5dfb45bc54593ecfb9d005ffb77e1ab0ce4/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU)/85/starcitizen-argo-thumbnail.webp",
+                "tablet": "/i/2eadc10a19f5c83aa60d9a85b7f1104c5e7a6f9d/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU)/85/starcitizen-argo-thumbnail.webp",
+                "mobile": "/i/d4e85cf4015b3bb94e57abdfc52a455e7acee71c/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU)/85/starcitizen-argo-thumbnail.webp",
+                "max": "/i/a7cf370722537f25837e43fa6270c6a7e9eb70a5/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU/starcitizen-argo-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/44f8071e7fedb8fa71f0d456d6568764e457a6b4/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU)/85/starcitizen-argo-thumbnail.webp",
+                "tablet": "/i/e5aafb5c7563b9bad76602ea65fdf102dc534783/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU)/85/starcitizen-argo-thumbnail.webp",
+                "mobile": "/i/e5aafb5c7563b9bad76602ea65fdf102dc534783/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU)/85/starcitizen-argo-thumbnail.webp",
+                "max": "/i/a7cf370722537f25837e43fa6270c6a7e9eb70a5/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResejgqCY7sbczwH1i69dG9iDQ69HW8sKkyU/starcitizen-argo-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Get to work."
+          },
+          {
+            "heapSlug": "3ctwt8l7zp81a",
+            "targetPath": "/schedule/Consolidated-Outland",
+            "label": "CONSOLIDATED OUTLAND",
+            "beltLabel": "NOV 18-19",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/6ebb623a1aa970c552f9ff97717d94cb78fe0023/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/6ebb623a1aa970c552f9ff97717d94cb78fe0023/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.png",
+                    "tablet": "/i/6ebb623a1aa970c552f9ff97717d94cb78fe0023/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.png",
+                    "mobile": "/i/6ebb623a1aa970c552f9ff97717d94cb78fe0023/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.png",
+                    "max": "/i/6ebb623a1aa970c552f9ff97717d94cb78fe0023/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/6ebb623a1aa970c552f9ff97717d94cb78fe0023/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.webp",
+                    "tablet": "/i/6ebb623a1aa970c552f9ff97717d94cb78fe0023/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.webp",
+                    "mobile": "/i/6ebb623a1aa970c552f9ff97717d94cb78fe0023/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.webp",
+                    "max": "/i/6ebb623a1aa970c552f9ff97717d94cb78fe0023/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/28796779e198c780c22353385b94f44bc6de1179/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.webp",
+                    "tablet": "/i/28796779e198c780c22353385b94f44bc6de1179/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.webp",
+                    "mobile": "/i/28796779e198c780c22353385b94f44bc6de1179/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.webp",
+                    "max": "/i/28796779e198c780c22353385b94f44bc6de1179/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZUS7mjRtPVPVkyjwRPLPxvGhbbNPJdjXZLN9NhuhCa5yWdzqr5RPD9x)/75/cnou-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/3c40743459145227ba9a30a96178b9d6e58bcb0f/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8)/85/starcitizen-consolidated-thumbnail.jpg",
+                "tablet": "/i/97961eb73a266538b741e0dff817bfa599b17a74/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8)/85/starcitizen-consolidated-thumbnail.jpg",
+                "mobile": "/i/1d1bb7ac0ce68000babb5e31d38f427eab6f8cf0/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8)/85/starcitizen-consolidated-thumbnail.jpg",
+                "max": "/i/2613ed8729530eadba777d9abc3f356432526f36/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8/starcitizen-consolidated-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/3c40743459145227ba9a30a96178b9d6e58bcb0f/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8)/85/starcitizen-consolidated-thumbnail.webp",
+                "tablet": "/i/97961eb73a266538b741e0dff817bfa599b17a74/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8)/85/starcitizen-consolidated-thumbnail.webp",
+                "mobile": "/i/1d1bb7ac0ce68000babb5e31d38f427eab6f8cf0/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8)/85/starcitizen-consolidated-thumbnail.webp",
+                "max": "/i/2613ed8729530eadba777d9abc3f356432526f36/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8/starcitizen-consolidated-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/c6634bb47ef75b7345a3cacb6571fdfb6a225372/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8)/85/starcitizen-consolidated-thumbnail.webp",
+                "tablet": "/i/ff4f19ebff8ba66f8ba3ba22e21125a7ee716301/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8)/85/starcitizen-consolidated-thumbnail.webp",
+                "mobile": "/i/ff4f19ebff8ba66f8ba3ba22e21125a7ee716301/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8)/85/starcitizen-consolidated-thumbnail.webp",
+                "max": "/i/2613ed8729530eadba777d9abc3f356432526f36/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskYbrX8pjQvaFMzLeWQDw57u1K8oQLxUo8/starcitizen-consolidated-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Innovation meets revolution."
+          },
+          {
+            "heapSlug": "ix8rko080kzk2",
+            "targetPath": "/schedule/Greycat-Industrial",
+            "label": "GREYCAT INDUSTRIAL",
+            "beltLabel": "NOV 18-19",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/30f6a14634c62f512b2782c590a55a7f3d0008a6/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/30f6a14634c62f512b2782c590a55a7f3d0008a6/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.png",
+                    "tablet": "/i/30f6a14634c62f512b2782c590a55a7f3d0008a6/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.png",
+                    "mobile": "/i/30f6a14634c62f512b2782c590a55a7f3d0008a6/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.png",
+                    "max": "/i/30f6a14634c62f512b2782c590a55a7f3d0008a6/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/30f6a14634c62f512b2782c590a55a7f3d0008a6/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.webp",
+                    "tablet": "/i/30f6a14634c62f512b2782c590a55a7f3d0008a6/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.webp",
+                    "mobile": "/i/30f6a14634c62f512b2782c590a55a7f3d0008a6/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.webp",
+                    "max": "/i/30f6a14634c62f512b2782c590a55a7f3d0008a6/resize(320,320,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/bcced1b2488bccdfff96206a6b50681056a5d013/resize(4,32,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.webp",
+                    "tablet": "/i/bcced1b2488bccdfff96206a6b50681056a5d013/resize(4,32,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.webp",
+                    "mobile": "/i/bcced1b2488bccdfff96206a6b50681056a5d013/resize(4,32,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.webp",
+                    "max": "/i/bcced1b2488bccdfff96206a6b50681056a5d013/resize(4,32,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskCq7MBNrP8wFJ95uHNfDzWAtTd8WuMD7U)/75/greycat-x4.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/1651e5c54e1583b0d97a0791102ec7988aaa64fa/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn)/85/starcitizen-graycat-thumbnail.jpg",
+                "tablet": "/i/fdd2b2227f5d636a1ee4caef5988d954c0d61301/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn)/85/starcitizen-graycat-thumbnail.jpg",
+                "mobile": "/i/586bb2e4ab93ae3bce1c28b6b45cdc043fa78fc4/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn)/85/starcitizen-graycat-thumbnail.jpg",
+                "max": "/i/1a6d49860f5b1b789ca84d389a8dcdddfbafd897/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn/starcitizen-graycat-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/1651e5c54e1583b0d97a0791102ec7988aaa64fa/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn)/85/starcitizen-graycat-thumbnail.webp",
+                "tablet": "/i/fdd2b2227f5d636a1ee4caef5988d954c0d61301/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn)/85/starcitizen-graycat-thumbnail.webp",
+                "mobile": "/i/586bb2e4ab93ae3bce1c28b6b45cdc043fa78fc4/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn)/85/starcitizen-graycat-thumbnail.webp",
+                "max": "/i/1a6d49860f5b1b789ca84d389a8dcdddfbafd897/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn/starcitizen-graycat-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/e62d451a48a651d321f1787a250ff94e61a6fd9a/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn)/85/starcitizen-graycat-thumbnail.webp",
+                "tablet": "/i/0161dcc9e0d0c44805e1163318dcc571b16c4000/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn)/85/starcitizen-graycat-thumbnail.webp",
+                "mobile": "/i/0161dcc9e0d0c44805e1163318dcc571b16c4000/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn)/85/starcitizen-graycat-thumbnail.webp",
+                "max": "/i/1a6d49860f5b1b789ca84d389a8dcdddfbafd897/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseutKbkNhfk1BHBnsvepnfJTApUTCRNYQn/starcitizen-graycat-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Driving tough."
+          },
+          {
+            "heapSlug": "i40y18l0knv58",
+            "targetPath": "/schedule/Greys-Market",
+            "label": "GREY'S MARKET",
+            "beltLabel": "NOV 18-19",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/95164eb282db888ebde2fdc9e7c4e55ae3dc9134/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/95164eb282db888ebde2fdc9e7c4e55ae3dc9134/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.png",
+                    "tablet": "/i/95164eb282db888ebde2fdc9e7c4e55ae3dc9134/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.png",
+                    "mobile": "/i/95164eb282db888ebde2fdc9e7c4e55ae3dc9134/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.png",
+                    "max": "/i/95164eb282db888ebde2fdc9e7c4e55ae3dc9134/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/95164eb282db888ebde2fdc9e7c4e55ae3dc9134/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.webp",
+                    "tablet": "/i/95164eb282db888ebde2fdc9e7c4e55ae3dc9134/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.webp",
+                    "mobile": "/i/95164eb282db888ebde2fdc9e7c4e55ae3dc9134/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.webp",
+                    "max": "/i/95164eb282db888ebde2fdc9e7c4e55ae3dc9134/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/4a288e4f1c2e6b7998a6aaf786b3d0dc614b2e3b/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.webp",
+                    "tablet": "/i/4a288e4f1c2e6b7998a6aaf786b3d0dc614b2e3b/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.webp",
+                    "mobile": "/i/4a288e4f1c2e6b7998a6aaf786b3d0dc614b2e3b/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.webp",
+                    "max": "/i/4a288e4f1c2e6b7998a6aaf786b3d0dc614b2e3b/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWjubDpxgoFNpmcnx7opxdf72Mct1A2RusDqHBPJGntdVHCLewge8g62)/75/grey-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/inj4o9769fpkm/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/inj4o9769fpkm/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/inj4o9769fpkm/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/8d0f119f01080f2b6faaf55c150d10155fb014a8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x)/85/starcitizen-greys-thumbnaill.jpg",
+                "tablet": "/i/b894837b10784320dc8af409966c4e40f1d33429/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x)/85/starcitizen-greys-thumbnaill.jpg",
+                "mobile": "/i/a3d459862e437251d730756abdf0aad8dcdf097e/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x)/85/starcitizen-greys-thumbnaill.jpg",
+                "max": "/i/0e2c9821eee18cc1ed17b6188fd0365c1d7fa9f2/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x/starcitizen-greys-thumbnaill.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/8d0f119f01080f2b6faaf55c150d10155fb014a8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x)/85/starcitizen-greys-thumbnaill.webp",
+                "tablet": "/i/b894837b10784320dc8af409966c4e40f1d33429/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x)/85/starcitizen-greys-thumbnaill.webp",
+                "mobile": "/i/a3d459862e437251d730756abdf0aad8dcdf097e/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x)/85/starcitizen-greys-thumbnaill.webp",
+                "max": "/i/0e2c9821eee18cc1ed17b6188fd0365c1d7fa9f2/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x/starcitizen-greys-thumbnaill.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/f7e66bd2bc52b1746bb50d05ca00c327f6e73e87/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x)/85/starcitizen-greys-thumbnaill.webp",
+                "tablet": "/i/33071d9a6ce4c5d60f8b4c4d156cfa077f354275/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x)/85/starcitizen-greys-thumbnaill.webp",
+                "mobile": "/i/33071d9a6ce4c5d60f8b4c4d156cfa077f354275/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x)/85/starcitizen-greys-thumbnaill.webp",
+                "max": "/i/0e2c9821eee18cc1ed17b6188fd0365c1d7fa9f2/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResievPiN5qQ9XbrPevhmRNcrx8tkQSWC47x/starcitizen-greys-thumbnaill.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Forged in rebellion."
+          },
+          {
+            "heapSlug": "5xr127lunbcs7",
+            "targetPath": "/schedule/MISC",
+            "label": "MISC",
+            "beltLabel": "NOV 19-20",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/850b540b648e995949275b2adbc5627ab1c35a62/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/850b540b648e995949275b2adbc5627ab1c35a62/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.png",
+                    "tablet": "/i/850b540b648e995949275b2adbc5627ab1c35a62/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.png",
+                    "mobile": "/i/850b540b648e995949275b2adbc5627ab1c35a62/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.png",
+                    "max": "/i/850b540b648e995949275b2adbc5627ab1c35a62/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/850b540b648e995949275b2adbc5627ab1c35a62/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.webp",
+                    "tablet": "/i/850b540b648e995949275b2adbc5627ab1c35a62/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.webp",
+                    "mobile": "/i/850b540b648e995949275b2adbc5627ab1c35a62/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.webp",
+                    "max": "/i/850b540b648e995949275b2adbc5627ab1c35a62/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/e06027b36490e546c66e444a31c71489de68a9c5/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.webp",
+                    "tablet": "/i/e06027b36490e546c66e444a31c71489de68a9c5/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.webp",
+                    "mobile": "/i/e06027b36490e546c66e444a31c71489de68a9c5/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.webp",
+                    "max": "/i/e06027b36490e546c66e444a31c71489de68a9c5/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxWgLVuCkis4X1U9hkfjiwR9aSpjHwcb3TkXDF7e1oXqycfbmbEQWF23p)/75/misc-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/16rofavkl6m7f/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/16rofavkl6m7f/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/16rofavkl6m7f/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/16rofavkl6m7f/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/16rofavkl6m7f/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/16rofavkl6m7f/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/461338e730e78d3597ac322f299188d5381289e9/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4)/85/starcitizen-misc-thumbnail.jpg",
+                "tablet": "/i/e8d97c161d25e9cc6056a773d4db9ebbad9d6b50/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4)/85/starcitizen-misc-thumbnail.jpg",
+                "mobile": "/i/8b665211c2b9200f36f0602a74b25cb6547087bc/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4)/85/starcitizen-misc-thumbnail.jpg",
+                "max": "/i/beaf96e66ee9cce2a75de7806a9a73a2a926fd74/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4/starcitizen-misc-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/461338e730e78d3597ac322f299188d5381289e9/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4)/85/starcitizen-misc-thumbnail.webp",
+                "tablet": "/i/e8d97c161d25e9cc6056a773d4db9ebbad9d6b50/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4)/85/starcitizen-misc-thumbnail.webp",
+                "mobile": "/i/8b665211c2b9200f36f0602a74b25cb6547087bc/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4)/85/starcitizen-misc-thumbnail.webp",
+                "max": "/i/beaf96e66ee9cce2a75de7806a9a73a2a926fd74/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4/starcitizen-misc-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/aef2adbad28d2842cde8d8bc08bb93a988d41eac/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4)/85/starcitizen-misc-thumbnail.webp",
+                "tablet": "/i/fcb23007fb240284f333210bb200054188842932/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4)/85/starcitizen-misc-thumbnail.webp",
+                "mobile": "/i/fcb23007fb240284f333210bb200054188842932/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4)/85/starcitizen-misc-thumbnail.webp",
+                "max": "/i/beaf96e66ee9cce2a75de7806a9a73a2a926fd74/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseAWsAeWEkz43JqL3tZFBfM3GCrpXqckq4/starcitizen-misc-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "An industrial titan."
+          },
+          {
+            "heapSlug": "wgou3nv4vxpua",
+            "targetPath": "/schedule/Mirai",
+            "label": "MIRAI",
+            "beltLabel": "NOV 19-20",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/0980073467dd6c5e62c17715fab0e5a886b0ce94/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/0980073467dd6c5e62c17715fab0e5a886b0ce94/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.png",
+                    "tablet": "/i/0980073467dd6c5e62c17715fab0e5a886b0ce94/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.png",
+                    "mobile": "/i/0980073467dd6c5e62c17715fab0e5a886b0ce94/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.png",
+                    "max": "/i/0980073467dd6c5e62c17715fab0e5a886b0ce94/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/0980073467dd6c5e62c17715fab0e5a886b0ce94/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.webp",
+                    "tablet": "/i/0980073467dd6c5e62c17715fab0e5a886b0ce94/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.webp",
+                    "mobile": "/i/0980073467dd6c5e62c17715fab0e5a886b0ce94/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.webp",
+                    "max": "/i/0980073467dd6c5e62c17715fab0e5a886b0ce94/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/0a8fbbf610cd19511cdd5b1f01372b71aed9feee/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.webp",
+                    "tablet": "/i/0a8fbbf610cd19511cdd5b1f01372b71aed9feee/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.webp",
+                    "mobile": "/i/0a8fbbf610cd19511cdd5b1f01372b71aed9feee/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.webp",
+                    "max": "/i/0a8fbbf610cd19511cdd5b1f01372b71aed9feee/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JFCFkhW6idWvVxdh6xHTrARiBEVGFWkSMAMiUqhgofcaEP31CNDsDTckn)/75/mirai-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/16rofavkl6m7f/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/16rofavkl6m7f/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/16rofavkl6m7f/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/16rofavkl6m7f/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/16rofavkl6m7f/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/16rofavkl6m7f/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/50bcb4240c0ea4b7de978d56da6af020cafbfcb8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.jpg",
+                "tablet": "/i/26e41944e6ea826be66c9511e34f56a353197560/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.jpg",
+                "mobile": "/i/b6361ff73430d92c82dd244c384e3d4a2635897b/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.jpg",
+                "max": "/i/010446828f3ef95cfa707859dac2c9ed14b02ed1/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6/starcitizen-mirai-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/50bcb4240c0ea4b7de978d56da6af020cafbfcb8/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.webp",
+                "tablet": "/i/26e41944e6ea826be66c9511e34f56a353197560/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.webp",
+                "mobile": "/i/b6361ff73430d92c82dd244c384e3d4a2635897b/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.webp",
+                "max": "/i/010446828f3ef95cfa707859dac2c9ed14b02ed1/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6/starcitizen-mirai-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/be577f6145c0ed5bbc9d29cc301ab218cf2c282d/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.webp",
+                "tablet": "/i/27116c374d0f3b3558b3888635b7ead61f610d1a/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.webp",
+                "mobile": "/i/27116c374d0f3b3558b3888635b7ead61f610d1a/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6)/85/starcitizen-mirai-thumbnail.webp",
+                "max": "/i/010446828f3ef95cfa707859dac2c9ed14b02ed1/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskZktUuzMCjoGn5NXico3owo9HBxJG2fW6/starcitizen-mirai-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Push the limits of performance."
+          },
+          {
+            "heapSlug": "p5mbghae5i33d",
+            "targetPath": "/schedule/Kruger-Intergalactic",
+            "label": "KRUGER INTERGALACTIC",
+            "beltLabel": "NOV 19-20",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/45d3411f269f5a0c869d79c2112af64c8606e5c0/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/45d3411f269f5a0c869d79c2112af64c8606e5c0/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.png",
+                    "tablet": "/i/45d3411f269f5a0c869d79c2112af64c8606e5c0/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.png",
+                    "mobile": "/i/45d3411f269f5a0c869d79c2112af64c8606e5c0/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.png",
+                    "max": "/i/45d3411f269f5a0c869d79c2112af64c8606e5c0/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/45d3411f269f5a0c869d79c2112af64c8606e5c0/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.webp",
+                    "tablet": "/i/45d3411f269f5a0c869d79c2112af64c8606e5c0/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.webp",
+                    "mobile": "/i/45d3411f269f5a0c869d79c2112af64c8606e5c0/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.webp",
+                    "max": "/i/45d3411f269f5a0c869d79c2112af64c8606e5c0/resize(128,128,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/e2c4a04a0b01bd0c5444b9db6f017485d4a5332c/resize(4,32,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.webp",
+                    "tablet": "/i/e2c4a04a0b01bd0c5444b9db6f017485d4a5332c/resize(4,32,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.webp",
+                    "mobile": "/i/e2c4a04a0b01bd0c5444b9db6f017485d4a5332c/resize(4,32,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.webp",
+                    "max": "/i/e2c4a04a0b01bd0c5444b9db6f017485d4a5332c/resize(4,32,cover,2gsjgna1uruvTcNweTANwKDJ1NgQRGpya7eezZoLSFr5y7t5Ge1r4b5mc4i6eVVpYdWs4kKJcoqHd8YdUE6ox3G1Sa8daPT7qpWVbPcXpMgUWG1Udc)/75/kruger-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/16rofavkl6m7f/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/16rofavkl6m7f/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/16rofavkl6m7f/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/16rofavkl6m7f/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/16rofavkl6m7f/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/16rofavkl6m7f/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/16rofavkl6m7f/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/6ab3952c3b39f7d7c783268be0d079c24d690406/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y)/85/starcitizen-kruger-thumbnail.jpg",
+                "tablet": "/i/9f1014ad057babb659f0cd6f509312a1bacdbc1b/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y)/85/starcitizen-kruger-thumbnail.jpg",
+                "mobile": "/i/df6bf38ffdee73970b2a3745ba412eb20aad6f46/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y)/85/starcitizen-kruger-thumbnail.jpg",
+                "max": "/i/83237e3212c72969eaad3b9dfe7a70ecfd32baab/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y/starcitizen-kruger-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/6ab3952c3b39f7d7c783268be0d079c24d690406/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y)/85/starcitizen-kruger-thumbnail.webp",
+                "tablet": "/i/9f1014ad057babb659f0cd6f509312a1bacdbc1b/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y)/85/starcitizen-kruger-thumbnail.webp",
+                "mobile": "/i/df6bf38ffdee73970b2a3745ba412eb20aad6f46/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y)/85/starcitizen-kruger-thumbnail.webp",
+                "max": "/i/83237e3212c72969eaad3b9dfe7a70ecfd32baab/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y/starcitizen-kruger-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/4aa68ba85f80b49eb38256dc0e6fda9ba0b17d4e/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y)/85/starcitizen-kruger-thumbnail.webp",
+                "tablet": "/i/fbf82d4617e2551fa85c29b2b931e140508cd45c/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y)/85/starcitizen-kruger-thumbnail.webp",
+                "mobile": "/i/fbf82d4617e2551fa85c29b2b931e140508cd45c/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y)/85/starcitizen-kruger-thumbnail.webp",
+                "max": "/i/83237e3212c72969eaad3b9dfe7a70ecfd32baab/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNGegcNXsMbsq4D8rBAbC7srgsR3XT9Y/starcitizen-kruger-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "High performance, elevated style."
+          },
+          {
+            "heapSlug": "5oq0n3qj96zj9",
+            "targetPath": "/schedule/Aegis-Dynamics",
+            "label": "AEGIS DYNAMICS",
+            "beltLabel": "NOV 20-21",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/35e7b587622ff4c0b376495e685b7dc078c22c0a/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/35e7b587622ff4c0b376495e685b7dc078c22c0a/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.png",
+                    "tablet": "/i/35e7b587622ff4c0b376495e685b7dc078c22c0a/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.png",
+                    "mobile": "/i/35e7b587622ff4c0b376495e685b7dc078c22c0a/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.png",
+                    "max": "/i/35e7b587622ff4c0b376495e685b7dc078c22c0a/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/35e7b587622ff4c0b376495e685b7dc078c22c0a/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.webp",
+                    "tablet": "/i/35e7b587622ff4c0b376495e685b7dc078c22c0a/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.webp",
+                    "mobile": "/i/35e7b587622ff4c0b376495e685b7dc078c22c0a/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.webp",
+                    "max": "/i/35e7b587622ff4c0b376495e685b7dc078c22c0a/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/0c2dbfb75f6a4e89af7069a5212cf78439d6ae0a/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.webp",
+                    "tablet": "/i/0c2dbfb75f6a4e89af7069a5212cf78439d6ae0a/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.webp",
+                    "mobile": "/i/0c2dbfb75f6a4e89af7069a5212cf78439d6ae0a/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.webp",
+                    "max": "/i/0c2dbfb75f6a4e89af7069a5212cf78439d6ae0a/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J2GasjRxKUeB53mwwMeWneu4zrkjqr5fKmLzw4Fy5Ux3dN6MLiDq3BV2E)/75/aegis-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/j8zk92pdahz79/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/j8zk92pdahz79/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/j8zk92pdahz79/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/j8zk92pdahz79/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/j8zk92pdahz79/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/j8zk92pdahz79/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/j8zk92pdahz79/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/j8zk92pdahz79/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/j8zk92pdahz79/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/2f6ce8bfeee1e0eb1ef22b81ed9513c8f0e0e8ca/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.jpg",
+                "tablet": "/i/55fec49ac0a7ffdba41cbdfb2895100d67f5e8c9/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.jpg",
+                "mobile": "/i/d0875fe4117f1cb7352394abf4dd83350b4c42cc/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.jpg",
+                "max": "/i/18ec247e7a5ed09a59f9cf2effdd77c38ed7cd9a/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL/starcitizen-aegis-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/2f6ce8bfeee1e0eb1ef22b81ed9513c8f0e0e8ca/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.webp",
+                "tablet": "/i/55fec49ac0a7ffdba41cbdfb2895100d67f5e8c9/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.webp",
+                "mobile": "/i/d0875fe4117f1cb7352394abf4dd83350b4c42cc/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.webp",
+                "max": "/i/18ec247e7a5ed09a59f9cf2effdd77c38ed7cd9a/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL/starcitizen-aegis-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/d5ade6edadbf9bc4a635f895958e27350729b138/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.webp",
+                "tablet": "/i/ed3ede45a52258970baac50b9048ea191b8db36c/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.webp",
+                "mobile": "/i/ed3ede45a52258970baac50b9048ea191b8db36c/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL)/85/starcitizen-aegis-thumbnail.webp",
+                "max": "/i/18ec247e7a5ed09a59f9cf2effdd77c38ed7cd9a/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskdsLSTuuajMxZkXvS2BMp42JesRqA8ZFL/starcitizen-aegis-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Dedicated to military excellence. "
+          },
+          {
+            "heapSlug": "fmgp7ehge2qs1",
+            "targetPath": "/schedule/Gatac-Manufacture",
+            "label": "GATAC MANUFACTURE",
+            "beltLabel": "NOV 21-22",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/6b9348f663cadc1b3b61c2c3fd21e0005c26ca7b/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/6b9348f663cadc1b3b61c2c3fd21e0005c26ca7b/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.png",
+                    "tablet": "/i/6b9348f663cadc1b3b61c2c3fd21e0005c26ca7b/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.png",
+                    "mobile": "/i/6b9348f663cadc1b3b61c2c3fd21e0005c26ca7b/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.png",
+                    "max": "/i/6b9348f663cadc1b3b61c2c3fd21e0005c26ca7b/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/6b9348f663cadc1b3b61c2c3fd21e0005c26ca7b/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.webp",
+                    "tablet": "/i/6b9348f663cadc1b3b61c2c3fd21e0005c26ca7b/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.webp",
+                    "mobile": "/i/6b9348f663cadc1b3b61c2c3fd21e0005c26ca7b/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.webp",
+                    "max": "/i/6b9348f663cadc1b3b61c2c3fd21e0005c26ca7b/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/509e20fbe04965ab5e9a73bfa0a9160565e81503/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.webp",
+                    "tablet": "/i/509e20fbe04965ab5e9a73bfa0a9160565e81503/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.webp",
+                    "mobile": "/i/509e20fbe04965ab5e9a73bfa0a9160565e81503/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.webp",
+                    "max": "/i/509e20fbe04965ab5e9a73bfa0a9160565e81503/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9J244e6qGYYTCrw6kr5ZPQzsrL5GYe35Sh78QvfTeWNLRPWWk38hDu2ZRG)/75/gatac-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/4b45d9bd1e7fd818a7c0101746aea2bc7472f805/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.jpg",
+                "tablet": "/i/279079f382a4b506d521d1a74b1cf299f4b46d39/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.jpg",
+                "mobile": "/i/bf13c8f60c59c6f27d258c021cd3be7dc7d8b785/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.jpg",
+                "max": "/i/dc32e16055c03acc81a6b1fef9ee77f36618a1c8/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL/starcitizen-gatac-thumbnail-1.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/4b45d9bd1e7fd818a7c0101746aea2bc7472f805/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.webp",
+                "tablet": "/i/279079f382a4b506d521d1a74b1cf299f4b46d39/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.webp",
+                "mobile": "/i/bf13c8f60c59c6f27d258c021cd3be7dc7d8b785/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.webp",
+                "max": "/i/dc32e16055c03acc81a6b1fef9ee77f36618a1c8/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL/starcitizen-gatac-thumbnail-1.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/ae27427b7a06e8e855ce482e9b50c4737a8c2c5c/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.webp",
+                "tablet": "/i/04749f302c6491ab9a8d8397d32f41cba5a9b03b/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.webp",
+                "mobile": "/i/04749f302c6491ab9a8d8397d32f41cba5a9b03b/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL)/85/starcitizen-gatac-thumbnail-1.webp",
+                "max": "/i/dc32e16055c03acc81a6b1fef9ee77f36618a1c8/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseN88RUTjTPSMqKfsYDULSdnzrdfXsWauL/starcitizen-gatac-thumbnail-1.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Introducing the Hyun, a Xi’an-built industry hybrid."
+          },
+          {
+            "heapSlug": "kz1l8nu00mpne",
+            "targetPath": "/schedule/Aopoa",
+            "label": "AOPOA",
+            "beltLabel": "NOV 21-22",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/92454602afc8306089aec5b9236972a7238afd9e/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/92454602afc8306089aec5b9236972a7238afd9e/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.png",
+                    "tablet": "/i/92454602afc8306089aec5b9236972a7238afd9e/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.png",
+                    "mobile": "/i/92454602afc8306089aec5b9236972a7238afd9e/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.png",
+                    "max": "/i/92454602afc8306089aec5b9236972a7238afd9e/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/92454602afc8306089aec5b9236972a7238afd9e/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.webp",
+                    "tablet": "/i/92454602afc8306089aec5b9236972a7238afd9e/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.webp",
+                    "mobile": "/i/92454602afc8306089aec5b9236972a7238afd9e/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.webp",
+                    "max": "/i/92454602afc8306089aec5b9236972a7238afd9e/resize(128,128,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/0c701eb23bec5f2ecb26c89c2321c82aba5c7b80/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.webp",
+                    "tablet": "/i/0c701eb23bec5f2ecb26c89c2321c82aba5c7b80/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.webp",
+                    "mobile": "/i/0c701eb23bec5f2ecb26c89c2321c82aba5c7b80/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.webp",
+                    "max": "/i/0c701eb23bec5f2ecb26c89c2321c82aba5c7b80/resize(4,32,cover,PB8ro82ZpZP5fq243kp7R4h6yZwhPcntuiA4XYLoxUS9Bd3Kx4N5tg9JCoSZnwGXnaeib9UrhCRWpyfminNM4sBzEBMtBvHAjiLE8eLbz9tNd1qx)/75/aopoa-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/43e53535850743275a5bc5b01a2214ab9cb73b24/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc)/85/starcitizen-aopoa-thumbnail.jpg",
+                "tablet": "/i/ffdf09bc0aba68b7adaca9f598ec78fd4399d29d/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc)/85/starcitizen-aopoa-thumbnail.jpg",
+                "mobile": "/i/51201fa8fb6ceaca2e01dd2b8ef32e63d64712d9/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc)/85/starcitizen-aopoa-thumbnail.jpg",
+                "max": "/i/78488914b5ea2eb5f958a04376423217c3bffa6e/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc/starcitizen-aopoa-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/43e53535850743275a5bc5b01a2214ab9cb73b24/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc)/85/starcitizen-aopoa-thumbnail.webp",
+                "tablet": "/i/ffdf09bc0aba68b7adaca9f598ec78fd4399d29d/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc)/85/starcitizen-aopoa-thumbnail.webp",
+                "mobile": "/i/51201fa8fb6ceaca2e01dd2b8ef32e63d64712d9/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc)/85/starcitizen-aopoa-thumbnail.webp",
+                "max": "/i/78488914b5ea2eb5f958a04376423217c3bffa6e/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc/starcitizen-aopoa-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/f75593a252e9c31ebcd400e13575e2180fcfeda2/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc)/85/starcitizen-aopoa-thumbnail.webp",
+                "tablet": "/i/711e8ab59ec4a51866dea888fcd30f4a83448a6d/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc)/85/starcitizen-aopoa-thumbnail.webp",
+                "mobile": "/i/711e8ab59ec4a51866dea888fcd30f4a83448a6d/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc)/85/starcitizen-aopoa-thumbnail.webp",
+                "max": "/i/78488914b5ea2eb5f958a04376423217c3bffa6e/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk6CmYGTdm3Q4FExdWgzogHhqjvunqefjc/starcitizen-aopoa-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Alien fighters for Human deployment."
+          },
+          {
+            "heapSlug": "v56vpy0duthsp",
+            "targetPath": "/schedule/Banu",
+            "label": "BANU",
+            "beltLabel": "NOV 21-22",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/2f527708106dbe4239e1766a68d3bc8bd9aff9c3/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/2f527708106dbe4239e1766a68d3bc8bd9aff9c3/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.png",
+                    "tablet": "/i/2f527708106dbe4239e1766a68d3bc8bd9aff9c3/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.png",
+                    "mobile": "/i/2f527708106dbe4239e1766a68d3bc8bd9aff9c3/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.png",
+                    "max": "/i/2f527708106dbe4239e1766a68d3bc8bd9aff9c3/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/2f527708106dbe4239e1766a68d3bc8bd9aff9c3/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.webp",
+                    "tablet": "/i/2f527708106dbe4239e1766a68d3bc8bd9aff9c3/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.webp",
+                    "mobile": "/i/2f527708106dbe4239e1766a68d3bc8bd9aff9c3/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.webp",
+                    "max": "/i/2f527708106dbe4239e1766a68d3bc8bd9aff9c3/resize(128,128,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/1fcefb052888451e70e881276bba2f6e4fced408/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.webp",
+                    "tablet": "/i/1fcefb052888451e70e881276bba2f6e4fced408/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.webp",
+                    "mobile": "/i/1fcefb052888451e70e881276bba2f6e4fced408/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.webp",
+                    "max": "/i/1fcefb052888451e70e881276bba2f6e4fced408/resize(4,32,cover,62PdCouTvNPDqfyRhxEr2pxkwxVhsSL1S5o1M4Ubewhb2W1XaKSAicbxZE6u79eNkAm25nsKq6sNALTMFyifda9UxG6naWmTCwophzwnPjebu1x)/75/banu-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/2d3b924791b8ba1cee73abf7cf806e1059cde2f1/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA)/85/starcitizen-banu-thumbnail.jpg",
+                "tablet": "/i/f33e217420a503cabffdbfea45bc88176f587586/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA)/85/starcitizen-banu-thumbnail.jpg",
+                "mobile": "/i/2b803f45686e691f7a80169ba6d2cb74e26f63ba/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA)/85/starcitizen-banu-thumbnail.jpg",
+                "max": "/i/c20e62907e36b93776c87da420fd878f8ea4fad0/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA/starcitizen-banu-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/2d3b924791b8ba1cee73abf7cf806e1059cde2f1/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA)/85/starcitizen-banu-thumbnail.webp",
+                "tablet": "/i/f33e217420a503cabffdbfea45bc88176f587586/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA)/85/starcitizen-banu-thumbnail.webp",
+                "mobile": "/i/2b803f45686e691f7a80169ba6d2cb74e26f63ba/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA)/85/starcitizen-banu-thumbnail.webp",
+                "max": "/i/c20e62907e36b93776c87da420fd878f8ea4fad0/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA/starcitizen-banu-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/0f628d6ab67a7dac0222c41dfda2c031d1345231/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA)/85/starcitizen-banu-thumbnail.webp",
+                "tablet": "/i/e412aab04fbe3e9ebc9cda5f42f91efa0cd5da32/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA)/85/starcitizen-banu-thumbnail.webp",
+                "mobile": "/i/e412aab04fbe3e9ebc9cda5f42f91efa0cd5da32/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA)/85/starcitizen-banu-thumbnail.webp",
+                "max": "/i/c20e62907e36b93776c87da420fd878f8ea4fad0/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk2KKiKXWH2ufJPd8Anq71LtvYwtwqqraA/starcitizen-banu-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Esoteric ships for those in the know."
+          },
+          {
+            "heapSlug": "at22vjmrfktlt",
+            "targetPath": "/schedule/Esperia",
+            "label": "ESPERIA",
+            "beltLabel": "NOV 21-22",
+            "logos": [
+              {
+                "alt": "",
+                "url": "/i/3481697303073dcf265002d7274bdc3f4d103979/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.png",
+                "image": {
+                  "originalFormat": {
+                    "desktop": "/i/3481697303073dcf265002d7274bdc3f4d103979/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.png",
+                    "tablet": "/i/3481697303073dcf265002d7274bdc3f4d103979/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.png",
+                    "mobile": "/i/3481697303073dcf265002d7274bdc3f4d103979/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.png",
+                    "max": "/i/3481697303073dcf265002d7274bdc3f4d103979/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.png",
+                    "__typename": "ImageURIs"
+                  },
+                  "webp": {
+                    "desktop": "/i/3481697303073dcf265002d7274bdc3f4d103979/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.webp",
+                    "tablet": "/i/3481697303073dcf265002d7274bdc3f4d103979/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.webp",
+                    "mobile": "/i/3481697303073dcf265002d7274bdc3f4d103979/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.webp",
+                    "max": "/i/3481697303073dcf265002d7274bdc3f4d103979/resize(128,128,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  },
+                  "__typename": "GenerateURIsResponseDto",
+                  "placeholder": {
+                    "desktop": "/i/1c9616686199b8f8da7901a87a191f72b3781ee3/resize(4,32,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.webp",
+                    "tablet": "/i/1c9616686199b8f8da7901a87a191f72b3781ee3/resize(4,32,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.webp",
+                    "mobile": "/i/1c9616686199b8f8da7901a87a191f72b3781ee3/resize(4,32,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.webp",
+                    "max": "/i/1c9616686199b8f8da7901a87a191f72b3781ee3/resize(4,32,cover,8SzwQc8j2KJaxT9rCJUPpjPG4egvN8rkhAMCh5mWnUXevhNRr2NjYqS3wXCeXgsoFnvUMyoFF7fEtQgXqQdAARy3Sp1wakfqLuJpCWM7SQEHNBeWqFc)/75/esperia-icon-64px.webp",
+                    "__typename": "ImageURIs"
+                  }
+                }
+              }
+            ],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/nd87j70aql86d/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/nd87j70aql86d/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/nd87j70aql86d/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/a662c453fed5189da1b4c17ab5686aae33fcf45d/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC)/85/starcitizen-esperia-thumbnail.jpg",
+                "tablet": "/i/85caea8d2176786e641635cffc3c009b1a7b700d/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC)/85/starcitizen-esperia-thumbnail.jpg",
+                "mobile": "/i/7c49b9f9bea566b1c344f1424a49b8c7f1b1a8dc/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC)/85/starcitizen-esperia-thumbnail.jpg",
+                "max": "/i/aeaf925eafe436719e7976ba243a287d48fda049/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC/starcitizen-esperia-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/a662c453fed5189da1b4c17ab5686aae33fcf45d/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC)/85/starcitizen-esperia-thumbnail.webp",
+                "tablet": "/i/85caea8d2176786e641635cffc3c009b1a7b700d/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC)/85/starcitizen-esperia-thumbnail.webp",
+                "mobile": "/i/7c49b9f9bea566b1c344f1424a49b8c7f1b1a8dc/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC)/85/starcitizen-esperia-thumbnail.webp",
+                "max": "/i/aeaf925eafe436719e7976ba243a287d48fda049/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC/starcitizen-esperia-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/628825d45e216fce57aeb81bb60aa142931fc65c/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC)/85/starcitizen-esperia-thumbnail.webp",
+                "tablet": "/i/0bfdc40e9f3c8b7fca56ffd97768284fae2e5208/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC)/85/starcitizen-esperia-thumbnail.webp",
+                "mobile": "/i/0bfdc40e9f3c8b7fca56ffd97768284fae2e5208/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC)/85/starcitizen-esperia-thumbnail.webp",
+                "max": "/i/aeaf925eafe436719e7976ba243a287d48fda049/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj7ErWSFQWirvqdnVzqhSPZpJUbrxbZWMC/starcitizen-esperia-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Alien history for today’s Humanity."
+          },
+          {
+            "heapSlug": "1wytgufqsgng3",
+            "targetPath": "/schedule/Best-in-Show",
+            "label": "BEST IN SHOW",
+            "beltLabel": "NOV 22-23",
+            "logos": [],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/lut0vu55mv1yl/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/lut0vu55mv1yl/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/lut0vu55mv1yl/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/lut0vu55mv1yl/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/lut0vu55mv1yl/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/lut0vu55mv1yl/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/lut0vu55mv1yl/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/lut0vu55mv1yl/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/lut0vu55mv1yl/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/7edcd4027d638c25f7a6b4a8783ddffdb0ebeccd/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW)/85/starcitizen-bis-thumbnail.jpg",
+                "tablet": "/i/beb4db9328a21625a5cd0624e830ce000742b2c7/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW)/85/starcitizen-bis-thumbnail.jpg",
+                "mobile": "/i/748e1c063b8bdde0be59cbb6f713a853ea42f734/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW)/85/starcitizen-bis-thumbnail.jpg",
+                "max": "/i/81821df0934bbb373c73e04cc3f5c23e877b5908/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW/starcitizen-bis-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/7edcd4027d638c25f7a6b4a8783ddffdb0ebeccd/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW)/85/starcitizen-bis-thumbnail.webp",
+                "tablet": "/i/beb4db9328a21625a5cd0624e830ce000742b2c7/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW)/85/starcitizen-bis-thumbnail.webp",
+                "mobile": "/i/748e1c063b8bdde0be59cbb6f713a853ea42f734/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW)/85/starcitizen-bis-thumbnail.webp",
+                "max": "/i/81821df0934bbb373c73e04cc3f5c23e877b5908/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW/starcitizen-bis-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/87ea8b74f99052719c85070c3898183c69fb00b4/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW)/85/starcitizen-bis-thumbnail.webp",
+                "tablet": "/i/02617d2a8f11d06efbbf1d7911f77e960ccd243d/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW)/85/starcitizen-bis-thumbnail.webp",
+                "mobile": "/i/02617d2a8f11d06efbbf1d7911f77e960ccd243d/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW)/85/starcitizen-bis-thumbnail.webp",
+                "max": "/i/81821df0934bbb373c73e04cc3f5c23e877b5908/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjTJ24mDWLbwQzJg2WKcukyWzWtcDoKTnW/starcitizen-bis-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Celebrate the winners of Ship Showdown 2956."
+          },
+          {
+            "heapSlug": "bmrz8ge9p18i2",
+            "targetPath": "/schedule/Finale",
+            "label": "FINALE",
+            "beltLabel": "NOV 23-27",
+            "logos": [],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/9l607vmulornn/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/9l607vmulornn/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/9l607vmulornn/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/9l607vmulornn/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/9l607vmulornn/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/9l607vmulornn/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/9l607vmulornn/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/9l607vmulornn/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/9l607vmulornn/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/6925d7992c51bd86ddb5d65ab69d4a55ed8071a1/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox)/85/starcitizen-finale-thumbnail-3.jpg",
+                "tablet": "/i/4f37e19d505c8b644f85773438d1a654fa31d605/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox)/85/starcitizen-finale-thumbnail-3.jpg",
+                "mobile": "/i/194fae9e5a5daedda778e94253dd2f51dc0ec20a/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox)/85/starcitizen-finale-thumbnail-3.jpg",
+                "max": "/i/ba8abea00e290f709a8a0a0da0f46449d54f16c3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox/starcitizen-finale-thumbnail-3.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/6925d7992c51bd86ddb5d65ab69d4a55ed8071a1/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox)/85/starcitizen-finale-thumbnail-3.webp",
+                "tablet": "/i/4f37e19d505c8b644f85773438d1a654fa31d605/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox)/85/starcitizen-finale-thumbnail-3.webp",
+                "mobile": "/i/194fae9e5a5daedda778e94253dd2f51dc0ec20a/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox)/85/starcitizen-finale-thumbnail-3.webp",
+                "max": "/i/ba8abea00e290f709a8a0a0da0f46449d54f16c3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox/starcitizen-finale-thumbnail-3.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/01a0178a764a8ac84c5dd6899d57dca2488fdca0/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox)/85/starcitizen-finale-thumbnail-3.webp",
+                "tablet": "/i/24c1ca0ee2cd5fdcdb57c5b565fe74470d9ca801/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox)/85/starcitizen-finale-thumbnail-3.webp",
+                "mobile": "/i/24c1ca0ee2cd5fdcdb57c5b565fe74470d9ca801/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox)/85/starcitizen-finale-thumbnail-3.webp",
+                "max": "/i/ba8abea00e290f709a8a0a0da0f46449d54f16c3/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjeqhyN4vBAyiUtMyhnWm8Vd6TKqwkvkox/starcitizen-finale-thumbnail-3.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "Your last chance to experience IAE and fly for free!"
+          },
+          {
+            "heapSlug": "nw2vtlc08wmmo",
+            "targetPath": "/schedule/Farewell",
+            "label": "FAREWELL",
+            "beltLabel": "NOV 27",
+            "logos": [],
+            "videoViewports": {
+              "desktop": {
+                "mp4": "https://media.robertsspaceindustries.com/9l607vmulornn/mp4_1920.mp4",
+                "source": "https://media.robertsspaceindustries.com/9l607vmulornn/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/9l607vmulornn/webm_1920.webm"
+              },
+              "tablet": {
+                "mp4": "https://media.robertsspaceindustries.com/9l607vmulornn/mp4_1280.mp4",
+                "source": "https://media.robertsspaceindustries.com/9l607vmulornn/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/9l607vmulornn/webm_1280.webm"
+              },
+              "mobile": {
+                "mp4": "https://media.robertsspaceindustries.com/9l607vmulornn/mp4_640.mp4",
+                "source": "https://media.robertsspaceindustries.com/9l607vmulornn/source.mp4",
+                "webm": "https://media.robertsspaceindustries.com/9l607vmulornn/webm_640.webm"
+              }
+            },
+            "fallbackImage": {
+              "originalFormat": {
+                "desktop": "/i/af05deebc45e7f9f696df5235121ae8f216a7724/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA)/85/starcitizen-farewell-thumbnail.jpg",
+                "tablet": "/i/413652142afd7b362dcc4a28f14ba97bf255dfdb/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA)/85/starcitizen-farewell-thumbnail.jpg",
+                "mobile": "/i/3c60890c6cd5335507a01d2bd3e18751541f7da6/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA)/85/starcitizen-farewell-thumbnail.jpg",
+                "max": "/i/46308cca68f1c057445a99f056ec8c93f50ceb31/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA/starcitizen-farewell-thumbnail.jpg",
+                "__typename": "ImageURIs"
+              },
+              "webp": {
+                "desktop": "/i/af05deebc45e7f9f696df5235121ae8f216a7724/resize(1920,1080,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA)/85/starcitizen-farewell-thumbnail.webp",
+                "tablet": "/i/413652142afd7b362dcc4a28f14ba97bf255dfdb/resize(1500,844,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA)/85/starcitizen-farewell-thumbnail.webp",
+                "mobile": "/i/3c60890c6cd5335507a01d2bd3e18751541f7da6/resize(1000,563,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA)/85/starcitizen-farewell-thumbnail.webp",
+                "max": "/i/46308cca68f1c057445a99f056ec8c93f50ceb31/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA/starcitizen-farewell-thumbnail.webp",
+                "__typename": "ImageURIs"
+              },
+              "__typename": "GenerateURIsResponseDto",
+              "placeholder": {
+                "desktop": "/i/851cdbd1b1af81a096610e512d77a74e4d4fb47d/resize(4,18,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA)/85/starcitizen-farewell-thumbnail.webp",
+                "tablet": "/i/c91deef420bd732d4b976bbd2ef26288945da171/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA)/85/starcitizen-farewell-thumbnail.webp",
+                "mobile": "/i/c91deef420bd732d4b976bbd2ef26288945da171/resize(4,19,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA)/85/starcitizen-farewell-thumbnail.webp",
+                "max": "/i/46308cca68f1c057445a99f056ec8c93f50ceb31/ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTTFZQGoHf35NxoHuC3SnDgrcrPf2toUA/starcitizen-farewell-thumbnail.webp",
+                "__typename": "ImageURIs"
+              }
+            },
+            "teaserText": "The expo doors are closed for another year. See you next time!"
+          }
+        ]
+      },
+      {
+        "label": "LEARN MORE ABOUT THE EXPO",
+        "position": "left",
+        "isInFooter": true,
+        "isInHeader": false,
+        "displayBelt": false,
+        "isButton": false,
+        "externalUri": "#/schedule/About",
+        "displayFooterNavigation": false
+      },
+      {
+        "label": "ABOUT IAE",
+        "position": "right",
+        "isInFooter": false,
+        "isInHeader": true,
+        "displayBelt": false,
+        "isButton": true,
+        "externalUri": "#/schedule/About",
+        "displayFooterNavigation": false
+      },
+      {
+        "label": "ENLIST NOW",
+        "position": "right",
+        "isInFooter": false,
+        "isInHeader": false,
+        "displayBelt": false,
+        "isButton": false,
+        "externalUri": "https://robertsspaceindustries.com/enlist",
+        "displayFooterNavigation": false
+      },
+      {
+        "label": "PLAY NOW",
+        "position": "right",
+        "isInFooter": true,
+        "isInHeader": false,
+        "displayBelt": false,
+        "isButton": true,
+        "externalUri": "https://robertsspaceindustries.com/star-citizen/play-star-citizen",
+        "displayFooterNavigation": false
+      },
+      {
+        "heapSlug": "lwtv8q9beeq1v",
+        "isInFooter": false,
+        "isInHeader": false,
+        "targetPath": "/Merchandise"
+      }
+    ]
+  }
+]

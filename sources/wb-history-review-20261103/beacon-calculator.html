@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upgrade Calculator · STANTON BEACON</title>
+<meta name="description" content="Find the cheapest path between the ship you have and the ship you want — crossing the official RSI store (Warbond editions included) with the grey market.">
+<link rel="canonical" href="https://stanton-beacon.com/en/upgrade">
+<link rel="alternate" hreflang="pt-BR" href="https://stanton-beacon.com/upgrade">
+<link rel="alternate" hreflang="es" href="https://stanton-beacon.com/es/upgrade">
+<link rel="alternate" hreflang="en" href="https://stanton-beacon.com/en/upgrade">
+<link rel="alternate" hreflang="x-default" href="https://stanton-beacon.com/upgrade">
+<meta property="og:site_name" content="STANTON BEACON">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Upgrade Calculator · STANTON BEACON">
+<meta property="og:description" content="Find the cheapest path between the ship you have and the ship you want — crossing the official RSI store (Warbond editions included) with the grey market.">
+<meta property="og:url" content="https://stanton-beacon.com/en/upgrade">
+<meta property="og:image" content="https://stanton-beacon.com/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Upgrade Calculator · STANTON BEACON">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Upgrade Calculator · STANTON BEACON">
+<meta name="twitter:description" content="Find the cheapest path between the ship you have and the ship you want — crossing the official RSI store (Warbond editions included) with the grey market.">
+<meta name="twitter:image" content="https://stanton-beacon.com/img/og-card.jpg">
+<meta name="twitter:image:alt" content="Upgrade Calculator · STANTON BEACON">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://stanton-beacon.com/en/"},{"@type":"ListItem","position":2,"name":"Upgrade Calculator","item":"https://stanton-beacon.com/en/upgrade"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Titillium+Web:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/shell.css?v=1587399038">
+<script src="/js/shell.js?v=1587399038" defer></script>
+<style>
+.page{max-width:1180px;margin:0 auto;padding:2.5rem 2rem 5rem}
+h1.titulo{font-family:var(--display);font-weight:600;font-size:1.2rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-hi);margin-bottom:1.4rem}
+footer{border-top:1px solid var(--line);padding:1.6rem;text-align:center;font-size:.72rem;color:var(--dim);font-family:var(--mono);line-height:1.7}
+footer a{color:var(--cyan);text-decoration:none}
+footer .sync{color:var(--dim)}
+</style>
+</head>
+<body data-page="upgrade">
+<div class="main">
+<main class="page">
+<style>
+.upg{max-width:960px}
+.upg h1{font-family:var(--display);color:var(--ink-hi);font-size:1.35rem;margin:0 0 .2rem}
+.upg-beta{font-size:.62rem;vertical-align:middle;background:rgba(255,181,71,.12);color:var(--amber);border:1px solid rgba(255,181,71,.4);padding:.1rem .55rem;border-radius:10px;font-family:var(--mono);margin-left:.6rem}
+.upg-sub{color:var(--dim);font-size:.9rem;margin:0 0 1rem;max-width:74ch}
+.upg-noob{background:var(--hull-2);border:1px solid var(--line);border-radius:10px;padding:.7rem 1rem;margin-bottom:.9rem}
+.upg-noob summary{cursor:pointer;color:var(--cyan);font-weight:600;font-size:.88rem}
+.upg-noob p{font-size:.85rem;margin:.5rem 0 0;line-height:1.55}
+.upg-noob b{color:var(--ink-val)}
+.upg-modo{display:flex;gap:.5rem;margin-bottom:.9rem}
+.upg-modo button{flex:1;background:var(--hull);border:1px solid var(--line);color:var(--dim);padding:.6rem;border-radius:8px;font-family:var(--display);font-size:.82rem;cursor:pointer}
+.upg-modo button.on{border-color:var(--cyan);color:var(--cyan);background:rgba(59,224,255,.06)}
+.upg-card{background:var(--hull);border:1px solid var(--line);border-radius:10px;padding:1rem;margin-bottom:.9rem}
+/* v1.62 fix (validação do comandante): align-items era END — a linha
+   "sugerida da sua frota" (só logado) alongava a coluna De e empurrava o
+   combo Para p/ baixo. START alinha os rótulos/combos pelo topo; a linha da
+   frota fica pendurada embaixo sem mexer no vizinho. A seta ganha margem
+   fixa (altura do rótulo + meia altura do combo) p/ centrar no input. */
+.upg-sel{display:grid;grid-template-columns:1fr 34px 1fr;gap:.7rem;align-items:start}
+.upg-arrow{text-align:center;color:var(--cyan);font-size:1.2rem;margin-top:1.62rem}
+.upg-campo{position:relative}
+.upg-campo label{display:block;font-size:.7rem;color:var(--dim);margin-bottom:.25rem;text-transform:uppercase;letter-spacing:.5px}
+.upg-combo{background:var(--hull-2);border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;padding:0 .7rem}
+.upg-combo input{flex:1;background:none;border:none;color:var(--ink-val);font-weight:600;padding:.6rem 0;font-family:var(--body);font-size:.92rem;outline:none;min-width:0}
+.upg-preco{font-family:var(--mono);color:var(--cyan);font-size:.85rem;white-space:nowrap}
+.upg-lista{position:absolute;z-index:30;left:0;right:0;top:100%;background:var(--hull-2);border:1px solid var(--line);border-radius:0 0 8px 8px;max-height:260px;overflow:auto}
+.upg-lista div{padding:.45rem .7rem;cursor:pointer;display:flex;justify-content:space-between;font-size:.88rem}
+.upg-lista div:hover{background:rgba(59,224,255,.08)}
+.upg-lista .p{font-family:var(--mono);color:var(--cyan);font-size:.8rem}
+.upg-frota{font-size:.72rem;color:var(--amber);margin-top:.25rem}
+.upg-frota a{color:var(--cyan);text-decoration:none;cursor:pointer}
+.upg-lojas{display:flex;gap:.5rem;align-items:center;margin-top:.8rem;font-size:.78rem;color:var(--dim);flex-wrap:wrap}
+.upg-chip{border:1px solid var(--line);border-radius:14px;padding:.15rem .75rem;font-size:.75rem;background:none;color:var(--dim)}
+.upg-chip.fixo{border-color:var(--cyan-dim);color:var(--cyan)}
+.upg-chip.tgl{cursor:pointer}
+.upg-chip.tgl.on{border-color:var(--verde);color:var(--verde)}
+.upg-btn{margin-left:auto;background:var(--cyan);color:var(--void);border:none;border-radius:7px;padding:.5rem 1.1rem;font-family:var(--display);font-weight:600;font-size:.82rem;cursor:pointer}
+.upg-btn.sec{background:transparent;border:1px solid var(--cyan-dim);color:var(--cyan)}
+.upg-res-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:.6rem;margin-bottom:.8rem;flex-wrap:wrap;gap:.4rem}
+.upg-res-head .par{font-family:var(--display);color:var(--ink-hi);font-size:1rem}
+.upg-res-head .par .p{font-family:var(--mono);color:var(--cyan);font-size:.8rem}
+.upg-res-head .qtd{font-size:.75rem;color:var(--dim)}
+.upg-opcao{border:1px solid var(--line);border-radius:8px;padding:.8rem .9rem;margin-bottom:.7rem}
+.upg-opcao.melhor{border-color:var(--verde);background:rgba(74,222,128,.04)}
+.upg-opcao .tit{font-weight:700;color:var(--ink-val);font-size:.88rem}
+.upg-opcao .val{font-family:var(--mono);font-size:1.25rem;color:var(--ink-hi);float:right}
+.upg-opcao .det{font-size:.8rem;color:var(--dim);margin-top:.3rem;clear:both;line-height:1.5}
+.upg-eco{color:var(--verde);font-weight:700}
+.upg-selo{font-size:.62rem;font-family:var(--mono);padding:.1rem .5rem;border-radius:9px;margin-left:.45rem;vertical-align:middle;white-space:nowrap}
+.upg-selo.wb{background:rgba(255,181,71,.14);color:var(--amber);border:1px solid rgba(255,181,71,.45)}
+.upg-selo.melhor{background:rgba(74,222,128,.14);color:var(--verde);border:1px solid rgba(74,222,128,.45)}
+.upg-selo.tempo{background:rgba(255,107,107,.1);color:var(--red);border:1px solid rgba(255,107,107,.4)}
+.upg-selo.neutro{border:1px solid var(--line);color:var(--dim)}
+.upg-disp{font-size:.62rem;font-family:var(--mono);padding:.1rem .5rem;border-radius:9px;margin-left:.45rem;vertical-align:middle;white-space:nowrap}
+.upg-disp.ok{background:rgba(74,222,128,.1);color:var(--verde);border:1px solid rgba(74,222,128,.35)}
+.upg-disp.no{background:rgba(255,107,107,.08);color:var(--red);border:1px solid rgba(255,107,107,.35)}
+.upg-nota{font-size:.72rem;color:var(--dim);margin-top:.55rem;line-height:1.5}
+/* v1.68: por que o total não muda com a origem — o número é a âncora visual
+   (modelo 2B de 3, aprovado). Substitui a linha discreta da v1.67. */
+.upg-total{margin-top:1.1rem;display:grid;grid-template-columns:230px 1fr;align-items:stretch;
+  border:2px solid var(--amber);border-radius:5px;background:rgba(255,181,71,.07);overflow:hidden}
+.upg-total .num{background:rgba(255,181,71,.16);border-right:1px solid rgba(255,181,71,.4);
+  padding:1.15rem 1rem;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.upg-total .num .lab{font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;color:var(--amber);
+  text-transform:uppercase;margin-bottom:.3rem}
+.upg-total .num .v{font-family:var(--display);font-weight:700;font-size:2.5rem;color:var(--amber);line-height:1}
+.upg-total .num .sub{font-family:var(--mono);font-size:.63rem;color:var(--ink-val);margin-top:.35rem}
+.upg-total .txt{padding:1.05rem 1.25rem}
+.upg-total .txt .t{font-family:var(--display);font-weight:700;font-size:1.06rem;color:var(--ink-hi);margin-bottom:.45rem}
+.upg-total .txt p{margin:0;font-size:.83rem;line-height:1.65;color:var(--ink-val)}
+.upg-total .txt p b{color:var(--ink-hi)}
+.upg-total .txt .liga{margin-top:.6rem;padding-top:.55rem;border-top:1px solid rgba(255,181,71,.25);
+  font-size:.81rem;line-height:1.6;color:var(--ink-val)}
+.upg-total .txt .liga b{color:var(--amber)}
+@media(max-width:700px){.upg-total{grid-template-columns:1fr}
+  .upg-total .num{border-right:0;border-bottom:1px solid rgba(255,181,71,.4);padding:.9rem}
+  .upg-total .num .v{font-size:2.1rem}}
+.upg-degrau{display:flex;align-items:center;gap:.6rem;padding:.45rem 0;border-bottom:1px dashed var(--line);font-size:.84rem}
+.upg-degrau:last-of-type{border-bottom:none}
+.upg-degrau .n{font-family:var(--mono);color:var(--dim);font-size:.7rem;min-width:16px}
+.upg-degrau .rota{flex:1;color:var(--ink-val)}
+.upg-degrau .rota small{color:var(--dim);font-family:var(--mono)}
+.upg-fonte{font-size:.66rem;font-family:var(--mono);padding:.1rem .5rem;border-radius:9px;white-space:nowrap}
+.upg-fonte.rsi{background:rgba(59,224,255,.1);color:var(--cyan)}
+.upg-fonte.wb{background:rgba(255,181,71,.14);color:var(--amber)}
+.upg-fonte.sf{background:rgba(74,222,128,.1);color:var(--verde)}
+.upg-degrau .custo{font-family:var(--mono);color:var(--ink-hi);min-width:64px;text-align:right}
+.upg-aviso{font-size:.78rem;border-radius:8px;padding:.6rem .8rem;margin-top:.7rem;line-height:1.5}
+.upg-aviso.imposto{background:rgba(59,224,255,.05);border:1px solid var(--cyan-dim)}
+.upg-aviso.cinza{background:rgba(255,181,71,.06);border:1px solid rgba(255,181,71,.35)}
+.upg-cobertura{font-size:.68rem;color:var(--dim);font-family:var(--mono);margin-top:.6rem;text-align:right}
+.upg-origens{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+.upg-org{border:1px solid var(--line);border-radius:8px;padding:.8rem}
+.upg-org h3{font-size:.7rem;color:var(--dim);font-weight:600;text-transform:uppercase;letter-spacing:.4px;margin:0 0 .1rem}
+.upg-org .q{font-size:.7rem;color:var(--dim);font-style:italic;margin-bottom:.5rem}
+.upg-org .nave{color:var(--ink-val);font-weight:700;font-size:.9rem}
+.upg-org .nave small{font-family:var(--mono);color:var(--dim);font-weight:400}
+.upg-org .cc{font-family:var(--mono);color:var(--cyan);font-size:1rem;margin-top:.15rem}
+.upg-org .tot{font-size:.7rem;color:var(--dim);font-family:var(--mono)}
+.upg-tab{width:100%;border-collapse:collapse;font-size:.84rem}
+.upg-tab th{font-size:.66rem;color:var(--dim);text-transform:uppercase;letter-spacing:.4px;text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--line)}
+.upg-tab td{padding:.4rem .5rem;border-bottom:1px dashed var(--line);color:var(--ink-val)}
+.upg-tab td.num{font-family:var(--mono);color:var(--cyan);white-space:nowrap}
+.upg-tab td.eco{font-family:var(--mono);color:var(--verde);white-space:nowrap}
+.upg-tab tr.fav td{background:rgba(255,181,71,.05)}
+.upg-fav{background:none;border:none;cursor:pointer;font-size:1rem;color:var(--dim);padding:0 .2rem;line-height:1}
+.upg-fav.on{color:var(--amber)}
+.upg-filtro{width:100%;background:var(--hull-2);border:1px solid var(--line);border-radius:8px;color:var(--ink-val);padding:.45rem .7rem;font-family:var(--body);font-size:.85rem;outline:none;margin:.4rem 0 .6rem}
+.upg-lista-tit{font-family:var(--display);color:var(--ink-hi);font-size:.95rem;margin:.2rem 0 .1rem}
+.upg-lista-sub{font-size:.72rem;color:var(--dim);margin-bottom:.3rem}
+.upg-sel.origem{grid-template-columns:1fr}
+.upg-sel.origem .upg-arrow,.upg-sel.origem #upg-campo-de{display:none}
+@media(max-width:700px){.upg-sel{grid-template-columns:1fr}.upg-arrow{display:none}.upg-origens{grid-template-columns:1fr}}
+
+/* ---- v1.78: cabeçalho do card de ofertas com o botão de histórico, e o
+   link da prévia para a página nova (/upgrade/historico). ---- */
+.upg-lista-head{display:flex;align-items:flex-start;gap:1rem}
+.upg-lista-head .tt{flex:1;min-width:0}
+.btn-hist{flex:none;background:var(--hull-2);border:1px solid var(--cyan-dim);color:var(--cyan);
+  font-family:var(--mono);font-size:.7rem;padding:.42rem .85rem;border-radius:8px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;text-decoration:none;white-space:nowrap}
+.btn-hist:hover{background:rgba(59,224,255,.08)}
+.mud3 .mais a{background:none;border:1px solid var(--line);color:var(--dim);font-family:var(--mono);
+  font-size:.68rem;padding:.32rem .95rem;border-radius:14px;text-decoration:none;display:inline-block}
+.mud3 .mais a:hover{border-color:var(--cyan-dim);color:var(--cyan)}
+@media(max-width:560px){.upg-lista-head{flex-direction:column;gap:.5rem}}
+
+/* ---- v1.82: atalho do webhook do Discord (modelo C).
+   Índigo do Discord (#5865F2) — cor da MARCA DELES, e não colide com nenhuma
+   das nossas (âmbar admin, ciano mod, verde RSI, metais dos planos, índigo
+   #8B7FE8 do beta é outro tom e outro contexto).
+
+   v1.83 — MUDOU DE LUGAR E DE DENSIDADE. O bloco saiu do fim do card de
+   ofertas e subiu para ENTRE o quadro explicativo e as abas, visível nos TRÊS
+   modos (decisão do comandante 04/08, revertendo CONSCIENTEMENTE a posição da
+   v1.82 — ver DECISION_LOG). Como agora ele vem ANTES do conteúdo, a densidade
+   teve de cair: virou FAIXA (texto à esquerda, botão à direita).
+   ⚠️ A media query NÃO é enfeite: sem ela o flex em linha espreme o texto numa
+   coluna estreita e o bloco vai a 131px (PT) / 149px (ES) no celular — PIOR que
+   o bloco alto que ele substituiu. Empilhado dá 115px uniforme nos 3 idiomas.
+   Medido em 360 e 390px, PT/ES/EN. Mexeu no texto ou no layout → REMEDIR. ---- */
+.dc-bloco{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;
+  margin:0 0 1rem;border:1px solid rgba(88,101,242,.35);border-radius:8px;padding:.7rem 1rem;
+  background:linear-gradient(90deg,rgba(88,101,242,.1),rgba(88,101,242,.02))}
+.dc-txt{min-width:0}
+.dc-bloco h5{margin:0 0 .15rem;font-family:var(--display);font-size:.85rem;color:var(--ink-hi)}
+.dc-bloco p{margin:0;font-size:.76rem;color:var(--dim);line-height:1.5}
+.dc-b{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;background:#5865F2;color:#fff;
+  border:0;border-radius:6px;font-family:var(--mono);font-size:.68rem;padding:.45rem .9rem;cursor:pointer;
+  white-space:nowrap;flex:none}
+.dc-b:hover{background:#4752C4}
+.dc-gate{font-size:.72rem;color:var(--dim);display:flex;gap:.4rem;align-items:center;flex:none}
+@media (max-width:640px){
+  .dc-bloco{flex-direction:column;align-items:stretch;gap:.55rem}
+  .dc-b{width:100%}
+}
+
+/* ---- v1.76: "O que mudou" — histórico das ofertas (db/55). Linha do tempo
+   agrupada por dia; modelo 3 de 3, aprovado em 04/08. Fica DEPOIS das listas
+   ativas (ordem pedida pelo comandante). O markup é montado no cliente por
+   renderMudou() em /js/upgrade.js. ---- */
+.mud-h{display:flex;align-items:baseline;gap:.6rem;margin-bottom:.7rem;flex-wrap:wrap}
+.mud-h h2{font-family:var(--display);color:var(--ink-hi);font-size:1rem;margin:0}
+.mud-h .jan{font-family:var(--mono);font-size:.66rem;color:var(--dim)}
+.mud-nada{font-size:.8rem;color:var(--dim);font-style:italic;padding:.3rem .5rem}
+.mud3 .dia{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);
+  margin:.85rem 0 .35rem;padding-bottom:.25rem;border-bottom:1px solid var(--line)}
+.mud3 .dia:first-child{margin-top:0}
+.mud3 .ev{display:flex;align-items:center;gap:.6rem;padding:.42rem .5rem;border-left:2px solid transparent;font-size:.85rem}
+.mud3 .ev.ent{border-left-color:var(--verde)}
+.mud3 .ev.sai{border-left-color:var(--red)}
+.mud3 .ev.prc{border-left-color:var(--amber)}
+.mud3 .ev:hover{background:var(--hull-2)}
+.mud3 .ev .ic{font-family:var(--mono);font-size:.75rem;min-width:16px;text-align:center}
+.mud3 .ev.ent .ic{color:var(--verde)}
+.mud3 .ev.sai .ic{color:var(--red)}
+.mud3 .ev.prc .ic{color:var(--amber)}
+.mud3 .ev .nave{color:var(--ink-val);font-weight:700}
+.mud3 .ev .ed{font-family:var(--mono);font-size:.6rem;padding:.08rem .45rem;border-radius:9px;
+  background:rgba(255,181,71,.14);color:var(--amber);border:1px solid rgba(255,181,71,.45);white-space:nowrap}
+.mud3 .ev .oq{color:var(--dim);font-size:.8rem}
+.mud3 .ev .val{font-family:var(--mono);font-size:.78rem;color:var(--ink-hi);margin-left:auto;white-space:nowrap}
+.mud3 .ev .val s,.mud3 .ev .val .vazio{color:var(--dim)}
+.mud3 .ev .val .eco{color:var(--verde)}
+.mud3 .ev .hora{font-family:var(--mono);font-size:.64rem;color:var(--dim);min-width:38px;text-align:right}
+.mud3 .mais{margin-top:.7rem;text-align:center}
+.mud3 .mais button{background:none;border:1px solid var(--line);color:var(--dim);font-family:var(--mono);
+  font-size:.68rem;padding:.3rem .9rem;border-radius:14px;cursor:pointer}
+.mud3 .mais button:hover{border-color:var(--cyan-dim);color:var(--cyan)}
+@media(max-width:700px){.mud3 .ev{flex-wrap:wrap}.mud3 .ev .val{margin-left:0}}
+
+/* ---- v1.65: preço em dólar → estimativa em reais (só PT; modelo 3 aprovado).
+   O <span class="usd"> é criado no cliente por marcarPrecos(); o balão é um
+   portal único no <body> (mesmo remédio do sino: dentro do card ele seria
+   cortado pelo overflow do contêiner). ---- */
+.usd{border-bottom:1px dashed var(--cyan-dim);cursor:help}
+#upg-brl{position:absolute;z-index:9999;width:262px;background:linear-gradient(160deg,rgba(255,181,71,.10),#0b1522 60%);
+  border:1px solid rgba(255,181,71,.5);border-radius:6px;padding:.65rem .8rem;box-shadow:0 10px 30px rgba(0,0,0,.6);
+  text-align:left;pointer-events:none;opacity:0;transition:opacity .12s}
+#upg-brl.on{opacity:1}
+#upg-brl .selo{font-family:var(--mono);font-size:.5rem;font-weight:800;letter-spacing:.12em;background:var(--amber);color:var(--void);border-radius:3px;padding:.1rem .4rem}
+#upg-brl .br{font-family:var(--display);font-weight:700;font-size:1.2rem;color:var(--ink-hi);display:block;margin:.35rem 0 .1rem}
+#upg-brl .cot{font-family:var(--mono);font-size:.6rem;color:var(--cyan);display:block}
+#upg-brl .nota{font-family:var(--mono);font-size:.57rem;color:var(--dim);line-height:1.5;margin-top:.4rem;display:block;border-top:1px solid var(--line);padding-top:.35rem}
+@media(max-width:700px){#upg-brl{width:min(262px,86vw)}}
+</style>
+<section class="upg" id="upg" data-locale="en">
+  <header class="upg-head">
+    <h1>Upgrade Calculator</h1>
+    <p class="upg-sub">Find the cheapest path between the ship you have and the ship you want — crossing the official RSI store (Warbond editions included) with the grey market.</p>
+  </header>
+
+  <details class="upg-noob" open>
+    <summary>New to upgrades? Get it in 30 seconds</summary>
+    <p>In the RSI store, an <b>upgrade (CCU)</b> swaps a ship for a pricier one paying <b>only the difference</b>. E.g.: Perseus ($800) → Polaris ($975) costs $175.</p>
+    <p>But RSI sometimes sells the target ship as a cheaper <b>Warbond edition</b> — the same upgrade costs less. And you can <b>chain</b> upgrades through intermediate ships, buying each step where it is cheapest. That is what the calculator solves for you.</p>
+  </details>
+
+  <!-- v1.83: atalho do webhook do Discord. Sai do fim do card de ofertas e
+       passa a viver AQUI, entre o quadro explicativo e as abas, VISÍVEL NOS
+       TRÊS MODOS (decisão do comandante 04/08). O alvo agora é SSR e fixo — na
+       v1.82 ele nascia dentro do innerHTML do card de ofertas, ou seja, era
+       recriado a cada render e sumia ao trocar de aba. Nasce vazio: quem pinta
+       é renderDiscord() em /js/upgrade.js, que agora roda UMA vez na montagem
+       (o alvo não é mais destruído, então não há o que repintar). -->
+  <div id="upg-discord"></div>
+
+  <!-- v1.78: "Ofertas ativas" passa a ser a PRIMEIRA aba e a que abre por
+       padrão (decisão do comandante 04/08) — a página deixa de abrir num
+       formulário em branco e passa a mostrar o que está barato agora. As duas
+       abas de cálculo deslizam para a direita mantendo a ordem entre si (elas
+       têm progressão lógica: "já tenho a nave" → "nem a origem eu tenho").
+       O formulário nasce OCULTO no SSR para não piscar antes do JS rodar. -->
+  <div class="upg-modo" role="tablist">
+    <button type="button" class="on" data-modo="ofertas" role="tab" aria-selected="true">Active deals</button>
+    <button type="button" data-modo="rota" role="tab" aria-selected="false">I own a ship → I want another</button>
+    <button type="button" data-modo="origem" role="tab" aria-selected="false">I don&#39;t own the source yet — which is best?</button>
+  </div>
+
+  <div class="upg-card" id="upg-form" style="display:none">
+    <div class="upg-sel">
+      <div class="upg-campo" id="upg-campo-de">
+        <label for="upg-de">Ship you have</label>
+        <div class="upg-combo"><input id="upg-de" type="text" autocomplete="off" placeholder="Type to search…"><span class="upg-preco" id="upg-de-preco"></span></div>
+        <div class="upg-lista" id="upg-de-lista" hidden></div>
+        <div class="upg-frota" id="upg-frota" hidden></div>
+      </div>
+      <div class="upg-arrow" aria-hidden="true">➜</div>
+      <div class="upg-campo">
+        <label for="upg-para">Ship you want</label>
+        <div class="upg-combo"><input id="upg-para" type="text" autocomplete="off" placeholder="Type to search…"><span class="upg-preco" id="upg-para-preco"></span></div>
+        <div class="upg-lista" id="upg-para-lista" hidden></div>
+      </div>
+    </div>
+    <div class="upg-lojas">
+      <span>Sources:</span>
+      <span class="upg-chip fixo">RSI (official) · always</span>
+      <button type="button" class="upg-chip tgl on" id="upg-chip-sf">Space Foundry (grey) ✓</button>
+      <button type="button" class="upg-btn" id="upg-calcular" data-metrica="calculadora:calcular">Calculate</button>
+    </div>
+  </div>
+
+  <div class="upg-card" id="upg-resultado" hidden></div>
+</section>
+<script src="/js/upgrade.js?v=1587399038" defer></script>
+</main>
+<footer>
+  
+  <div>Data: UEX community — <a href="https://uexcorp.space" rel="noopener">Powered by UEX</a> · fan project, unaffiliated with CIG.</div>
+</footer>
+</div>
+</body>
+</html>

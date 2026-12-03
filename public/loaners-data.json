@@ -1,0 +1,1205 @@
+{
+  "source": "RSI Loaner Ship Matrix",
+  "source_url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix",
+  "source_updated": "2026-11-12",
+  "game_version": "4.10.3-LIVE.13165946",
+  "checked_at": "2026-11-14",
+  "rows": [
+    {
+      "id": "loaner-0",
+      "name": "600i Explorer and Executive",
+      "zh": "600i 探索版",
+      "manufacturer": "Origin Jumpworks",
+      "ships": [
+        {
+          "name": "600i Explorer",
+          "zh": "600i 探索版",
+          "slug": "600i-explorer-8af78092b8"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Cyclone",
+          "zh": "盾博尔 旋风",
+          "slug": "cyclone-82b7657615"
+        }
+      ]
+    },
+    {
+      "id": "loaner-1",
+      "name": "890 Jump",
+      "zh": "起源 890 跃动",
+      "manufacturer": "Origin Jumpworks",
+      "ships": [
+        {
+          "name": "890 Jump",
+          "zh": "起源 890 跃动",
+          "slug": "890-jump-a2d3eefc4b"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "85x",
+          "zh": "85X（飞船）",
+          "slug": "85x-e4d6139b16"
+        }
+      ]
+    },
+    {
+      "id": "loaner-2",
+      "name": "Arrastra",
+      "zh": "阿拉斯特拉",
+      "manufacturer": "Roberts Space Industries",
+      "ships": [
+        {
+          "name": "Arrastra",
+          "zh": "阿拉斯特拉",
+          "slug": "arrastra-78b9a82c7d"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mole",
+          "zh": "南船座 鼹鼠",
+          "slug": "mole-a120692d34"
+        },
+        {
+          "name": "Arrow",
+          "zh": "铁砧 箭矢",
+          "slug": "arrow-a3eeb9080e"
+        }
+      ]
+    },
+    {
+      "id": "loaner-3",
+      "name": "Carrack / Carrack Expedition",
+      "zh": "Carrack / Carrack Expedition",
+      "manufacturer": "Anvil Aerospace",
+      "ships": [
+        {
+          "name": "Carrack",
+          "zh": "铁砧 克拉克",
+          "slug": "carrack-ef8fae43b6"
+        },
+        {
+          "name": "Carrack Expedition",
+          "zh": "铁砧 克拉克 远征版",
+          "slug": "carrack-expedition-4c06606ccf"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "C8 Pisces",
+          "zh": "铁砧 C8 双鱼座",
+          "slug": "c8-pisces-61d44de614"
+        },
+        {
+          "name": "URSA Rover",
+          "zh": "RSI 大熊座",
+          "slug": "ursa-557eb26680"
+        }
+      ]
+    },
+    {
+      "id": "loaner-4",
+      "name": "Carrack w/ C8X / Carrack Expedition w/C8X",
+      "zh": "Carrack w/ C8X / Carrack Expedition w/C8X",
+      "manufacturer": "其它 / Other",
+      "ships": [],
+      "loaners": [
+        {
+          "name": "C8X Pisces Expedition",
+          "zh": "C8X 双鱼座 远征版",
+          "slug": "c8x-pisces-expedition--4f4ec12a5d"
+        },
+        {
+          "name": "URSA Rover",
+          "zh": "RSI 大熊座",
+          "slug": "ursa-557eb26680"
+        }
+      ]
+    },
+    {
+      "id": "loaner-5",
+      "name": "Centurion",
+      "zh": "铁砧 百夫长",
+      "manufacturer": "Anvil Aerospace",
+      "ships": [
+        {
+          "name": "Centurion",
+          "zh": "铁砧 百夫长",
+          "slug": "centurion-e870bbd4f4"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-6",
+      "name": "Constellation Andromeda",
+      "zh": "RSI 星座 Mk IV 仙女座",
+      "manufacturer": "Roberts Space Industries",
+      "ships": [
+        {
+          "name": "Constellation Mk IV Andromeda",
+          "zh": "RSI 星座 Mk IV 仙女座",
+          "slug": "constellation-mk-iv-andromeda-904516786c"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "P-52 Merlin",
+          "zh": "克鲁格 P-52 梅林",
+          "slug": "p-52-merlin-34b2b3b931"
+        }
+      ]
+    },
+    {
+      "id": "loaner-7",
+      "name": "Constellation Aquila",
+      "zh": "RSI 星座 Mk IV 天鹰座",
+      "manufacturer": "Roberts Space Industries",
+      "ships": [
+        {
+          "name": "Constellation Mk IV Aquila",
+          "zh": "RSI 星座 Mk IV 天鹰座",
+          "slug": "constellation-mk-iv-aquila-655ff38664"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "P-52 Merlin",
+          "zh": "克鲁格 P-52 梅林",
+          "slug": "p-52-merlin-34b2b3b931"
+        },
+        {
+          "name": "URSA Rover",
+          "zh": "RSI 大熊座",
+          "slug": "ursa-557eb26680"
+        }
+      ]
+    },
+    {
+      "id": "loaner-8",
+      "name": "Constellation Phoenix",
+      "zh": "RSI 星座 Mk IV 凤凰座",
+      "manufacturer": "Roberts Space Industries",
+      "ships": [
+        {
+          "name": "Constellation Mk IV Phoenix",
+          "zh": "RSI 星座 Mk IV 凤凰座",
+          "slug": "constellation-mk-iv-phoenix-29ad7ddcac"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "P-72 Archimedes",
+          "zh": "克鲁格 P-72 阿基米德",
+          "slug": "p-72-archimedes-883f203e47"
+        },
+        {
+          "name": "Lynx Rover",
+          "zh": "猞猁",
+          "slug": "lynx--1070c57a6e"
+        }
+      ]
+    },
+    {
+      "id": "loaner-9",
+      "name": "Constellation Phoenix Emerald",
+      "zh": "Constellation Phoenix Emerald",
+      "manufacturer": "其它 / Other",
+      "ships": [],
+      "loaners": [
+        {
+          "name": "P-72 Archimedes",
+          "zh": "克鲁格 P-72 阿基米德",
+          "slug": "p-72-archimedes-883f203e47"
+        },
+        {
+          "name": "Lynx Rover",
+          "zh": "猞猁",
+          "slug": "lynx--1070c57a6e"
+        }
+      ]
+    },
+    {
+      "id": "loaner-10",
+      "name": "Crucible",
+      "zh": "熔炉",
+      "manufacturer": "Anvil Aerospace",
+      "ships": [
+        {
+          "name": "Crucible",
+          "zh": "熔炉",
+          "slug": "crucible-6d643e41a5"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Constellation Andromeda",
+          "zh": "RSI 星座 Mk IV 仙女座",
+          "slug": "constellation-mk-iv-andromeda-904516786c"
+        }
+      ]
+    },
+    {
+      "id": "loaner-11",
+      "name": "CSV-SM",
+      "zh": "南船座 CSV-SM\\n",
+      "manufacturer": "Argo Astronautics",
+      "ships": [
+        {
+          "name": "CSV-SM",
+          "zh": "南船座 CSV-SM\\n",
+          "slug": "csv-sm-2eb1d74e01"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-12",
+      "name": "Cyclone Variants",
+      "zh": "Cyclone Variants",
+      "manufacturer": "Tumbril",
+      "ships": [
+        {
+          "name": "Cyclone",
+          "zh": "盾博尔 旋风",
+          "slug": "cyclone-82b7657615"
+        },
+        {
+          "name": "Cyclone AA",
+          "zh": "盾博尔 旋风 AA",
+          "slug": "cyclone-aa-51ea3915cd"
+        },
+        {
+          "name": "Cyclone MT",
+          "zh": "盾博尔 旋风 MT",
+          "slug": "cyclone-mt-ebc6d34bf1"
+        },
+        {
+          "name": "Cyclone RC",
+          "zh": "盾博尔 旋风 RC",
+          "slug": "cyclone-rc-8b081ee583"
+        },
+        {
+          "name": "Cyclone RN",
+          "zh": "盾博尔 旋风 RN",
+          "slug": "cyclone-rn-be9d601672"
+        },
+        {
+          "name": "Cyclone TR",
+          "zh": "盾博尔 旋风 TR",
+          "slug": "cyclone-tr-d4ca74e4e2"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-13",
+      "name": "Dragonfly",
+      "zh": "Dragonfly",
+      "manufacturer": "其它 / Other",
+      "ships": [],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-14",
+      "name": "E1 Spirit",
+      "zh": "E1 星灵",
+      "manufacturer": "Crusader Industries",
+      "ships": [
+        {
+          "name": "E1 Spirit",
+          "zh": "E1 星灵",
+          "slug": "e1-spirit-57c15ba0ba"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "A1 Spirit",
+          "zh": "A1 星灵",
+          "slug": "a1-spirit--e95b31b3b3"
+        }
+      ]
+    },
+    {
+      "id": "loaner-15",
+      "name": "Endeavor",
+      "zh": "奋进",
+      "manufacturer": "MISC",
+      "ships": [
+        {
+          "name": "Endeavor",
+          "zh": "奋进",
+          "slug": "endeavor-1a45b66d6b"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Starfarer",
+          "zh": "星际远行者",
+          "slug": "starfarer-2f31b061ff"
+        },
+        {
+          "name": "Cutlass Red",
+          "zh": "德雷克 红弯刀",
+          "slug": "cutlass-red-6b53eb9202"
+        }
+      ]
+    },
+    {
+      "id": "loaner-16",
+      "name": "Expanse",
+      "zh": "苍穹",
+      "manufacturer": "MISC",
+      "ships": [
+        {
+          "name": "Expanse",
+          "zh": "苍穹",
+          "slug": "expanse-75044d12fc"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Prospector",
+          "zh": "勘探者",
+          "slug": "prospector-558fa026de"
+        },
+        {
+          "name": "Reliant Kore",
+          "zh": "信赖者 核心",
+          "slug": "reliant-kore-a86156a925"
+        }
+      ]
+    },
+    {
+      "id": "loaner-17",
+      "name": "Fury Variants",
+      "zh": "Fury Variants",
+      "manufacturer": "Mirai",
+      "ships": [
+        {
+          "name": "Fury",
+          "zh": "未来 狂怒",
+          "slug": "fury-a4b8e27f3a"
+        },
+        {
+          "name": "Fury LX",
+          "zh": "未来 狂怒 LX",
+          "slug": "fury-lx-b75db26ebe"
+        },
+        {
+          "name": "Fury MX",
+          "zh": "未来 狂怒 MX",
+          "slug": "fury-mx-369be6ad58"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-18",
+      "name": "G12 Variants",
+      "zh": "G12 Variants",
+      "manufacturer": "Origin Jumpworks",
+      "ships": [
+        {
+          "name": "G12",
+          "zh": "G12（地面载具）",
+          "slug": "g12-832f4d4560"
+        },
+        {
+          "name": "G12a",
+          "zh": "G12a（地面载具）",
+          "slug": "g12a-e60c78313f"
+        },
+        {
+          "name": "G12r",
+          "zh": "G12r（飞船）",
+          "slug": "g12r-cca0b03f5c"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Lynx",
+          "zh": "猞猁",
+          "slug": "lynx--1070c57a6e"
+        }
+      ]
+    },
+    {
+      "id": "loaner-19",
+      "name": "Genesis Starliner",
+      "zh": "创世纪",
+      "manufacturer": "Crusader Industries",
+      "ships": [
+        {
+          "name": "Genesis",
+          "zh": "创世纪",
+          "slug": "genesis-8385ffa1e7"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Hercules C2",
+          "zh": "C2 大力神",
+          "slug": "c2-hercules-67c4bce40f"
+        }
+      ]
+    },
+    {
+      "id": "loaner-20",
+      "name": "Hull D, E",
+      "zh": "Hull D, E",
+      "manufacturer": "MISC",
+      "ships": [
+        {
+          "name": "Hull D",
+          "zh": "船体 D",
+          "slug": "hull-d-9896d792e1"
+        },
+        {
+          "name": "Hull E",
+          "zh": "船体 E",
+          "slug": "hull-e-659a1dbaeb"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Hull C",
+          "zh": "船体 C",
+          "slug": "hull-c-a595237e44"
+        },
+        {
+          "name": "Hercules C2",
+          "zh": "C2 大力神",
+          "slug": "c2-hercules-67c4bce40f"
+        }
+      ]
+    },
+    {
+      "id": "loaner-21",
+      "name": "Idris-M & P",
+      "zh": "Idris-M & P",
+      "manufacturer": "Aegis Dynamics",
+      "ships": [
+        {
+          "name": "Idris-M",
+          "zh": "圣盾 伊德里斯-M",
+          "slug": "idris-m-8dd7900ab4"
+        },
+        {
+          "name": "Idris-P",
+          "zh": "圣盾 伊德里斯-P",
+          "slug": "idris-p-afdc350908"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "F7C-M Super Hornet",
+          "zh": "F7C-M Super Hornet",
+          "slug": null
+        },
+        {
+          "name": "MPUV Passenger",
+          "zh": "南船座 MPUV 载人",
+          "slug": "mpuv-personnel-2be8144904"
+        }
+      ]
+    },
+    {
+      "id": "loaner-22",
+      "name": "Javelin",
+      "zh": "圣盾 标枪",
+      "manufacturer": "Aegis Dynamics",
+      "ships": [
+        {
+          "name": "Javelin",
+          "zh": "圣盾 标枪",
+          "slug": "javelin-d499d91ffc"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Idris-P",
+          "zh": "圣盾 伊德里斯-P",
+          "slug": "idris-p-afdc350908"
+        },
+        {
+          "name": "MPUV Cargo",
+          "zh": "南船座 MPUV 货运",
+          "slug": "mpuv-cargo-d65527fe3c"
+        }
+      ]
+    },
+    {
+      "id": "loaner-23",
+      "name": "Kraken",
+      "zh": "海妖",
+      "manufacturer": "Drake Interplanetary",
+      "ships": [
+        {
+          "name": "Kraken",
+          "zh": "海妖",
+          "slug": "kraken-f81de56fe6"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Polaris",
+          "zh": "北极星",
+          "slug": "polaris-fcb662cbbb"
+        },
+        {
+          "name": "Ironclad Assault",
+          "zh": "德雷克 铁甲 突袭",
+          "slug": "ironclad-assault-3f47dbbbd2"
+        },
+        {
+          "name": "Buccaneer",
+          "zh": "德雷克 掠夺者",
+          "slug": "buccaneer-0b4c538b90"
+        }
+      ]
+    },
+    {
+      "id": "loaner-24",
+      "name": "Kraken Privateer",
+      "zh": "海妖 私掠版",
+      "manufacturer": "Drake Interplanetary",
+      "ships": [
+        {
+          "name": "Kraken Privateer",
+          "zh": "海妖 私掠版",
+          "slug": "kraken-privateer-8e1ab8ae7b"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Polaris",
+          "zh": "北极星",
+          "slug": "polaris-fcb662cbbb"
+        },
+        {
+          "name": "Ironclad",
+          "zh": "德雷克 铁甲",
+          "slug": "ironclad-ace5e848b1"
+        },
+        {
+          "name": "Buccaneer",
+          "zh": "德雷克 掠夺者",
+          "slug": "buccaneer-0b4c538b90"
+        }
+      ]
+    },
+    {
+      "id": "loaner-25",
+      "name": "Legionnaire",
+      "zh": "军团士兵",
+      "manufacturer": "Anvil Aerospace",
+      "ships": [
+        {
+          "name": "Legionnaire",
+          "zh": "军团士兵",
+          "slug": "legionnaire-0115dd1d00"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Vanguard Hoplite",
+          "zh": "圣盾 先锋 重装兵",
+          "slug": "vanguard-hoplite-205ea137a2"
+        }
+      ]
+    },
+    {
+      "id": "loaner-26",
+      "name": "Lynx",
+      "zh": "猞猁",
+      "manufacturer": "Roberts Space Industries",
+      "ships": [
+        {
+          "name": "Lynx ",
+          "zh": "猞猁",
+          "slug": "lynx--1070c57a6e"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-27",
+      "name": "Mantis",
+      "zh": "RSI 螳螂",
+      "manufacturer": "Roberts Space Industries",
+      "ships": [
+        {
+          "name": "Mantis",
+          "zh": "RSI 螳螂",
+          "slug": "mantis-15b45c95d7"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Guardian QI",
+          "zh": "未来 守护者 QI",
+          "slug": "guardian-qi-a5e331b697"
+        }
+      ]
+    },
+    {
+      "id": "loaner-28",
+      "name": "Merchantman",
+      "zh": "商船",
+      "manufacturer": "Banu",
+      "ships": [
+        {
+          "name": "Merchantman",
+          "zh": "商船",
+          "slug": "merchantman-90b0f6b7e2"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Hull C",
+          "zh": "船体 C",
+          "slug": "hull-c-a595237e44"
+        },
+        {
+          "name": "Defender",
+          "zh": "巴努 防卫者",
+          "slug": "defender-8651cf2e48"
+        },
+        {
+          "name": "Hercules C2",
+          "zh": "C2 大力神",
+          "slug": "c2-hercules-67c4bce40f"
+        }
+      ]
+    },
+    {
+      "id": "loaner-29",
+      "name": "MPUV-Tractor",
+      "zh": "MPUV 牵引",
+      "manufacturer": "Argo Astronautics",
+      "ships": [
+        {
+          "name": "MPUV Tractor",
+          "zh": "MPUV 牵引",
+          "slug": "mpuv-tractor-c0c6d0ab6d"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-30",
+      "name": "MXC",
+      "zh": "MXC",
+      "manufacturer": "其它 / Other",
+      "ships": [],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-31",
+      "name": "Mule",
+      "zh": "德雷克 骡",
+      "manufacturer": "Drake Interplanetary",
+      "ships": [
+        {
+          "name": "Mule",
+          "zh": "德雷克 骡",
+          "slug": "mule-03c48aab73"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-32",
+      "name": "Nautilus",
+      "zh": "鹦鹉螺",
+      "manufacturer": "Aegis Dynamics",
+      "ships": [
+        {
+          "name": "Nautilus ",
+          "zh": "鹦鹉螺",
+          "slug": "nautilus--4c115dfa85"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Polaris",
+          "zh": "北极星",
+          "slug": "polaris-fcb662cbbb"
+        },
+        {
+          "name": "Avenger Titan",
+          "zh": "圣盾 复仇者 泰坦",
+          "slug": "avenger-titan-4cf78ed0f0"
+        }
+      ]
+    },
+    {
+      "id": "loaner-33",
+      "name": "Nova",
+      "zh": "盾博尔 新星",
+      "manufacturer": "Tumbril",
+      "ships": [
+        {
+          "name": "Nova",
+          "zh": "盾博尔 新星",
+          "slug": "nova-bdc8a8172f"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-34",
+      "name": "Nox",
+      "zh": "奥波亚 Nox",
+      "manufacturer": "Aopoa",
+      "ships": [
+        {
+          "name": "Nox",
+          "zh": "奥波亚 Nox",
+          "slug": "nox-5ce08c264f"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-35",
+      "name": "Odin",
+      "zh": "奥丁",
+      "manufacturer": "Anvil Aerospace",
+      "ships": [
+        {
+          "name": "Odin",
+          "zh": "奥丁",
+          "slug": "odin-6ba50ec091"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Idris-P",
+          "zh": "圣盾 伊德里斯-P",
+          "slug": "idris-p-afdc350908"
+        }
+      ]
+    },
+    {
+      "id": "loaner-36",
+      "name": "Odyssey",
+      "zh": "奥德赛",
+      "manufacturer": "MISC",
+      "ships": [
+        {
+          "name": "Odyssey",
+          "zh": "奥德赛",
+          "slug": "odyssey-9338b32313"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Carrack",
+          "zh": "铁砧 克拉克",
+          "slug": "carrack-ef8fae43b6"
+        },
+        {
+          "name": "Reliant Kore",
+          "zh": "信赖者 核心",
+          "slug": "reliant-kore-a86156a925"
+        }
+      ]
+    },
+    {
+      "id": "loaner-37",
+      "name": "Orion",
+      "zh": "猎户座",
+      "manufacturer": "Roberts Space Industries",
+      "ships": [
+        {
+          "name": "Orion",
+          "zh": "猎户座",
+          "slug": "orion-47f0905f79"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mole",
+          "zh": "南船座 鼹鼠",
+          "slug": "mole-a120692d34"
+        }
+      ]
+    },
+    {
+      "id": "loaner-38",
+      "name": "Pioneer",
+      "zh": "开拓者",
+      "manufacturer": "Consolidated Outland",
+      "ships": [
+        {
+          "name": "Pioneer",
+          "zh": "开拓者",
+          "slug": "pioneer-92484cfb1c"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Caterpillar",
+          "zh": "德雷克 毛虫",
+          "slug": "caterpillar-68f4ad4bd2"
+        },
+        {
+          "name": "Nomad",
+          "zh": "联合外域 游牧者",
+          "slug": "nomad-412f27de23"
+        }
+      ]
+    },
+    {
+      "id": "loaner-39",
+      "name": "Pitbull",
+      "zh": "斗牛犬",
+      "manufacturer": "Drake Interplanetary",
+      "ships": [
+        {
+          "name": "Pitbull",
+          "zh": "斗牛犬",
+          "slug": "pitbull-996df0bde8"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-40",
+      "name": "Pulse (+ LX)",
+      "zh": "Pulse (+ LX)",
+      "manufacturer": "Mirai",
+      "ships": [
+        {
+          "name": "Pulse",
+          "zh": "未来 脉冲",
+          "slug": "pulse-aff6b57155"
+        },
+        {
+          "name": "Pulse LX",
+          "zh": "未来 脉冲 LX",
+          "slug": "pulse-lx-c8f85afb4b"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-41",
+      "name": "Ranger CV",
+      "zh": "游骑兵 CV",
+      "manufacturer": "Tumbril",
+      "ships": [
+        {
+          "name": "Ranger CV",
+          "zh": "游骑兵 CV",
+          "slug": "ranger-cv-41afa2a926"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Cyclone",
+          "zh": "盾博尔 旋风",
+          "slug": "cyclone-82b7657615"
+        }
+      ]
+    },
+    {
+      "id": "loaner-42",
+      "name": "Ranger RC",
+      "zh": "游骑兵 RC",
+      "manufacturer": "Tumbril",
+      "ships": [
+        {
+          "name": "Ranger RC",
+          "zh": "游骑兵 RC",
+          "slug": "ranger-rc-efd8170522"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Cyclone RC",
+          "zh": "盾博尔 旋风 RC",
+          "slug": "cyclone-rc-8b081ee583"
+        }
+      ]
+    },
+    {
+      "id": "loaner-43",
+      "name": "Ranger TR",
+      "zh": "游骑兵 TR",
+      "manufacturer": "Tumbril",
+      "ships": [
+        {
+          "name": "Ranger TR",
+          "zh": "游骑兵 TR",
+          "slug": "ranger-tr-718bb909c4"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Cyclone TR",
+          "zh": "盾博尔 旋风 TR",
+          "slug": "cyclone-tr-d4ca74e4e2"
+        }
+      ]
+    },
+    {
+      "id": "loaner-44",
+      "name": "SRV",
+      "zh": "南船座 SRV",
+      "manufacturer": "Argo Astronautics",
+      "ships": [
+        {
+          "name": "SRV",
+          "zh": "南船座 SRV",
+          "slug": "srv-25428b7025"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-45",
+      "name": "S-65 Stingray",
+      "zh": "克鲁格 S-65 刺鳐",
+      "manufacturer": "Kruger Intergalactic",
+      "ships": [
+        {
+          "name": "S-65 Stingray",
+          "zh": "克鲁格 S-65 刺鳐",
+          "slug": "s-65-stingray-f605e3ff00"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Starfarer",
+          "zh": "星际远行者",
+          "slug": "starfarer-2f31b061ff"
+        }
+      ]
+    },
+    {
+      "id": "loaner-46",
+      "name": "Storm Variants",
+      "zh": "Storm Variants",
+      "manufacturer": "Tumbril",
+      "ships": [
+        {
+          "name": "Storm",
+          "zh": "盾博尔 风暴",
+          "slug": "storm-2a8c24e778"
+        },
+        {
+          "name": "Storm AA",
+          "zh": "盾博尔 风暴 AA",
+          "slug": "storm-aa-a784c41f85"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-47",
+      "name": "STV",
+      "zh": "灰猫 STV",
+      "manufacturer": "Greycat Industrial",
+      "ships": [
+        {
+          "name": "STV",
+          "zh": "灰猫 STV",
+          "slug": "stv-c708672579"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-48",
+      "name": "UTV",
+      "zh": "灰猫 UTV",
+      "manufacturer": "Greycat Industrial",
+      "ships": [
+        {
+          "name": "UTV",
+          "zh": "灰猫 UTV",
+          "slug": "utv-51d94be113"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-49",
+      "name": "Vulcan",
+      "zh": "火神",
+      "manufacturer": "Aegis Dynamics",
+      "ships": [
+        {
+          "name": "Vulcan",
+          "zh": "火神",
+          "slug": "vulcan-5ba92dab42"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Starfarer",
+          "zh": "星际远行者",
+          "slug": "starfarer-2f31b061ff"
+        }
+      ]
+    },
+    {
+      "id": "loaner-50",
+      "name": "X1 (+ Velocity, Force)",
+      "zh": "X1 (+ Velocity, Force)",
+      "manufacturer": "Origin Jumpworks",
+      "ships": [
+        {
+          "name": "X1",
+          "zh": "起源 X1",
+          "slug": "x1-260eb16763"
+        },
+        {
+          "name": "X1 Velocity",
+          "zh": "起源 X1 竞速",
+          "slug": "x1-velocity-ee56b3a752"
+        },
+        {
+          "name": "X1 Force",
+          "zh": "起源 X1 武装",
+          "slug": "x1-force-617436966b"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Mustang Alpha",
+          "zh": "联合外域 野马 阿尔法",
+          "slug": "mustang-alpha-aed6c8d098"
+        }
+      ]
+    },
+    {
+      "id": "loaner-51",
+      "name": "Zeus Mk II MR",
+      "zh": "宙斯 Mk II MR",
+      "manufacturer": "Roberts Space Industries",
+      "ships": [
+        {
+          "name": "Zeus Mk II MR",
+          "zh": "宙斯 Mk II MR",
+          "slug": "zeus-mk-ii-mr-ce6dbc156a"
+        }
+      ],
+      "loaners": [
+        {
+          "name": "Zeus Mk II ES",
+          "zh": "RSI 宙斯 MK II ES",
+          "slug": "zeus-mk-ii-es-40e414f221"
+        }
+      ]
+    }
+  ]
+}

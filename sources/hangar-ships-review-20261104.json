@@ -1,0 +1,122 @@
+{
+  "checked_at": "2026-11-04",
+  "status": "complete",
+  "purpose": "Executive hangar seven-ship icon rotation; all use the same lamp-state effect.",
+  "acquired_at": "2026-11-04",
+  "acquisition_note": "Six additional blueprint files supplied by the maintainer on this date; F8A retained from existing user-supplied asset. This is asset intake, not game-data verification.",
+  "rotation_seconds": 8,
+  "assets": [
+    {
+      "id": "f8a",
+      "label": "F8A 闪电",
+      "path": "public/hangar-f8a.png",
+      "bytes": 934794,
+      "sha256": "9602e4d8671e2c4870a5c15d390336595d9886bede02d24bcb0a1ebac7fb75f6",
+      "width": 1357,
+      "height": 1159,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source": "user-supplied blueprint",
+      "pixels": "Original file copied without re-encoding; CSS contains image proportionally."
+    },
+    {
+      "id": "guardian-mx",
+      "label": "守护者 MX",
+      "path": "public/hangar-ships/guardian-mx.png",
+      "bytes": 1481303,
+      "sha256": "95950ee09daceb59767bb83abd7bb29279d89ac1f0618b80e71a2821a048312f",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source": "user-supplied blueprint",
+      "pixels": "Original file copied without re-encoding; CSS contains image proportionally."
+    },
+    {
+      "id": "f7a",
+      "label": "F7A 大黄蜂",
+      "path": "public/hangar-ships/f7a.webp",
+      "bytes": 77152,
+      "sha256": "cb6571d607305521c05c6c6ff43a2a10b0c33d27d9f585d231defc231c4f4b49",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source": "user-supplied blueprint",
+      "pixels": "Original file copied without re-encoding; CSS contains image proportionally."
+    },
+    {
+      "id": "corsair",
+      "label": "海盗船",
+      "path": "public/hangar-ships/corsair.png",
+      "bytes": 859017,
+      "sha256": "ba3708185b80b974d912dcffa6f2f9f0d313a992404b1b9ba9bfa4f1e1d7ec7b",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source": "user-supplied blueprint",
+      "pixels": "Original file copied without re-encoding; CSS contains image proportionally."
+    },
+    {
+      "id": "cutlass-black",
+      "label": "弯刀 黑色",
+      "path": "public/hangar-ships/cutlass-black.png",
+      "bytes": 1241730,
+      "sha256": "e51524ead79d9891742b14f070d378a79ce2ea8a22b962def07902079dbe9fe7",
+      "width": 1115,
+      "height": 1411,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source": "user-supplied blueprint",
+      "pixels": "Original file copied without re-encoding; CSS contains image proportionally."
+    },
+    {
+      "id": "syulen",
+      "label": "Syulen",
+      "path": "public/hangar-ships/syulen.png",
+      "bytes": 1299962,
+      "sha256": "936c8996906cc99d47cc384f0fc5e5004080997791aabcbb1174177ff6243b2e",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source": "user-supplied blueprint",
+      "pixels": "Original file copied without re-encoding; CSS contains image proportionally."
+    },
+    {
+      "id": "meteor",
+      "label": "流星",
+      "path": "public/hangar-ships/meteor.png",
+      "bytes": 1287667,
+      "sha256": "a490b5f7584d93b27d1e91df00a75f97b9f1cf34a4ee968b48e22eb8f7b35420",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alpha_range": [
+        0,
+        255
+      ],
+      "source": "user-supplied blueprint",
+      "pixels": "Original file copied without re-encoding; CSS contains image proportionally."
+    }
+  ]
+}

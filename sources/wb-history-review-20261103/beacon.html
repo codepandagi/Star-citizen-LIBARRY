@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RSI deals history · STANTON BEACON</title>
+<meta name="description" content="History of Warbond deals in the RSI upgrade store: when each ship entered, when it left, and how long the deal lasted.">
+<link rel="canonical" href="https://stanton-beacon.com/en/upgrade/historico">
+<link rel="alternate" hreflang="pt-BR" href="https://stanton-beacon.com/upgrade/historico">
+<link rel="alternate" hreflang="es" href="https://stanton-beacon.com/es/upgrade/historico">
+<link rel="alternate" hreflang="en" href="https://stanton-beacon.com/en/upgrade/historico">
+<link rel="alternate" hreflang="x-default" href="https://stanton-beacon.com/upgrade/historico">
+<meta property="og:site_name" content="STANTON BEACON">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RSI deals history · STANTON BEACON">
+<meta property="og:description" content="History of Warbond deals in the RSI upgrade store: when each ship entered, when it left, and how long the deal lasted.">
+<meta property="og:url" content="https://stanton-beacon.com/en/upgrade/historico">
+<meta property="og:image" content="https://stanton-beacon.com/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RSI deals history · STANTON BEACON">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RSI deals history · STANTON BEACON">
+<meta name="twitter:description" content="History of Warbond deals in the RSI upgrade store: when each ship entered, when it left, and how long the deal lasted.">
+<meta name="twitter:image" content="https://stanton-beacon.com/img/og-card.jpg">
+<meta name="twitter:image:alt" content="RSI deals history · STANTON BEACON">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://stanton-beacon.com/en/"},{"@type":"ListItem","position":2,"name":"Upgrade Calculator","item":"https://stanton-beacon.com/en/upgrade"},{"@type":"ListItem","position":3,"name":"RSI deals history","item":"https://stanton-beacon.com/en/upgrade/historico"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Titillium+Web:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/shell.css?v=1587399038">
+<script src="/js/shell.js?v=1587399038" defer></script>
+<style>
+.page{max-width:1180px;margin:0 auto;padding:2.5rem 2rem 5rem}
+h1.titulo{font-family:var(--display);font-weight:600;font-size:1.2rem;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-hi);margin-bottom:1.4rem}
+footer{border-top:1px solid var(--line);padding:1.6rem;text-align:center;font-size:.72rem;color:var(--dim);font-family:var(--mono);line-height:1.7}
+footer a{color:var(--cyan);text-decoration:none}
+footer .sync{color:var(--dim)}
+</style>
+</head>
+<body data-page="upgrade">
+<div class="main">
+<main class="page">
+<style>
+.hist{max-width:1000px}
+.hist h1{font-family:var(--display);color:var(--ink-hi);font-size:1.35rem;margin:0 0 .2rem}
+.hist-sub{color:var(--dim);font-size:.9rem;margin:0 0 1rem;max-width:74ch;line-height:1.6}
+.hist-card{background:var(--hull);border:1px solid var(--line);border-radius:10px;padding:1rem;margin-bottom:.9rem}
+.hf{display:flex;gap:.5rem;margin-bottom:.9rem;flex-wrap:wrap;align-items:center}
+.hf a{background:var(--hull);border:1px solid var(--line);color:var(--dim);padding:.45rem 1rem;border-radius:8px;
+  font-family:var(--mono);font-size:.75rem;text-decoration:none;display:inline-block}
+.hf a:hover{border-color:var(--cyan-dim);color:var(--cyan)}
+.hf a.on{border-color:var(--cyan);color:var(--cyan);background:rgba(59,224,255,.06)}
+.hf .quando{margin-left:auto;font-family:var(--mono);font-size:.66rem;color:var(--dim)}
+.hcab{display:flex;align-items:center;gap:.6rem;font-family:var(--mono);font-size:.55rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--dim);padding:.1rem .5rem .35rem;border-bottom:1px solid var(--line);margin-bottom:.15rem}
+.hcab .a{flex:1}.hcab .b{min-width:168px;text-align:right}.hcab .c{min-width:118px;text-align:right}.hcab .d{min-width:40px;text-align:right}
+.hlin .dia{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);
+  margin:.85rem 0 .35rem;padding-bottom:.25rem;border-bottom:1px solid var(--line)}
+.hlin .dia:first-child{margin-top:0}
+.hlin .ev{display:flex;align-items:center;gap:.6rem;padding:.42rem .5rem;border-left:2px solid transparent;font-size:.85rem}
+.hlin .ev.ent{border-left-color:var(--verde)}
+.hlin .ev.sai{border-left-color:var(--red)}
+.hlin .ev.prc{border-left-color:var(--amber)}
+.hlin .ev:hover{background:var(--hull-2)}
+.hlin .ev .ic{font-family:var(--mono);font-size:.75rem;min-width:16px;text-align:center}
+.hlin .ev.ent .ic{color:var(--verde)}
+.hlin .ev.sai .ic{color:var(--red)}
+.hlin .ev.prc .ic{color:var(--amber)}
+.hlin .ev .nave{color:var(--ink-val);font-weight:700}
+.hlin .ev .ed{font-family:var(--mono);font-size:.6rem;padding:.08rem .45rem;border-radius:9px;
+  background:rgba(255,181,71,.14);color:var(--amber);border:1px solid rgba(255,181,71,.45);white-space:nowrap}
+.hlin .ev .oq{color:var(--dim);font-size:.8rem}
+.hlin .ev .ciclo{font-family:var(--mono);font-size:.66rem;color:var(--dim);white-space:nowrap;text-align:right;
+  margin-left:auto;min-width:168px}
+.hlin .ev .ciclo b{color:var(--ink-val);font-weight:400}
+.hlin .ev .ciclo .dur{color:var(--cyan)}
+.hlin .ev .ciclo .ativa{color:var(--verde)}
+.hlin .ev .ciclo .nd{font-style:italic;opacity:.7}
+.hlin .ev .val{font-family:var(--mono);font-size:.78rem;color:var(--ink-hi);white-space:nowrap;
+  margin-left:.9rem;min-width:118px;text-align:right}
+.hlin .ev .val s,.hlin .ev .val .vazio{color:var(--dim)}
+.hlin .ev .val .eco{color:var(--verde)}
+.hlin .ev .hora{font-family:var(--mono);font-size:.64rem;color:var(--dim);min-width:40px;text-align:right}
+.hvazio{border:1px dashed var(--line);border-radius:10px;padding:1.5rem 1rem;text-align:center;color:var(--dim);
+  font-size:.85rem;line-height:1.75}
+.hvazio b{color:var(--ink-val)}
+.htrunc{font-family:var(--mono);font-size:.66rem;color:var(--amber);text-align:center;margin-top:.6rem}
+.hexp{background:var(--hull-2);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;margin-top:1rem}
+.hexp h2{font-family:var(--display);color:var(--ink-hi);font-size:.95rem;margin:0 0 .4rem}
+.hexp p{font-size:.83rem;color:var(--text);line-height:1.65;margin:0 0 .5rem}
+.hexp p:last-child{margin-bottom:0}
+.hexp b{color:var(--ink-val)}
+.hexp .g{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:.6rem 0}
+.hexp .g div{border-left:2px solid var(--line);padding-left:.6rem}
+.hexp .g .t{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.15rem}
+.hexp .g .ent .t{color:var(--verde)}
+.hexp .g .sai .t{color:var(--red)}
+.hexp .g .prc .t{color:var(--amber)}
+.hexp .g p{font-size:.76rem;line-height:1.55}
+.hvolta{display:inline-block;margin-top:1rem;color:var(--cyan);text-decoration:none;font-size:.85rem}
+.hvolta:hover{text-decoration:underline}
+@media(max-width:820px){
+  .hexp .g{grid-template-columns:1fr}
+  .hcab{display:none}
+  .hlin .ev{flex-wrap:wrap}
+  .hlin .ev .ciclo,.hlin .ev .val{margin-left:0;min-width:0;text-align:left}
+}
+</style>
+<section class="hist">
+  <h1>RSI deals history</h1>
+  <p class="hist-sub">Everything that entered, left or changed price in the RSI upgrade store, since we started recording.</p>
+  <nav class="hf"><a class="" href="/en/upgrade/historico">7 days</a><a class="" href="/en/upgrade/historico?dias=30">30 days</a><a class="" href="/en/upgrade/historico?dias=60">60 days</a><a class="on" href="/en/upgrade/historico?dias=tudo">All</a><span class="quando">updated hourly</span></nav>
+  <div class="hist-card">
+         <div class="hcab"><span class="a"></span><span class="b">Time in store</span><span class="c">Price</span><span class="d">Time</span></div>
+         <div class="hlin"><div class="dia">Wednesday · 21/10</div><div class="ev ent"><span class="ic">↑</span><span class="nave">Eclipse</span><span class="ed">WARBOND</span><span class="oq">entered the store</span><span class="ciclo">since <b>21/10</b> · <span class="ativa">12 d in store</span></span><span class="val"><s>$300</s> → $270 <span class="eco">−$30</span></span><span class="hora">16:15</span></div><div class="ev ent"><span class="ic">↑</span><span class="nave">L-22 Alpha Wolf</span><span class="ed">WARBOND</span><span class="oq">entered the store</span><span class="ciclo">since <b>21/10</b> · <span class="ativa">12 d in store</span></span><span class="val"><s>$120</s> → $110 <span class="eco">−$10</span></span><span class="hora">16:15</span></div><div class="ev ent"><span class="ic">↑</span><span class="nave">Vulture</span><span class="ed">WARBOND</span><span class="oq">entered the store</span><span class="ciclo">since <b>21/10</b> · <span class="ativa">12 d in store</span></span><span class="val"><s>$175</s> → $165 <span class="eco">−$10</span></span><span class="hora">16:15</span></div><div class="dia">Monday · 19/10</div><div class="ev sai"><span class="ic">↓</span><span class="nave">Sabre Raven EX</span><span class="ed">WARBOND</span><span class="oq">left the store</span><span class="ciclo"><b>16/09</b> → <b>19/10</b> · <span class="dur">33 d</span></span><span class="val"><span class="vazio"><s>$165</s></span></span><span class="hora">20:15</span></div><div class="dia">Wednesday · 14/10</div><div class="ev ent"><span class="ic">↑</span><span class="nave">Constellation Mk V Centaurus</span><span class="ed">WARBOND</span><span class="oq">entered the store</span><span class="ciclo">since <b>14/10</b> · <span class="ativa">19 d in store</span></span><span class="val"><s>$300</s> → $275 <span class="eco">−$25</span></span><span class="hora">16:15</span></div><div class="dia">Monday · 28/09</div><div class="ev sai"><span class="ic">↓</span><span class="nave">Ironclad Assault</span><span class="ed">WARBOND</span><span class="oq">left the store</span><span class="ciclo"><b>09/09</b> → <b>28/09</b> · <span class="dur">19 d</span></span><span class="val"><span class="vazio"><s>$600</s></span></span><span class="hora">20:15</span></div><div class="ev sai"><span class="ic">↓</span><span class="nave">S-65 Stingray</span><span class="ed">WARBOND</span><span class="oq">left the store</span><span class="ciclo"><b>26/08</b> → <b>28/09</b> · <span class="dur">33 d</span></span><span class="val"><span class="vazio"><s>$160</s></span></span><span class="hora">20:15</span></div><div class="ev sai"><span class="ic">↓</span><span class="nave">Shiv</span><span class="ed">WARBOND</span><span class="oq">left the store</span><span class="ciclo"><b>09/09</b> → <b>28/09</b> · <span class="dur">19 d</span></span><span class="val"><span class="vazio"><s>$135</s></span></span><span class="hora">20:15</span></div><div class="dia">Wednesday · 16/09</div><div class="ev ent"><span class="ic">↑</span><span class="nave">Sabre Raven EX</span><span class="ed">WARBOND</span><span class="oq">entered the store</span><span class="ciclo"><b>16/09</b> → <b>19/10</b> · <span class="dur">33 d</span></span><span class="val"><s>$185</s> → $165 <span class="eco">−$20</span></span><span class="hora">19:15</span></div><div class="dia">Wednesday · 09/09</div><div class="ev ent"><span class="ic">↑</span><span class="nave">Ironclad Assault</span><span class="ed">WARBOND</span><span class="oq">entered the store</span><span class="ciclo"><b>09/09</b> → <b>28/09</b> · <span class="dur">19 d</span></span><span class="val"><s>$650</s> → $600 <span class="eco">−$50</span></span><span class="hora">16:15</span></div><div class="ev ent"><span class="ic">↑</span><span class="nave">Shiv</span><span class="ed">WARBOND</span><span class="oq">entered the store</span><span class="ciclo"><b>09/09</b> → <b>28/09</b> · <span class="dur">19 d</span></span><span class="val"><s>$150</s> → $135 <span class="eco">−$15</span></span><span class="hora">16:15</span></div><div class="dia">Wednesday · 26/08</div><div class="ev ent"><span class="ic">↑</span><span class="nave">S-65 Stingray</span><span class="ed">WARBOND</span><span class="oq">entered the store</span><span class="ciclo"><b>26/08</b> → <b>28/09</b> · <span class="dur">33 d</span></span><span class="val"><s>$175</s> → $160 <span class="eco">−$15</span></span><span class="hora">19:15</span></div><div class="dia">Monday · 17/08</div><div class="ev sai"><span class="ic">↓</span><span class="nave">Hermes</span><span class="ed">WARBOND</span><span class="oq">left the store</span><span class="ciclo"><span class="nd">entry not recorded</span></span><span class="val"><span class="vazio"><s>$205</s></span></span><span class="hora">20:15</span></div><div class="ev sai"><span class="ic">↓</span><span class="nave">MOLE</span><span class="ed">WARBOND</span><span class="oq">left the store</span><span class="ciclo"><span class="nd">entry not recorded</span></span><span class="val"><span class="vazio"><s>$295</s></span></span><span class="hora">20:15</span></div><div class="dia">Wednesday · 12/08</div><div class="ev sai"><span class="ic">↓</span><span class="nave">Cutlass Black</span><span class="ed">WARBOND</span><span class="oq">left the store</span><span class="ciclo"><span class="nd">entry not recorded</span></span><span class="val"><span class="vazio"><s>$100</s></span></span><span class="hora">20:15</span></div><div class="ev sai"><span class="ic">↓</span><span class="nave">Prospector</span><span class="ed">WARBOND</span><span class="oq">left the store</span><span class="ciclo"><span class="nd">entry not recorded</span></span><span class="val"><span class="vazio"><s>$145</s></span></span><span class="hora">20:15</span></div></div></div>
+  <div class="hexp">
+    <h2>What this page shows</h2>
+    <p>RSI changes the upgrade store without notice: a ship enters as a cheaper <b>Warbond edition</b> for a few days and then disappears. STANTON BEACON sweeps the store <b>every hour</b> and records what changed — this page is that record.</p>
+    <div class="g">
+      <div class="ent"><div class="t">↑ Entered</div><p>RSI started selling the ship as Warbond. That is when the upgrade gets cheaper.</p></div>
+      <div class="sai"><div class="t">↓ Left</div><p>The deal ended. Anyone who already bought the CCU loses nothing — it just cannot be bought at that price anymore.</p></div>
+      <div class="prc"><div class="t">⇄ Price changed</div><p>The same deal is still in the store, at a different value.</p></div>
+    </div>
+    <p>Recording started on <b>4 August 2026</b>. Deals already in the store before that show <b>no entry date</b> — the data does not exist.</p>
+  </div>
+  <a class="hvolta" href="/en/upgrade">← Back to the calculator</a>
+</section>
+</main>
+<footer>
+  
+  <div>Data: UEX community — <a href="https://uexcorp.space" rel="noopener">Powered by UEX</a> · fan project, unaffiliated with CIG.</div>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,774 @@
+[
+  {
+    "id": "orison-siege",
+    "title": "围攻奥里森",
+    "category": "dungeon",
+    "version": "4.10",
+    "summary": "常驻实例化副本的地图与目标流程，按图集页序查阅。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/guides",
+    "article_url": "https://www.bilibili.com/opus/1237547074961014793",
+    "license_url": "https://www.kitsuneint.com/guides",
+    "checked_at": "2026-10-24",
+    "published_ts": 1786977282,
+    "images": [
+      {
+        "src": "/guides/orison-siege-01.webp",
+        "preview": "/guides/orison-siege-01-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/5f161516bbd17ae4b08e3bc6294c8dbb3461580127734560.jpg",
+        "page": 1
+      },
+      {
+        "src": "/guides/orison-siege-02.webp",
+        "preview": "/guides/orison-siege-02-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/9da97932e9d0258e3a7d5644ef831f9d3461580127734560.jpg",
+        "page": 2
+      },
+      {
+        "src": "/guides/orison-siege-03.webp",
+        "preview": "/guides/orison-siege-03-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/c3719a11f3828ac88b093a9ff38d2f2c3461580127734560.jpg",
+        "page": 3
+      },
+      {
+        "src": "/guides/orison-siege-04.webp",
+        "preview": "/guides/orison-siege-04-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/59dfa9e15bf7f335290d31a7d980fed53461580127734560.jpg",
+        "page": 4
+      },
+      {
+        "src": "/guides/orison-siege-05.webp",
+        "preview": "/guides/orison-siege-05-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/ad1de32d2179f48dc4a480f41d8ebe1d3461580127734560.jpg",
+        "page": 5
+      }
+    ],
+    "tags": [
+      "围攻奥里森",
+      "dungeon"
+    ],
+    "local_url": "/guides?guide=orison-siege",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "banu-checklist",
+    "title": "巴努物资清单",
+    "category": "mission",
+    "version": "4.10.2",
+    "summary": "按清单核对交易物资，具体要求以该次任务界面为准。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/guides",
+    "article_url": "https://qr10.cn/CJ5wtZ",
+    "license_url": "https://www.kitsuneint.com/guides",
+    "checked_at": "2026-10-24",
+    "published_ts": null,
+    "images": [
+      {
+        "src": "/guides/banu-checklist-01.webp",
+        "preview": "/guides/banu-checklist-01-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://static.wixstatic.com/media/661e53_ea886a3c9cad4794b130312353e1ac71~mv2.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "巴努物资清单",
+      "mission"
+    ],
+    "local_url": "/guides?guide=banu-checklist",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "tactical-strike",
+    "title": "战术打击群",
+    "category": "mission",
+    "version": "4.8",
+    "summary": "任务路径与目标图解，保留来源版本用于对照。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/guides",
+    "article_url": "https://www.bilibili.com/opus/1202136800428032008",
+    "license_url": "https://www.kitsuneint.com/guides",
+    "checked_at": "2026-10-24",
+    "published_ts": 1778732685,
+    "images": [
+      {
+        "src": "/guides/tactical-strike-01.webp",
+        "preview": "/guides/tactical-strike-01-preview.webp",
+        "width": 4996,
+        "height": 3514,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/488b3c10a1270fd17ac734e0e3bcd45a3461580127734560.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "战术打击群",
+      "mission"
+    ],
+    "local_url": "/guides?guide=tactical-strike",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "rockbreaker",
+    "title": "碎石者",
+    "category": "dungeon",
+    "version": "来源未标注",
+    "summary": "区域布局与流程图解，适合进入前查看路线。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/guides",
+    "article_url": "https://www.bilibili.com/opus/1182830059147231254",
+    "license_url": "https://www.kitsuneint.com/guides",
+    "checked_at": "2026-10-24",
+    "published_ts": 1774237484,
+    "images": [
+      {
+        "src": "/guides/rockbreaker-01.webp",
+        "preview": "/guides/rockbreaker-01-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/602b4be075859bdd12cf46d67c5b20783461580127734560.jpg",
+        "page": 1
+      },
+      {
+        "src": "/guides/rockbreaker-02.webp",
+        "preview": "/guides/rockbreaker-02-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/0e3c34102c6b6ea75431f563288266da3461580127734560.jpg",
+        "page": 2
+      },
+      {
+        "src": "/guides/rockbreaker-03.webp",
+        "preview": "/guides/rockbreaker-03-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/930bfe0bdd9112a0f1524fbd40c12ff73461580127734560.jpg",
+        "page": 3
+      },
+      {
+        "src": "/guides/rockbreaker-04.webp",
+        "preview": "/guides/rockbreaker-04-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/4b61cd93b7f2b2b74f2d52939a44a9f13461580127734560.jpg",
+        "page": 4
+      },
+      {
+        "src": "/guides/rockbreaker-05.webp",
+        "preview": "/guides/rockbreaker-05-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/69f0b33a54f95ecc9fb25e4f9e666a433461580127734560.jpg",
+        "page": 5
+      }
+    ],
+    "tags": [
+      "碎石者",
+      "dungeon"
+    ],
+    "local_url": "/guides?guide=rockbreaker",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "shubin-induction",
+    "title": "舒宾星际入职指南",
+    "category": "mission",
+    "version": "来源未标注",
+    "summary": "任务操作与路线参考，按原作者图解逐步阅读。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/guides",
+    "article_url": "https://www.bilibili.com/opus/1183499550058348548",
+    "license_url": "https://www.kitsuneint.com/guides",
+    "checked_at": "2026-10-24",
+    "published_ts": 1774393362,
+    "images": [
+      {
+        "src": "/guides/shubin-induction-01.webp",
+        "preview": "/guides/shubin-induction-01-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/5c92c1c96dbb1ac6d8c9bb7b10f8b8543461580127734560.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "舒宾星际入职指南",
+      "mission"
+    ],
+    "local_url": "/guides?guide=shubin-induction",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "qv-station",
+    "title": "QV 空间站",
+    "category": "dungeon",
+    "version": "来源未标注",
+    "summary": "空间站地图与推进路线，不将图中战利品视为固定掉落。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/guides",
+    "article_url": "https://www.bilibili.com/opus/1137336047554789384",
+    "license_url": "https://www.kitsuneint.com/guides",
+    "checked_at": "2026-10-24",
+    "published_ts": 1763645084,
+    "images": [
+      {
+        "src": "/guides/qv-station-01.webp",
+        "preview": "/guides/qv-station-01-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/1ef41e503cff200b56ca332f13a3bfff3461580127734560.jpg",
+        "page": 1
+      },
+      {
+        "src": "/guides/qv-station-02.webp",
+        "preview": "/guides/qv-station-02-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/e97009df6ca4393949f87cddc957096f3461580127734560.jpg",
+        "page": 2
+      }
+    ],
+    "tags": [
+      "QV 空间站",
+      "dungeon"
+    ],
+    "local_url": "/guides?guide=qv-station",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "contested-zones",
+    "title": "争夺区",
+    "category": "poi",
+    "version": "来源未标注",
+    "summary": "区域布局与探索路线，结合游戏中的实际环境判断。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/guides",
+    "article_url": "https://www.bilibili.com/opus/1132133871530278916",
+    "license_url": "https://www.kitsuneint.com/guides",
+    "checked_at": "2026-10-24",
+    "published_ts": 1762433858,
+    "images": [
+      {
+        "src": "/guides/contested-zones-01.webp",
+        "preview": "/guides/contested-zones-01-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/162b646bccc128c6496a814d78fe39863461580127734560.jpg",
+        "page": 1
+      },
+      {
+        "src": "/guides/contested-zones-02.webp",
+        "preview": "/guides/contested-zones-02-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/0378d4ec6db7201fe909314ce5fd62e43461580127734560.jpg",
+        "page": 2
+      },
+      {
+        "src": "/guides/contested-zones-03.webp",
+        "preview": "/guides/contested-zones-03-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/810170d26cbe58516251035b17f5c7003461580127734560.jpg",
+        "page": 3
+      },
+      {
+        "src": "/guides/contested-zones-04.webp",
+        "preview": "/guides/contested-zones-04-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/8293fb8bc305cff3638121d41774a0123461580127734560.jpg",
+        "page": 4
+      },
+      {
+        "src": "/guides/contested-zones-05.webp",
+        "preview": "/guides/contested-zones-05-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/d869f9f08bd7246e436ef5f8f2747f5c3461580127734560.jpg",
+        "page": 5
+      },
+      {
+        "src": "/guides/contested-zones-06.webp",
+        "preview": "/guides/contested-zones-06-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/c4c88307420a9a6af347ee2c8e2d72e13461580127734560.jpg",
+        "page": 6
+      },
+      {
+        "src": "/guides/contested-zones-07.webp",
+        "preview": "/guides/contested-zones-07-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/59f77d4764cb299ae268f9f4a9efdfe23461580127734560.jpg",
+        "page": 7
+      }
+    ],
+    "tags": [
+      "争夺区",
+      "poi"
+    ],
+    "local_url": "/guides?guide=contested-zones",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "onyx-facility",
+    "title": "玛瑙设施",
+    "category": "dungeon",
+    "version": "4.3",
+    "summary": "设施地图、区域关系与流程图解。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/guides",
+    "article_url": "https://www.bilibili.com/opus/1125735156252934145",
+    "license_url": "https://www.kitsuneint.com/guides",
+    "checked_at": "2026-10-24",
+    "published_ts": 1760944041,
+    "images": [
+      {
+        "src": "/guides/onyx-facility-01.webp",
+        "preview": "/guides/onyx-facility-01-preview.webp",
+        "width": 7680,
+        "height": 4320,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/7b1ad7735d275efed5c20b2fd5f2de6a3461580127734560.jpg",
+        "page": 1
+      },
+      {
+        "src": "/guides/onyx-facility-02.webp",
+        "preview": "/guides/onyx-facility-02-preview.webp",
+        "width": 7680,
+        "height": 4320,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/9e255e8fdbf24c4d7ea1a6b0293ad3033461580127734560.jpg",
+        "page": 2
+      },
+      {
+        "src": "/guides/onyx-facility-03.webp",
+        "preview": "/guides/onyx-facility-03-preview.webp",
+        "width": 7680,
+        "height": 4320,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/4c42a9129e553833928e02d73113dd203461580127734560.jpg",
+        "page": 3
+      },
+      {
+        "src": "/guides/onyx-facility-04.webp",
+        "preview": "/guides/onyx-facility-04-preview.webp",
+        "width": 7680,
+        "height": 4320,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/2cd0250664144611b427ff41cf59b66b3461580127734560.jpg",
+        "page": 4
+      }
+    ],
+    "tags": [
+      "玛瑙设施",
+      "dungeon"
+    ],
+    "local_url": "/guides?guide=onyx-facility",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "stormbreaker",
+    "title": "风暴突破者",
+    "category": "event",
+    "version": "来源未标注",
+    "summary": "活动路线和流程参考，当前是否开放以游戏内为准。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/guides",
+    "article_url": "https://www.bilibili.com/opus/1079289190890340369",
+    "license_url": "https://www.kitsuneint.com/guides",
+    "checked_at": "2026-10-24",
+    "published_ts": 1750129997,
+    "images": [
+      {
+        "src": "/guides/stormbreaker-01.webp",
+        "preview": "/guides/stormbreaker-01-preview.webp",
+        "width": 7040,
+        "height": 3960,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/cefc28a8821ce50aef429e5778000f3c3461580127734560.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "风暴突破者",
+      "event"
+    ],
+    "local_url": "/guides?guide=stormbreaker",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "calibration-mining",
+    "title": "校准与采矿",
+    "category": "mission",
+    "version": "来源未标注",
+    "summary": "作业流程与地图参考，可与站内矿业资料配合使用。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/guides",
+    "article_url": "https://www.bilibili.com/opus/1077185107878477847",
+    "license_url": "https://www.kitsuneint.com/guides",
+    "checked_at": "2026-10-24",
+    "published_ts": 1749640102,
+    "images": [
+      {
+        "src": "/guides/calibration-mining-01.webp",
+        "preview": "/guides/calibration-mining-01-preview.webp",
+        "width": 6720,
+        "height": 3780,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/9c96ef662e44f1d5cbcd61047b7eddd63461580127734560.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "校准与采矿",
+      "mission"
+    ],
+    "local_url": "/guides?guide=calibration-mining",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "stanton-atlas",
+    "title": "斯坦顿探索图集",
+    "category": "poi",
+    "version": "来源未标注",
+    "summary": "星系地名与区域关系对照，作为兴趣点探索参考。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/wiki",
+    "article_url": "https://www.bilibili.com/opus/1062290848509591552",
+    "license_url": "https://www.kitsuneint.com/wiki",
+    "checked_at": "2026-10-24",
+    "published_ts": 1746172262,
+    "images": [
+      {
+        "src": "/guides/stanton-atlas-01.webp",
+        "preview": "/guides/stanton-atlas-01-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/cb8be38689348c1ee02f196e72f102ff3461580127734560.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "斯坦顿探索图集",
+      "poi"
+    ],
+    "local_url": "/guides?guide=stanton-atlas",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "pyro-atlas",
+    "title": "派罗探索图集",
+    "category": "poi",
+    "version": "来源未标注",
+    "summary": "星系地名与据点关系对照，作为兴趣点探索参考。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/wiki",
+    "article_url": "https://www.bilibili.com/opus/1072388565760999465",
+    "license_url": "https://www.kitsuneint.com/wiki",
+    "checked_at": "2026-10-24",
+    "published_ts": 1748523320,
+    "images": [
+      {
+        "src": "/guides/pyro-atlas-01.webp",
+        "preview": "/guides/pyro-atlas-01-preview.webp",
+        "width": 6400,
+        "height": 3600,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/32859b2b4b4c527d74b407cbb593e32f3461580127734560.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "派罗探索图集",
+      "poi"
+    ],
+    "local_url": "/guides?guide=pyro-atlas",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "odin-preview",
+    "title": "奥丁前瞻图集",
+    "category": "systems",
+    "version": "来源未标注",
+    "summary": "42 中队相关前瞻资料，不作为已实装飞船配置。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/wiki",
+    "article_url": "https://b23.tv/f5hWCE4",
+    "license_url": "https://www.kitsuneint.com/wiki",
+    "checked_at": "2026-10-24",
+    "published_ts": null,
+    "images": [
+      {
+        "src": "/guides/odin-preview-01.webp",
+        "preview": "/guides/odin-preview-01-preview.webp",
+        "width": 7680,
+        "height": 4320,
+        "source_url": "https://static.wixstatic.com/media/661e53_4aaf3add7c7543bd9afa87c51bff88bc~mv2.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "奥丁前瞻图集",
+      "systems"
+    ],
+    "local_url": "/guides?guide=odin-preview",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "vanduul-reference",
+    "title": "范杜尔飞船对比",
+    "category": "systems",
+    "version": "来源未标注",
+    "summary": "原作者的飞船视觉对比资料，与站内船型参数分别查阅。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/wiki",
+    "article_url": "https://www.bilibili.com/opus/1147951007731286034",
+    "license_url": "https://www.kitsuneint.com/wiki",
+    "checked_at": "2026-10-24",
+    "published_ts": 1766116572,
+    "images": [
+      {
+        "src": "/guides/vanduul-reference-01.webp",
+        "preview": "/guides/vanduul-reference-01-preview.webp",
+        "width": 5760,
+        "height": 3240,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/fb59e65d7a7407b240084fff640a54883461580127734560.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "范杜尔飞船对比",
+      "systems"
+    ],
+    "local_url": "/guides?guide=vanduul-reference",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "engineering",
+    "title": "工程玩法图解",
+    "category": "systems",
+    "version": "4.5",
+    "summary": "原作者工程系统图解，功能和数值需对照当前版本。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/news",
+    "article_url": "https://www.bilibili.com/opus/1147881188702027782",
+    "license_url": "https://www.kitsuneint.com/news",
+    "checked_at": "2026-10-24",
+    "published_ts": 1766100316,
+    "images": [
+      {
+        "src": "/guides/engineering-01.webp",
+        "preview": "/guides/engineering-01-preview.webp",
+        "width": 3881,
+        "height": 5187,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/eff43d2239b07f2d93f578047317f9eb3461580127734560.jpg",
+        "page": 1
+      },
+      {
+        "src": "/guides/engineering-02.webp",
+        "preview": "/guides/engineering-02-preview.webp",
+        "width": 3881,
+        "height": 5187,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/b46bc90f6be15ceea2abd62b918a86e33461580127734560.jpg",
+        "page": 2
+      },
+      {
+        "src": "/guides/engineering-03.webp",
+        "preview": "/guides/engineering-03-preview.webp",
+        "width": 3881,
+        "height": 5187,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/ba234696db99ffd57d34b396119457923461580127734560.jpg",
+        "page": 3
+      }
+    ],
+    "tags": [
+      "工程玩法图解",
+      "systems"
+    ],
+    "local_url": "/guides?guide=engineering",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "medical-gameplay",
+    "title": "医疗玩法图解",
+    "category": "systems",
+    "version": "4.3",
+    "summary": "历史版本的医疗系统图解，用于理解玩法与术语。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/news",
+    "article_url": "https://www.bilibili.com/opus/1110618417542463513",
+    "license_url": "https://www.kitsuneint.com/news",
+    "checked_at": "2026-10-24",
+    "published_ts": 1757424401,
+    "images": [
+      {
+        "src": "/guides/medical-gameplay-01.webp",
+        "preview": "/guides/medical-gameplay-01-preview.webp",
+        "width": 3881,
+        "height": 5187,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/73c5e03b1c881d47a1a7236515f4a45e3461580127734560.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "医疗玩法图解",
+      "systems"
+    ],
+    "local_url": "/guides?guide=medical-gameplay",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "onyx-qa",
+    "title": "玛瑙设施问答",
+    "category": "dungeon",
+    "version": "4.3",
+    "summary": "设施相关的来源问答资料，与地图图集关联阅读。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/news",
+    "article_url": "https://www.bilibili.com/opus/1102153264637411336",
+    "license_url": "https://www.kitsuneint.com/news",
+    "checked_at": "2026-10-24",
+    "published_ts": 1755453454,
+    "images": [
+      {
+        "src": "/guides/onyx-qa-01.webp",
+        "preview": "/guides/onyx-qa-01-preview.webp",
+        "width": 2484,
+        "height": 3320,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/f67779b497a80760fc1d71b3c984147b3461580127734560.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "玛瑙设施问答",
+      "dungeon"
+    ],
+    "local_url": "/guides?guide=onyx-qa",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  },
+  {
+    "id": "onyx-instance",
+    "title": "玛瑙副本补充",
+    "category": "dungeon",
+    "version": "4.3",
+    "summary": "副本相关来源资料，作为主图集的补充对照。",
+    "author": "KitsuneTvT / KITSUNE 泛星际报",
+    "source_id": "kitsune",
+    "source_url": "https://www.kitsuneint.com/news",
+    "article_url": "https://www.bilibili.com/opus/1102293276275245090",
+    "license_url": "https://www.kitsuneint.com/news",
+    "checked_at": "2026-10-24",
+    "published_ts": 1755486053,
+    "images": [
+      {
+        "src": "/guides/onyx-instance-01.webp",
+        "preview": "/guides/onyx-instance-01-preview.webp",
+        "width": 2484,
+        "height": 3320,
+        "source_url": "https://i0.hdslb.com/bfs/new_dyn/aa1d8345ab48f0ea4c7419ce32d9b8fb3461580127734560.jpg",
+        "page": 1
+      }
+    ],
+    "tags": [
+      "玛瑙副本补充",
+      "dungeon"
+    ],
+    "local_url": "/guides?guide=onyx-instance",
+    "readme": [
+      "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+      "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+      "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+    ]
+  }
+]

@@ -1,0 +1,126 @@
+{
+  "checked_at": "2026-11-04T14:59:04.835Z",
+  "backup": "work/before-sandbox-model-repair-20261104",
+  "findings": [
+    "None of polaris.glb, idris-m.glb and idris-p.glb existed in staging or live model caches at audit start.",
+    "The server calls sandboxAsset(root,u,res) using its declared signature.",
+    "Catalog model_url values were present but relied on uncached Hugging Face remote models; offline mode returns a dimension-reference 404 when cache is absent."
+  ],
+  "discovery": "https://www.reddit.com/r/starcitizen/comments/1tmimsy/rsi_3d_model_download_links_odin_model_added/",
+  "models": [
+    {
+      "id": "polaris",
+      "source_url": "https://robertsspaceindustries.com/media/l8fs5ivw36mdvr/source/RSI-Polaris.ctm",
+      "source_sha256": "7f03de5a897f4fde4f6385cf89c702cca4107638da55759689e4283333310ce5",
+      "source_bytes": 3968975,
+      "output_file": "public/models/polaris.glb",
+      "output_sha256": "4678bc88fc39fa78aeaf21c5728b5b5df032f2e5c5adb14128dda41e7d7ba401",
+      "output_bytes": 19900652,
+      "triangles": 839714,
+      "normalized_axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted",
+      "validation": {
+        "glb_header": true,
+        "embedded_only": true,
+        "finite_positions": true,
+        "valid_triangle_indices": true,
+        "position_vertices": 409297,
+        "normalized_bounds": [
+          3243.714599609375,
+          1581.989501953125,
+          6262.49462890625
+        ],
+        "offline_route": {
+          "status": 200,
+          "content_type": "model/gltf-binary",
+          "bytes": 19900652,
+          "sha256_match": true
+        }
+      }
+    },
+    {
+      "id": "idris-m",
+      "source_url": "https://media.robertsspaceindustries.com/rui1ecy702hcj/source.ctm",
+      "source_sha256": "32a4c44e32917c7d4aac7165de5649c609a9e1842e69d221c8d5cc80d14ac33c",
+      "source_bytes": 3000534,
+      "output_file": "public/models/idris-m.glb",
+      "output_sha256": "b65687f9a2256d7b09e89352ce12a97359455e9ccbc1b4a75561f0c7e5d8eeb2",
+      "output_bytes": 17807164,
+      "triangles": 707456,
+      "normalized_axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted",
+      "validation": {
+        "glb_header": true,
+        "embedded_only": true,
+        "finite_positions": true,
+        "valid_triangle_indices": true,
+        "position_vertices": 388198,
+        "normalized_bounds": [
+          12665.4912109375,
+          5139.79443359375,
+          23839.853515625
+        ],
+        "offline_route": {
+          "status": 200,
+          "content_type": "model/gltf-binary",
+          "bytes": 17807164,
+          "sha256_match": true
+        }
+      }
+    },
+    {
+      "id": "idris-p",
+      "source_url": "https://media.robertsspaceindustries.com/ld5xf2238sqvb/source.ctm",
+      "source_sha256": "33a500a528cf8e11b49cdd84532fd73882d640516f62a2951dcc7bb497065fd2",
+      "source_bytes": 2911739,
+      "output_file": "public/models/idris-p.glb",
+      "output_sha256": "35200d7de460227679408b606267923877bf5aaca4f1de2d6c32b80b3572fe92",
+      "output_bytes": 17286876,
+      "triangles": 686384,
+      "normalized_axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted",
+      "validation": {
+        "glb_header": true,
+        "embedded_only": true,
+        "finite_positions": true,
+        "valid_triangle_indices": true,
+        "position_vertices": 377055,
+        "normalized_bounds": [
+          12665.62255859375,
+          4525.142822265625,
+          23320.75
+        ],
+        "offline_route": {
+          "status": 200,
+          "content_type": "model/gltf-binary",
+          "bytes": 17286876,
+          "sha256_match": true
+        }
+      }
+    }
+  ],
+  "application_changes": "No application JavaScript or routing changes required: existing root,u,res route serves newly cached exact models. Catalog patch provided separately for root merge.",
+  "browser_validation": {
+    "checked_on": "2026-11-05",
+    "models": [
+      "polaris",
+      "idris-m",
+      "idris-p",
+      "bengal-length"
+    ],
+    "result": "All four exterior meshes rendered, not dimension boxes. After reload, Polaris loaded from persistent browser cache; four entries totaling 78971680 bytes.",
+    "camera": "During a native pointer drag renderScale=0.85; after inertia settled renderQuality=clear and renderScale=1 at this device pixel ratio. No FPS claim or geometry change."
+  }
+}

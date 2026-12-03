@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "checked_date": "2026-10-25",
+  "hero": {
+    "image": "/creators/beacon.webp",
+    "photo_id": 300,
+    "url": "https://lapernum.site/?targetId=300",
+    "author": "Bilibili 拉邦那Lapernum"
+  },
+  "groups": [
+    {
+      "id": "official",
+      "name": "官方发布",
+      "description": "直接查阅开发商的公开影像与项目消息。",
+      "number": "01"
+    },
+    {
+      "id": "news",
+      "name": "星际快讯",
+      "description": "版本消息、社区动态与海外资讯，放在一起交叉了解。",
+      "number": "02"
+    },
+    {
+      "id": "weekly",
+      "name": "开发周刊",
+      "description": "沿着每周的开发足迹，了解内容如何走向实装。",
+      "number": "03"
+    },
+    {
+      "id": "starter",
+      "name": "入门教学",
+      "description": "从第一次起飞开始，逐步熟悉操作与玩法。",
+      "number": "04"
+    },
+    {
+      "id": "ships",
+      "name": "飞船导览",
+      "description": "认识飞船的空间、特点与实际体验。",
+      "number": "05"
+    },
+    {
+      "id": "photography",
+      "name": "摄影影像",
+      "description": "在航行之外，发现镜头与光影的另一种玩法。",
+      "number": "06"
+    },
+    {
+      "id": "lore",
+      "name": "世界观与故事",
+      "description": "了解宇宙历史、人物与叙事背景。",
+      "number": "07"
+    }
+  ],
+  "creators": [
+    {
+      "mid": "27976358",
+      "name": "Anicat",
+      "avatar": "/creators/avatar-27976358.webp",
+      "avatar_source": "https://i2.hdslb.com/bfs/face/09e5e386f026fc8c8018ab436845d40f0af55428.jpg",
+      "home": "https://space.bilibili.com/27976358",
+      "evidence": "https://api.bilibili.com/x/web-interface/card?mid=27976358",
+      "group": "weekly",
+      "position": "寰宇周刊与开发解读",
+      "description": "围绕寰宇周刊、开发动态与版本变化整理内容，适合持续了解游戏开发进展。",
+      "tags": [
+        "寰宇周刊",
+        "开发动态",
+        "版本解读"
+      ],
+      "evidence_url": "https://www.bilibili.com/video/BV1w4pveQELK/",
+      "links": [
+        {
+          "label": "B 站主页",
+          "url": "https://space.bilibili.com/27976358"
+        },
+        {
+          "label": "B 站直播间",
+          "url": "https://live.bilibili.com/953349"
+        }
+      ],
+      "aliases": [],
+      "authorized_updates": true,
+      "permission_note": "用户于2026-10-25确认已取得授权"
+    },
+    {
+      "mid": "3461580127734560",
+      "name": "Kitsune泛星际报",
+      "avatar": "/creators/avatar-3461580127734560.webp",
+      "avatar_source": "https://i2.hdslb.com/bfs/face/828e425bf5c69b0ca28145d1d6a09a0345ae4bd3.jpg",
+      "home": "https://space.bilibili.com/3461580127734560",
+      "evidence": "https://api.bilibili.com/x/web-interface/card?mid=3461580127734560",
+      "group": "news",
+      "position": "版本快讯与社区资讯",
+      "description": "整理版本快讯、路线图与社区消息，也提供玩法图文资料，适合快速了解近期动向。",
+      "tags": [
+        "版本快讯",
+        "路线图",
+        "社区资讯"
+      ],
+      "evidence_url": "https://www.bilibili.com/video/BV1br4EzHEDs/",
+      "links": [
+        {
+          "label": "B 站主页",
+          "url": "https://space.bilibili.com/3461580127734560"
+        },
+        {
+          "label": "图文作品集",
+          "url": "https://www.kitsuneint.com/"
+        }
+      ],
+      "aliases": [
+        "泛星快报",
+        "泛星际报",
+        "KITSUNE"
+      ],
+      "authorized_updates": true,
+      "permission_note": "用户于2026-10-25确认已取得授权"
+    },
+    {
+      "mid": "57234212",
+      "name": "拉邦那Lapernum",
+      "avatar": "/creators/avatar-57234212.webp",
+      "avatar_source": "https://i2.hdslb.com/bfs/face/79f7c9f14b8316e73223caeb40cbd47236d27c00.jpg",
+      "home": "https://space.bilibili.com/57234212",
+      "evidence": "https://api.bilibili.com/x/web-interface/card?mid=57234212",
+      "group": "photography",
+      "position": "游戏摄影与镜头创作",
+      "description": "用摄影作品与镜头教程记录宇宙，适合寻找风景、学习构图和探索游戏内影像表达。",
+      "tags": [
+        "游戏摄影",
+        "镜头教程",
+        "星海风景"
+      ],
+      "evidence_url": "https://lapernum.site/",
+      "links": [
+        {
+          "label": "B 站主页",
+          "url": "https://space.bilibili.com/57234212"
+        },
+        {
+          "label": "影记摄影网站",
+          "url": "https://lapernum.site/"
+        }
+      ],
+      "aliases": [
+        "拉邦纳",
+        "影记",
+        "Lapernum"
+      ],
+      "authorized_updates": true,
+      "permission_note": "用户于2026-10-25确认已取得授权"
+    },
+    {
+      "mid": "15222528",
+      "name": "星际公民熊猫羽",
+      "avatar": "/creators/avatar-15222528.webp",
+      "avatar_source": "https://i0.hdslb.com/bfs/face/814bc0c0683006acc8cc6bec49a7371c70ea684e.jpg",
+      "home": "https://space.bilibili.com/15222528",
+      "evidence": "https://api.bilibili.com/x/web-interface/card?mid=15222528",
+      "group": "starter",
+      "position": "从零起步与玩法教程",
+      "description": "从基础操作、飞行与常见玩法切入，适合刚进入宇宙、希望逐步熟悉系统的玩家。",
+      "tags": [
+        "入门教学",
+        "基础操作",
+        "玩法教程"
+      ],
+      "evidence_url": "https://www.bilibili.com/video/BV1LF411Y7CG/",
+      "links": [
+        {
+          "label": "B 站主页",
+          "url": "https://space.bilibili.com/15222528"
+        }
+      ],
+      "aliases": [],
+      "authorized_updates": true,
+      "permission_note": "用户于2026-10-25确认已取得授权"
+    },
+    {
+      "mid": "340911986",
+      "name": "UniKhan-嘻游-星际公民",
+      "avatar": "/creators/avatar-340911986.webp",
+      "avatar_source": "https://i2.hdslb.com/bfs/face/3d1ef9ba976abc9700bf7924f9a689b5bb8e963c.jpg",
+      "home": "https://space.bilibili.com/340911986",
+      "evidence": "https://api.bilibili.com/x/web-interface/card?mid=340911986",
+      "group": "ships",
+      "position": "飞船介绍与体验",
+      "description": "以飞船介绍与体验为入口，帮助了解船型特点、舱内空间和使用感受。",
+      "tags": [
+        "飞船介绍",
+        "舱内导览",
+        "体验分享"
+      ],
+      "evidence_url": "https://space.bilibili.com/340911986",
+      "links": [
+        {
+          "label": "B 站主页",
+          "url": "https://space.bilibili.com/340911986"
+        }
+      ],
+      "aliases": [],
+      "authorized_updates": true,
+      "permission_note": "用户于2026-10-25确认已取得授权"
+    },
+    {
+      "mid": "3707023877212604",
+      "name": "CIG云帝国游戏",
+      "avatar": "/creators/avatar-3707023877212604.webp",
+      "avatar_source": "https://i2.hdslb.com/bfs/face/8cb327395bb43fa843041fb036d9f987e0d46ebc.jpg",
+      "home": "https://space.bilibili.com/3707023877212604",
+      "evidence": "https://api.bilibili.com/x/web-interface/card?mid=3707023877212604",
+      "evidence_url": "https://www.bilibili.com/video/BV1KPpG6BEW2/",
+      "group": "official",
+      "position": "CIG 官方发布与 42 中队",
+      "description": "开发商在 B 站发布的官方影像与项目消息，可与官网公告交叉核对。",
+      "tags": [
+        "官方发布",
+        "42中队",
+        "Star Citizen"
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "B站主页",
+          "url": "https://space.bilibili.com/3707023877212604"
+        },
+        {
+          "label": "RSI 官网",
+          "url": "https://robertsspaceindustries.com/en/"
+        }
+      ],
+      "official": true,
+      "official_evidence": {
+        "role": 3,
+        "title": "CIG云帝国游戏官方账号",
+        "desc": "",
+        "type": 1
+      },
+      "affiliation": "开发商官方",
+      "authorized_updates": false,
+      "official_video_display": true
+    },
+    {
+      "mid": "356352781",
+      "name": "星际公民神奈川",
+      "avatar": "/creators/avatar-356352781.webp",
+      "avatar_source": "https://i1.hdslb.com/bfs/face/078cedcc8b88cf63f62f7723229474c9a486a766.jpg",
+      "home": "https://space.bilibili.com/356352781",
+      "evidence": "https://api.bilibili.com/x/web-interface/card?mid=356352781",
+      "evidence_url": "https://space.bilibili.com/356352781",
+      "group": "lore",
+      "position": "世界观与背景故事",
+      "description": "从人物、历史与宇宙背景了解星际公民的叙事设定。",
+      "tags": [
+        "世界观",
+        "历史",
+        "故事"
+      ],
+      "aliases": [],
+      "links": [
+        {
+          "label": "B站主页",
+          "url": "https://space.bilibili.com/356352781"
+        }
+      ],
+      "official": false,
+      "official_evidence": null,
+      "affiliation": "玩家创作者",
+      "authorized_updates": true,
+      "permission_note": "用户于2026-10-25确认已取得授权"
+    },
+    {
+      "mid": "442942",
+      "name": "卡扎克斯",
+      "group": "news",
+      "position": "星际小道报与版本情报",
+      "description": "持续整理星际公民测试服、版本变化与开发消息，结合攻略与长文翻译了解近期动向。",
+      "tags": [
+        "版本情报",
+        "测试服",
+        "玩法攻略"
+      ],
+      "aliases": [
+        "星际小道报"
+      ],
+      "home": "https://space.bilibili.com/442942",
+      "avatar": "/creators/avatar-442942.webp",
+      "links": [
+        {
+          "label": "B站主页",
+          "url": "https://space.bilibili.com/442942"
+        }
+      ],
+      "evidence": "https://space.bilibili.com/442942",
+      "eligibility": {
+        "status": "verified",
+        "checked_at": "2026-10-24",
+        "basis": "主页星际小道报合集 288 条，另有星际公民合集 82 条；总视频 440 条。",
+        "minimum_related_videos": 10,
+        "observed_related_collection_count": 288
+      },
+      "avatar_source": "https://i1.hdslb.com/bfs/face/622e4e913b44d1d674b8bdc7b22ecbdbc559c8c8.gif",
+      "authorized_updates": true,
+      "permission_note": "用户于2026-10-25确认已取得授权"
+    }
+  ],
+  "selection_note": "优先收录有明确内容定位的官方与玩家创作者；不设置舰队招募或舰队推广推荐位。",
+  "curation": {
+    "minimum_related_videos": 10,
+    "rule": "新增创作者需核对主页中至少 10 条可确认的星际公民 / 42 中队相关投稿或对应合集；总投稿数不能替代相关投稿数。",
+    "removed": [
+      "3546579820612308",
+      "484612658",
+      "164829885"
+    ],
+    "checked_date": "2026-10-24"
+  }
+}

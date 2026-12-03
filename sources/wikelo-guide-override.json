@@ -1,0 +1,130 @@
+{
+  "id": "banu-checklist",
+  "title": "维克洛兑换与材料清单",
+  "category": "mission",
+  "version": "4.10.2 / 4.10 LIVE",
+  "summary": "按顺序查看六页4.10.2兑换清单与两页4.10 LIVE材料清单，包含前置任务、百货地图、载具兑换和材料获取途径。材料图注明数据采自4.10.0 PTU 12456044，实际要求以当前游戏任务界面为准。",
+  "author": "KitsuneTvT / KITSUNE 泛星际报",
+  "source_id": "kitsune",
+  "source_url": "https://www.kitsuneint.com/guides",
+  "article_url": "https://qr10.cn/CJ5wtZ",
+  "license_url": "https://www.kitsuneint.com/guides",
+  "checked_at": "2026-10-26",
+  "published_ts": null,
+  "images": [
+    {
+      "src": "/guides/wikelo-exchange-01-intro.webp",
+      "preview": "/guides/wikelo-exchange-01-intro-preview.webp",
+      "width": 6400,
+      "height": 3600,
+      "source_url": "https://www.kitsuneint.com/guides",
+      "source_filename": "5c21f59a8f693a339fb67a6501e79c60.jpg",
+      "original_filename": "5c21f59a8f693a339fb67a6501e79c60.jpg",
+      "page": 1,
+      "caption": "兑换清单 01 · 阅前须知与前置任务",
+      "page_version": "4.10.2"
+    },
+    {
+      "src": "/guides/wikelo-exchange-02-map.webp",
+      "preview": "/guides/wikelo-exchange-02-map-preview.webp",
+      "width": 6400,
+      "height": 3600,
+      "source_url": "https://www.kitsuneint.com/guides",
+      "source_filename": "e2304d89a91db97fd2f5208f28be796b.jpg",
+      "original_filename": "e2304d89a91db97fd2f5208f28be796b.jpg",
+      "page": 2,
+      "caption": "兑换清单 02 · 百货地图",
+      "page_version": "4.10.2"
+    },
+    {
+      "src": "/guides/wikelo-exchange-03-ships.webp",
+      "preview": "/guides/wikelo-exchange-03-ships-preview.webp",
+      "width": 6400,
+      "height": 3600,
+      "source_url": "https://www.kitsuneint.com/guides",
+      "source_filename": "006d0ba9fe4a7a4351b674c7b3b636cb.jpg",
+      "original_filename": "006d0ba9fe4a7a4351b674c7b3b636cb.jpg",
+      "page": 3,
+      "caption": "兑换清单 03 · 维克洛载具",
+      "page_version": "4.10.2"
+    },
+    {
+      "src": "/guides/wikelo-exchange-04-large.webp",
+      "preview": "/guides/wikelo-exchange-04-large-preview.webp",
+      "width": 6400,
+      "height": 3600,
+      "source_url": "https://www.kitsuneint.com/guides",
+      "source_filename": "ca48e845167ac54325ae63ca673467ab.jpg",
+      "original_filename": "ca48e845167ac54325ae63ca673467ab.jpg",
+      "page": 4,
+      "caption": "兑换清单 04 · 大型载具与特殊兑换",
+      "page_version": "4.10.2"
+    },
+    {
+      "src": "/guides/wikelo-exchange-05-other.webp",
+      "preview": "/guides/wikelo-exchange-05-other-preview.webp",
+      "width": 6400,
+      "height": 3600,
+      "source_url": "https://www.kitsuneint.com/guides",
+      "source_filename": "dcfe2813108499217b1eb70faafdab13.jpg",
+      "original_filename": "dcfe2813108499217b1eb70faafdab13.jpg",
+      "page": 5,
+      "caption": "兑换清单 05 · 维克洛其他兑换",
+      "page_version": "4.10.2"
+    },
+    {
+      "src": "/guides/wikelo-exchange-06-other.webp",
+      "preview": "/guides/wikelo-exchange-06-other-preview.webp",
+      "width": 6400,
+      "height": 3600,
+      "source_url": "https://www.kitsuneint.com/guides",
+      "source_filename": "54c3a9018c132c276637cfeaf1b6e496.jpg",
+      "original_filename": "54c3a9018c132c276637cfeaf1b6e496.jpg",
+      "page": 6,
+      "caption": "兑换清单 06 · 维克洛其他兑换（续）",
+      "page_version": "4.10.2"
+    },
+    {
+      "src": "/guides/wikelo-material-01.webp",
+      "preview": "/guides/wikelo-material-01-preview.webp",
+      "width": 3105,
+      "height": 4150,
+      "source_url": "https://www.kitsuneint.com/guides",
+      "source_filename": "99ee4822ae482a9118980049ec0c4470.jpg",
+      "original_filename": "99ee4822ae482a9118980049ec0c4470.jpg",
+      "page": 7,
+      "caption": "材料清单 01 · 材料与获取方式",
+      "page_version": "4.10 LIVE",
+      "data_origin": "图内说明：Alpha 4.10.0 PTU 12456044，86个巴努收集任务数据；页标题为4.10 LIVE。"
+    },
+    {
+      "src": "/guides/wikelo-material-02.webp",
+      "preview": "/guides/wikelo-material-02-preview.webp",
+      "width": 3105,
+      "height": 4150,
+      "source_url": "https://www.kitsuneint.com/guides",
+      "source_filename": "44e679cada1572a2084b30a383fd892c.jpg",
+      "original_filename": "44e679cada1572a2084b30a383fd892c.jpg",
+      "page": 8,
+      "caption": "材料清单 02 · 材料与获取方式（续）",
+      "page_version": "4.10 LIVE",
+      "data_origin": "图内说明：Alpha 4.10.0 PTU 12456044，86个巴努收集任务数据；页标题为4.10 LIVE。"
+    }
+  ],
+  "tags": [
+    "维克洛",
+    "巴努",
+    "兑换清单",
+    "材料获取",
+    "任务奖励",
+    "mission"
+  ],
+  "local_url": "/guides?guide=banu-checklist",
+  "readme": [
+    "兑换图集按作者页码01—06排序，材料图集按作者页码01—02排序。",
+    "兑换图标注4.10.2；材料图页标题标注4.10 LIVE，图内说明采集自Alpha 4.10.0 PTU 12456044的86个收集任务。不同版本信息不合并推断。",
+    "保留原图完整分辨率、作者署名和图内说明；页面名称使用“维克洛”，原图中的“巴努”标题保持原样。",
+    "点击攻略图可按原尺寸放大、缩小与滚动阅读，具体兑换条件和材料来源以当前游戏版本为准。"
+  ],
+  "title_en": "Wikelo Exchanges and Materials Checklist"
+}
