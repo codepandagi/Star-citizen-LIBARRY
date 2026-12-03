@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Please wait a moment while we check whether you are human or a bot. You will then be automatically redirected.</title>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+    .wrapper {
+      background: #fff;
+      padding: 30px 20px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 420px;
+    }
+    .wrapper img {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 20px;
+    }
+    .wrapper .text {
+      font-size: 18px;
+      line-height: 1.5;
+      margin-bottom: 30px;
+      color: #333;
+    }
+    .wrapper .contact {
+      font-size: 14px;
+      color: #777;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <img src="https://www.yeggi.com/images/logo-yeggi.gif" alt="Yeggi Logo">
+    <div class="text">
+      Please wait a moment while we check whether you are human or a bot.<br>
+      You will then be automatically redirected.
+    </div>
+    <form id="cf-form" method="POST">
+      <input type="hidden" name="cf-turnstile-response" id="turnstile-token">
+      <div class="cf-turnstile"
+           data-sitekey="0x4AAAAAABCceHa0tOQt1Ayk"
+           data-theme="light"
+           data-size="flexible"
+           data-callback="onTurnstileSuccess"></div>
+    </form>
+    <div class="contact">
+      Problems? 
+	  <p>Reload the page and try again (manually in your browser)!
+	  <p>Contact us at
+	  <span id="mailbox"></span>
+	<script>
+	  (function() {
+		const user = "BOX474799";
+		const domain = "yeggi.com";
+		const at = String.fromCharCode(64); // erzeugt "@"
+
+		const subject = "captcha%20problem";
+		const body = "Dear%20yeggi%20team%2C%20I%20have%20a%20problem.%20I%20can%27t%20access%20your%20site%21%0A%0AIP%3A%20103.151.172.89%0AHostname%3A%20103.151.172.89%0ATime%3A%202026-11-04%2002%3A48%3A08%0AUser-Agent%3A%20Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Microsoft%20Windows%2010.0.26200%3B%20zh-CN%29%20PowerShell%2F7.6.5";
+
+		const email = user + at + domain;
+		const href = `mailto:${email}?subject=${subject}&body=${body}`;
+
+		const link = document.createElement("a");
+		link.href = href;
+		link.textContent = email;
+
+		document.getElementById("mailbox").appendChild(link);
+	  })();
+	</script>
+      
+    </div>
+  </div>
+  <script>
+    function onTurnstileSuccess(token) {
+      document.getElementById("turnstile-token").value = token;
+      document.getElementById("cf-form").submit();
+    }
+  </script>
+  <noscript>
+    <div style="position: fixed; top: 0; left: 0; right: 0; background: #ffdddd; color: #900; padding: 15px; text-align: center; font-size: 16px; font-family: Arial, sans-serif; z-index: 9999;">
+      JavaScript is disabled. Please enable JavaScript to continue.
+    </div>
+  </noscript>
+</body>
+</html>

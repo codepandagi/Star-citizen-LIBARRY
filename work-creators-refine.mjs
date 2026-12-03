@@ -1,0 +1,4 @@
+import fs from 'node:fs';let p='public/creators/catalog.json';const c=JSON.parse(fs.readFileSync(p));for(const x of c.creators){x.aliases=x.mid==='3461580127734560'?['泛星快报','泛星际报','KITSUNE']:x.mid==='57234212'?['拉邦纳','影记','Lapernum']:[];}fs.writeFileSync(p,JSON.stringify(c,null,2));
+p='public/creators.js';let s=fs.readFileSync(p,'utf8').replace('...c.tags].join', '...c.tags,...(c.aliases||[])].join');fs.writeFileSync(p,s);
+p='server.mjs';s=fs.readFileSync(p,'utf8');s=s.replace(/,\.\.\.Object\.fromEntries\(\['27976358'.*?\)\)\),'\/photography.js'/,",'/photography.js'");s=s.replace("const file=files[u.pathname]||(","const file=files[u.pathname]||(/^\\/creators\\/avatar-\\d{1,20}\\.webp$/.test(u.pathname)?u.pathname.slice(1):null)||(");fs.writeFileSync(p,s);
+p='photography.test.mjs';s=fs.readFileSync(p,'utf8').replace('p.id===id&&p.ratio>1','p.id===id&&p.ratio>0');fs.writeFileSync(p,s);

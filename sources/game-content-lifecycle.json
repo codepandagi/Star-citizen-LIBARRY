@@ -1,0 +1,227 @@
+{
+  "entries": [
+    {
+      "key": "01051d26-084e-4b4f-9566-ebd2251db0aa",
+      "title": "银河",
+      "title_en": "Galaxy",
+      "destinations": [
+        "ships"
+      ],
+      "observations": [
+        {
+          "channel": "LIVE",
+          "build": "4.10.3-LIVE.13165946",
+          "identity": "01051d26-084e-4b4f-9566-ebd2251db0aa",
+          "source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+          "checked_at": "2026-11-14",
+          "verified": true
+        }
+      ],
+      "href": "/entry/galaxy-358e75a26c",
+      "note": "已可飞；资料按标准舰体更新。",
+      "note_en": "Flight ready; the entry uses base-hull data."
+    },
+    {
+      "key": "609ce4ca-0f46-44a5-b6d3-2c2f87417126",
+      "title": "解放者",
+      "title_en": "Liberator",
+      "destinations": [
+        "ships"
+      ],
+      "observations": [
+        {
+          "channel": "LIVE",
+          "build": "4.10.3-LIVE.13165946",
+          "identity": "609ce4ca-0f46-44a5-b6d3-2c2f87417126",
+          "source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+          "checked_at": "2026-11-14",
+          "verified": true
+        }
+      ],
+      "href": "/entry/liberator-20c9f67a25",
+      "note": "已可飞；维修、补给和补弹限内部车库。",
+      "note_en": "Flight ready; repair, refuel and rearm are limited to the internal garage."
+    },
+    {
+      "key": "84f56d17-9a02-4c3b-98b9-ac4d3b082078",
+      "title": "斯卡诺夫 步枪",
+      "title_en": "Skarnov Rifle",
+      "destinations": [
+        "items"
+      ],
+      "observations": [
+        {
+          "channel": "LIVE",
+          "build": "4.10.3-LIVE.13165946",
+          "identity": "84f56d17-9a02-4c3b-98b9-ac4d3b082078",
+          "source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+          "checked_at": "2026-11-14",
+          "verified": true
+        }
+      ],
+      "href": "/entry/skarnov-rifle-84f56d179a",
+      "note": "雷击公司的电子步枪。",
+      "note_en": "Electron rifle from Lightning Bolt Co."
+    },
+    {
+      "key": "ce5baed0-3269-495e-b38b-f7af7b3bd9c6",
+      "title": "斯卡诺夫 步枪「掠袭者迷彩」",
+      "title_en": "Skarnov Rifle · Raider Camo",
+      "destinations": [
+        "items"
+      ],
+      "observations": [
+        {
+          "channel": "LIVE",
+          "build": "4.10.3-LIVE.13165946",
+          "identity": "ce5baed0-3269-495e-b38b-f7af7b3bd9c6",
+          "source_url": "https://api.star-citizen.wiki/api/items/ce5baed0-3269-495e-b38b-f7af7b3bd9c6?version=4.10.3-LIVE.13165946",
+          "checked_at": "2026-11-14",
+          "verified": true
+        }
+      ],
+      "href": "/entry/skarnov-raider-camo-rifle-ce5baed032",
+      "note": "正式版数据确认是可制造的独立涂装。",
+      "note_en": "The LIVE data identifies this as a distinct, craftable variant."
+    },
+    {
+      "key": "intersec-vanduul",
+      "title": "InterSec · Nyx 入侵合同",
+      "title_en": "InterSec · Nyx Incursion contracts",
+      "destinations": [
+        "missions",
+        "blueprints"
+      ],
+      "observations": [
+        {
+          "channel": "PTU",
+          "build": "4.10.3-PTU.13160301",
+          "identity": "intersec-vanduul",
+          "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-10-3-ptu-patch-notes-2-1/9222886",
+          "checked_at": "2026-11-14",
+          "verified": true
+        },
+        {
+          "channel": "LIVE",
+          "build": "4.10.3-LIVE.13165946",
+          "identity": "intersec-vanduul",
+          "source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+          "checked_at": "2026-11-14",
+          "verified": true
+        }
+      ],
+      "href": "/updates/release-4-10-3",
+      "note": "奖励包括斯卡诺夫步枪、三种尺寸的 BEHR 激光炮、Tailwind 飞行服、帕拉蒂诺和拱石重甲的蓝图。",
+      "note_en": "Blueprint rewards include the Skarnov Rifle, three sizes of BEHR laser cannon, the Tailwind flight suit, and Palatino and Corbel heavy armour."
+    },
+    {
+      "key": "nyx-i-starchitect",
+      "title": "Nyx I 程序生成地点",
+      "title_en": "Nyx I generated sites",
+      "destinations": [
+        "versions"
+      ],
+      "observations": [
+        {
+          "channel": "PTU",
+          "build": "5.0.0-PTU.13119881",
+          "identity": "nyx-i-starchitect",
+          "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-genesis-qdsm-starchitec/9213778",
+          "checked_at": "2026-11-06",
+          "verified": true,
+          "href": "/updates/alpha-5-0-ptu-13119881",
+          "note": "首轮测试在 Nyx I 布置由 Starchitect 生成的兴趣点。",
+          "note_en": "The first test placed Starchitect-generated points of interest on Nyx I."
+        },
+        {
+          "channel": "PTU",
+          "build": "5.0.0-PTU.13189690",
+          "identity": "nyx-i-starchitect",
+          "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes/9230254",
+          "checked_at": "2026-11-14",
+          "verified": true
+        }
+      ],
+      "href": "/updates/alpha-5-0-ptu-13189690",
+      "note": "测试调整敌人布置、攀爬路线和战利品。",
+      "note_en": "Test changes cover enemy placement, traversal and loot."
+    },
+    {
+      "key": "nyx-i-contract-boards",
+      "title": "Nyx I 本地委托面板",
+      "title_en": "Nyx I local mission boards",
+      "destinations": [
+        "missions",
+        "versions"
+      ],
+      "observations": [
+        {
+          "channel": "PTU",
+          "build": "5.0.0-PTU.13119881",
+          "identity": "nyx-i-contract-boards",
+          "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-genesis-qdsm-starchitec/9213778",
+          "checked_at": "2026-11-06",
+          "verified": true,
+          "href": "/updates/alpha-5-0-ptu-13119881",
+          "note": "首轮测试的委托面板提供距离接取点不同远近的合同。",
+          "note_en": "The first test’s mission boards offer contracts at different distances from the locations where they are accepted."
+        },
+        {
+          "channel": "PTU",
+          "build": "5.0.0-PTU.13189690",
+          "identity": "nyx-i-contract-boards",
+          "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes/9230254",
+          "checked_at": "2026-11-14",
+          "verified": true
+        }
+      ],
+      "href": "/updates/alpha-5-0-ptu-13189690",
+      "note": "测试在委托面板和合约管理器显示合同范围。",
+      "note_en": "The test displays contract scopes on boards and in the Contract Manager."
+    },
+    {
+      "key": "time-to-kill-experiment",
+      "title": "击毁时间（TTK）平衡测试",
+      "title_en": "Time-to-kill (TTK) balance test",
+      "destinations": [
+        "items",
+        "versions"
+      ],
+      "observations": [
+        {
+          "channel": "PTU",
+          "build": "5.0.0-PTU.13189690",
+          "identity": "time-to-kill-experiment",
+          "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes/9230300",
+          "checked_at": "2026-11-14",
+          "verified": true
+        }
+      ],
+      "href": "/updates/alpha-5-0-ptu-13189690",
+      "note": "本轮测试调整；官方说明当前不计划随 5.0 正式版上线。",
+      "note_en": "This is a test adjustment. CIG does not currently plan to ship it with 5.0 LIVE."
+    },
+    {
+      "key": "6ee1ad6f-2c93-48f8-ba75-f6ad83f4f5a4",
+      "title": "斯卡诺夫 · 掠袭者迷彩配方",
+      "title_en": "Skarnov · Raider Camo blueprint",
+      "destinations": [
+        "blueprints",
+        "missions"
+      ],
+      "observations": [
+        {
+          "channel": "LIVE",
+          "build": "4.10.3-LIVE.13165946",
+          "checked_at": "2026-11-14",
+          "verified": true,
+          "identity": "6ee1ad6f-2c93-48f8-ba75-f6ad83f4f5a4",
+          "source_url": "https://api.star-citizen.wiki/api/blueprints/6ee1ad6f-2c93-48f8-ba75-f6ad83f4f5a4?version=4.10.3-LIVE.13165946"
+        }
+      ],
+      "href": "/industry/recipe/recipe-6ee1ad6f-2c93-48f8-ba75-f6ad83f4f5a4",
+      "note": "追击碎刃任务解锁。制造耗时 2 分 30 秒；刚玉 0.04 SCU、铜 0.02 SCU、Sadaryx 1 件。",
+      "note_en": "Unlocked by Target Shattered Blade. Craft time: 2 min 30 sec. Requires 0.04 SCU Corundum, 0.02 SCU Copper and 1 Sadaryx."
+    }
+  ]
+}

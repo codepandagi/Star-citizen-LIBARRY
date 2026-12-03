@@ -1,0 +1,630 @@
+{
+  "checked_at": "2026-10-31T12:00:01.806Z",
+  "scope": "Read-only local audit; no application mutations",
+  "videos": [
+    {
+      "id": "rsi-3895272",
+      "name": "RSI Constellation Mk V Centaurus",
+      "active_src": "/hero-media/rsi-38952721920.mp4",
+      "source_url": "https://media.robertsspaceindustries.com/wx96iv38alexc/mp4_1920.mp4",
+      "source_page": "https://robertsspaceindustries.com/en/comm-link/transmission/21335-RSI-Constellation-Mk-V-Centaurus",
+      "hd_report": {
+        "id": "rsi-3895272",
+        "url": "https://media.robertsspaceindustries.com/wx96iv38alexc/mp4_1920.mp4",
+        "name": "RSI Constellation Mk V Centaurus",
+        "tracks": [
+          [
+            1920,
+            1080
+          ]
+        ],
+        "bytes": 14158929,
+        "src": "/hero-media/rsi-38952721920.mp4"
+      },
+      "local_files": [
+        {
+          "src": "/hero-media/rsi-3895272.mp4",
+          "bytes": 14158929,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/wx96iv38alexc/mp4_1280.mp4"
+        },
+        {
+          "src": "/hero-media/rsi-38952721920.mp4",
+          "bytes": 14158929,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/wx96iv38alexc/mp4_1920.mp4"
+        }
+      ],
+      "candidate_source_urls": {
+        "mp4_1280": "https://media.robertsspaceindustries.com/wx96iv38alexc/mp4_1280.mp4",
+        "mp4_1920": "https://media.robertsspaceindustries.com/wx96iv38alexc/mp4_1920.mp4",
+        "webm_1920": "https://media.robertsspaceindustries.com/wx96iv38alexc/webm_1920.webm"
+      },
+      "remote_checks": [
+        {
+          "variant": "mp4_1280",
+          "url": "https://media.robertsspaceindustries.com/wx96iv38alexc/mp4_1280.mp4",
+          "status": 200,
+          "content_type": "video/mp4",
+          "content_length": 6439005,
+          "checked_at": "2026-10-31T11:57:37.178Z"
+        },
+        {
+          "variant": "webm_1920",
+          "url": "https://media.robertsspaceindustries.com/wx96iv38alexc/webm_1920.webm",
+          "status": 200,
+          "content_type": "video/webm",
+          "content_length": 12365588,
+          "checked_at": "2026-10-31T11:57:38.117Z"
+        }
+      ],
+      "downloaded_variants": [
+        {
+          "src": "/hero-media/rsi-3895272-1280.mp4",
+          "source_url": "https://media.robertsspaceindustries.com/wx96iv38alexc/mp4_1280.mp4",
+          "type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "bytes": 6439005,
+          "sha256": "e70ce0f4579b86bd3afebabdd020317e0d271d601f715388c3bc001d9ca61081",
+          "tracks": [
+            {
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:45.873Z"
+        },
+        {
+          "src": "/hero-media/rsi-3895272-1920.webm",
+          "source_url": "https://media.robertsspaceindustries.com/wx96iv38alexc/webm_1920.webm",
+          "type": "video/webm",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 12365588,
+          "sha256": "550a3027920550d1018eca2de06517e4cfc1a730b6914dbc00dfed159d6e99d3",
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:47.328Z"
+        }
+      ]
+    },
+    {
+      "id": "rsi-3893732",
+      "name": "Runic Store Bundle",
+      "active_src": "/hero-media/rsi-38937321920.mp4",
+      "source_url": "https://media.robertsspaceindustries.com/l5dxhevtkt934/mp4_1920.mp4",
+      "source_page": "https://robertsspaceindustries.com/en/comm-link/transmission/20943-Monthly-Store-Bundle-2026",
+      "hd_report": {
+        "id": "rsi-3893732",
+        "url": "https://media.robertsspaceindustries.com/l5dxhevtkt934/mp4_1920.mp4",
+        "name": "Runic Store Bundle",
+        "tracks": [
+          [
+            1920,
+            1080
+          ]
+        ],
+        "bytes": 25261379,
+        "src": "/hero-media/rsi-38937321920.mp4"
+      },
+      "local_files": [
+        {
+          "src": "/hero-media/rsi-3893732.mp4",
+          "bytes": 25261379,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/l5dxhevtkt934/mp4_1280.mp4"
+        },
+        {
+          "src": "/hero-media/rsi-38937321920.mp4",
+          "bytes": 25261379,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/l5dxhevtkt934/mp4_1920.mp4"
+        }
+      ],
+      "candidate_source_urls": {
+        "mp4_1280": "https://media.robertsspaceindustries.com/l5dxhevtkt934/mp4_1280.mp4",
+        "mp4_1920": "https://media.robertsspaceindustries.com/l5dxhevtkt934/mp4_1920.mp4",
+        "webm_1920": "https://media.robertsspaceindustries.com/l5dxhevtkt934/webm_1920.webm"
+      },
+      "remote_checks": [
+        {
+          "variant": "mp4_1280",
+          "url": "https://media.robertsspaceindustries.com/l5dxhevtkt934/mp4_1280.mp4",
+          "status": 200,
+          "content_type": "video/mp4",
+          "content_length": 12311026,
+          "checked_at": "2026-10-31T11:57:37.007Z"
+        },
+        {
+          "variant": "webm_1920",
+          "url": "https://media.robertsspaceindustries.com/l5dxhevtkt934/webm_1920.webm",
+          "status": 200,
+          "content_type": "video/webm",
+          "content_length": 22166132,
+          "checked_at": "2026-10-31T11:57:37.731Z"
+        }
+      ],
+      "downloaded_variants": [
+        {
+          "src": "/hero-media/rsi-3893732-1280.mp4",
+          "source_url": "https://media.robertsspaceindustries.com/l5dxhevtkt934/mp4_1280.mp4",
+          "type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "bytes": 12311026,
+          "sha256": "5a41ed7ecdb76ae5d49c9c32513525f37ada3bd7c4998365ac631c26487e30f0",
+          "tracks": [
+            {
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:47.349Z"
+        },
+        {
+          "src": "/hero-media/rsi-3893732-1920.webm",
+          "source_url": "https://media.robertsspaceindustries.com/l5dxhevtkt934/webm_1920.webm",
+          "type": "video/webm",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 22166132,
+          "sha256": "cccf4571ea20c6b95e77a3ed1caa736436eb3a7ef64198495824275553e28a1b",
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:53.030Z"
+        }
+      ]
+    },
+    {
+      "id": "rsi-3891257",
+      "name": "RSI Discovery Month",
+      "active_src": "/hero-media/rsi-38912571920.mp4",
+      "source_url": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/mp4_1920.mp4",
+      "source_page": "https://robertsspaceindustries.com/en/comm-link/transmission/21334-Alpha-4102-RSI-Discovery-Month",
+      "hd_report": {
+        "id": "rsi-3891257",
+        "url": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/mp4_1920.mp4",
+        "name": "RSI Discovery Month",
+        "tracks": [
+          [
+            1920,
+            1080
+          ]
+        ],
+        "bytes": 25926183,
+        "src": "/hero-media/rsi-38912571920.mp4"
+      },
+      "local_files": [
+        {
+          "src": "/hero-media/rsi-3891257.mp4",
+          "bytes": 11552941,
+          "tracks": [
+            {
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/mp4_1280.mp4"
+        },
+        {
+          "src": "/hero-media/rsi-38912571920.mp4",
+          "bytes": 25926183,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/mp4_1920.mp4"
+        }
+      ],
+      "candidate_source_urls": {
+        "mp4_1280": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/mp4_1280.mp4",
+        "mp4_1920": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/mp4_1920.mp4",
+        "webm_1920": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/webm_1920.webm"
+      },
+      "remote_checks": [
+        {
+          "variant": "mp4_1280",
+          "url": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/mp4_1280.mp4",
+          "status": 200,
+          "content_type": "video/mp4",
+          "content_length": 11552941,
+          "checked_at": "2026-10-31T11:57:36.862Z"
+        },
+        {
+          "variant": "webm_1920",
+          "url": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/webm_1920.webm",
+          "status": 200,
+          "content_type": "video/webm",
+          "content_length": 9096538,
+          "checked_at": "2026-10-31T11:57:37.617Z"
+        }
+      ],
+      "downloaded_variants": [
+        {
+          "src": "/hero-media/rsi-3891257-1280.mp4",
+          "source_url": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/mp4_1280.mp4",
+          "type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "bytes": 11552941,
+          "sha256": "0168c6adfc4540380a3eebd4c7b2d6f03b83a9c78d7e7a128fb857ba9b7128b6",
+          "tracks": [
+            {
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:49.379Z"
+        },
+        {
+          "src": "/hero-media/rsi-3891257-1920.webm",
+          "source_url": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/webm_1920.webm",
+          "type": "video/webm",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 9096538,
+          "sha256": "9ea7934b2ec512be79868c24856a0c9e3ed7a298ccafef2312eec1ed9e9ecd7a",
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:50.736Z"
+        }
+      ]
+    },
+    {
+      "id": "rsi-3891267",
+      "name": "RSI Constellation Mk IV Celebration",
+      "active_src": "/hero-media/rsi-38912671920.mp4",
+      "source_url": "https://media.robertsspaceindustries.com/oy8enyvm899eo/mp4_1920.mp4",
+      "source_page": "https://robertsspaceindustries.com/en/comm-link/transmission/21336-RSI-Constellation-Mk-IV-Celebration",
+      "hd_report": {
+        "id": "rsi-3891267",
+        "url": "https://media.robertsspaceindustries.com/oy8enyvm899eo/mp4_1920.mp4",
+        "name": "RSI Constellation Mk IV Celebration",
+        "tracks": [
+          [
+            1920,
+            1080
+          ]
+        ],
+        "bytes": 24931030,
+        "src": "/hero-media/rsi-38912671920.mp4"
+      },
+      "local_files": [
+        {
+          "src": "/hero-media/rsi-3891267.mp4",
+          "bytes": 24931030,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/oy8enyvm899eo/mp4_1280.mp4"
+        },
+        {
+          "src": "/hero-media/rsi-38912671920.mp4",
+          "bytes": 24931030,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/oy8enyvm899eo/mp4_1920.mp4"
+        }
+      ],
+      "candidate_source_urls": {
+        "mp4_1280": "https://media.robertsspaceindustries.com/oy8enyvm899eo/mp4_1280.mp4",
+        "mp4_1920": "https://media.robertsspaceindustries.com/oy8enyvm899eo/mp4_1920.mp4",
+        "webm_1920": "https://media.robertsspaceindustries.com/oy8enyvm899eo/webm_1920.webm"
+      },
+      "remote_checks": [
+        {
+          "variant": "mp4_1280",
+          "url": "https://media.robertsspaceindustries.com/oy8enyvm899eo/mp4_1280.mp4",
+          "status": 200,
+          "content_type": "video/mp4",
+          "content_length": 12094831,
+          "checked_at": "2026-10-31T11:57:46.222Z"
+        },
+        {
+          "variant": "webm_1920",
+          "url": "https://media.robertsspaceindustries.com/oy8enyvm899eo/webm_1920.webm",
+          "status": 200,
+          "content_type": "video/webm",
+          "content_length": 8750899,
+          "checked_at": "2026-10-31T11:57:46.955Z"
+        }
+      ],
+      "downloaded_variants": [
+        {
+          "src": "/hero-media/rsi-3891267-1280.mp4",
+          "source_url": "https://media.robertsspaceindustries.com/oy8enyvm899eo/mp4_1280.mp4",
+          "type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "bytes": 12094831,
+          "sha256": "183693555ab5002a41c6174ae0dd0b549dad1993bf63c2602d634238a7e3f260",
+          "tracks": [
+            {
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:50.065Z"
+        },
+        {
+          "src": "/hero-media/rsi-3891267-1920.webm",
+          "source_url": "https://media.robertsspaceindustries.com/oy8enyvm899eo/webm_1920.webm",
+          "type": "video/webm",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 8750899,
+          "sha256": "803c7ac0b24c5abf4efc479b326110044a69cff1435f43610c9b56b5549ff1fc",
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:50.632Z"
+        }
+      ]
+    },
+    {
+      "id": "rsi-3872120",
+      "name": "Alpha 4.10: Siege of Orison",
+      "active_src": "/hero-media/rsi-38721201920.mp4",
+      "source_url": "https://media.robertsspaceindustries.com/5enjla0ebn3js/mp4_1920.mp4",
+      "source_page": "https://robertsspaceindustries.com/en/comm-link/transmission/21242-Alpha-410-Siege-Of-Orison",
+      "hd_report": {
+        "id": "rsi-3872120",
+        "url": "https://media.robertsspaceindustries.com/5enjla0ebn3js/mp4_1920.mp4",
+        "name": "Alpha 4.10: Siege of Orison",
+        "tracks": [
+          [
+            1920,
+            1080
+          ]
+        ],
+        "bytes": 18432447,
+        "src": "/hero-media/rsi-38721201920.mp4"
+      },
+      "local_files": [
+        {
+          "src": "/hero-media/rsi-3872120.mp4",
+          "bytes": 18432447,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/5enjla0ebn3js/mp4_1280.mp4"
+        },
+        {
+          "src": "/hero-media/rsi-38721201920.mp4",
+          "bytes": 18432447,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/5enjla0ebn3js/mp4_1920.mp4"
+        }
+      ],
+      "candidate_source_urls": {
+        "mp4_1280": "https://media.robertsspaceindustries.com/5enjla0ebn3js/mp4_1280.mp4",
+        "mp4_1920": "https://media.robertsspaceindustries.com/5enjla0ebn3js/mp4_1920.mp4",
+        "webm_1920": "https://media.robertsspaceindustries.com/5enjla0ebn3js/webm_1920.webm"
+      },
+      "remote_checks": [
+        {
+          "variant": "mp4_1280",
+          "url": "https://media.robertsspaceindustries.com/5enjla0ebn3js/mp4_1280.mp4",
+          "status": 200,
+          "content_type": "video/mp4",
+          "content_length": 9454336,
+          "checked_at": "2026-10-31T11:57:37.002Z"
+        },
+        {
+          "variant": "webm_1920",
+          "url": "https://media.robertsspaceindustries.com/5enjla0ebn3js/webm_1920.webm",
+          "error": "fetch failed",
+          "checked_at": "2026-10-31T11:57:47.270Z"
+        }
+      ],
+      "downloaded_variants": [
+        {
+          "src": "/hero-media/rsi-3872120-1920.webm",
+          "source_url": "https://media.robertsspaceindustries.com/5enjla0ebn3js/webm_1920.webm",
+          "type": "video/webm",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 6524777,
+          "sha256": "e94f016311f725c9f5e572b9d4085bb10fdc85f0dc91cbea5a96b82931cca94e",
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:52.147Z"
+        },
+        {
+          "src": "/hero-media/rsi-3872120-1280.mp4",
+          "source_url": "https://media.robertsspaceindustries.com/5enjla0ebn3js/mp4_1280.mp4",
+          "type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "bytes": 9454336,
+          "sha256": "d1479722f594d2275d397d077a015175b7fba462024755bfef23664328586365",
+          "tracks": [
+            {
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:54.916Z"
+        }
+      ]
+    },
+    {
+      "id": "rsi-3899203",
+      "name": "Day of the Vara 2956",
+      "active_src": "/hero-media/rsi-38992031920.mp4",
+      "source_url": "https://media.robertsspaceindustries.com/fqahewf3l5px8/mp4_1920.mp4",
+      "source_page": "https://robertsspaceindustries.com/comm-link/transmission/21337-Day-Of-The-Vara-2956",
+      "hd_report": {
+        "id": "rsi-3899203",
+        "url": "https://media.robertsspaceindustries.com/fqahewf3l5px8/mp4_1920.mp4",
+        "name": "Day of the Vara 2956",
+        "tracks": [
+          [
+            1920,
+            1080
+          ]
+        ],
+        "bytes": 32219003,
+        "src": "/hero-media/rsi-38992031920.mp4"
+      },
+      "local_files": [
+        {
+          "src": "/hero-media/rsi-3899203.mp4",
+          "bytes": 32219003,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/fqahewf3l5px8/mp4_1280.mp4"
+        },
+        {
+          "src": "/hero-media/rsi-38992031920.mp4",
+          "bytes": 32219003,
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "registered_source": "https://media.robertsspaceindustries.com/fqahewf3l5px8/mp4_1920.mp4"
+        }
+      ],
+      "candidate_source_urls": {
+        "mp4_1280": "https://media.robertsspaceindustries.com/fqahewf3l5px8/mp4_1280.mp4",
+        "mp4_1920": "https://media.robertsspaceindustries.com/fqahewf3l5px8/mp4_1920.mp4",
+        "webm_1920": "https://media.robertsspaceindustries.com/fqahewf3l5px8/webm_1920.webm"
+      },
+      "remote_checks": [
+        {
+          "variant": "mp4_1280",
+          "url": "https://media.robertsspaceindustries.com/fqahewf3l5px8/mp4_1280.mp4",
+          "status": 200,
+          "content_type": "video/mp4",
+          "content_length": 14430122,
+          "checked_at": "2026-10-31T11:57:36.890Z"
+        },
+        {
+          "variant": "webm_1920",
+          "url": "https://media.robertsspaceindustries.com/fqahewf3l5px8/webm_1920.webm",
+          "status": 200,
+          "content_type": "video/webm",
+          "content_length": 24049559,
+          "checked_at": "2026-10-31T11:57:37.608Z"
+        }
+      ],
+      "downloaded_variants": [
+        {
+          "src": "/hero-media/rsi-3899203-1920.webm",
+          "source_url": "https://media.robertsspaceindustries.com/fqahewf3l5px8/webm_1920.webm",
+          "type": "video/webm",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 24049559,
+          "sha256": "b2e30baa3e91b2cd33543a4024b618344c117a02e6bf6cbd81941e205bfc6f62",
+          "tracks": [
+            {
+              "width": 1920,
+              "height": 1080
+            }
+          ],
+          "verified_at": "2026-10-31T11:59:59.356Z"
+        },
+        {
+          "src": "/hero-media/rsi-3899203-1280.mp4",
+          "source_url": "https://media.robertsspaceindustries.com/fqahewf3l5px8/mp4_1280.mp4",
+          "type": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "bytes": 14430122,
+          "sha256": "8d3d4103f495ef9a0aa05a617299ff8d49d3538edae1bfe4abffabdaee65b904",
+          "tracks": [
+            {
+              "width": 1280,
+              "height": 720
+            }
+          ],
+          "verified_at": "2026-10-31T12:00:01.805Z"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "All six active *1920.mp4 local files contain 1920x1080 tkhd tracks.",
+    "Only rsi-3891257.mp4 old filename is a genuine 1280x720 local asset. Other five legacy filenames now contain 1920x1080 despite old assets.source_url labels.",
+    "No local webm files exist. Remote HEAD checks establish availability and content-type only, not native video dimensions or successful full decoding.",
+    "Do not fabricate local variants or label old filenames as 1280 solely by their recorded source URL."
+  ],
+  "asset_files": [
+    "public/hero-media/rsi-3895272-1280.mp4",
+    "public/hero-media/rsi-3895272-1920.webm",
+    "public/hero-media/rsi-3893732-1280.mp4",
+    "public/hero-media/rsi-3893732-1920.webm",
+    "public/hero-media/rsi-3891257-1280.mp4",
+    "public/hero-media/rsi-3891257-1920.webm",
+    "public/hero-media/rsi-3891267-1280.mp4",
+    "public/hero-media/rsi-3891267-1920.webm",
+    "public/hero-media/rsi-3872120-1920.webm",
+    "public/hero-media/rsi-3872120-1280.mp4",
+    "public/hero-media/rsi-3899203-1920.webm",
+    "public/hero-media/rsi-3899203-1280.mp4"
+  ]
+}

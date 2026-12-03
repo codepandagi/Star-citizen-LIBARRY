@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+    
+  
+
+
+
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="script-src &#039;self&#039; &#039;unsafe-eval&#039; &#039;nonce-t5E3eDtAxe0HOSqwMGJILQ==&#039; &#039;strict-dynamic&#039; https://cdnjs.cloudflare.com https://*.gstatic.com https://*.googletagmanager.com https://*.stripe.com https://*.adyen.com https://*.paypal.com https://*.payments-amazon.com https://*.recaptcha.net https://consentcdn.cookiebot.com https://analytics.tiktok.com https://connect.facebook.net" />
+<script nonce="t5E3eDtAxe0HOSqwMGJILQ==">
+  (function () {
+    // Read the nonce off this element rather than embedding it as a string literal: a literal
+    // stays legible in script.textContent and is never blanked by anything. The .nonce IDL
+    // property keeps the value after the browser blanks the content attribute; the attribute
+    // fallback covers the browsers that predate .nonce, which are also the ones that never
+    // blank it.
+    const thisScript = document.currentScript;
+    const nonce = (thisScript && (thisScript.nonce || thisScript.getAttribute('nonce'))) || '';
+    if (!nonce || document.__pciNoncePatched) {
+      return;
+    }
+    document.__pciNoncePatched = true;
+
+    const originalCreateElement = document.createElement;
+
+    document.createElement = function (tagName) {
+      // apply(..., arguments) so the ElementCreationOptions bag survives.
+      const element = originalCreateElement.apply(this, arguments);
+      if (String(tagName).toLowerCase() === 'script') {
+        element.setAttribute('nonce', nonce);
+      }
+      return element;
+    };
+  })();
+</script>
+        
+    <script
+    id="TagManager"
+    data-app-name="rsi-heap"
+    nonce="t5E3eDtAxe0HOSqwMGJILQ=="
+    data-app-version="9.593.0"
+    data-category="store"
+    data-sub-category="store-ship-detail"
+    src="/tag-manager/script.js"
+    data-cookieconsent="statistics"
+    type="text/plain"
+    async></script>
+    <script
+  id="ThirdPartyAnalyticsSetup"
+  tiktok-pixel="D1JGC4RC77U853IT8DAG"
+  meta-pixel="1290372492660922"
+   nonce="t5E3eDtAxe0HOSqwMGJILQ=="  data-cookieconsent="marketing"
+  type="text/plain"
+  src="https://cdn.robertsspaceindustries.com/static/platform/js/third-party-analytics.js">
+  async
+</script>    <script type="text/javascript" nonce="t5E3eDtAxe0HOSqwMGJILQ==">
+  window.__RSI_STORE_V2__ = {"enabled":false,"widgets":{}};
+  (function() {
+    var config = window.__RSI_STORE_V2__;
+    if (!config || !config.enabled) return;
+
+    var legacyRSIStore = null;
+    var shim = {
+      apps: {
+        StoreWidget: {
+          initialize: function() {
+            var elements = document.querySelectorAll('rsi-store-component:not(.rendered)');
+            var hasUnmigrated = false;
+            var migratedCount = 0;
+            elements.forEach(function(el) {
+              var name = el.getAttribute('name') || el.tagName.toLowerCase();
+              var componentName = config.widgets[name];
+              if (componentName) {
+                el.setAttribute('data-rsi-component', componentName);
+                el.setAttribute('data-rsi-component-props', JSON.stringify(convertDataAttributes(el)));
+                el.classList.add('rendered');
+                migratedCount++;
+              } else {
+                hasUnmigrated = true;
+              }
+            });
+            if (migratedCount > 0) {
+              document.dispatchEvent(new CustomEvent('plt-client.hydrate'));
+            }
+            if (hasUnmigrated && legacyRSIStore && legacyRSIStore.apps && legacyRSIStore.apps.StoreWidget) {
+              legacyRSIStore.apps.StoreWidget.initialize();
+            }
+          }
+        },
+        ShipUpgradesApp: {
+          open: function() {
+            if (legacyRSIStore && legacyRSIStore.apps && legacyRSIStore.apps.ShipUpgradesApp) {
+              return legacyRSIStore.apps.ShipUpgradesApp.open.apply(null, arguments);
+            }
+          }
+        }
+      },
+      widgets: new Proxy({}, {
+        get: function(target, prop) {
+          return {
+            onReady: function(cb) {
+              if (legacyRSIStore && legacyRSIStore.widgets && legacyRSIStore.widgets[prop]) {
+                legacyRSIStore.widgets[prop].onReady(cb);
+              }
+            }
+          };
+        }
+      }),
+      load: function() {
+        return Promise.resolve({ default: shim.apps });
+      }
+    };
+
+    function convertDataAttributes(el) {
+      var props = {};
+      Array.prototype.forEach.call(el.attributes, function(attr) {
+        if (attr.name === 'name' || attr.name === 'class' || attr.name === 'data-rsi-component' || attr.name === 'data-rsi-component-props') return;
+        var value = attr.value;
+        if (value && value.indexOf('json://') === 0) {
+          try { value = JSON.parse(decodeURIComponent(value.substring(7))); } catch(e) {}
+        }
+        props[attr.name] = value;
+      });
+      return props;
+    }
+
+    // Capture relies on store.js reassigning window.RSIStore wholesale; a refactor that
+    // mutates the existing object instead would never trigger this setter.
+    Object.defineProperty(window, 'RSIStore', {
+      configurable: true,
+      get: function() { return shim; },
+      set: function(val) { legacyRSIStore = val; }
+    });
+  })();
+</script>
+    <script type="text/javascript" nonce="t5E3eDtAxe0HOSqwMGJILQ==" >
+    window.cookieBotEnabled = true;
+  </script>
+  <script
+    type="text/javascript"
+    id="Cookiebot"
+    src="https://consent.cookiebot.com/uc.js"
+    data-cbid="a687ee30-df65-45a0-9d22-90de6c1bb964"
+    data-georegions="{'region':'US-06,US-51,AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SL,ES,SE','cbid':'a687ee30-df65-45a0-9d22-90de6c1bb964'}"
+    async    nonce="t5E3eDtAxe0HOSqwMGJILQ=="   ></script>
+  <script id="CookieConsent" src="/cookie-consent/script.js?async=1" type="text/javascript"  nonce="t5E3eDtAxe0HOSqwMGJILQ==" ></script>
+  <style>#CybotCookiebotDialogPoweredbyCybot { display: none; visibility: hidden; }</style>
+        <title>Odin - Anvil Aerospace | Star Citizen Store</title>
+
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+    <meta name="description" content="Centuries of conflict, innovation, and sacrifice have led to Anvil’s most ambitious undertaking yet. An entirely new classification of combat vessel, the…">
+
+    
+    <meta property="og:url" content="https://robertsspaceindustries.com/en/pledge/ships/odin/Odin" />
+    <meta property="og:locale" content="en" />
+    <meta property="og:site_name" content="Roberts Space Industries" />
+    <meta property="og:type" content="website" />
+        <meta property="og:title" content="Odin - Anvil Aerospace | Star Citizen Store" />
+            <meta property="og:image:width" content="2048" />    <meta property="og:image:height" content="1024" />    <meta property="og:image" content="https://robertsspaceindustries.com/i/32662e63707eb3c74ebaa812948bb5594b60fa03/resize(2048,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivtfLYvFyzwfYeFzw5w3FpCeXVUZoNytJ)/source.jpg" />
+    <meta property="og:image:alt" content="Odin - Anvil Aerospace | Star Citizen Store" />
+    <meta property="og:description" content="Centuries of conflict, innovation, and sacrifice have led to Anvil’s most ambitious undertaking yet. An entirely new classification of combat vessel, the…" />
+        <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:domain" content="robertsspaceindustries.com">
+      
+    <meta name="twitter:title" content="Odin - Anvil Aerospace | Star Citizen Store" />
+    <meta name="twitter:description" content="Centuries of conflict, innovation, and sacrifice have led to Anvil’s most ambitious undertaking yet. An entirely new classification of combat vessel, the…" />
+    <meta name="twitter:image" content="https://robertsspaceindustries.com/i/32662e63707eb3c74ebaa812948bb5594b60fa03/resize(2048,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivtfLYvFyzwfYeFzw5w3FpCeXVUZoNytJ)/source.jpg" />
+    <meta name="twitter:image:alt" content="Odin - Anvil Aerospace | Star Citizen Store" />
+      
+    <meta name="csrf-token" content="2b86ed46ef967e9667ac802291241e4ee66658aba84de4967d78cf4532e1601d" />
+
+    
+
+    <link rel="canonical" href="https://robertsspaceindustries.com/en/pledge/ships/odin/Odin">
+
+          <link rel="icon" type="image/x-icon" href="https://cdn.robertsspaceindustries.com/static/images/favicons/rsi/favicon.ico">
+      <link rel="icon" type="image/png" sizes="16x16" href="https://cdn.robertsspaceindustries.com/static/images/favicons/rsi/favicon-16x16.png">
+      <link rel="icon" type="image/png" sizes="32x32" href="https://cdn.robertsspaceindustries.com/static/images/favicons/rsi/favicon-32x32.png">
+      <link rel="apple-touch-icon" sizes="180x180" href="https://cdn.robertsspaceindustries.com/static/images/favicons/rsi/apple-touch-icon.png">
+    
+    <script id="json-ld" type="application/ld+json" nonce="t5E3eDtAxe0HOSqwMGJILQ==" >{"@context":"https:\/\/schema.org","@type":"Product","name":"Odin","url":"https:\/\/robertsspaceindustries.com\/en\/pledge\/ships\/odin\/Odin","description":"* Torpedos, ballistic cannons, and a capital-ship destroying twelve-beam emitter provide enough deadly force to outlast and outgun almost any foe the Odin encounters\n\n* Seven fully operational hangars allow the Odin to dominate every front at once. Few fleets survive its arrival\n\n* Battlecruisers are large, heavily armed warships built to project overwhelming force across deep space, focused on speed, reach, and offensive power over defense","image":["https:\/\/robertsspaceindustries.com\/i\/8249f977d844d3f51435259d4e4c4cb7b874c547\/resize(1820,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivtfLYvFyzwfYeFzw5w3FpCeXVUZoNytJ)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/cc8b9851679cfa810ce0e8504a8d88249e72b4ac\/resize(1365,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivtfLYvFyzwfYeFzw5w3FpCeXVUZoNytJ)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/f96e24fcb69cda171923cd30987ec6e522d733e9\/resize(1024,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResivtfLYvFyzwfYeFzw5w3FpCeXVUZoNytJ)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/0ef66a03d770f3ac6c07a3af0d5883202c4f1736\/resize(1820,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjk8TEGCSnMPqWzAC39prAw8KxG5pFfUDz)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/048ea66e6cedbcb78c98fbc4fedc34dd88cf262f\/resize(1365,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjk8TEGCSnMPqWzAC39prAw8KxG5pFfUDz)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/85c29400ec6255a97c37531b259ee096841921ef\/resize(1024,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjk8TEGCSnMPqWzAC39prAw8KxG5pFfUDz)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/430b3f81c821dca3065538da6e99e3cadc64ec79\/resize(1820,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjk2QnMHWVT6HVq4ekwUUej5RWLy4so6qc)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/c70687efd45688fb934310f2a93fa3f0dbb747ef\/resize(1365,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjk2QnMHWVT6HVq4ekwUUej5RWLy4so6qc)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/88308bb06783e351bfa7974c6be0809f39794043\/resize(1024,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjk2QnMHWVT6HVq4ekwUUej5RWLy4so6qc)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/76a8fb9c5b1f0d4811a3f2e4b8f9c50c81b8d07a\/resize(1820,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk25EZqcbJ9FX9VWfREU2KkR7B56SYLLzA)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/2620cb638f85f9c4d14a7b0ab863e6ad91a7b48d\/resize(1365,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk25EZqcbJ9FX9VWfREU2KkR7B56SYLLzA)\/source.webp","https:\/\/robertsspaceindustries.com\/i\/701f6c3ce63b7079cbf5ccfcb2d678c0ae2a0021\/resize(1024,1024,cover,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk25EZqcbJ9FX9VWfREU2KkR7B56SYLLzA)\/source.webp"],"brand":{"@type":"Brand","name":"Anvil Aerospace"},"additionalProperty":[{"@type":"PropertyValue","name":"Length","value":"752","unitText":"m"},{"@type":"PropertyValue","name":"Height","value":"213","unitText":"m"},{"@type":"PropertyValue","name":"Width","value":"222","unitText":"m"}],"category":"Spaceship","offers":{"@type":"Offer","price":"5900.00","priceCurrency":"USD","availability":"https:\/\/schema.org\/OutOfStock"}}</script>
+<script id="json-ld-breadcrumbs" type="application/ld+json" nonce="t5E3eDtAxe0HOSqwMGJILQ==" >
+{"@context":"https:\/\/schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https:\/\/robertsspaceindustries.com\/en\/","name":"Home"}},{"@type":"ListItem","position":2,"item":{"@id":"https:\/\/robertsspaceindustries.com\/en\/store\/pledge","name":"Pledge Store"}},{"@type":"ListItem","position":3,"item":{"@id":"https:\/\/robertsspaceindustries.com\/en\/pledge\/ships","name":"Ships"}},{"@type":"ListItem","position":4,"item":{"name":"Odin - Odin"}}]}
+</script>
+
+    
+                  <link rel="alternate" href="https://robertsspaceindustries.com/pledge/ships/odin/Odin" hreflang="x-default">
+                    <link rel="alternate" href="https://robertsspaceindustries.com/en/pledge/ships/odin/Odin" hreflang="en">
+                            
+
+        <link rel=preconnect href="//sentry.turbulent.ca">
+    <link rel=preconnect href="//gstatic.com">
+        <link rel=preconnect href="//www.recaptcha.net">    <link rel=preconnect href="//www.googletagmanager.com">
+    <link rel="preconnect" href="//cdn.robertsspaceindustries.com">
+    <link rel="preconnect" href="//fonts.gstatic.com">
+    <link rel="preconnect" href="//cdnjs.cloudflare.com">
+    <link rel="preconnect" href="//media.robertsspaceindustries.com">
+      
+
+        <link href="https://static.robertsspaceindustries.com/rsi/static/css/rsi-minimal.css?v=9.593.0" media="all" rel="stylesheet">
+    
+
+          
+        
+          
+
+
+          
+
+          <script  nonce="t5E3eDtAxe0HOSqwMGJILQ==" >
+    window.recaptcha_is_loaded = false;
+    window.on_recaptcha_load_callback = function() {
+    window.recaptcha_is_loaded = true;
+    };
+</script>
+
+<script
+    data-cookieconsent="necessary"
+    type="text/plain"
+     nonce="t5E3eDtAxe0HOSqwMGJILQ=="    src="https://www.recaptcha.net/recaptcha/enterprise.js?onload=on_recaptcha_load_callback&render=6LerBOgUAAAAAKPg6vsAFPTN66Woz-jBClxdQU-o"
+    async defer>
+</script>    
+    <script type="text/javascript"  nonce="t5E3eDtAxe0HOSqwMGJILQ==" >
+      
+    </script>
+
+    
+
+    
+    
+    
+<script 
+    type="module" 
+    data-cookieconsent="ignore" 
+    src="https://static.robertsspaceindustries.com/plt-client/plt-client.es.js"
+     nonce="t5E3eDtAxe0HOSqwMGJILQ=="     data-platform-client-props="{&quot;use_router&quot;:true,&quot;spa_mode&quot;:true,&quot;routerParams&quot;:{&quot;productsId&quot;:{&quot;ship_id&quot;:72,&quot;ship_upgrade_id&quot;:241,&quot;ship_package_id&quot;:45,&quot;paint_id&quot;:268,&quot;packs&quot;:270},&quot;shipSlug&quot;:&quot;xwp6g75aadhvo&quot;,&quot;hasGamePackage&quot;:false},&quot;platformBar&quot;:{&quot;data&quot;:{&quot;root&quot;:&quot;pledge-store&quot;,&quot;active&quot;:&quot;dyn_bd_third_level_Odin&quot;,&quot;api&quot;:{&quot;nav&quot;:{&quot;load&quot;:[&quot;main&quot;,&quot;games&quot;,&quot;explore&quot;,&quot;community&quot;,&quot;support&quot;,&quot;tools&quot;,&quot;full-flyout&quot;]}},&quot;nodes&quot;:{&quot;gear&quot;:{&quot;item&quot;:{&quot;title&quot;:&quot;Gear&quot;},&quot;parent&quot;:&quot;pledge-store&quot;,&quot;children&quot;:[&quot;gear-digital-items&quot;,&quot;gear-physical-merchandise&quot;]},&quot;shop&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/pledge&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Shop&quot;,&quot;description&quot;:&quot;Shop&quot;},&quot;slug&quot;:&quot;Shop&quot;,&quot;parent&quot;:&quot;home&quot;},&quot;sq42&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;https:\/\/squadron42.com&quot;,&quot;type&quot;:&quot;external&quot;},&quot;title&quot;:&quot;Squadron 42&quot;,&quot;description&quot;:&quot;Become the hero of a single-player cinematic adventure&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;ships&quot;:{&quot;item&quot;:{&quot;title&quot;:&quot;Ships&quot;},&quot;parent&quot;:&quot;pledge-store&quot;,&quot;children&quot;:[&quot;ships-buy-ship-vehicle&quot;,&quot;ships-ship-upgrade&quot;,&quot;ships-ship-paints&quot;,&quot;ships-ship-packs&quot;,&quot;ships-explore-ships&quot;,&quot;ships-ship-matrix&quot;]},&quot;ss-gear&quot;:{&quot;item&quot;:{&quot;title&quot;:&quot;Gear&quot;},&quot;parent&quot;:&quot;subscribers&quot;,&quot;children&quot;:[&quot;gear-digital-items&quot;,&quot;gear-physical-merchandise&quot;]},&quot;ss-ships&quot;:{&quot;item&quot;:{&quot;title&quot;:&quot;Ships&quot;},&quot;parent&quot;:&quot;subscribers&quot;,&quot;children&quot;:[&quot;ships-buy-ship-vehicle&quot;,&quot;ships-ship-upgrade&quot;,&quot;ships-ship-paints&quot;,&quot;ships-ship-packs&quot;,&quot;ships-explore-ships&quot;,&quot;ships-ship-matrix&quot;]},&quot;ship-packs&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/extras\/packs&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Packs&quot;,&quot;description&quot;:&quot;Save more with curated bundles of ships and vehicles&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;subscriber&quot;:{&quot;item&quot;:{&quot;title&quot;:&quot;Subscriber&quot;},&quot;parent&quot;:&quot;pledge-store&quot;,&quot;children&quot;:[&quot;sub-buy-subscription&quot;,&quot;sub-subscriber-store&quot;]},&quot;ship-paints&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/paints&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Paints&quot;,&quot;description&quot;:&quot;Give your fleet a personal touch with unique paint schemes&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;subscribers&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/pledge\/subscriptions&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Subscribers&quot;,&quot;description&quot;:&quot;Subscribe for exclusive monthly rewards&quot;},&quot;slug&quot;:&quot;subscription&quot;,&quot;parent&quot;:&quot;shop&quot;,&quot;toolbar&quot;:[&quot;launcher-link&quot;],&quot;children&quot;:[&quot;ss-all-products&quot;,&quot;ss-ships&quot;,&quot;ss-gear&quot;,&quot;ss-subscriber&quot;]},&quot;all-products&quot;:{&quot;item&quot;:{&quot;title&quot;:&quot;All Products&quot;},&quot;parent&quot;:&quot;pledge-store&quot;,&quot;children&quot;:[&quot;sc-game-packages&quot;,&quot;sq42&quot;,&quot;buy-ship-vehicle&quot;,&quot;store-ship-upgrade&quot;,&quot;ship-paints&quot;,&quot;ship-packs&quot;,&quot;digital-items&quot;,&quot;physical-merchandise&quot;,&quot;store-add-ons&quot;,&quot;store-gift-card&quot;,&quot;store-buy-subscription&quot;,&quot;store-subscriber-store&quot;]},&quot;pledge-store&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/pledge&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Pledge Store&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/pledge-store.jpg&quot;,&quot;description&quot;:&quot;Shop for in-game ships, gear, upgrades, and more&quot;},&quot;slug&quot;:&quot;pledge-store&quot;,&quot;parent&quot;:&quot;shop&quot;,&quot;toolbar&quot;:[&quot;launcher-link&quot;],&quot;children&quot;:[&quot;all-products&quot;,&quot;ships&quot;,&quot;gear&quot;,&quot;subscriber&quot;]},&quot;digital-items&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/extras\/gear&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Digital Gear&quot;,&quot;description&quot;:&quot;Outfit your character with exclusive in-game gear&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;ss-subscriber&quot;:{&quot;item&quot;:{&quot;title&quot;:&quot;Subscriber&quot;},&quot;parent&quot;:&quot;subscribers&quot;,&quot;children&quot;:[&quot;sub-buy-subscription&quot;,&quot;sub-subscriber-store&quot;]},&quot;store-add-ons&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/extras\/add-ons&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Add-Ons&quot;,&quot;description&quot;:&quot;Enhance your experience with additional content&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;ss-all-products&quot;:{&quot;item&quot;:{&quot;title&quot;:&quot;All Products&quot;},&quot;parent&quot;:&quot;subscribers&quot;,&quot;children&quot;:[&quot;sc-game-packages&quot;,&quot;sq42&quot;,&quot;buy-ship-vehicle&quot;,&quot;store-ship-upgrade&quot;,&quot;ship-paints&quot;,&quot;ship-packs&quot;,&quot;digital-items&quot;,&quot;physical-merchandise&quot;,&quot;store-add-ons&quot;,&quot;store-gift-card&quot;,&quot;store-buy-subscription&quot;,&quot;store-subscriber-store&quot;]},&quot;store-gift-card&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/extras\/gift-cards&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Gift Cards&quot;,&quot;description&quot;:&quot;Purchase store credit to use or share with fellow Citizens&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;buy-ship-vehicle&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/extras\/standalone-ships&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Ships and Vehicles&quot;,&quot;description&quot;:&quot;Find the perfect ship or ground vehicle for your fleet or playstyle&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;sc-game-packages&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/pledge\/Packages\/Star-Citizen-First-Flight-Pack&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Star Citizen&quot;,&quot;description&quot;:&quot;Everything you need to begin a life in the &#039;verse&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;ships-ship-packs&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/extras\/packs&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Packs&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;,&quot;description&quot;:&quot;Save more with curated bundles of ships and vehicles&quot;},&quot;parent&quot;:&quot;ships&quot;},&quot;ships-ship-matrix&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/ship-matrix&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Ship Matrix&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;,&quot;description&quot;:&quot;Compare detailed specs and performance data for every ship and vehicle&quot;},&quot;parent&quot;:&quot;ships&quot;},&quot;ships-ship-paints&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/paints&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Paints&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;,&quot;description&quot;:&quot;Give your fleet a personal touch with unique paint schemes&quot;},&quot;parent&quot;:&quot;ships&quot;},&quot;subscribers-store&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/pledge\/subscriptions\/store&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Subscriber store&quot;,&quot;description&quot;:&quot;Subscribe for exclusive monthly rewards&quot;},&quot;slug&quot;:&quot;subscribers-store&quot;,&quot;parent&quot;:&quot;subscribers&quot;,&quot;toolbar&quot;:[&quot;launcher-link&quot;],&quot;children&quot;:[&quot;ss-all-products&quot;,&quot;ss-ships&quot;,&quot;ss-gear&quot;,&quot;ss-subscriber&quot;]},&quot;gear-digital-items&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/extras\/gear&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Digital Gear&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;,&quot;description&quot;:&quot;Outfit your character with exclusive in-game gear&quot;},&quot;parent&quot;:&quot;gear&quot;},&quot;ships-ship-upgrade&quot;:{&quot;item&quot;:{&quot;title&quot;:&quot;Upgrades&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;,&quot;eventName&quot;:&quot;js-open-ship-upgrades&quot;,&quot;description&quot;:&quot;Exchange your current ship or vehicle toward one of greater value&quot;},&quot;parent&quot;:&quot;ships&quot;},&quot;store-ship-upgrade&quot;:{&quot;item&quot;:{&quot;title&quot;:&quot;Upgrades&quot;,&quot;eventName&quot;:&quot;js-open-ship-upgrades&quot;,&quot;description&quot;:&quot;Exchange your current ship or vehicle toward one of greater value&quot;},&quot;slug&quot;:&quot;store-ship-upgrade&quot;,&quot;parent&quot;:&quot;store-all&quot;},&quot;ships-explore-ships&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/pledge\/ships&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Explore Ships&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;,&quot;description&quot;:&quot;Browse the full catalog of available ships and vehicles&quot;},&quot;parent&quot;:&quot;ships&quot;},&quot;physical-merchandise&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/merchandise&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Physical Merchandise&quot;,&quot;description&quot;:&quot;Bring the &#039;verse home with official Star Citizen merchandise&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;sub-buy-subscription&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/pledge\/subscriptions&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Become a Subscriber&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;,&quot;description&quot;:&quot;Unlock members-only rewards and perks with flexible subscription options&quot;},&quot;parent&quot;:&quot;subscriber&quot;},&quot;sub-subscriber-store&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/extras\/subscribers-store&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Subscriber Store&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;,&quot;description&quot;:&quot;Shop in-game items available only to active subscribers&quot;},&quot;parent&quot;:&quot;subscriber&quot;},&quot;ships-buy-ship-vehicle&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/extras\/standalone-ships&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Standalone Ships and Vehicles&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;,&quot;description&quot;:&quot;Find the perfect ship or ground vehicle for your fleet or playstyle&quot;},&quot;parent&quot;:&quot;ships&quot;},&quot;store-buy-subscription&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/pledge\/subscriptions&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Become a Subscriber&quot;,&quot;description&quot;:&quot;Unlock members-only rewards and perks with flexible subscription options&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;store-subscriber-store&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/extras\/subscribers-store&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Subscriber Store&quot;,&quot;description&quot;:&quot;Shop in-game items available only to active subscribers&quot;},&quot;parent&quot;:&quot;all-products&quot;},&quot;gear-physical-merchandise&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/store\/pledge\/browse\/merchandise&quot;,&quot;type&quot;:&quot;internal&quot;},&quot;title&quot;:&quot;Physical Merchandise&quot;,&quot;hoverImg&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;,&quot;description&quot;:&quot;Bring the &#039;verse home with official Star Citizen merchandise&quot;},&quot;parent&quot;:&quot;gear&quot;},&quot;dyn_bd_first_level_ships&quot;:{&quot;slug&quot;:&quot;dyn_bd_first_level_ships&quot;,&quot;parent&quot;:&quot;pledge-store&quot;,&quot;item&quot;:{&quot;title&quot;:&quot;Ships&quot;,&quot;link&quot;:{&quot;href&quot;:&quot;\/pledge\/ships&quot;,&quot;type&quot;:&quot;internal&quot;}}},&quot;dyn_bd_second_level_odin&quot;:{&quot;slug&quot;:&quot;dyn_bd_second_level_odin&quot;,&quot;parent&quot;:&quot;dyn_bd_first_level_ships&quot;,&quot;item&quot;:{&quot;title&quot;:&quot;Odin&quot;}},&quot;dyn_bd_third_level_Odin&quot;:{&quot;slug&quot;:&quot;dyn_bd_third_level_Odin&quot;,&quot;parent&quot;:&quot;dyn_bd_second_level_odin&quot;,&quot;item&quot;:{&quot;title&quot;:&quot;Odin&quot;}},&quot;home&quot;:{&quot;toolbar&quot;:[&quot;launcher-link&quot;]},&quot;buy-star-citizen&quot;:{&quot;item&quot;:{&quot;link&quot;:{&quot;href&quot;:&quot;\/star-citizen\/play-star-citizen&quot;}}}},&quot;layouts&quot;:{&quot;gear&quot;:[{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;gear-digital-items&quot;,&quot;gear-physical-merchandise&quot;],&quot;title&quot;:&quot;Gear Up&quot;,&quot;columns&quot;:&quot;2&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;hoverImage&quot;,&quot;default&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;}]}],&quot;ships&quot;:[{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;ships-buy-ship-vehicle&quot;,&quot;ships-ship-upgrade&quot;,&quot;ships-ship-paints&quot;,&quot;ships-ship-packs&quot;],&quot;title&quot;:&quot;Buy&quot;,&quot;columns&quot;:&quot;1&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;ships-explore-ships&quot;,&quot;ships-ship-matrix&quot;],&quot;title&quot;:&quot;Explore&quot;,&quot;columns&quot;:&quot;1&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;hoverImage&quot;,&quot;default&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;}]}],&quot;ss-gear&quot;:[{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;gear-digital-items&quot;,&quot;gear-physical-merchandise&quot;],&quot;title&quot;:&quot;Gear Up&quot;,&quot;columns&quot;:&quot;2&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;hoverImage&quot;,&quot;default&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;}]}],&quot;ss-ships&quot;:[{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;ships-buy-ship-vehicle&quot;,&quot;ships-ship-upgrade&quot;,&quot;ships-ship-paints&quot;,&quot;ships-ship-packs&quot;],&quot;title&quot;:&quot;Buy&quot;,&quot;columns&quot;:&quot;1&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;ships-explore-ships&quot;,&quot;ships-ship-matrix&quot;],&quot;title&quot;:&quot;Explore&quot;,&quot;columns&quot;:&quot;1&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;hoverImage&quot;,&quot;default&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;}]}],&quot;subscriber&quot;:[{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;sub-buy-subscription&quot;,&quot;sub-subscriber-store&quot;],&quot;title&quot;:&quot;Subscriptions&quot;,&quot;columns&quot;:&quot;2&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;hoverImage&quot;,&quot;default&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;}]}],&quot;all-products&quot;:[{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;sc-game-packages&quot;,&quot;sq42&quot;],&quot;title&quot;:&quot;Games&quot;,&quot;columns&quot;:&quot;1&quot;},{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;store-buy-subscription&quot;,&quot;store-subscriber-store&quot;],&quot;title&quot;:&quot;Subscriptions&quot;,&quot;columns&quot;:&quot;1&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;buy-ship-vehicle&quot;,&quot;store-ship-upgrade&quot;,&quot;ship-paints&quot;,&quot;ship-packs&quot;],&quot;title&quot;:&quot;Ships + Vehicles&quot;,&quot;columns&quot;:&quot;1&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;digital-items&quot;,&quot;physical-merchandise&quot;],&quot;title&quot;:&quot;Gear&quot;,&quot;columns&quot;:&quot;1&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;store-add-ons&quot;,&quot;store-gift-card&quot;],&quot;title&quot;:&quot;Extras&quot;,&quot;columns&quot;:&quot;1&quot;}]}],&quot;ss-subscriber&quot;:[{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;sub-buy-subscription&quot;,&quot;sub-subscriber-store&quot;],&quot;title&quot;:&quot;Subscriptions&quot;,&quot;columns&quot;:&quot;2&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;hoverImage&quot;,&quot;default&quot;:&quot;https:\/\/cdn.robertsspaceindustries.com\/static\/orion\/images\/store\/default.jpg&quot;}]}],&quot;ss-all-products&quot;:[{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;sc-game-packages&quot;,&quot;sq42&quot;],&quot;title&quot;:&quot;Games&quot;,&quot;columns&quot;:&quot;1&quot;},{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;store-buy-subscription&quot;,&quot;store-subscriber-store&quot;],&quot;title&quot;:&quot;Subscriptions&quot;,&quot;columns&quot;:&quot;1&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;buy-ship-vehicle&quot;,&quot;store-ship-upgrade&quot;,&quot;ship-paints&quot;,&quot;ship-packs&quot;],&quot;title&quot;:&quot;Ships + Vehicles&quot;,&quot;columns&quot;:&quot;1&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;digital-items&quot;,&quot;physical-merchandise&quot;],&quot;title&quot;:&quot;Gear&quot;,&quot;columns&quot;:&quot;1&quot;}]},{&quot;content&quot;:[{&quot;type&quot;:&quot;linkStack&quot;,&quot;nodes&quot;:[&quot;store-add-ons&quot;,&quot;store-gift-card&quot;],&quot;title&quot;:&quot;Extras&quot;,&quot;columns&quot;:&quot;1&quot;}]}]},&quot;localeSelector&quot;:{&quot;available&quot;:{&quot;languages&quot;:[&quot;en&quot;]},&quot;selected&quot;:{&quot;language&quot;:&quot;en&quot;},&quot;languages&quot;:{&quot;en&quot;:{&quot;code&quot;:&quot;en&quot;,&quot;label&quot;:&quot;English&quot;,&quot;codeLabel&quot;:&quot;en&quot;,&quot;subLabel&quot;:null,&quot;altCodes&quot;:null,&quot;badges&quot;:[],&quot;url&quot;:&quot;\/en\/pledge\/ships\/odin\/Odin&quot;}},&quot;currency&quot;:{&quot;USD&quot;:{&quot;iso&quot;:&quot;USD&quot;,&quot;symbol&quot;:&quot;$&quot;,&quot;label&quot;:&quot;United States dollar&quot;},&quot;CAD&quot;:{&quot;iso&quot;:&quot;CAD&quot;,&quot;symbol&quot;:&quot;$&quot;,&quot;label&quot;:&quot;Canadian dollar&quot;},&quot;EUR&quot;:{&quot;iso&quot;:&quot;EUR&quot;,&quot;symbol&quot;:&quot;\u20ac&quot;,&quot;label&quot;:&quot;Euro&quot;},&quot;GBP&quot;:{&quot;iso&quot;:&quot;GBP&quot;,&quot;symbol&quot;:&quot;\u00a3&quot;,&quot;label&quot;:&quot;Pound sterling&quot;}}},&quot;flyout&quot;:{&quot;layout&quot;:&quot;full-flyout&quot;,&quot;flow-direction&quot;:&quot;column&quot;},&quot;primaryDomainUrl&quot;:&quot;https:\/\/robertsspaceindustries.com&quot;,&quot;tools&quot;:{&quot;launcher-link&quot;:{&quot;title&quot;:&quot;Play now&quot;,&quot;href&quot;:&quot;\/star-citizen\/play-star-citizen&quot;}}},&quot;head&quot;:{&quot;breadCrumbCurrentItem&quot;:null,&quot;theme&quot;:&quot;&quot;},&quot;isHidden&quot;:false},&quot;footer&quot;:{&quot;isHidden&quot;:false,&quot;isMinimal&quot;:false,&quot;squadron42&quot;:{&quot;href&quot;:&quot;https:\/\/squadron42.com\/en\/&quot;},&quot;starCitizen&quot;:{&quot;href&quot;:&quot;https:\/\/starcitizen.com\/en\/&quot;}},&quot;zone&quot;:{&quot;business&quot;:{&quot;title&quot;:&quot;Roberts Space Industries International Ltd.&quot;},&quot;region&quot;:{&quot;country&quot;:46,&quot;country_name&quot;:&quot;China&quot;,&quot;region&quot;:null,&quot;region_name&quot;:null,&quot;destination_id&quot;:46}},&quot;lang&quot;:&quot;en&quot;,&quot;storeRegion&quot;:{&quot;country&quot;:46,&quot;country_name&quot;:&quot;China&quot;,&quot;region&quot;:null,&quot;region_name&quot;:null,&quot;destination_id&quot;:46},&quot;storeFront&quot;:&quot;pledge&quot;,&quot;featureFlaggedComponents&quot;:[],&quot;domain&quot;:&quot;rsi&quot;,&quot;launcherDownloadBaseUrl&quot;:&quot;https:\/\/install.robertsspaceindustries.com\/rel\/2&quot;,&quot;env&quot;:{&quot;tokenName&quot;:&quot;Rsi-Token&quot;,&quot;originUrl&quot;:&quot;https:\/\/robertsspaceindustries.com&quot;,&quot;mainUrl&quot;:&quot;https:\/\/robertsspaceindustries.com&quot;,&quot;allowedUrls&quot;:[&quot;https:\/\/robertsspaceindustries.com&quot;,&quot;https:\/\/squadron42.com&quot;,&quot;https:\/\/starcitizen.com&quot;],&quot;externalProviderUrls&quot;:[&quot;https:\/\/api-issue-council.robertsspaceindustries.com:443\/idp\/auth\/ext-idp\/rsi\/callback&quot;]},&quot;sentryParameters&quot;:{&quot;dsn&quot;:&quot;https:\/\/12233516eb04aa545ed6dc2ae13525ad@sentry.cloudimperiumgames.com\/62&quot;,&quot;environment&quot;:&quot;prod&quot;,&quot;maxBreadcrumbs&quot;:50,&quot;tracesSampleRate&quot;:0.2,&quot;replaysSessionSampleRate&quot;:0.1,&quot;replaysOnErrorSampleRate&quot;:0.5,&quot;ignoreErrors&quot;:[&quot;Sign In failed. Please confirm you are not a bot&quot;,&quot;MultiStepRequired&quot;]}}"
+></script>  </head>
+
+    <body  lang=en localized=1>
+    
+      
+    
+
+    
+      
+    
+
+    <div id="bodyWrapper">
+      <div id="platform-client-root"></div>
+      
+
+      
+
+      
+            
+      
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KHNFZPT"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    </div>
+  </body>
+</html>

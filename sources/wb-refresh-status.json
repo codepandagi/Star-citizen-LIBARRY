@@ -1,0 +1,93 @@
+{
+  "status": "complete",
+  "started_at": "2026-11-04T15:59:23.086Z",
+  "cadence_ms": 21600000,
+  "requests": 3,
+  "added": 0,
+  "sources": [
+    {
+      "id": "rsi-commlink",
+      "url": "https://robertsspaceindustries.com/en/comm-link/rss",
+      "status": "received",
+      "http_status": 200,
+      "bytes": 65216,
+      "content_sha256": "9fd03f3cb188fd44ed58468c3a46a7e239d13063acb84065b061e05adb275d93",
+      "format": "html_archive",
+      "exact_pairs": 0,
+      "pending": 0,
+      "discovered_articles": 10
+    },
+    {
+      "id": "test-defencecon-2956",
+      "status": "robots_unavailable",
+      "http_status": null,
+      "reason": "fetch failed",
+      "retry_at": null
+    }
+  ],
+  "pending": [],
+  "discoveries": [
+    {
+      "url": "https://robertsspaceindustries.com/comm-link/transmission/21311-November-2026-Subscriber-Promotions",
+      "kind": "official_article_candidate",
+      "checked_at": "2026-11-04T15:59:40.154Z",
+      "status": "requires_explicit_dates_and_exact_upgrade_fee"
+    },
+    {
+      "url": "https://robertsspaceindustries.com/comm-link/transmission/21431-This-Week-In-Star-Citizen",
+      "kind": "official_article_candidate",
+      "checked_at": "2026-11-04T15:59:40.154Z",
+      "status": "requires_explicit_dates_and_exact_upgrade_fee"
+    },
+    {
+      "url": "https://robertsspaceindustries.com/comm-link/transmission/21427-Jump-Point-Now-Available",
+      "kind": "official_article_candidate",
+      "checked_at": "2026-11-04T15:59:40.154Z",
+      "status": "requires_explicit_dates_and_exact_upgrade_fee"
+    },
+    {
+      "url": "https://robertsspaceindustries.com/comm-link/transmission/21421-This-Week-In-Star-Citizen",
+      "kind": "official_article_candidate",
+      "checked_at": "2026-11-04T15:59:40.154Z",
+      "status": "requires_explicit_dates_and_exact_upgrade_fee"
+    },
+    {
+      "url": "https://robertsspaceindustries.com/comm-link/transmission/21423-10-From-The-Community",
+      "kind": "official_article_candidate",
+      "checked_at": "2026-11-04T15:59:40.154Z",
+      "status": "requires_explicit_dates_and_exact_upgrade_fee"
+    },
+    {
+      "url": "https://robertsspaceindustries.com/comm-link/transmission/21390-Roadmap-Roundup-October-21-2026",
+      "kind": "official_article_candidate",
+      "checked_at": "2026-11-04T15:59:40.154Z",
+      "status": "requires_explicit_dates_and_exact_upgrade_fee"
+    },
+    {
+      "url": "https://robertsspaceindustries.com/comm-link/transmission/21337-Day-Of-The-Vara-2956",
+      "kind": "official_article_candidate",
+      "checked_at": "2026-11-04T15:59:40.154Z",
+      "status": "requires_explicit_dates_and_exact_upgrade_fee"
+    },
+    {
+      "url": "https://robertsspaceindustries.com/comm-link/transmission/21388-This-Week-In-Star-Citizen",
+      "kind": "official_article_candidate",
+      "checked_at": "2026-11-04T15:59:40.154Z",
+      "status": "requires_explicit_dates_and_exact_upgrade_fee"
+    },
+    {
+      "url": "https://robertsspaceindustries.com/comm-link/transmission/21381-Star-Citizen-Behind-The-Ships-RSI-Constellation-Mk-V-Centaurus-Video",
+      "kind": "official_article_candidate",
+      "checked_at": "2026-11-04T15:59:40.154Z",
+      "status": "requires_explicit_dates_and_exact_upgrade_fee"
+    },
+    {
+      "url": "https://robertsspaceindustries.com/comm-link/engineering/21377-Q-A-RSI-Constellation-Mk-V-Centaurus",
+      "kind": "official_article_candidate",
+      "checked_at": "2026-11-04T15:59:40.154Z",
+      "status": "requires_explicit_dates_and_exact_upgrade_fee"
+    }
+  ],
+  "confirmed_event_count": 0,
+  "completed_at": "2026-11-04T15:59:50.816Z"
+}

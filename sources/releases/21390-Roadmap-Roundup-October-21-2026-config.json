@@ -1,0 +1,170 @@
+{
+  "use_router": true,
+  "spa_mode": true,
+  "routerParams": {
+    "component": "AlexandriaPage",
+    "props": {
+      "api": {
+        "version": "latest",
+        "css": "https://robertsspaceindustries.com/alexandria/shared-library-ts/latest/generic.default.base.skin.css",
+        "script": "https://static.robertsspaceindustries.com/alexandria/shared-library-ts/latest/main.js"
+      },
+      "content": {
+        "js": "",
+        "css": "",
+        "html": null,
+        "htmlUrl": "https://robertsspaceindustries.com/alexandria/html/6ad736c5f662e74386db70b6/6ad752f2c6fb9aa75347e2eb/tvCsRh90OymK8O6ln2Zh0pPK1DE-en-mvgm235j-01ea5918",
+        "skin": "generic.default.base",
+        "theme": null,
+        "skinUrl": "https://static.robertsspaceindustries.com/alexandria/shared-library-ts/latest/generic.default.base.skin.css"
+      }
+    }
+  },
+  "platformBar": {
+    "data": {
+      "root": "home",
+      "active": "dyn_bd_second_level_21390-Roadmap-Roundup-October-21-2026",
+      "api": {
+        "nav": {
+          "load": [
+            "main",
+            "games",
+            "shop",
+            "explore",
+            "community",
+            "support",
+            "tools"
+          ]
+        }
+      },
+      "nodes": {
+        "dyn_bd_first_level_transmission": {
+          "slug": "dyn_bd_first_level_transmission",
+          "parent": "home",
+          "item": {
+            "title": "Transmission",
+            "link": {
+              "href": "/comm-link/transmission",
+              "type": "internal"
+            }
+          }
+        },
+        "dyn_bd_second_level_21390-Roadmap-Roundup-October-21-2026": {
+          "slug": "dyn_bd_second_level_21390-Roadmap-Roundup-October-21-2026",
+          "parent": "dyn_bd_first_level_transmission",
+          "item": {
+            "title": "Roadmap Roundup - October 21, 2026"
+          }
+        },
+        "home": {
+          "toolbar": [
+            "launcher-link"
+          ]
+        },
+        "buy-star-citizen": {
+          "item": {
+            "link": {
+              "href": "/star-citizen/play-star-citizen"
+            }
+          }
+        }
+      },
+      "layouts": {},
+      "localeSelector": {
+        "available": {
+          "languages": [
+            "en"
+          ]
+        },
+        "selected": {
+          "language": "en"
+        },
+        "languages": {
+          "en": {
+            "code": "en",
+            "label": "English",
+            "codeLabel": "en",
+            "subLabel": null,
+            "altCodes": null,
+            "badges": [],
+            "url": "/en/comm-link/transmission/21390-Roadmap-Roundup-October-21-2026"
+          }
+        },
+        "currency": {
+          "USD": {
+            "iso": "USD",
+            "symbol": "$",
+            "label": "United States dollar"
+          },
+          "CAD": {
+            "iso": "CAD",
+            "symbol": "$",
+            "label": "Canadian dollar"
+          },
+          "EUR": {
+            "iso": "EUR",
+            "symbol": "€",
+            "label": "Euro"
+          },
+          "GBP": {
+            "iso": "GBP",
+            "symbol": "£",
+            "label": "Pound sterling"
+          }
+        }
+      },
+      "primaryDomainUrl": "https://robertsspaceindustries.com",
+      "tools": {
+        "launcher-link": {
+          "title": "Play now",
+          "href": "/star-citizen/play-star-citizen"
+        }
+      }
+    },
+    "head": {
+      "breadCrumbCurrentItem": "Roadmap Roundup - October 21, 2026",
+      "theme": ""
+    },
+    "isHidden": false
+  },
+  "footer": {
+    "isHidden": false,
+    "isMinimal": false,
+    "squadron42": {
+      "href": "https://squadron42.com/en/"
+    },
+    "starCitizen": {
+      "href": "https://starcitizen.com/en/"
+    }
+  },
+  "lang": "en",
+  "storeFront": "pledge",
+  "featureFlaggedComponents": [],
+  "domain": "rsi",
+  "launcherDownloadBaseUrl": "https://install.robertsspaceindustries.com/rel/2",
+  "env": {
+    "tokenName": "Rsi-Token",
+    "originUrl": "https://robertsspaceindustries.com",
+    "mainUrl": "https://robertsspaceindustries.com",
+    "allowedUrls": [
+      "https://robertsspaceindustries.com",
+      "https://squadron42.com",
+      "https://starcitizen.com"
+    ],
+    "externalProviderUrls": [
+      "https://api-issue-council.robertsspaceindustries.com:443/idp/auth/ext-idp/rsi/callback"
+    ]
+  },
+  "sentryParameters": {
+    "dsn": "https://12233516eb04aa545ed6dc2ae13525ad@sentry.cloudimperiumgames.com/62",
+    "environment": "prod",
+    "maxBreadcrumbs": 50,
+    "tracesSampleRate": 0.2,
+    "replaysSessionSampleRate": 0.1,
+    "replaysOnErrorSampleRate": 0.5,
+    "ignoreErrors": [
+      "Sign In failed. Please confirm you are not a bot",
+      "MultiStepRequired"
+    ]
+  }
+}

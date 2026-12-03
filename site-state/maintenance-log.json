@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ops-a4e14f1e7989768a95ac1d37",
+    "origin": "dsa-ops",
+    "category": "officialVersions",
+    "fingerprint": "2ab4f3a8b6a34fc64e0d85a91dca0d3fdf36097072dd05ae764f17dcebd822cd",
+    "published_at": "2026-11-22T16:51:26.824Z",
+    "date": "2026-11-23",
+    "title": "官方 PTU 版本更新",
+    "title_en": "Official PTU patch notes",
+    "changes": [
+      "新增 3 条已核实的官方 PTU 补丁日志，保留英文正文；中文逐段翻译待审校，不代表 LIVE 实装（PTU 构建 13248297；PTU 构建 13238477；PTU 构建 13228337）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Added 3 verified official PTU patch notes with original English text; reviewed Chinese translation is pending (PTU build 13248297; PTU build 13238477; PTU build 13228337). These are test builds, not LIVE releases. These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI CIG 官方补丁日志",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-2/9243479"
+      },
+      {
+        "name": "RSI CIG 官方补丁日志",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-3/9245929"
+      },
+      {
+        "name": "RSI CIG 官方补丁日志",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-4/9250020"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI CIG official patch notes",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-2/9243479"
+      },
+      {
+        "name": "RSI CIG official patch notes",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-3/9245929"
+      },
+      {
+        "name": "RSI CIG official patch notes",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-4/9250020"
+      }
+    ]
+  },
+  {
+    "id": "ops-a06ed6e13aca4bfd71d38e9a",
+    "origin": "dsa-ops",
+    "category": "officialNews",
+    "fingerprint": "cfdf11ea20da71dfb724220ec816704d35e0e575216953cc0c435cf3081efb74",
+    "published_at": "2026-11-22T16:05:03.275Z",
+    "date": "2026-11-23",
+    "title": "官方动态更新",
+    "title_en": "Official news updates",
+    "changes": [
+      "更新 1 条官方动态，首页与新闻归档已同步（《IAE 2956 Best In Show》）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated 1 official news entry across the homepage and news archive (“IAE 2956 Best In Show”). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21393-IAE-2956-Best-In-Show"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21393-IAE-2956-Best-In-Show"
+      }
+    ]
+  },
+  {
+    "id": "ops-aeb819788a4bd4a4227c4abc",
+    "origin": "dsa-ops",
+    "category": "maintenance",
+    "fingerprint": "46f93b398540aa20bf9c0fb570fd84ac1409efd7a4d5eeb2cc52564085f8fa88",
+    "published_at": "2026-11-22T09:01:37.950Z",
+    "date": "2026-11-22",
+    "title": "网站维护修复",
+    "title_en": "Website maintenance fixes",
+    "changes": [
+      "完成 3 项网站页面维护修复。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Completed 3 website maintenance fixes. These changes were published and verified against the live site."
+    ]
+  },
+  {
+    "id": "ops-4d6133374dbb220433eb33eb",
+    "origin": "dsa-ops",
+    "category": "maintenance",
+    "fingerprint": "eff3c776691c1304183bdfe4267602ffda272f3f46b417e561af6cbc4f59e7d9",
+    "published_at": "2026-11-22T01:06:04.432Z",
+    "date": "2026-11-22",
+    "title": "网站维护修复",
+    "title_en": "Website maintenance fixes",
+    "changes": [
+      "完成 4 项网站页面维护修复。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Completed 4 website maintenance fixes. These changes were published and verified against the live site."
+    ]
+  },
+  {
+    "id": "ops-e305000f9285a424de787417",
+    "origin": "dsa-ops",
+    "category": "maintenance",
+    "fingerprint": "2d3bbb716748c618389f7c60eb7ed24167895e7bf79741bab4beaebbcb93fb4b",
+    "published_at": "2026-11-22T01:05:09.723Z",
+    "date": "2026-11-22",
+    "title": "网站维护修复",
+    "title_en": "Website maintenance fixes",
+    "changes": [
+      "完成 1 项网站页面维护修复。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Completed 1 website maintenance fix. These changes were published and verified against the live site."
+    ]
+  },
+  {
+    "id": "ops-9bf93fc1c5699ee3cb04cdfc",
+    "origin": "dsa-ops",
+    "category": "officialCatalog",
+    "fingerprint": "37fa6188ba3783adddf1689efcf6715682a0ac2b4f5a28275a173ce19d5abbe1",
+    "published_at": "2026-11-22T01:00:40.200Z",
+    "date": "2026-11-22",
+    "title": "官方舰船目录与价格更新",
+    "title_en": "Official ship catalog and price updates",
+    "changes": [
+      "更新 2 款飞船的官网目录可购快照；升级包与购买资格分别核实（890 Jump：目录快照未开放；Pioneer：目录快照未开放）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated RSI catalog availability snapshots for 2 ship models; upgrade offers and purchase eligibility are checked separately (890 Jump: not offered in catalog snapshot; Pioneer: not offered in catalog snapshot). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方舰船目录",
+        "url": "https://robertsspaceindustries.com/en/pledge/ships"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official ship catalog",
+        "url": "https://robertsspaceindustries.com/en/pledge/ships"
+      }
+    ]
+  },
+  {
+    "id": "ops-73ef21d2a15f0fab23f6e6f4",
+    "origin": "dsa-ops",
+    "category": "officialNews",
+    "fingerprint": "30f710afae39739542e26a03381dedeb960a3a8659a5a29239106cc0996b754a",
+    "published_at": "2026-11-22T01:00:05.819Z",
+    "date": "2026-11-22",
+    "title": "官方动态更新",
+    "title_en": "Official news updates",
+    "changes": [
+      "更新 1 条官方动态，首页与新闻归档已同步。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated 1 official news entry across the homepage and news archive. These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21462-Star-Citizen-Behind-The-Ships-Gatac-Hy-n"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21462-Star-Citizen-Behind-The-Ships-Gatac-Hy-n"
+      }
+    ]
+  },
+  {
+    "id": "ops-1f349928ac11f6365147e2e3",
+    "origin": "dsa-ops",
+    "category": "maintenance",
+    "fingerprint": "16f7d66ca17c3aba2f404b8c40a15ccd41eedd2da9443343a25045397cf84228",
+    "published_at": "2026-11-21T17:01:42.651Z",
+    "date": "2026-11-22",
+    "title": "网站维护修复",
+    "title_en": "Website maintenance fixes",
+    "changes": [
+      "完成 5 项网站页面维护修复。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Completed 5 website maintenance fixes. These changes were published and verified against the live site."
+    ]
+  },
+  {
+    "id": "ops-8c063adc6895202bec502d64",
+    "origin": "dsa-ops",
+    "category": "officialCatalog",
+    "fingerprint": "6ce619bcf0cf2febfc8b1a148b58b6661166f78f858ffe900715eaf8d1cbbbc9",
+    "published_at": "2026-11-21T16:06:00.845Z",
+    "date": "2026-11-22",
+    "title": "官方舰船目录与价格更新",
+    "title_en": "Official ship catalog and price updates",
+    "changes": [
+      "新增 1 款官方船型资料（Hyūn：$220.00）。",
+      "更新 13 款飞船的官网目录可购快照；升级包与购买资格分别核实（Blade：目录快照开放；Defender：目录快照开放；其余 11 项）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Added 1 official ship model (Hyūn: $220.00).",
+      "Updated RSI catalog availability snapshots for 13 ship models; upgrade offers and purchase eligibility are checked separately (Blade: offered in catalog snapshot; Defender: offered in catalog snapshot; 11 other changes). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方舰船目录",
+        "url": "https://robertsspaceindustries.com/en/pledge/ships"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official ship catalog",
+        "url": "https://robertsspaceindustries.com/en/pledge/ships"
+      }
+    ]
+  },
+  {
+    "id": "ops-1916579732f43d010e89f04b",
+    "origin": "dsa-ops",
+    "category": "officialNews",
+    "fingerprint": "0157affc7e6871023d6d4f7f50e477ee58bff23f84810e15fe2b4a8d00fa5bf2",
+    "published_at": "2026-11-21T16:05:07.103Z",
+    "date": "2026-11-22",
+    "title": "官方动态更新",
+    "title_en": "Official news updates",
+    "changes": [
+      "更新 5 条官方动态，首页与新闻归档已同步（《IAE 2956 Esperia》；《IAE 2956 Banu》；《IAE 2956 Aopoa》；其余 2 项）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated 5 official news entries across the homepage and news archive (“IAE 2956 Esperia”; “IAE 2956 Banu”; “IAE 2956 Aopoa”; 2 other changes). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21349-Gatac-Hy-n"
+      },
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21394-IAE-2956-Gatac-Manufacture"
+      },
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21395-IAE-2956-Esperia"
+      },
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21396-IAE-2956-Banu"
+      },
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21397-IAE-2956-Aopoa"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21349-Gatac-Hy-n"
+      },
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21394-IAE-2956-Gatac-Manufacture"
+      },
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21395-IAE-2956-Esperia"
+      },
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21396-IAE-2956-Banu"
+      },
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21397-IAE-2956-Aopoa"
+      }
+    ]
+  },
+  {
+    "id": "ops-1c5ab2ae53b41fa673ae5ee1",
+    "origin": "dsa-ops",
+    "category": "maintenance",
+    "fingerprint": "89aaa1acea4132fcc67d8e25c1bcdd3fda2cefc6e8337cad36632d42c29f5292",
+    "published_at": "2026-11-21T05:40:53.913Z",
+    "date": "2026-11-21",
+    "title": "网站维护修复",
+    "title_en": "Website maintenance fixes",
+    "changes": [
+      "完成 1 项网站页面维护修复。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Completed 1 website maintenance fix. These changes were published and verified against the live site."
+    ]
+  },
+  {
+    "id": "ops-5d0c6c00d629a2433578fbff",
+    "origin": "dsa-ops",
+    "category": "officialCatalog",
+    "fingerprint": "59685bb65e9f830fa059374bd840cf36b7354884dac29741ac5a2b791824fdc0",
+    "published_at": "2026-11-20T16:05:47.821Z",
+    "date": "2026-11-21",
+    "title": "官方舰船目录与价格更新",
+    "title_en": "Official ship catalog and price updates",
+    "changes": [
+      "更新 20 款飞船的官网目录可购快照；升级包与购买资格分别核实（Avenger Titan Renegade：目录快照开放；Avenger Warlock：目录快照开放；Eclipse：目录快照开放；其余 17 项）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated RSI catalog availability snapshots for 20 ship models; upgrade offers and purchase eligibility are checked separately (Avenger Titan Renegade: offered in catalog snapshot; Avenger Warlock: offered in catalog snapshot; Eclipse: offered in catalog snapshot; 17 other changes). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方舰船目录",
+        "url": "https://robertsspaceindustries.com/en/pledge/ships"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official ship catalog",
+        "url": "https://robertsspaceindustries.com/en/pledge/ships"
+      }
+    ]
+  },
+  {
+    "id": "ops-c6a6cc55e511d78abaa3ba0c",
+    "origin": "dsa-ops",
+    "category": "officialNews",
+    "fingerprint": "310fb86b3f2e7ad08a00406c50293cd22ad5c30da18af3d8293d17b797e35b68",
+    "published_at": "2026-11-20T16:05:18.236Z",
+    "date": "2026-11-21",
+    "title": "官方动态更新",
+    "title_en": "Official news updates",
+    "changes": [
+      "更新 1 条官方动态，首页与新闻归档已同步（《IAE 2956 Aegis Dynamics》）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated 1 official news entry across the homepage and news archive (“IAE 2956 Aegis Dynamics”). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21398-IAE-2956-Aegis-Dynamics"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21398-IAE-2956-Aegis-Dynamics"
+      }
+    ]
+  },
+  {
+    "id": "ops-a91f3c5c4351d5230f25c8d7",
+    "origin": "dsa-ops",
+    "category": "officialNews",
+    "fingerprint": "261f33d739d1932f23ef837b173aede2e59a0aaec3dac458591d47a8c77acf2a",
+    "published_at": "2026-11-19T16:05:06.213Z",
+    "date": "2026-11-20",
+    "title": "官方动态更新",
+    "title_en": "Official news updates",
+    "changes": [
+      "更新 3 条官方动态，首页与新闻归档已同步（《IAE 2956 Kruger Intergalactic》；《IAE 2956 Mirai》；《IAE 2956 MISC》）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated 3 official news entries across the homepage and news archive (“IAE 2956 Kruger Intergalactic”; “IAE 2956 Mirai”; “IAE 2956 MISC”). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21400-IAE-2956-Kruger-Intergalactic"
+      },
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21401-IAE-2956-Mirai"
+      },
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21402-IAE-2956-MISC"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21400-IAE-2956-Kruger-Intergalactic"
+      },
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21401-IAE-2956-Mirai"
+      },
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21402-IAE-2956-MISC"
+      }
+    ]
+  },
+  {
+    "id": "ops-a3c2bfe79d242252e66a80bd",
+    "origin": "dsa-ops",
+    "category": "officialCatalog",
+    "fingerprint": "6d0fe46c47879c36318b3521a7faf83649c9a1ed4a891faf54fd7dfb781da7fc",
+    "published_at": "2026-11-19T16:05:42.268Z",
+    "date": "2026-11-20",
+    "title": "官方舰船目录与价格更新",
+    "title_en": "Official ship catalog and price updates",
+    "changes": [
+      "更新 1 款飞船的官方税前目录价（Prospector：$155.00 → $175.00）。",
+      "更新 30 款飞船的官网目录可购快照；升级包与购买资格分别核实（Endeavor：目录快照开放；Expanse：目录快照开放；其余 28 项）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated official pre-tax list prices for 1 ship model (Prospector: $155.00 → $175.00).",
+      "Updated RSI catalog availability snapshots for 30 ship models; upgrade offers and purchase eligibility are checked separately (Endeavor: offered in catalog snapshot; Expanse: offered in catalog snapshot; 28 other changes). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方舰船目录",
+        "url": "https://robertsspaceindustries.com/en/pledge/ships"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official ship catalog",
+        "url": "https://robertsspaceindustries.com/en/pledge/ships"
+      }
+    ]
+  },
+  {
+    "id": "ops-119c7a4d1cd1ecdf1c89a161",
+    "origin": "dsa-ops",
+    "category": "officialNews",
+    "fingerprint": "8988901e19a24b6cf705d6cd2240c587119bafb8d053b7f94076067578b2c941",
+    "published_at": "2026-11-19T01:00:12.273Z",
+    "date": "2026-11-19",
+    "title": "官方动态更新",
+    "title_en": "Official news updates",
+    "changes": [
+      "更新 1 条官方动态，首页与新闻归档已同步（《Roadmap Roundup - November 18, 2026》）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated 1 official news entry across the homepage and news archive (“Roadmap Roundup - November 18, 2026”). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21455-Roadmap-Roundup-November-18-2026"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21455-Roadmap-Roundup-November-18-2026"
+      }
+    ]
+  },
+  {
+    "id": "ops-65ff18c86788192e54ffc162",
+    "origin": "dsa-ops",
+    "category": "officialNews",
+    "fingerprint": "ec710f3ef181febcee16230285358e1862abd39c77bc4eec85c7c3c7c5016af9",
+    "published_at": "2026-11-18T16:05:12.933Z",
+    "date": "2026-11-19",
+    "title": "官方动态更新",
+    "title_en": "Official news updates",
+    "changes": [
+      "更新 4 条官方动态，首页与新闻归档已同步（《IAE 2956 Grey's Market》；《IAE 2956 Greycat Industrial》；《IAE 2956 Consolidated Outland》；其余 1 项）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated 4 official news entries across the homepage and news archive (“IAE 2956 Grey's Market”; “IAE 2956 Greycat Industrial”; “IAE 2956 Consolidated Outland”; 1 other change). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21403-IAE-2956-Greys-Market"
+      },
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21404-IAE-2956-Greycat-Industrial"
+      },
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21405-IAE-2956-Consolidated-Outland"
+      },
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21406-IAE-2956-Argo-Astronautics"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21403-IAE-2956-Greys-Market"
+      },
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21404-IAE-2956-Greycat-Industrial"
+      },
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21405-IAE-2956-Consolidated-Outland"
+      },
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21406-IAE-2956-Argo-Astronautics"
+      }
+    ]
+  },
+  {
+    "id": "ops-1b09cf7dea16af258781be81",
+    "origin": "dsa-ops",
+    "category": "officialCatalog",
+    "fingerprint": "b7e2cb7133385642f71276d44d86bbb576865ac956d4268ca463887905cfa8fb",
+    "published_at": "2026-11-18T16:05:45.355Z",
+    "date": "2026-11-19",
+    "title": "官方舰船目录与价格更新",
+    "title_en": "Official ship catalog and price updates",
+    "changes": [
+      "更新 13 款飞船的官网目录可购快照；升级包与购买资格分别核实（Basher：目录快照开放；CSV-SM：目录快照开放；HoverQuad：目录快照开放；其余 10 项）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated RSI catalog availability snapshots for 13 ship models; upgrade offers and purchase eligibility are checked separately (Basher: offered in catalog snapshot; CSV-SM: offered in catalog snapshot; HoverQuad: offered in catalog snapshot; 10 other changes). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方舰船目录",
+        "url": "https://robertsspaceindustries.com/en/pledge/ships"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official ship catalog",
+        "url": "https://robertsspaceindustries.com/en/pledge/ships"
+      }
+    ]
+  },
+  {
+    "id": "ops-8d1276dcb0f664be11638e40",
+    "origin": "dsa-ops",
+    "category": "officialNews",
+    "fingerprint": "0efda47eb2151b6312ee3f66d12aeca8200c08633bb9352526d3ec49130123cc",
+    "published_at": "2026-11-17T16:05:08.242Z",
+    "date": "2026-11-18",
+    "title": "官方动态更新",
+    "title_en": "Official news updates",
+    "changes": [
+      "更新 2 条官方动态，首页与新闻归档已同步（《IAE 2956 Drake Interplanetary》；《Drake Marauder - Welcome to the Gun Show》）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated 2 official news entries across the homepage and news archive (“IAE 2956 Drake Interplanetary”; “Drake Marauder - Welcome to the Gun Show”). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21345-Drake-Marauder"
+      },
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21407-IAE-2956-Drake-Interplanetary"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21345-Drake-Marauder"
+      },
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21407-IAE-2956-Drake-Interplanetary"
+      }
+    ]
+  },
+  {
+    "id": "ops-2b945a3134142ea33dbc7784",
+    "origin": "dsa-ops",
+    "category": "officialNews",
+    "fingerprint": "38d61de092cda659fda621fe1d5b7b59188028eb9969ae6791b1b69274053861",
+    "published_at": "2026-11-17T01:00:08.717Z",
+    "date": "2026-11-17",
+    "title": "官方动态更新",
+    "title_en": "Official news updates",
+    "changes": [
+      "更新 1 条官方动态，首页与新闻归档已同步（《This Week in Star Citizen - November 16, 2026》）。 本轮变更已发布并通过正式页面回读。"
+    ],
+    "changes_en": [
+      "Updated 1 official news entry across the homepage and news archive (“This Week in Star Citizen - November 16, 2026”). These changes were published and verified against the live site."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方新闻",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21454-This-Week-In-Star-Citizen"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official news",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21454-This-Week-In-Star-Citizen"
+      }
+    ]
+  }
+]

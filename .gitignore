@@ -1,0 +1,21 @@
+# Local runtime and private data (never commit credentials or browser profiles)
+/work/
+/runtime/
+/__pycache__/
+node_modules/
+*.pyc
+.env
+.env.*
+*.local.json
+*.secret
+*.pem
+*.key
+*.pfx
+*.p12
+*.tmp
+*.hd-download
+/storage/*.sqlite
+/storage/*.sqlite-*
+/storage/market-feedback.*
+/site-state/hero-media/transactions/
+# The complete checked catalog is stored in storage/library.sqlite.gz.

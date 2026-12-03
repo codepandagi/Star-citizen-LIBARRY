@@ -1,0 +1,660 @@
+{
+  "url": "https://starcitizen.tools/Refining",
+  "rows": [
+    [
+      "ARC-L1 Wide Forest Station"
+    ],
+    [
+      "ARC-L2 Lively Pathway Station"
+    ],
+    [
+      "ARC-L4 Faint Glen Station"
+    ],
+    [
+      "CRU-L1 Ambitious Dream Station"
+    ],
+    [
+      "HUR-L1 Green Glade Station"
+    ],
+    [
+      "HUR-L2 Faithful Dream Station"
+    ],
+    [
+      "MIC-L1 Shallow Frontier Station"
+    ],
+    [
+      "MIC-L5 Modern Icarus Station"
+    ],
+    [
+      "Pyro Gateway"
+    ],
+    [
+      "Magnus Gateway"
+    ],
+    [
+      "Terra Gateway"
+    ],
+    [
+      "Orbituary"
+    ],
+    [
+      "Checkmate Station"
+    ],
+    [
+      "Ruin Station"
+    ],
+    [
+      "Stanton Gateway"
+    ],
+    [
+      "Nyx Gateway"
+    ],
+    [
+      "Levski"
+    ],
+    [
+      "Pyro Gateway"
+    ],
+    [
+      "Castra Gateway"
+    ],
+    [
+      "Method",
+      "Speed",
+      "Cost",
+      "Yield"
+    ],
+    [
+      "Cormack Method",
+      "High",
+      "Moderate",
+      "Low"
+    ],
+    [
+      "Dinyx Solventation",
+      "Very low",
+      "Low",
+      "High"
+    ],
+    [
+      "Electrostarolysis",
+      "Moderate",
+      "Moderate",
+      "Moderate"
+    ],
+    [
+      "Ferron Exchange",
+      "Low",
+      "Moderate",
+      "High"
+    ],
+    [
+      "Gaskin Process",
+      "High",
+      "High",
+      "Moderate"
+    ],
+    [
+      "Kazen Winnowing",
+      "Moderate",
+      "Low",
+      "Low"
+    ],
+    [
+      "Pyrometric Chromalysis",
+      "Low",
+      "High",
+      "High"
+    ],
+    [
+      "Thermonatic Deposition",
+      "Low",
+      "Low",
+      "Moderate"
+    ],
+    [
+      "XCR Reaction",
+      "High",
+      "High",
+      "Low"
+    ],
+    [
+      "2020-12-17",
+      "Refining as well as the addition of Space station Refinery decks was introduced in Alpha 3.12.0, allowing players to take their raw mixed ores that were mined and refine them, being able to choose different refining processes with different speeds, costs, and output yields."
+    ],
+    [
+      "2025-06-19",
+      "The ability to refine mining bag contents from station inventories was added along with faster refining times across the board in Alpha 4.2.0."
+    ],
+    [
+      "2025-10-16",
+      "The ability to refine salvaged raw Construction Materials was added, along with the addition of three different types based on the size of the salvage ship size used was introduced in Alpha 4.3.2."
+    ]
+  ],
+  "links": [
+    {
+      "href": "#bodyContent",
+      "text": "Jump to content"
+    },
+    {
+      "href": "/",
+      "text": "\n\t\t\t\n\t\t\t\n\t\t"
+    },
+    {
+      "href": "/",
+      "text": "\n\t\t\t\t\t\n\t\t\t\t"
+    },
+    {
+      "href": "/",
+      "text": " Home"
+    },
+    {
+      "href": "/Special:RecentChanges",
+      "text": " Recent changes"
+    },
+    {
+      "href": "/Special:Random",
+      "text": " Random page"
+    },
+    {
+      "href": "/Special:SpecialPages",
+      "text": " Special pages"
+    },
+    {
+      "href": "/Special:UploadWizard",
+      "text": " Upload file"
+    },
+    {
+      "href": "/Ship_components",
+      "text": "Components"
+    },
+    {
+      "href": "/List_of_pledge_vehicles",
+      "text": "Pledge vehicles"
+    },
+    {
+      "href": "/List_of_ship_packages",
+      "text": "Pledge packages"
+    },
+    {
+      "href": "/Personal_equipment",
+      "text": "Equipments"
+    },
+    {
+      "href": "/Category:Consumables",
+      "text": "Consumables"
+    },
+    {
+      "href": "/Gameplay_Mechanics",
+      "text": "Mechanics"
+    },
+    {
+      "href": "/Careers",
+      "text": "Careers"
+    },
+    {
+      "href": "/Missions",
+      "text": "Missions"
+    },
+    {
+      "href": "/Commodities",
+      "text": "Commodities"
+    },
+    {
+      "href": "/Lore",
+      "text": "Lore"
+    },
+    {
+      "href": "/Historical_timeline",
+      "text": "Historical timeline"
+    },
+    {
+      "href": "/Category:Characters",
+      "text": "Characters"
+    },
+    {
+      "href": "/Category:Organizations",
+      "text": "Organizations"
+    },
+    {
+      "href": "/Category:Alien_Races",
+      "text": "Alien races"
+    },
+    {
+      "href": "/Category:Spectrum_Dispatch",
+      "text": "Spectrum Dispatch"
+    },
+    {
+      "href": "/Category:Development",
+      "text": "Development pages"
+    },
+    {
+      "href": "/Development_team",
+      "text": "Development team"
+    },
+    {
+      "href": "/Development_timeline",
+      "text": "Development timeline"
+    },
+    {
+      "href": "/Patch_notes",
+      "text": "Patch notes"
+    },
+    {
+      "href": "/Category:Comm-Link",
+      "text": "Comm-Link"
+    },
+    {
+      "href": "/Star_Citizen_resources_megalist",
+      "text": "Resources megalist"
+    },
+    {
+      "href": "/ORG:List",
+      "text": "Player orgs on wiki"
+    },
+    {
+      "href": "/Category:Community_Events",
+      "text": "Community events"
+    },
+    {
+      "href": "/Category:Guides",
+      "text": "Gameplay guides"
+    },
+    {
+      "href": "/Star_Citizen_Wiki:Editing",
+      "text": "How can I help"
+    },
+    {
+      "href": "/Star_Citizen_Wiki:Create_a_new_article",
+      "text": "Add new page"
+    },
+    {
+      "href": "/Help:Contents",
+      "text": "Help portal"
+    },
+    {
+      "href": "/Star_Citizen_Wiki:Style_guide",
+      "text": "Style guide"
+    },
+    {
+      "href": "/Star_Citizen_Wiki:About",
+      "text": "About the wiki"
+    },
+    {
+      "href": "https://status.starcitizen.tools",
+      "text": "Status page"
+    },
+    {
+      "href": "",
+      "text": "Contact us"
+    },
+    {
+      "href": "https://discord.gg/XcKwqyD4sc",
+      "text": "Discord"
+    },
+    {
+      "href": "https://x.com/ToolsWiki",
+      "text": "Twitter"
+    },
+    {
+      "href": "https://mastodon.social/@ToolsWiki",
+      "text": "Mastodon"
+    },
+    {
+      "href": "https://www.threads.net/@sctoolswiki",
+      "text": "Threads"
+    },
+    {
+      "href": "https://bsky.app/profile/starcitizen.tools",
+      "text": "Bluesky"
+    },
+    {
+      "href": "",
+      "text": "Support us"
+    },
+    {
+      "href": "https://www.patreon.com/starcitizentools",
+      "text": "Patreon"
+    },
+    {
+      "href": "https://ko-fi.com/starcitizentools",
+      "text": "Ko-fi"
+    },
+    {
+      "href": "",
+      "text": "Related"
+    },
+    {
+      "href": "https://github.com/StarCitizenTools",
+      "text": "GitHub"
+    },
+    {
+      "href": "https://www.reddit.com/r/starcitizen",
+      "text": "Reddit"
+    },
+    {
+      "href": "/index.php?title=Special:CreateAccount&returnto=Refining",
+      "text": " Create account"
+    },
+    {
+      "href": "/index.php?title=Special:UserLogin&returnto=Refining",
+      "text": " Log in"
+    },
+    {
+      "href": "/Refining",
+      "text": " Read"
+    },
+    {
+      "href": "/index.php?title=Refining&action=edit",
+      "text": " Edit this page"
+    },
+    {
+      "href": "/index.php?title=Refining&action=history",
+      "text": " History"
+    },
+    {
+      "href": "/Refining",
+      "text": " Page"
+    },
+    {
+      "href": "/Talk:Refining",
+      "text": " Discussion"
+    },
+    {
+      "href": "/Special:WhatLinksHere/Refining",
+      "text": " What links here"
+    },
+    {
+      "href": "/Special:RecentChangesLinked/Refining",
+      "text": " Related changes"
+    },
+    {
+      "href": "javascript:print();",
+      "text": " Printable version"
+    },
+    {
+      "href": "/index.php?title=Refining&oldid=408060",
+      "text": " Permanent link"
+    },
+    {
+      "href": "/index.php?title=Refining&action=info",
+      "text": " Page information"
+    },
+    {
+      "href": "/index.php?title=Refining&action=bucket",
+      "text": "View buckets"
+    },
+    {
+      "href": "/index.php?title=Special:CiteThisPage&page=Refining&id=408060&wpFormIdentifier=titleform",
+      "text": " Cite this page"
+    },
+    {
+      "href": "/File:Refinery_01_V2-Min.jpg",
+      "text": ""
+    },
+    {
+      "href": "https://media.starcitizen.tools/6/64/Refinery_01_V2-Min.jpg?b5eg9",
+      "text": ""
+    },
+    {
+      "href": "/Mining",
+      "text": "Mining"
+    },
+    {
+      "href": "/Salvage",
+      "text": "Salvage"
+    },
+    {
+      "href": "/Refinery_deck",
+      "text": "Refinery decks"
+    },
+    {
+      "href": "/Orion",
+      "text": "Orion"
+    },
+    {
+      "href": "/Expanse",
+      "text": "Expanse"
+    },
+    {
+      "href": "/Galaxy",
+      "text": "Galaxy"
+    },
+    {
+      "href": "/index.php?title=Refining&action=edit&section=1",
+      "text": "\n    edit\n"
+    },
+    {
+      "href": "#tabber-Stanton",
+      "text": "Stanton"
+    },
+    {
+      "href": "#tabber-Pyro",
+      "text": "Pyro"
+    },
+    {
+      "href": "#tabber-Nyx",
+      "text": "Nyx"
+    },
+    {
+      "href": "/ARC-L1_Wide_Forest_Station",
+      "text": "ARC-L1 Wide Forest Station"
+    },
+    {
+      "href": "/ARC-L2_Lively_Pathway_Station",
+      "text": "ARC-L2 Lively Pathway Station"
+    },
+    {
+      "href": "/ARC-L4_Faint_Glen_Station",
+      "text": "ARC-L4 Faint Glen Station"
+    },
+    {
+      "href": "/CRU-L1_Ambitious_Dream_Station",
+      "text": "CRU-L1 Ambitious Dream Station"
+    },
+    {
+      "href": "/HUR-L1_Green_Glade_Station",
+      "text": "HUR-L1 Green Glade Station"
+    },
+    {
+      "href": "/HUR-L2_Faithful_Dream_Station",
+      "text": "HUR-L2 Faithful Dream Station"
+    },
+    {
+      "href": "/MIC-L1_Shallow_Frontier_Station",
+      "text": "MIC-L1 Shallow Frontier Station"
+    },
+    {
+      "href": "/MIC-L5_Modern_Icarus_Station",
+      "text": "MIC-L5 Modern Icarus Station"
+    },
+    {
+      "href": "/Pyro_Gateway",
+      "text": "Pyro Gateway"
+    },
+    {
+      "href": "/Magnus_Gateway",
+      "text": "Magnus Gateway"
+    },
+    {
+      "href": "/Terra_Gateway",
+      "text": "Terra Gateway"
+    },
+    {
+      "href": "/Orbituary",
+      "text": "Orbituary"
+    },
+    {
+      "href": "/Checkmate_Station",
+      "text": "Checkmate Station"
+    },
+    {
+      "href": "/Ruin_Station",
+      "text": "Ruin Station"
+    },
+    {
+      "href": "/Stanton_Gateway",
+      "text": "Stanton Gateway"
+    },
+    {
+      "href": "/Nyx_Gateway",
+      "text": "Nyx Gateway"
+    },
+    {
+      "href": "/Levski",
+      "text": "Levski"
+    },
+    {
+      "href": "/Pyro_Gateway",
+      "text": "Pyro Gateway"
+    },
+    {
+      "href": "/index.php?title=Castra_Gateway&action=edit&redlink=1",
+      "text": "Castra Gateway"
+    },
+    {
+      "href": "/index.php?title=Refining&action=edit&section=2",
+      "text": "\n    edit\n"
+    },
+    {
+      "href": "/Trading_Console",
+      "text": "Trading Console"
+    },
+    {
+      "href": "/index.php?title=Refining&action=edit&section=3",
+      "text": "\n    edit\n"
+    },
+    {
+      "href": "/Space_station",
+      "text": "Space station"
+    },
+    {
+      "href": "/Refinery_deck",
+      "text": "Refinery decks"
+    },
+    {
+      "href": "/Update:Star_Citizen_Alpha_3.12.0",
+      "text": "Alpha 3.12.0"
+    },
+    {
+      "href": "/Update:Star_Citizen_Alpha_4.2.0",
+      "text": "Alpha 4.2.0"
+    },
+    {
+      "href": "/Construction_Materials",
+      "text": "Construction Materials"
+    },
+    {
+      "href": "/Update:Star_Citizen_Alpha_4.3.2",
+      "text": "Alpha 4.3.2"
+    },
+    {
+      "href": "/index.php?title=Refining&action=edit&section=4",
+      "text": "\n    edit\n"
+    },
+    {
+      "href": "/index.php?title=Refining&action=edit&section=5",
+      "text": "\n    edit\n"
+    },
+    {
+      "href": "https://starcitizen.tools/index.php?title=Refining&oldid=408060",
+      "text": "https://starcitizen.tools/index.php?title=Refining&oldid=408060"
+    },
+    {
+      "href": "/index.php?title=Refining&diff=",
+      "text": "\n\t\n\t14 October 2026\n"
+    },
+    {
+      "href": "#top",
+      "text": "\n\t\t\t\t\n\t\t\t\tBack to top\n\t\t\t"
+    },
+    {
+      "href": "#Refinery_Locations",
+      "text": "\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t1\n\t\t\t\t\t\tRefinery Locations\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t"
+    },
+    {
+      "href": "#Refining_Methods",
+      "text": "\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t2\n\t\t\t\t\t\tRefining Methods\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t"
+    },
+    {
+      "href": "#Development",
+      "text": "\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t3\n\t\t\t\t\t\tDevelopment\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t"
+    },
+    {
+      "href": "#See_also",
+      "text": "\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t4\n\t\t\t\t\t\tSee also\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t"
+    },
+    {
+      "href": "#References",
+      "text": "\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t5\n\t\t\t\t\t\tReferences\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t"
+    },
+    {
+      "href": "/Special:Categories",
+      "text": "Category"
+    },
+    {
+      "href": "/Category:Gameplay_Mechanics",
+      "text": "Gameplay Mechanics"
+    },
+    {
+      "href": "/Category:Pages_using_Tabber_parser_tag",
+      "text": "Pages using Tabber parser tag"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "text": "Creative Commons Attribution-ShareAlike"
+    },
+    {
+      "href": "/Star_Citizen_Wiki:Privacy_policy",
+      "text": "Privacy policy"
+    },
+    {
+      "href": "/Star_Citizen_Wiki:About",
+      "text": "About us"
+    },
+    {
+      "href": "/Star_Citizen_Wiki:General_disclaimer",
+      "text": "Disclaimers"
+    },
+    {
+      "href": "https://starcitizen.tools/Star_Citizen_Wiki:Cookie_statement",
+      "text": "Cookie statement"
+    },
+    {
+      "href": "https://status.starcitizen.tools",
+      "text": "Status page"
+    },
+    {
+      "href": "https://github.com/StarCitizenTools",
+      "text": "GitHub"
+    },
+    {
+      "href": "https://www.patreon.com/starcitizentools",
+      "text": "Patreon"
+    },
+    {
+      "href": "https://ko-fi.com/starcitizentools",
+      "text": "Ko-fi"
+    },
+    {
+      "href": "https://www.mediawiki.org",
+      "text": ""
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "text": ""
+    },
+    {
+      "href": "https://robertsspaceindustries.com",
+      "text": ""
+    },
+    {
+      "href": "https://starcitizen.tools",
+      "text": ""
+    },
+    {
+      "href": "#top",
+      "text": "\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tRefining\n\t\t\t\t\t\tFrom the Star Citizen Wiki, the fidelity™ encyclopedia\n\t\t\t\t\t\n\t\t\t\t"
+    }
+  ]
+}

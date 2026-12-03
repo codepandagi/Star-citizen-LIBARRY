@@ -1,0 +1,1 @@
+import fs from 'node:fs';const p='package.json';const j=JSON.parse(fs.readFileSync(p));j.scripts.test+=' photography.test.mjs';j.scripts['photos:build']='python build-photography.py';fs.writeFileSync(p,JSON.stringify(j,null,2));

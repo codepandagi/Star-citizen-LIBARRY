@@ -1,0 +1,13 @@
+export const normalizeSearch=value=>String(value??'').normalize('NFKC').toLowerCase().replace(/[\s’'"“”‘’·•_\-\/]+/g,'').trim();
+export function searchQuery(value){const text=String(value||'').trim(),exact=/^(?:".*"|“.*”)$/.test(text);return {q:normalizeSearch(exact?text.slice(1,-1):text),exact};}
+const values=v=>Array.isArray(v)?v.flatMap(values):v==null?[]:typeof v==='object'?Object.values(v).flatMap(values):[String(v)];
+function distance(a,b){if(a.length>b.length)[a,b]=[b,a];let prev=Array.from({length:a.length+1},(_,i)=>i);for(let j=1;j<=b.length;j++){const next=[j];for(let i=1;i<=a.length;i++)next[i]=Math.min(next[i-1]+1,prev[i]+1,prev[i-1]+(a[i-1]!==b[j-1]));prev=next;}return prev[a.length];}
+export function searchScore(row,query){const {q,exact}=searchQuery(query);if(!q)return 1;const names=[row.name,row.n,row.zh,row.title,row.label].filter(Boolean).map(normalizeSearch),aliases=values([row.aliases,row.alias,row.name_en,row.name_cn,row.title_en,row.code]).map(normalizeSearch),other=values([row.manufacturer,row.mfr,row.category,row.type,row.tags,row.role,row.summary,row.desc,row.search,row.body]).map(normalizeSearch);if(names.includes(q))return 400;if(aliases.includes(q))return 300;if(exact)return 0;if([...names,...aliases].some(n=>n.startsWith(q)))return 200;if([...names,...aliases].some(n=>n.includes(q)))return 150;if(other.some(n=>n.includes(q)))return 110;if(q.length>=3){let best=0;for(const n of [...names,...aliases]){if(Math.abs(n.length-q.length)>Math.max(2,Math.floor(q.length*.25)))continue;const d=distance(q,n),ratio=1-d/Math.max(q.length,n.length);if(d<=Math.max(1,Math.floor(q.length*.22))&&ratio>=.65)best=Math.max(best,70+ratio*20);}return best;}return 0;}
+export function rankedSearch(rows,query,{fallback=false}={}){
+ const ranked=rows.map((row,index)=>({row,index,score:searchScore(row,query),heat:Number(row.popularity??row.views??row.play??row.heat)||0})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||b.heat-a.heat||a.index-b.index);
+ if(ranked.length||!fallback)return ranked.map(x=>x.row);
+ const {q}=searchQuery(query);if(!q)return [];
+ return rows.map(row=>{const names=[row.zh,row.name,row.n,row.title].filter(Boolean);return {row,d:Math.min(...names.map(n=>distance(q,normalizeSearch(n))))};}).filter(x=>Number.isFinite(x.d)&&x.d<=Math.max(2,Math.ceil(q.length*.5))).sort((a,b)=>a.d-b.d).slice(0,5).map(x=>x.row);
+}
+
+export function compareVersionDesc(a,b){const x=String(a.version||a.name).match(/\d+(?:\.\d+)*/)?.[0].split('.').map(Number)||[],y=String(b.version||b.name).match(/\d+(?:\.\d+)*/)?.[0].split('.').map(Number)||[];for(let i=0;i<Math.max(x.length,y.length);i++){const n=(y[i]||0)-(x[i]||0);if(n)return n;}return 0;}

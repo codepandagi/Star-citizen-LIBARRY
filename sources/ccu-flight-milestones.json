@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "checked_at": "2026-11-14",
+  "scope": "按准确目标型号，核对首次在 LIVE 可飞的部署日期。销售记录仅有日期时，首飞当日保持未分类。未核对的船型保留未知。",
+  "ships": {
+    "217": {
+      "name": "Perseus",
+      "firstLiveDate": "2025-11-19",
+      "firstLiveAt": "2025-11-19T20:47:00Z",
+      "version": "4.4.0-LIVE.10733565",
+      "sourceUrl": "https://status.robertsspaceindustries.com/issues/2025-11-19_live-deployment/",
+      "shipSourceUrl": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-4-0-live-release-notes/8425712",
+      "corroborationUrl": "https://starcitizen.tools/4.4"
+    },
+    "222": {
+      "name": "Railen",
+      "firstLiveDate": "2026-06-17",
+      "firstLiveAt": "2026-06-17T16:30:00Z",
+      "version": "4.8.2-LIVE.12030094",
+      "sourceUrl": "https://status.robertsspaceindustries.com/issues/2026-06-17_live-service-content-update/",
+      "shipSourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21140-Gatac-Railen",
+      "corroborationUrl": "https://starcitizen.tools/Railen#Development"
+    },
+    "224": {
+      "name": "Liberator",
+      "firstLiveDate": "2026-11-12",
+      "version": "4.10.3-LIVE.13165946",
+      "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "shipSourceUrl": "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/4-10-3-live-feedback-anvil-liberator/9226406"
+    },
+    "244": {
+      "name": "Galaxy",
+      "firstLiveDate": "2026-11-12",
+      "version": "4.10.3-LIVE.13165946",
+      "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "shipSourceUrl": "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/4-10-3-live-feedback-rsi-galaxy/9226367"
+    },
+    "274": {
+      "name": "Ironclad",
+      "firstLiveDate": "2026-05-14",
+      "firstLiveAt": "2026-05-14T12:55:00Z",
+      "version": "4.8.0-LIVE.11825000",
+      "sourceUrl": "https://status.robertsspaceindustries.com/issues/2026-05-14_live-deployment/",
+      "shipSourceUrl": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-8-live-release-notes/550403",
+      "corroborationUrl": "https://starcitizen.tools/4.8"
+    },
+    "275": {
+      "name": "Ironclad Assault",
+      "firstLiveDate": "2026-05-14",
+      "firstLiveAt": "2026-05-14T12:55:00Z",
+      "version": "4.8.0-LIVE.11825000",
+      "sourceUrl": "https://status.robertsspaceindustries.com/issues/2026-05-14_live-deployment/",
+      "shipSourceUrl": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-4-8-live-release-notes/550403",
+      "corroborationUrl": "https://starcitizen.tools/4.8"
+    }
+  }
+}

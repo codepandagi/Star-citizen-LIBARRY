@@ -1,0 +1,880 @@
+{
+  "url": "https://uexcorp.space/mining/refineries/",
+  "rows": [
+    [
+      "Refinery",
+      "",
+      "",
+      "AGRI",
+      "ALUM",
+      "BERY",
+      "BEXA",
+      "BORA",
+      "COPP",
+      "CORU",
+      "GOLD",
+      "HEPH",
+      "IRON",
+      "LARA",
+      "LIND",
+      "QUAN",
+      "QUAR",
+      "SAVR",
+      "TARA",
+      "TITA",
+      "TORI",
+      "TUNG",
+      ""
+    ],
+    [
+      "Checkmate",
+      "PY",
+      "7K%",
+      "-8",
+      "-4",
+      "",
+      "-2",
+      "1",
+      "-5",
+      "-5",
+      "-3",
+      "",
+      "-5",
+      "2",
+      "",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "4",
+      "1mo"
+    ],
+    [
+      "Levski",
+      "NX",
+      "1K%",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "8",
+      "5",
+      "8",
+      "8",
+      "7",
+      "4",
+      "5",
+      "8",
+      "1",
+      "8",
+      "8",
+      "1",
+      "8",
+      "4d"
+    ],
+    [
+      "Nyx Gateway (Pyro)",
+      "PY",
+      "8%",
+      "-8",
+      "-4",
+      "",
+      "-2",
+      "1",
+      "-5",
+      "-5",
+      "-3",
+      "",
+      "-5",
+      "2",
+      "",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "4",
+      "4d"
+    ],
+    [
+      "Orbituary",
+      "PY",
+      "192%",
+      "-8",
+      "-4",
+      "",
+      "-2",
+      "1",
+      "-5",
+      "-5",
+      "-3",
+      "",
+      "-5",
+      "2",
+      "",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "4",
+      "7d"
+    ],
+    [
+      "Pyro Gateway (Nyx)",
+      "NX",
+      "4K%",
+      "-8",
+      "-4",
+      "",
+      "-2",
+      "1",
+      "-5",
+      "-5",
+      "-3",
+      "",
+      "-5",
+      "2",
+      "",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "4",
+      "1mo"
+    ],
+    [
+      "Ruin Station",
+      "PY",
+      "9K%",
+      "-8",
+      "-4",
+      "",
+      "-2",
+      "1",
+      "-5",
+      "-5",
+      "-3",
+      "",
+      "-5",
+      "2",
+      "",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "4",
+      "1mo"
+    ],
+    [
+      "Stanton Gateway (Nyx)",
+      "NX",
+      "18%",
+      "-8",
+      "-4",
+      "",
+      "-2",
+      "1",
+      "-5",
+      "-5",
+      "-3",
+      "",
+      "-5",
+      "2",
+      "",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "4",
+      "4d"
+    ],
+    [
+      "ARC-L1",
+      "ST",
+      "32K%",
+      "",
+      "-5",
+      "7",
+      "",
+      "",
+      "",
+      "-4",
+      "",
+      "-4",
+      "1",
+      "-2",
+      "",
+      "3",
+      "11",
+      "",
+      "-6",
+      "5",
+      "",
+      "",
+      "2mo"
+    ],
+    [
+      "ARC-L2",
+      "ST",
+      "594%",
+      "",
+      "",
+      "",
+      "2",
+      "2",
+      "6",
+      "-3",
+      "7",
+      "-8",
+      "",
+      "",
+      "",
+      "3",
+      "",
+      "",
+      "",
+      "3",
+      "",
+      "-6",
+      "2mo"
+    ],
+    [
+      "ARC-L4",
+      "ST",
+      "4K%",
+      "-4",
+      "-3",
+      "-4",
+      "",
+      "",
+      "-4",
+      "-9",
+      "-4",
+      "-5",
+      "",
+      "",
+      "",
+      "",
+      "-2",
+      "",
+      "5",
+      "-2",
+      "",
+      "-5",
+      "2mo"
+    ],
+    [
+      "CRU-L1",
+      "ST",
+      "283%",
+      "",
+      "",
+      "7",
+      "-6",
+      "",
+      "",
+      "7",
+      "-6",
+      "-2",
+      "2",
+      "-8",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "-1",
+      "",
+      "2",
+      "7d"
+    ],
+    [
+      "HUR-L1",
+      "ST",
+      "420%",
+      "-8",
+      "-4",
+      "",
+      "-2",
+      "1",
+      "-5",
+      "-5",
+      "-3",
+      "",
+      "-5",
+      "2",
+      "",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "4",
+      "4d"
+    ],
+    [
+      "HUR-L2",
+      "ST",
+      "150%",
+      "-2",
+      "",
+      "1",
+      "",
+      "",
+      "-3",
+      "1",
+      "1",
+      "",
+      "",
+      "-1",
+      "",
+      "2",
+      "",
+      "",
+      "-3",
+      "",
+      "",
+      "",
+      "4d"
+    ],
+    [
+      "MIC-L1",
+      "ST",
+      "295%",
+      "8",
+      "7",
+      "-6",
+      "",
+      "",
+      "4",
+      "2",
+      "1",
+      "",
+      "",
+      "2",
+      "",
+      "",
+      "-3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "4d"
+    ],
+    [
+      "MIC-L2",
+      "ST",
+      "135%",
+      "",
+      "",
+      "-8",
+      "9",
+      "-3",
+      "2",
+      "6",
+      "9",
+      "",
+      "",
+      "-1",
+      "",
+      "1",
+      "-5",
+      "",
+      "",
+      "6",
+      "",
+      "9",
+      "7d"
+    ],
+    [
+      "MIC-L5",
+      "ST",
+      "146%",
+      "",
+      "",
+      "7",
+      "12",
+      "9",
+      "9",
+      "",
+      "",
+      "8",
+      "8",
+      "",
+      "7",
+      "",
+      "",
+      "6",
+      "",
+      "13",
+      "8",
+      "",
+      "7d"
+    ],
+    [
+      "Nyx Gateway (Stanton)",
+      "ST",
+      "13%",
+      "",
+      "-5",
+      "7",
+      "",
+      "",
+      "",
+      "-4",
+      "",
+      "-4",
+      "1",
+      "-2",
+      "",
+      "3",
+      "11",
+      "",
+      "-6",
+      "5",
+      "",
+      "",
+      "4d"
+    ],
+    [
+      "Pyro Gateway (Stanton)",
+      "ST",
+      "2K%",
+      "",
+      "",
+      "7",
+      "-6",
+      "",
+      "",
+      "7",
+      "-6",
+      "-2",
+      "2",
+      "-8",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "-1",
+      "",
+      "2",
+      "1mo"
+    ],
+    [
+      "Stanton Gateway (Pyro)",
+      "PY",
+      "840%",
+      "-8",
+      "-4",
+      "",
+      "-2",
+      "1",
+      "-5",
+      "-5",
+      "-3",
+      "",
+      "-5",
+      "2",
+      "",
+      "2",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "4",
+      "1mo"
+    ],
+    [
+      "Terra Gateway (Stanton)",
+      "ST",
+      "4K%",
+      "8",
+      "7",
+      "-6",
+      "",
+      "",
+      "4",
+      "2",
+      "1",
+      "",
+      "",
+      "2",
+      "",
+      "",
+      "-3",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "2mo"
+    ],
+    [
+      "20 refineries",
+      "Export as CSV"
+    ]
+  ],
+  "links": [
+    {
+      "href": "https://uexcorp.space/currencies?currency=UEC",
+      "text": "UEC IDX645.72  -2.16 (-0.33%)"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t"
+    },
+    {
+      "href": "https://www.patreon.com/uexcorp/membership",
+      "text": "\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?is_kiosk=1",
+      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t0\n\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/commodities",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tCommodities\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/commodities/locations",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tLocations\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/commodities/harvestables",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tHarvestables\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/commodities/fuel_prices",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tFuel Prices\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/currencies/home",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tCurrencies Index\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/trade/price_finder",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPrice Finder\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/trade/routes",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tRoutes\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/marketplace/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tMarketplace\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/marketplace/trends",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tTrends\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/events/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tEvents\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/items/home",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tItems\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/vehicles/home",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tVehicles\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/vehicles/components",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tComponents\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/components",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tComponents\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/methods",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tMethods\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/pricing",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPricing\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tRefineries\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/mining/locations",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tLocations\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tTerminals\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/crew",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tCrew\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/polls",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tPolls\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/workarounds",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tWorkarounds\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/api/community_made",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tTools\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/resources/home",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tOther\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/login",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\tSign in\n\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/login",
+      "text": "\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\n\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining",
+      "text": "Mining"
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries",
+      "text": "Refineries"
+    },
+    {
+      "href": "https://uexcorp.space/mining/pricing",
+      "text": "\n\t\t\t\t\tPricing\n\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/items",
+      "text": "\n\t\t\t\t\tFind Components\n\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/checkmate-refinement-center/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tCheckmate\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/refinement-center---levski/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tLevski\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/refinement-center---pyro-nyx-gateway/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tNyx Gateway (Pyro)\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/orbituary-refinement-center/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tOrbituary\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/refinement-center---nyx-pyro-gateway/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tPyro Gateway (Nyx)\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/refinement-center-ruin-station/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tRuin Station\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/refinement-center---nyx-stanton-gateway/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tStanton Gateway (Nyx)\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/arc-l1-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tARC-L1\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/arc-l2-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tARC-L2\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/arc-l4-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tARC-L4\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/cru-l1-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tCRU-L1\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/hur-l1-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tHUR-L1\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/hur-l2-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tHUR-L2\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/mic-l1-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tMIC-L1\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/mic-l2-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tMIC-L2\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/mic-l5-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tMIC-L5\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/stanton-nyx-gateway-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tNyx Gateway (Stanton)\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/pyro-gateway-refining-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tPyro Gateway (Stanton)\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/refinement-processing-stanton-gateway/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tStanton Gateway (Pyro)\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/terminals/info/name/terra-gateway-refinement-processing/",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\tTerra Gateway (Stanton)\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\t\t\t\t\tExport as CSV\n\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "href": "https://uexcorp.space/about",
+      "text": "About"
+    },
+    {
+      "href": "https://uexcorp.space/api",
+      "text": "API "
+    },
+    {
+      "href": "https://uexcorp.space/api/community_made",
+      "text": "Community Tools (1)"
+    },
+    {
+      "href": "https://uexcorp.space/signup",
+      "text": "Signup"
+    },
+    {
+      "href": "http://status.uexcorp.space",
+      "text": "Status"
+    },
+    {
+      "href": "https://uexcorp.space/news/release_notes",
+      "text": "Release Notes "
+    },
+    {
+      "href": "https://uexcorp.space/about/terms",
+      "text": "Terms and Privacy"
+    },
+    {
+      "href": "https://discord.gg/bF4W6V4xVD",
+      "text": "Discord"
+    },
+    {
+      "href": "https://sc-trade.tools",
+      "text": "SC Trade Tools"
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=en_US",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=de_DE",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=es_ES",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=fr_FR",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=it_IT",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=pt_BR",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=ru_RU",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=zh_CN",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=pl_PL",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=ja_JP",
+      "text": ""
+    },
+    {
+      "href": "https://uexcorp.space/mining/refineries/?set_lang=ko_KR",
+      "text": ""
+    },
+    {
+      "href": "https://www.patreon.com/uexcorp/membership",
+      "text": "\n\t\t\t\t\tSupport us on Patreon\n\t\t\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\n\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\n\t\t"
+    },
+    {
+      "href": "javascript:void(false)",
+      "text": "\n\t\t\t\t\t\t\t\tOK\n\t\t\t\t\t\t\t"
+    }
+  ]
+}

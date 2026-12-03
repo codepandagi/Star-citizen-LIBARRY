@@ -1,0 +1,165 @@
+{
+  "recordedAt": "2026-11-20T12:30:11.772Z",
+  "timezone": "Asia/Shanghai",
+  "runs": [
+    {
+      "id": 41,
+      "kind": "incremental",
+      "status": "pending",
+      "startedAt": "2026-11-20T12:11:58.733Z",
+      "finishedAt": "2026-11-20T12:12:27.947Z",
+      "steps": [
+        {
+          "key": "rsiNews",
+          "status": "unchanged",
+          "summary": "新闻索引核验完成，没有新增文章。",
+          "pending": []
+        },
+        {
+          "key": "wikiVersion",
+          "status": "backoff",
+          "summary": "Wiki 来源仍在退避期，沿用已核验缓存。",
+          "pending": [],
+          "retryAt": "2026-11-20T15:00:20.156Z"
+        },
+        {
+          "key": "wikiMissions",
+          "status": "unchanged",
+          "summary": "Wiki 缓存仍在核验间隔内。",
+          "pending": [],
+          "retryAt": null
+        },
+        {
+          "key": "commerce",
+          "status": "changed",
+          "summary": "官方目录差异已发布并回读。 官方排期与正式接口一致。 已在原始官方记录核对勘探者 $175（2026年11月20日 20:12）。普通 CCU 的实时销售未核实。",
+          "pending": [
+            "当前商城的限时返场、独立 SKU 和结账资格仍待核对",
+            "普通 CCU 目录差额为估算，实际升级可售按精确方向及销售条件核验",
+            "官方版本正文构建号不唯一：https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/5-0-ptu-feedback-ship-ttk-balancing-update-6/9245994"
+          ],
+          "directoryPrice": {
+            "state": "verified",
+            "cents": 17500,
+            "evidenceChannel": "runtime-raw-directory"
+          }
+        },
+        {
+          "key": "siteData",
+          "status": "deferred",
+          "summary": "代表数据链路已核对 1/9 项，新增来源及页面渲染见分类记录。",
+          "pending": []
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "kind": "maintenance",
+      "status": "pending",
+      "startedAt": "2026-11-20T12:12:28.833Z",
+      "finishedAt": "2026-11-20T12:12:39.112Z",
+      "steps": [
+        {
+          "key": "events",
+          "status": "pending",
+          "summary": "已交叉核对已有正文、官方排期和页面记录；仍有 9 条缺少具体字段或存在冲突。",
+          "pending": [
+            "IAE 2956 Kruger Intergalactic · 已取得本公告原文，仍缺少同届总排期的明确厂商日期或开始时刻。",
+            "IAE 2956 Mirai · 已读取总排期和已审记录；本公告正文尚未留档，不能仅以新闻标题推定时间。",
+            "IAE 2956 MISC · 已读取总排期和已审记录；本公告正文尚未留档，不能仅以新闻标题推定时间。",
+            "IAE 2956 Grey's Market · 已读取总排期和已审记录；本公告正文尚未留档，不能仅以新闻标题推定时间。",
+            "IAE 2956 Greycat Industrial · 已读取总排期和已审记录；本公告正文尚未留档，不能仅以新闻标题推定时间。",
+            "IAE 2956 Consolidated Outland · 已读取总排期和已审记录；本公告正文尚未留档，不能仅以新闻标题推定时间。",
+            "IAE 2956 Argo Astronautics · 已读取总排期和已审记录；本公告正文尚未留档，不能仅以新闻标题推定时间。",
+            "Q&A: IAE 2956 New Ships · 该条目的说明或版本事实仍缺少对应原文证据，不能用展会总排期代替具体内容。",
+            "IAE 2956 Drake Interplanetary · 已读取总排期和已审记录；本公告正文尚未留档，不能仅以新闻标题推定时间。"
+          ],
+          "awaitingEvidence": 9,
+          "crossChannelRequests": 6,
+          "crossChannelDocuments": 2
+        },
+        {
+          "key": "health",
+          "status": "unchanged",
+          "summary": "本机资源和已配置的健康项目通过检查。",
+          "pending": []
+        },
+        {
+          "key": "pages",
+          "status": "unchanged",
+          "summary": "配置的公开入口均有可验证响应。",
+          "pending": []
+        },
+        {
+          "key": "backupStatus",
+          "status": "unchanged",
+          "summary": "原备份服务近期成功。",
+          "pending": []
+        },
+        {
+          "key": "retention",
+          "status": "unchanged",
+          "summary": "运维暂存目录暂无可整理资料。",
+          "pending": []
+        },
+        {
+          "key": "creator",
+          "status": "pending",
+          "summary": "核对 8 个获准账号和 40 条留存投稿，待核新投稿。",
+          "pending": []
+        },
+        {
+          "key": "media",
+          "status": "deferred",
+          "summary": "检查 8 条现有 RSI 轮播视频及封面，部分证据待补。",
+          "pending": []
+        },
+        {
+          "key": "weekly",
+          "status": "deferred",
+          "summary": "周维护已核对公开资料与现行记录，发现 16 条对应期间的站点更新。",
+          "pending": []
+        },
+        {
+          "key": "monthly",
+          "status": "deferred",
+          "summary": "月度复盘已核对公开资料与现行记录，发现 0 条对应期间的站点更新。",
+          "pending": []
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "kind": "events",
+      "status": "unchanged",
+      "startedAt": "2026-11-20T12:21:45.830Z",
+      "finishedAt": "2026-11-20T12:21:55.427Z",
+      "steps": [
+        {
+          "key": "events",
+          "status": "unchanged",
+          "summary": "已交叉核对活动日期、官方正文与已保存记录；本轮没有新增待核项。",
+          "pending": [],
+          "awaitingEvidence": 0,
+          "crossChannelRequests": 6,
+          "crossChannelDocuments": 5
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "kind": "siteData",
+      "status": "unchanged",
+      "startedAt": "2026-11-20T12:21:55.885Z",
+      "finishedAt": "2026-11-20T12:21:57.543Z",
+      "steps": [
+        {
+          "key": "siteData",
+          "status": "unchanged",
+          "summary": "代表数据链路已核对 9/9 项，新增来源及页面渲染见分类记录。",
+          "pending": []
+        }
+      ]
+    }
+  ]
+}

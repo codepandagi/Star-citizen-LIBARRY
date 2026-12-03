@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-14T03:54:01.548Z",
+  "changed_catalog_ship_ids": [
+    "galaxy",
+    "liberator",
+    "skylark",
+    "m80"
+  ],
+  "catalog_count_before": 305,
+  "catalog_count_after": 305,
+  "tests": {
+    "command": "node --test sandbox.test.mjs sandbox-controls.test.mjs sandbox-model-cache.test.mjs sandbox-asset-routes.test.mjs server-model-head.test.mjs",
+    "passed": 41,
+    "failed": 0
+  },
+  "browser_report": "sources/sandbox-models-20261114/browser-verification.json",
+  "unretrieved_model_report": "sources/sandbox-models-20261114/whitespace-models.json",
+  "deployment": "not performed by this task"
+}

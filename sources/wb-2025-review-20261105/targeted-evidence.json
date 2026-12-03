@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "scope": "2025 ILW + Alien Week；Terrapin / Terrapin Medic → Railen 的性质与原始成本核对。",
+  "checked_at": "2026-11-05",
+  "acquired_at": "2026-11-05",
+  "source_data_updated_at": null,
+  "existing_library_audit": {
+    "file": "sources/wb-history.json",
+    "observed_2025_rows": 73,
+    "events_present": [
+      "IAE 2955"
+    ],
+    "ilw_rows_present": 0,
+    "note": "审计前主库状态。读取不修改；新增候选独立存放。"
+  },
+  "access_policy": {
+    "direct_requests_stopped_after_failure": true,
+    "no_antibot_bypass": true,
+    "note": "TEST、Citizen Logbook 直开 403 后停止直连请求；下列已公开搜索索引摘录不冒称直取成功。官方页当前可开但文本工具只能读到 iframe 外壳，未从外壳推断价格。"
+  },
+  "sources": [
+    {
+      "id": "test-ilw2955-exact-table",
+      "url": "https://testsquadron.com/threads/ilw-2955-wb-ccu-watch.21692/",
+      "title": "ILW 2955 WB CCU Watch",
+      "authors": [
+        "FZD",
+        "Brictoria"
+      ],
+      "source_type": "community_daily_ccu_table",
+      "published_at": "2025-05-15",
+      "last_edited_at": "2025-05-26",
+      "companion_summary_last_edited_at": "2025-05-27",
+      "acquisition_method": "public_search_index_excerpt",
+      "direct_origin_status": 403,
+      "checked_at": "2026-11-05",
+      "acquired_at": "2026-11-05",
+      "short_excerpt": "Cheapest CCU starting option | Minimum Cost CCU",
+      "facts_file": "targeted-candidates.json",
+      "coverage": "2025-05-15 至 2025-05-26；73 条算术自洽且源表明确列出起点名称、费用的历史 WB 配对。",
+      "date_rule": "采用逐日表日期，不以 Reddit 转述帖次日发布时间覆盖报价日。",
+      "currency": "USD",
+      "taxIncluded": null,
+      "tax_note": "这是按美元目录值给出的 CCU 基础报价表，源没有逐笔税费凭证；不能宣称已核实各地区结账税额。",
+      "limits": [
+        "社区记载不是 RSI 订单凭证。",
+        "表内 Limited/Permanent/Concept 描述起点型号供应状态，不是每一条包在当前都可买。",
+        "表没有完整活动截止精确时间；19日 Guardian MX / TAC 和23日 Asgard 的结束时间均为未知。",
+        "未采纳帖子中的未来涨价预测。"
+      ]
+    },
+    {
+      "id": "railen-medic-normal-20251123",
+      "url": "https://www.reddit.com/r/starcitizen/comments/1p4qmye/iae_2955_day_4_ship_sales/",
+      "title": "IAE 2955 Day 4 Ship Sales",
+      "authors": [
+        "ACR96",
+        "ShinItsuwari"
+      ],
+      "published_at": "2025-11-23",
+      "date_evidence": "搜索索引绝对日期及页面 Top posts of November 23, 2025",
+      "acquisition_method": "public_page_text",
+      "checked_at": "2026-11-05",
+      "acquired_at": "2026-11-05",
+      "quoted_reddit_evidence": "> PSA : Not a warbond, but throwing 5$ store credits in a Railen upgrade is a very good deal.\n> Take a Terrapin Medic > Railen CCU for 5$.",
+      "facts": {
+        "from": "Terrapin Medic",
+        "to": "Railen",
+        "paid_usd": 5,
+        "type": "ordinary CCU",
+        "payment": "store credit accepted",
+        "railen_msrp_usd": 225
+      },
+      "limits": [
+        "帖子说明之后将涨价属于预告，不是已发生的价格。",
+        "没有税费明细，不填具体税额。"
+      ]
+    },
+    {
+      "id": "railen-normal-20251130",
+      "url": "https://www.reddit.com/r/starcitizen/comments/1paq3t3/railen_price_increase/",
+      "title": "Railen Price Increase",
+      "authors": [
+        "Biohazard303",
+        "well_honk_my_hooters",
+        "Pojodan"
+      ],
+      "published_at": "2025-11-30",
+      "date_evidence": "搜索索引绝对发表日期；不依据页面相对月份倒推",
+      "acquisition_method": "public_page_text",
+      "checked_at": "2026-11-05",
+      "acquired_at": "2026-11-05",
+      "quoted_reddit_evidence": "> Just get a $5 terrapin-railen CCU\n> It's only $5 to get that CCU, and the Terrapin has been fairly reliable as a ship that gets Warbond CCUs. Though the Defender and Terrapin Medic both work, and have had Warbond CCUs offered, as well.",
+      "facts": {
+        "from": "Terrapin",
+        "to": "Railen",
+        "paid_usd": 5,
+        "railen_msrp_usd": 225
+      },
+      "interpretation": "这里强调通往 Terrapin/Defender/Medic 的入段 WB，而非它们通往 Railen 的 $5 普通段。与 11/23 明确非 WB 的帖子一致。",
+      "limits": [
+        "后续涨价数额在帖子中均是玩家推测，全部排除。"
+      ]
+    },
+    {
+      "id": "railen-two-stage-20251125",
+      "url": "https://www.reddit.com/r/starcitizen/comments/1p6ha7p/zeus_mk_ii_mr_terrapin_medic_wb_railen_15_usd/",
+      "title": "Zeus Mk II MR -> Terrapin Medic (WB) -> Railen = $15 usd",
+      "author": "Breotan",
+      "published_at": "2025-11-25",
+      "acquisition_method": "public_page_text",
+      "checked_at": "2026-11-05",
+      "acquired_at": "2026-11-05",
+      "quoted_reddit_evidence": "> the terrapin medic has a WB offer right now, so that may be the one to link to the railen. Fortunately, you can do that link with store credit.",
+      "facts": {
+        "chain_total_usd": 15,
+        "steps": [
+          {
+            "from": "Zeus Mk II MR",
+            "to": "Terrapin Medic",
+            "type": "WB",
+            "paid_usd": 10,
+            "price_source": "主库已有 IAE 2955 2025-11-25 明确配对记录，与同日 TEST 表一致"
+          },
+          {
+            "from": "Terrapin Medic",
+            "to": "Railen",
+            "type": "CCU",
+            "paid_usd": 5,
+            "price_source": "railen-medic-normal-20251123"
+          }
+        ]
+      },
+      "limits": [
+        "不能将 $15 总价转写成 Terrapin Medic → Railen 的单段 WB。"
+      ]
+    },
+    {
+      "id": "alien2025-ccu-target-values",
+      "url": "https://citizen-logbook.com/fr/evenementiel/alien-week",
+      "title": "Alien Week, Jour du Premier Contact — 2025 section",
+      "source_type": "community_ccu_event_table",
+      "published_at": null,
+      "event_year": 2025,
+      "acquisition_method": "public_search_index_excerpt",
+      "direct_origin_status": 403,
+      "checked_at": "2026-11-05",
+      "acquired_at": "2026-11-05",
+      "short_excerpt": "CCU warbond | Prix HT",
+      "facts": [
+        {
+          "to": "Prowler Utility",
+          "wb_target_value_usd": 275,
+          "discount_usd": 25,
+          "taxIncluded": false
+        },
+        {
+          "to": "Defender",
+          "wb_target_value_usd": 200,
+          "discount_usd": 20,
+          "taxIncluded": false
+        },
+        {
+          "to": "Merchantman",
+          "wb_target_value_usd": 600,
+          "discount_usd": 50,
+          "taxIncluded": false
+        }
+      ],
+      "limits": [
+        "HT 明确税前。",
+        "这是 CCU 的目标折后计价基准，不是单个升级包的支付费用。",
+        "只有活动年份，没有逐日首末日期，也没完整列出起点，因此除了独立买家明确报告的 Corsair→Utility，未擅自生成配对。"
+      ]
+    },
+    {
+      "id": "alien2025-corsair-utility-purchase",
+      "url": "https://www.culture.vg/forum/topic?f=39&start=350&t=7759",
+      "title": "Cult Fleet",
+      "author": "icycalm",
+      "published_at": "2025-06-18T18:32:00",
+      "publication_timezone": null,
+      "acquisition_method": "public_search_index_excerpt",
+      "direct_access_result": "web tool unable to open canonical URL; no repeated attempts",
+      "checked_at": "2026-11-05",
+      "acquired_at": "2026-11-05",
+      "short_excerpt": "Upgraded my Corsair to a Prowler Utility. It was a $50 difference but $25 cash",
+      "facts": {
+        "from": "Corsair",
+        "to": "Prowler Utility",
+        "ordinary_difference_usd": 50,
+        "cash_paid_usd": 25
+      },
+      "corroboration": "alien2025-ccu-target-values: Utility 的 CCU 折扣为税前25、目标计价275；与 Corsair250 的买家支付25一致。",
+      "limits": [
+        "公开玩家报告，无订单截图。",
+        "日期为购买报告日，不能当首次发售日。",
+        "该次付款税项未明；源 HT 表只证明基准报价税前。"
+      ]
+    },
+    {
+      "id": "official-alien-week-2025",
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/20615-Alien-Week-2025",
+      "title": "Alien Week 2025",
+      "source_type": "official_event_page",
+      "acquisition_method": "public_page_text",
+      "checked_at": "2026-11-05",
+      "acquired_at": "2026-11-05",
+      "result": "页面存在；当前文本工具只读到 iframe 外壳。未取得历史精确 CCU 起止费用，不能用此链接冒充官方逐项价格验证。"
+    },
+    {
+      "id": "official-railen-release",
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21140-Gatac-Railen",
+      "title": "Gatac Railen",
+      "source_type": "official_ship_release_page",
+      "acquisition_method": "public_page_text",
+      "checked_at": "2026-11-05",
+      "acquired_at": "2026-11-05",
+      "result": "页面存在；当前文本工具只读到 iframe 外壳。发布日/当前价格需结合其他已核实来源，不从外壳填造。"
+    },
+    {
+      "id": "railen-release-community-20260617",
+      "url": "https://www.reddit.com/r/starcitizen/comments/1u8hm0r/alien_week_2956_ship_sales/",
+      "title": "Alien Week 2956 Ship Sales",
+      "published_at": "2026-06-17",
+      "review_status": "delegated_to_2026_researcher",
+      "notes": "已向主代理发送，避免重复抓取；需由2026研究补足实际发布价及明确升级段。"
+    },
+    {
+      "id": "existing-older-local-evidence",
+      "paths": [
+        "sources/wb-history-review-20261103/ilw2025-search.txt",
+        "sources/wb-history-review-20261103/iae2025-search.txt"
+      ],
+      "acquired_at": "2026-11-03",
+      "checked_at": "2026-11-05",
+      "notes": "既存摘录只用来交叉核对；不改原采集日期。"
+    }
+  ],
+  "blocked_or_pending": [
+    {
+      "id": "ilw2025-gemini-300-source-inconsistency",
+      "date": "2025-05-20",
+      "to": "Starfarer Gemini",
+      "from_names": [
+        "Paladin",
+        "Eclipse",
+        "Scythe",
+        "Starfarer"
+      ],
+      "from_msrp": 300,
+      "wb_target_value": 315,
+      "table_cost": 10,
+      "arithmetic_cost": 15,
+      "source_url": "https://testsquadron.com/threads/ilw-2955-wb-ccu-watch.21692/",
+      "note": "源表写10但同帖正文说明本次15、优惠25；4条未直接列入候选。可作为待复核纠错，不将算出来的15冒充已取得每个起点的报价证据。"
+    },
+    {
+      "id": "ilw2025-perseus-short-lived-615",
+      "date": "2025-05-18",
+      "from": "Carrack",
+      "to": "Perseus",
+      "possible_price": 15,
+      "stable_price": 20,
+      "source_url": "https://testsquadron.com/threads/ilw-2955-wb-ccu-watch.21692/",
+      "note": "记录615短时变620；原描述用欧元换算近似美元。保留短时15待核；稳定620-600=20有明确表行，已列候选。"
+    },
+    {
+      "id": "ilw2025-f8c-standalone-exclusion",
+      "date": "2025-05-26",
+      "to": "F8C Lightning",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1kwvyx8/",
+      "note": "Finale某些社区摘要将F8C整船WB260混入Warbond升级汇总。F8C不可由普通CCU升级取得；不生成到F8C的升级边。"
+    },
+    {
+      "id": "alien2025-remaining-directions",
+      "targets": [
+        "Defender",
+        "Merchantman",
+        "Prowler Utility other origins"
+      ],
+      "note": "已找到明确CCU目标折后值与税前声明，但缺逐日起止+支付费用；保留 target observations，不任意扩成全部型号配对。"
+    },
+    {
+      "id": "railen-intermediate-increase",
+      "note": "2025-11-23与11-30为225；2026发布后的400另代理核验。尚未取得中间某日225→其他金额的确定变价记录；社区预测260/280/300/350/450均不录为已发生。"
+    },
+    {
+      "id": "gray-market-amounts-excluded",
+      "urls": [
+        "https://citizenshub.app/market/fc7d9968-b3d3-4621-9bfe-7d95d8066b97",
+        "https://space-foundry.com/collections/top-selling/products/upgrade-terrapin-medic-to-railen-standard-upgrade"
+      ],
+      "note": "交易市场50/52.50为转售要价，不是历史官方CCU原价；melt5只能佐证既有包价值，不能反证原售日期或WB属性。"
+    },
+    {
+      "id": "guardian-mx-excerpt-alignment-corrected",
+      "note": "早期搜索片段截断造成Prospector错连Guardian MX；本轮完整公开索引表确认其常售起点为Andromeda240、费用30。没有将错误片段纳入候选。"
+    }
+  ],
+  "recommendations": [
+    "73条ILW候选可按社区历史来源审查后合并；保留当年起终MSRP及当年折扣，不能拿2026目录重算当年优惠。",
+    "普通历史Railen包应有独立普通CCU分类及需持有/另行获取条件，不能成为无库存用户假装当前可买的5美元桥接。",
+    "自定义金额仍按用户输入，来源历史、当年价格和当年购入时间分别保留。",
+    "首次/最近日期必须指库内已取得证据的观察日，不能宣称全球首次售卖日。",
+    "继续补Alien Week精确方向及Lunar/Coramor/CitizenCon，源没有明确CCU时保留缺项，不凑数。"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "build": "4.10.3-LIVE.13165946",
+  "checked_at": "2026-11-14",
+  "patch_notes": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+  "blueprints": [
+    {
+      "uuid": "6ee1ad6f-2c93-48f8-ba75-f6ad83f4f5a4",
+      "item_uuid": "ce5baed0-3269-495e-b38b-f7af7b3bd9c6",
+      "mission_uuid": "4c391efe-5591-404b-8da9-45a32c6e483a",
+      "mission_zh": "追击碎刃：［目标名］",
+      "snapshot": "skarnov-raider-camo-blueprint.json"
+    }
+  ],
+  "announced_ships": [
+    {
+      "key": "gatac-hyun",
+      "title": "加塔克 Hyūn",
+      "title_en": "Gatac Hyūn",
+      "channel": "ANNOUNCED",
+      "label": "IAE 已公布",
+      "label_en": "Announced for IAE",
+      "href": "/updates/release-4-10-3",
+      "note": "官方排期 11 月 21 日展出。正式服可用状态与价格待核。",
+      "note_en": "Scheduled for the November 21 showcase. LIVE availability and price have yet to be verified."
+    }
+  ],
+  "ships": [
+    {
+      "id": "244",
+      "name": "Galaxy",
+      "uuid": "01051d26-084e-4b4f-9566-ebd2251db0aa",
+      "class_name": "RSI_Galaxy",
+      "url": "https://api.star-citizen.wiki/vehicles/rsi-galaxy",
+      "desc": "银河于 Alpha 4.10.3 进入正式服。舰体可更换中央任务模块，另设小型飞船机库。标准舰体有两个各 32 SCU 的货格；货运模块构型的 720 SCU 是单独的构型数据。",
+      "length": 110,
+      "beam": 60,
+      "height": 25,
+      "cargo": 64,
+      "mass": 5589053,
+      "crew_max": 6,
+      "scm_speed": 145,
+      "shield_hp": 200000
+    },
+    {
+      "id": "224",
+      "name": "Liberator",
+      "uuid": "609ce4ca-0f46-44a5-b6d3-2c2f87417126",
+      "class_name": "ANVL_Liberator",
+      "url": "https://api.star-citizen.wiki/vehicles/anvl-liberator",
+      "desc": "解放者于 Alpha 4.10.3 进入正式服。它是开放式轻型载机舰，可运载飞船与地面载具。此版本的维修、补给和补弹限于内部车库。",
+      "length": 119,
+      "beam": 67,
+      "height": 25,
+      "cargo": 400,
+      "mass": 4250652,
+      "crew_min": 2,
+      "crew_max": 3,
+      "scm_speed": 115,
+      "shield_hp": 211200
+    }
+  ],
+  "shop_announced": [
+    {
+      "id": "326",
+      "name": "Skylark",
+      "source_url": "https://www.gamespress.com/pt/PLAY-STAR-CITIZEN-FOR-FREE-DURING-INTERGALACTIC-AEROSPACE-EXPO-2956-FE",
+      "state": "announced-standalone"
+    }
+  ],
+  "items": [
+    {
+      "uuid": "84f56d17-9a02-4c3b-98b9-ac4d3b082078",
+      "class_name": "lbco_rifle_energy_01",
+      "name": "Skarnov Rifle",
+      "slug": "skarnov-rifle-84f56d179a",
+      "zh": "斯卡诺夫 步枪",
+      "category": "个人武器",
+      "desc": "雷击公司的电子步枪。命中后可在邻近导电目标间产生电弧。游戏标称有效射程 50 米，电池容量 30 发；技术数据中的弹体最大射程及不同模式射速与标称数据分开。",
+      "snapshot": "skarnov-rifle.json"
+    },
+    {
+      "uuid": "bf4cba71-35cd-4933-b5f1-c3da2479d985",
+      "class_name": "lbco_rifle_energy_01_tint01",
+      "name": "Skarnov \"Ferrite\" Rifle",
+      "slug": "skarnov-ferrite-rifle-bf4cba7135",
+      "zh": "斯卡诺夫 步枪「Ferrite」",
+      "category": "个人武器",
+      "desc": "斯卡诺夫步枪的 Ferrite 涂装，按独立型号收录。与 InterSec 任务奖励的 Raider Camo 涂装分开，确切的获取方式待核。",
+      "snapshot": "skarnov-ferrite-rifle.json"
+    },
+    {
+      "uuid": "ce5baed0-3269-495e-b38b-f7af7b3bd9c6",
+      "class_name": "lbco_rifle_energy_01_mr01",
+      "name": "Skarnov \"Raider Camo\" Rifle",
+      "slug": "skarnov-raider-camo-rifle-ce5baed032",
+      "zh": "斯卡诺夫 步枪「掠袭者迷彩」",
+      "category": "个人武器",
+      "desc": "斯卡诺夫步枪的 Raider Camo 独立涂装。4.10.3 的游戏数据标为可制造，任务与配方以已核实资料为准。",
+      "snapshot": "skarnov-raider-camo-rifle.json"
+    }
+  ],
+  "announced_ships_checked_at": "2026-11-17T23:27:51.985Z"
+}

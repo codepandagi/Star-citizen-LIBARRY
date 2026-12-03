@@ -1,0 +1,99 @@
+{
+  "checked_at": "2026-11-12",
+  "scope": "凤凰座和巴努护卫者的历史升级配对专项核对。",
+  "offers": [
+    {
+      "id": "iae2955-2025-11-23-129-222-ccu",
+      "from": "129",
+      "to": "222",
+      "from_name": "Defender",
+      "to_name": "Railen",
+      "kind": "history",
+      "type": "CCU",
+      "isUpgrade": true,
+      "price": 5,
+      "currency": "USD",
+      "taxIncluded": null,
+      "sale_date": "2025-11-23",
+      "date_basis": "dated_community_purchase_report_and_event_table",
+      "from_msrp_at_sale": 220,
+      "to_msrp_at_sale": 225,
+      "source": "IAE 2955 同日买家记录及 TEST Squadron 存档",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1p4vrcl/confirmed_railen_now_640_scu/",
+      "archive_file": "sources/wb-history-review-20261103/iae2025-search.txt",
+      "corroborating_urls": [
+        "https://testsquadron.com/threads/iae-2955-wb-ccu-watch.21888/"
+      ],
+      "evidence_row": "2025 年 11 月 23 日讨论中，买家确认购买了从 Defender 到 Railen 的 $5 升级，讨论明确可使用商店额度。同期活动表列出同一方向与价格。",
+      "review_status": "candidate_corroborated_purchase",
+      "verification": "community_documented",
+      "acquired_at": "2026-11-12",
+      "checked_at": "2026-11-12",
+      "availableNow": false
+    },
+    {
+      "id": "iae2955-2025-11-30-129-222-ccu",
+      "from": "129",
+      "to": "222",
+      "from_name": "Defender",
+      "to_name": "Railen",
+      "kind": "history",
+      "type": "CCU",
+      "isUpgrade": true,
+      "price": 5,
+      "currency": "USD",
+      "taxIncluded": null,
+      "sale_date": "2025-11-30",
+      "date_basis": "event_table_with_dated_community_corroboration",
+      "from_msrp_at_sale": 220,
+      "to_msrp_at_sale": 225,
+      "source": "IAE 2955 TEST Squadron 存档及同期讨论",
+      "source_url": "https://testsquadron.com/threads/iae-2955-wb-ccu-watch.21888/",
+      "archive_file": "sources/wb-history-review-20261103/iae2025-search.txt",
+      "corroborating_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1paq3t3/railen_price_increase/"
+      ],
+      "evidence_row": "逐日活动表在 Railen $225 一行列出 $220 的 Defender，普通升级费 $5，WB 档位列为空。11 月 30 日同期讨论确认该方向也可用于 $5 的 Railen 升级。",
+      "review_status": "candidate_normal_historical_only",
+      "verification": "community_documented",
+      "acquired_at": "2026-11-03",
+      "checked_at": "2026-11-12",
+      "availableNow": false
+    }
+  ],
+  "pending": [
+    {
+      "id": "pending-2026-10-phoenix-mk-iv-gemini",
+      "source_url": "https://www.reddit.com/r/starcitizen_fleets/comments/1xeaieo/recent_changes_and_prepping_for_iae/",
+      "corroborating_urls": [
+        "https://www.reddit.com/r/Starcitizen_trades/comments/1wxh5j4/blackmarket_selling_account_with_over_4000_in_ccu/"
+      ],
+      "checked_at": "2026-11-12",
+      "reason": "玩家报告从 Starfarer Gemini 升到凤凰座 Mk IV。另一公开清单记录同方向的 $10 成本，未记录购买日，仍缺可将原 RSI 升级费与日期对应的证据。"
+    },
+    {
+      "id": "pending-2026-03-phoenix-emerald-redeemer",
+      "source_url": "https://www.reddit.com/r/starcitizen/comments/1rruw2b/you_can_ccu_to_the_phoenix_o/",
+      "checked_at": "2026-11-12",
+      "reason": "Stella Fortuna 玩家报告从 Redeemer 普通升级到凤凰座 Emerald。准确的该配对费用未核实，Emerald 历史礼包不映射到标准凤凰座。"
+    },
+    {
+      "id": "pending-2025-alien-week-defender-wb-tier",
+      "source_url": "https://citizen-logbook.com/fr/evenementiel/alien-week",
+      "corroborating_urls": [
+        "https://www.reddit.com/r/Starcitizen_trades/comments/1l9rqr3"
+      ],
+      "checked_at": "2026-11-12",
+      "reason": "Alien Week 2955 的巴努护卫者 WB 目标档位有记录。同日转售帖列出 Zeus Mk II MR 方向，原 RSI 单次升级费待核。"
+    },
+    {
+      "id": "pending-phoenix-galaxy-original-sale-date",
+      "source_url": "https://www.reddit.com/r/LowSodiumStarCitizen/comments/1xfvtxs/phoenix_to_galaxy/",
+      "corroborating_urls": [
+        "https://www.reddit.com/r/starcitizen/comments/1p9kj38/what_to_do_with_left_over_store_credit/"
+      ],
+      "checked_at": "2026-11-12",
+      "reason": "2026 年 10 月 26 日玩家报告曾用商店额度支付 $30 从凤凰座升到银河。2025 年 11 月 29 日的另一买家报告同一方向。仍缺可把 $30 与准确销售观察日对应的证据。"
+    }
+  ]
+}

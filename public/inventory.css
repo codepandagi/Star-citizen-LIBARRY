@@ -1,0 +1,54 @@
+.inventory-panel{margin-bottom:20px}.inventory-panel p{max-width:100ch}.inventory-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}.inventory-summary span{padding:12px;background:#0b1e2bcc;border:1px solid #385367;border-radius:8px;font-size:13px}.inventory-summary b{display:block;margin-top:5px;font-size:21px;color:#ddc48a}.inventory-panel textarea{width:100%;background:#0c1c29;color:inherit;border:1px solid #3b5365;border-radius:5px;padding:10px}.inventory-scroll{max-height:350px;overflow:auto}.inventory-scroll td input[type=number]{width:110px}.inventory-add{display:grid;grid-template-columns:2fr 2fr 1fr .7fr 1fr auto;gap:10px;align-items:end;margin-top:15px}.inventory-add label{min-width:0}.inventory-add select{width:100%}@media(max-width:1000px){.inventory-add{grid-template-columns:1fr 1fr}.inventory-summary{grid-template-columns:1fr 1fr}}
+
+.inventory-fleet-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,292px),1fr));gap:10px;margin-bottom:16px}
+.inventory-fleet-card{display:grid;align-content:start;gap:6px;min-width:0;padding:9px;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+.inventory-fleet-identity,.inventory-fleet-meta{display:flex;align-items:center;gap:8px}
+.inventory-fleet-identity img{width:60px;height:40px;flex:0 0 auto;object-fit:contain}
+.inventory-fleet-identity b{display:block;overflow-wrap:anywhere;font-size:14px}
+.inventory-fleet-card small{display:block;color:var(--muted);font-size:12px;line-height:1.4;overflow-wrap:anywhere}
+.inventory-fleet-prices{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.inventory-fleet-card .inventory-saving{font-size:12px;white-space:nowrap}
+.inventory-fleet-card .inventory-saving strong{font-size:13px}
+.inventory-fleet-card button{padding:5px 7px;margin:0;font-size:12px;white-space:nowrap}
+.inventory-fleet-meta{justify-content:space-between}
+.inventory-fleet-prices.inventory-cost-readonly{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px}
+.inventory-cost-readonly{line-height:1.5;overflow-wrap:anywhere}
+.inventory-cost-readonly>span{display:inline}
+.inventory-fleet-card .inventory-cost-readonly .inventory-saving{white-space:normal}
+.inventory-cost-readonly strong{font-variant-numeric:tabular-nums;font-size:15px}
+.inventory-members{margin-top:8px}
+.inventory-members summary{cursor:pointer;font-size:13px;color:var(--muted)}
+.inventory-member{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
+.inventory-member>span{font-size:12px;overflow-wrap:anywhere}
+.inventory-member button{flex-shrink:0}
+.inventory-buybacks{margin:14px 0 10px}
+.inventory-buybacks>summary{cursor:pointer}
+.inventory-buybacks>summary small{margin-inline-start:5px;color:var(--muted)}
+.inventory-buybacks>p{margin:5px 0}
+.inventory-buybacks td{font-size:13px}
+.rsi-connect{margin-bottom:15px;border-color:#82b4b76b}.rsi-connect h2{margin-top:4px}.rsi-connect p{font-size:12px;line-height:1.7;max-width:95ch}.ccu-ship-picker{position:relative;width:100%;min-width:0}.ccu-ship-picker input{width:100%;margin:0}.ccu-ship-matches{position:absolute;inset:calc(100% + 4px) 0 auto;max-height:280px;overflow:auto;background:#102b3d;border:1px solid #83b0b2;border-radius:5px;box-shadow:0 12px 35px #0008;z-index:100;padding:4px}.ccu-ship-matches button{display:block;width:100%;font-size:12px;padding:9px;text-align:left;border:0;border-radius:3px;background:transparent;color:#d2e2e1}.ccu-ship-matches button:hover,.ccu-ship-matches button[aria-selected=true]{background:#31525e}.ccu-ship-matches[hidden]{display:none}
+
+/* Synced inventory prices stay readable and separate from paid costs. */
+.inventory-scroll td>b{font-size:15px;white-space:nowrap}.inventory-scroll td>small{display:block;margin-top:4px;line-height:1.5}
+
+
+/* Full-page asset overview; no nested vertical list windows. */
+#inventory-list .inventory-scroll,#inventory-buybacks .inventory-scroll{max-height:none;overflow:visible}.inventory-panel .table-wrap{max-height:none;overflow-x:auto;overflow-y:visible}.inventory-panel table{width:100%;font-size:14px}.inventory-panel th,.inventory-panel td{padding:9px 10px}.inventory-panel td small{display:block;margin:2px 0;font-size:12px;line-height:1.4}.inventory-summary{grid-template-columns:repeat(5,minmax(0,1fr));margin:10px 0}.inventory-summary span{padding:9px}.inventory-filters{display:grid;grid-template-columns:minmax(220px,2fr) repeat(3,minmax(120px,1fr));gap:10px;margin:14px 0}.inventory-filters label{display:grid;gap:5px;font-size:13px;min-width:0}.inventory-filters input,.inventory-filters select{width:100%;padding:8px;min-width:0}.inventory-saving{font-weight:700;color:var(--accent);font-size:14px}html[data-theme=light] .inventory-summary span{background:#e5eef7;border-color:#a8bdd0;color:#243f5c}html[data-theme=light] .inventory-summary b{color:#435c79}@media(max-width:700px){.inventory-filters{grid-template-columns:1fr 1fr}.inventory-summary{grid-template-columns:1fr 1fr}.inventory-fleet-grid{grid-template-columns:1fr}}
+.inventory-review-form{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));
+ gap:.65rem;
+ align-items:end;
+ padding:.75rem 0;
+ border-bottom:1px solid var(--line);
+}
+.inventory-review-form>div{grid-column:1/-1;overflow-wrap:anywhere}
+.inventory-review-form small{display:block}
+.inventory-review-form input,.inventory-review-form select{width:100%;min-width:0}
+#inventory-review-status:empty{display:none}
+/* Clear both the visible search and its selected ship. */
+.ccu-ship-picker>input[type=search]{padding-inline-end:40px}
+.ccu-ship-picker>input::-webkit-search-cancel-button{display:none}
+.ccu-ship-picker>.ccu-ship-clear{position:absolute;inset-inline-end:4px;top:50%;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;width:32px;min-width:32px;height:32px;min-height:32px;margin:0;padding:0;border:0;border-radius:4px;background:transparent;color:var(--text,#d2e2e1);font-size:21px;line-height:1;z-index:1}
+.ccu-ship-picker>.ccu-ship-clear:hover{background:#83b0b22b}
+.ccu-ship-picker>.ccu-ship-clear[hidden]{display:none}

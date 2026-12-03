@@ -1,0 +1,1045 @@
+{
+  "checked_at": "2026-11-14T03:38:44.358Z",
+  "source_url": "https://api.fleetyards.net/v1/models/rsi-skylark",
+  "data": {
+    "id": "b0956d09-637a-4629-9252-233f6b61a882",
+    "scIdentifier": "rsi_skylark",
+    "inGame": true,
+    "name": "Skylark",
+    "slug": "rsi-skylark",
+    "availability": {
+      "boughtAt": [],
+      "soldAt": [],
+      "rentalAt": []
+    },
+    "classification": "combat",
+    "classificationLabel": "Combat",
+    "adiMap": false,
+    "crew": {
+      "value": 1,
+      "label": "1"
+    },
+    "description": "Armed for attack, shielded for safety, and fueled for the frontier, the Skylark is a snub fighter built with everyday adventure in mind. Though designed for the Constellation Mk V Centaurus, it’s the ideal companion on any excursion.",
+    "erkulIdentifier": "rsi_skylark",
+    "foci": [
+      "snub_fighter",
+      "fighter"
+    ],
+    "fociLabels": [
+      "Snub Fighter"
+    ],
+    "stealth": false,
+    "hasImages": false,
+    "hasModules": false,
+    "hasPaints": true,
+    "hasUpgrades": false,
+    "hasVideos": false,
+    "lastUpdatedAt": "2026-11-13T15:14:29Z",
+    "lastUpdatedAtLabel": "13. November 2026 at 15:14 UTC",
+    "links": {
+      "storeUrl": "https://robertsspaceindustries.com/pledge/ships/skylark/Skylark",
+      "self": "https://api.fleetyards.net/v1/models/rsi-skylark/",
+      "frontend": "https://fleetyards.net/ships/rsi-skylark/"
+    },
+    "loaners": [],
+    "manufacturer": {
+      "name": "Roberts Space Industries",
+      "longName": "Roberts Space Industries",
+      "slug": "roberts-space-industries",
+      "code": "RSI",
+      "shortName": "RSI",
+      "shipyard": "London Ship Yards, Earth (Sol III)",
+      "logo": {
+        "name": "512px-RSI.png",
+        "contentType": "image/png",
+        "size": 145461,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEzYjQ4OGI5LTdiNWItNDYzNy04MmY3LWM3ODc3Y2NhZDJjMyIsInB1ciI6ImJsb2JfaWQifX0=--8ab5e0c6527d8883836c7f454cf2c9cc2eececfb/512px-RSI.png/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjEzYjQ4OGI5LTdiNWItNDYzNy04MmY3LWM3ODc3Y2NhZDJjMyIsInB1ciI6ImJsb2JfaWQifX0=--8ab5e0c6527d8883836c7f454cf2c9cc2eececfb",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEzYjQ4OGI5LTdiNWItNDYzNy04MmY3LWM3ODc3Y2NhZDJjMyIsInB1ciI6ImJsb2JfaWQifX0=--8ab5e0c6527d8883836c7f454cf2c9cc2eececfb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/512px-RSI.png/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEzYjQ4OGI5LTdiNWItNDYzNy04MmY3LWM3ODc3Y2NhZDJjMyIsInB1ciI6ImJsb2JfaWQifX0=--8ab5e0c6527d8883836c7f454cf2c9cc2eececfb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/512px-RSI.png/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEzYjQ4OGI5LTdiNWItNDYzNy04MmY3LWM3ODc3Y2NhZDJjMyIsInB1ciI6ImJsb2JfaWQifX0=--8ab5e0c6527d8883836c7f454cf2c9cc2eececfb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/512px-RSI.png/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEzYjQ4OGI5LTdiNWItNDYzNy04MmY3LWM3ODc3Y2NhZDJjMyIsInB1ciI6ImJsb2JfaWQifX0=--8ab5e0c6527d8883836c7f454cf2c9cc2eececfb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/512px-RSI.png/",
+        "width": 512,
+        "height": 293,
+        "uploadedAt": "2026-09-01T11:37:20.518+02:00"
+      },
+      "icon": {
+        "name": "rsi_256.png",
+        "contentType": "image/png",
+        "size": 5866,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImUwYTgzYzI3LWE4MzctNGU1OC1iMjhlLWJiNGM1NDQ5ODM2NyIsInB1ciI6ImJsb2JfaWQifX0=--6c486aea7aeaea3955808712e930c27dae1f19b8/rsi_256.png/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImUwYTgzYzI3LWE4MzctNGU1OC1iMjhlLWJiNGM1NDQ5ODM2NyIsInB1ciI6ImJsb2JfaWQifX0=--6c486aea7aeaea3955808712e930c27dae1f19b8",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImUwYTgzYzI3LWE4MzctNGU1OC1iMjhlLWJiNGM1NDQ5ODM2NyIsInB1ciI6ImJsb2JfaWQifX0=--6c486aea7aeaea3955808712e930c27dae1f19b8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/rsi_256.png/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImUwYTgzYzI3LWE4MzctNGU1OC1iMjhlLWJiNGM1NDQ5ODM2NyIsInB1ciI6ImJsb2JfaWQifX0=--6c486aea7aeaea3955808712e930c27dae1f19b8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/rsi_256.png/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImUwYTgzYzI3LWE4MzctNGU1OC1iMjhlLWJiNGM1NDQ5ODM2NyIsInB1ciI6ImJsb2JfaWQifX0=--6c486aea7aeaea3955808712e930c27dae1f19b8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/rsi_256.png/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImUwYTgzYzI3LWE4MzctNGU1OC1iMjhlLWJiNGM1NDQ5ODM2NyIsInB1ciI6ImJsb2JfaWQifX0=--6c486aea7aeaea3955808712e930c27dae1f19b8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/rsi_256.png/",
+        "width": 256,
+        "height": 256,
+        "uploadedAt": "2026-08-24T09:31:52.493+02:00"
+      },
+      "createdAt": "2014-10-04T21:45:00Z",
+      "updatedAt": "2026-10-13T12:41:22Z"
+    },
+    "holoToScale": true,
+    "media": {
+      "angledView": {
+        "name": "flight_angled.webp",
+        "contentType": "image/webp",
+        "size": 2387442,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjJjNWVhYWI0LWY1MDUtNDM3MS05NzRmLWI5N2Q3NzU1OWUyNiIsInB1ciI6ImJsb2JfaWQifX0=--a21883838141135dec5c044b78ab935c8b6bf4b8/flight_angled.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjJjNWVhYWI0LWY1MDUtNDM3MS05NzRmLWI5N2Q3NzU1OWUyNiIsInB1ciI6ImJsb2JfaWQifX0=--a21883838141135dec5c044b78ab935c8b6bf4b8",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjJjNWVhYWI0LWY1MDUtNDM3MS05NzRmLWI5N2Q3NzU1OWUyNiIsInB1ciI6ImJsb2JfaWQifX0=--a21883838141135dec5c044b78ab935c8b6bf4b8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_angled.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjJjNWVhYWI0LWY1MDUtNDM3MS05NzRmLWI5N2Q3NzU1OWUyNiIsInB1ciI6ImJsb2JfaWQifX0=--a21883838141135dec5c044b78ab935c8b6bf4b8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_angled.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjJjNWVhYWI0LWY1MDUtNDM3MS05NzRmLWI5N2Q3NzU1OWUyNiIsInB1ciI6ImJsb2JfaWQifX0=--a21883838141135dec5c044b78ab935c8b6bf4b8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_angled.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjJjNWVhYWI0LWY1MDUtNDM3MS05NzRmLWI5N2Q3NzU1OWUyNiIsInB1ciI6ImJsb2JfaWQifX0=--a21883838141135dec5c044b78ab935c8b6bf4b8/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_angled.webp/",
+        "width": 3840,
+        "height": 2515,
+        "uploadedAt": "2026-10-29T22:53:24.675+01:00"
+      },
+      "angledViewColored": {
+        "name": "flight_angled_colored.webp",
+        "contentType": "image/webp",
+        "size": 3733204,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjFiOTllMzY2LTU0MjctNGI5NS05MTAxLWVkODI3N2M5NzQ5NiIsInB1ciI6ImJsb2JfaWQifX0=--5c5c65a9cd6c4a66c205256ebe3cad46e0f94391/flight_angled_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjFiOTllMzY2LTU0MjctNGI5NS05MTAxLWVkODI3N2M5NzQ5NiIsInB1ciI6ImJsb2JfaWQifX0=--5c5c65a9cd6c4a66c205256ebe3cad46e0f94391",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjFiOTllMzY2LTU0MjctNGI5NS05MTAxLWVkODI3N2M5NzQ5NiIsInB1ciI6ImJsb2JfaWQifX0=--5c5c65a9cd6c4a66c205256ebe3cad46e0f94391/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_angled_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjFiOTllMzY2LTU0MjctNGI5NS05MTAxLWVkODI3N2M5NzQ5NiIsInB1ciI6ImJsb2JfaWQifX0=--5c5c65a9cd6c4a66c205256ebe3cad46e0f94391/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_angled_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjFiOTllMzY2LTU0MjctNGI5NS05MTAxLWVkODI3N2M5NzQ5NiIsInB1ciI6ImJsb2JfaWQifX0=--5c5c65a9cd6c4a66c205256ebe3cad46e0f94391/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_angled_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjFiOTllMzY2LTU0MjctNGI5NS05MTAxLWVkODI3N2M5NzQ5NiIsInB1ciI6ImJsb2JfaWQifX0=--5c5c65a9cd6c4a66c205256ebe3cad46e0f94391/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_angled_colored.webp/",
+        "width": 4096,
+        "height": 2683,
+        "uploadedAt": "2026-10-29T22:53:25.281+01:00"
+      },
+      "landedHolo": {
+        "name": "landed_holo.glb",
+        "contentType": "application/octet-stream",
+        "size": 2908464,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjM4MDBkYjgwLTcwYWYtNDFkNi1iY2E3LTdiNmQ3YmEzZGI5YyIsInB1ciI6ImJsb2JfaWQifX0=--d15521f4e3658edf8351636ee3c11ac7d3a5f17a/landed_holo.glb/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjM4MDBkYjgwLTcwYWYtNDFkNi1iY2E3LTdiNmQ3YmEzZGI5YyIsInB1ciI6ImJsb2JfaWQifX0=--d15521f4e3658edf8351636ee3c11ac7d3a5f17a",
+        "uploadedAt": "2026-10-29T22:53:50.440+01:00"
+      },
+      "landedTopView": {
+        "name": "landed_top.webp",
+        "contentType": "image/webp",
+        "size": 3016844,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImNlNDZhNThlLWE1ODUtNDJiMi1hMGNlLTk3MjVkOTZiOGM3ZSIsInB1ciI6ImJsb2JfaWQifX0=--d6add4edc0f332b548346cdfb2c817c4da236ccc/landed_top.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImNlNDZhNThlLWE1ODUtNDJiMi1hMGNlLTk3MjVkOTZiOGM3ZSIsInB1ciI6ImJsb2JfaWQifX0=--d6add4edc0f332b548346cdfb2c817c4da236ccc",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImNlNDZhNThlLWE1ODUtNDJiMi1hMGNlLTk3MjVkOTZiOGM3ZSIsInB1ciI6ImJsb2JfaWQifX0=--d6add4edc0f332b548346cdfb2c817c4da236ccc/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_top.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImNlNDZhNThlLWE1ODUtNDJiMi1hMGNlLTk3MjVkOTZiOGM3ZSIsInB1ciI6ImJsb2JfaWQifX0=--d6add4edc0f332b548346cdfb2c817c4da236ccc/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_top.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImNlNDZhNThlLWE1ODUtNDJiMi1hMGNlLTk3MjVkOTZiOGM3ZSIsInB1ciI6ImJsb2JfaWQifX0=--d6add4edc0f332b548346cdfb2c817c4da236ccc/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_top.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImNlNDZhNThlLWE1ODUtNDJiMi1hMGNlLTk3MjVkOTZiOGM3ZSIsInB1ciI6ImJsb2JfaWQifX0=--d6add4edc0f332b548346cdfb2c817c4da236ccc/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_top.webp/",
+        "width": 3840,
+        "height": 2557,
+        "uploadedAt": "2026-10-29T22:53:47.886+01:00"
+      },
+      "landedTopViewColored": {
+        "name": "landed_top_colored.webp",
+        "contentType": "image/webp",
+        "size": 5173404,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImIxYjAwOTNjLTJjMzktNDE1Ni1iMDk3LTI1OGZmZDY4NjgzYSIsInB1ciI6ImJsb2JfaWQifX0=--4c35630e28053572710dade61218dd2b95595811/landed_top_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImIxYjAwOTNjLTJjMzktNDE1Ni1iMDk3LTI1OGZmZDY4NjgzYSIsInB1ciI6ImJsb2JfaWQifX0=--4c35630e28053572710dade61218dd2b95595811",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImIxYjAwOTNjLTJjMzktNDE1Ni1iMDk3LTI1OGZmZDY4NjgzYSIsInB1ciI6ImJsb2JfaWQifX0=--4c35630e28053572710dade61218dd2b95595811/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_top_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImIxYjAwOTNjLTJjMzktNDE1Ni1iMDk3LTI1OGZmZDY4NjgzYSIsInB1ciI6ImJsb2JfaWQifX0=--4c35630e28053572710dade61218dd2b95595811/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_top_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImIxYjAwOTNjLTJjMzktNDE1Ni1iMDk3LTI1OGZmZDY4NjgzYSIsInB1ciI6ImJsb2JfaWQifX0=--4c35630e28053572710dade61218dd2b95595811/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_top_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImIxYjAwOTNjLTJjMzktNDE1Ni1iMDk3LTI1OGZmZDY4NjgzYSIsInB1ciI6ImJsb2JfaWQifX0=--4c35630e28053572710dade61218dd2b95595811/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_top_colored.webp/",
+        "width": 4096,
+        "height": 2727,
+        "uploadedAt": "2026-10-29T22:53:48.957+01:00"
+      },
+      "landedPortView": {
+        "name": "landed_port.webp",
+        "contentType": "image/webp",
+        "size": 1456534,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjAxNmIzNDg4LWUzNGItNDUyYS04ZDMwLTI0ZmViNGNlNTAzOCIsInB1ciI6ImJsb2JfaWQifX0=--45caec888f133a8caf67d78f684ed427232fc033/landed_port.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjAxNmIzNDg4LWUzNGItNDUyYS04ZDMwLTI0ZmViNGNlNTAzOCIsInB1ciI6ImJsb2JfaWQifX0=--45caec888f133a8caf67d78f684ed427232fc033",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjAxNmIzNDg4LWUzNGItNDUyYS04ZDMwLTI0ZmViNGNlNTAzOCIsInB1ciI6ImJsb2JfaWQifX0=--45caec888f133a8caf67d78f684ed427232fc033/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_port.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjAxNmIzNDg4LWUzNGItNDUyYS04ZDMwLTI0ZmViNGNlNTAzOCIsInB1ciI6ImJsb2JfaWQifX0=--45caec888f133a8caf67d78f684ed427232fc033/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_port.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjAxNmIzNDg4LWUzNGItNDUyYS04ZDMwLTI0ZmViNGNlNTAzOCIsInB1ciI6ImJsb2JfaWQifX0=--45caec888f133a8caf67d78f684ed427232fc033/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_port.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjAxNmIzNDg4LWUzNGItNDUyYS04ZDMwLTI0ZmViNGNlNTAzOCIsInB1ciI6ImJsb2JfaWQifX0=--45caec888f133a8caf67d78f684ed427232fc033/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_port.webp/",
+        "width": 3840,
+        "height": 1317,
+        "uploadedAt": "2026-10-29T22:53:42.007+01:00"
+      },
+      "landedPortViewColored": {
+        "name": "landed_port_colored.webp",
+        "contentType": "image/webp",
+        "size": 2168120,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImExYTVkZDMzLTMzMDEtNDczNi1iYTRhLWM3NzI0ODhlMTIyYSIsInB1ciI6ImJsb2JfaWQifX0=--934af12a2e972aae4658c3a570a6a5909383923c/landed_port_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImExYTVkZDMzLTMzMDEtNDczNi1iYTRhLWM3NzI0ODhlMTIyYSIsInB1ciI6ImJsb2JfaWQifX0=--934af12a2e972aae4658c3a570a6a5909383923c",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImExYTVkZDMzLTMzMDEtNDczNi1iYTRhLWM3NzI0ODhlMTIyYSIsInB1ciI6ImJsb2JfaWQifX0=--934af12a2e972aae4658c3a570a6a5909383923c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_port_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImExYTVkZDMzLTMzMDEtNDczNi1iYTRhLWM3NzI0ODhlMTIyYSIsInB1ciI6ImJsb2JfaWQifX0=--934af12a2e972aae4658c3a570a6a5909383923c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_port_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImExYTVkZDMzLTMzMDEtNDczNi1iYTRhLWM3NzI0ODhlMTIyYSIsInB1ciI6ImJsb2JfaWQifX0=--934af12a2e972aae4658c3a570a6a5909383923c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_port_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImExYTVkZDMzLTMzMDEtNDczNi1iYTRhLWM3NzI0ODhlMTIyYSIsInB1ciI6ImJsb2JfaWQifX0=--934af12a2e972aae4658c3a570a6a5909383923c/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_port_colored.webp/",
+        "width": 4096,
+        "height": 1405,
+        "uploadedAt": "2026-10-29T22:53:42.435+01:00"
+      },
+      "landedFrontView": {
+        "name": "landed_front.webp",
+        "contentType": "image/webp",
+        "size": 2224504,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjBiYmQ4NWU5LWJiODYtNGY4My05Yjc0LWM2Y2M5ZGFlZjRmZiIsInB1ciI6ImJsb2JfaWQifX0=--9851b9c50462f5c6694a1d7bea89ecb036de3d65/landed_front.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjBiYmQ4NWU5LWJiODYtNGY4My05Yjc0LWM2Y2M5ZGFlZjRmZiIsInB1ciI6ImJsb2JfaWQifX0=--9851b9c50462f5c6694a1d7bea89ecb036de3d65",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjBiYmQ4NWU5LWJiODYtNGY4My05Yjc0LWM2Y2M5ZGFlZjRmZiIsInB1ciI6ImJsb2JfaWQifX0=--9851b9c50462f5c6694a1d7bea89ecb036de3d65/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_front.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjBiYmQ4NWU5LWJiODYtNGY4My05Yjc0LWM2Y2M5ZGFlZjRmZiIsInB1ciI6ImJsb2JfaWQifX0=--9851b9c50462f5c6694a1d7bea89ecb036de3d65/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_front.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjBiYmQ4NWU5LWJiODYtNGY4My05Yjc0LWM2Y2M5ZGFlZjRmZiIsInB1ciI6ImJsb2JfaWQifX0=--9851b9c50462f5c6694a1d7bea89ecb036de3d65/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_front.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjBiYmQ4NWU5LWJiODYtNGY4My05Yjc0LWM2Y2M5ZGFlZjRmZiIsInB1ciI6ImJsb2JfaWQifX0=--9851b9c50462f5c6694a1d7bea89ecb036de3d65/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_front.webp/",
+        "width": 3840,
+        "height": 1978,
+        "uploadedAt": "2026-10-29T22:53:40.880+01:00"
+      },
+      "landedFrontViewColored": {
+        "name": "landed_front_colored.webp",
+        "contentType": "image/webp",
+        "size": 3739442,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTUwOTU3LTZkZTUtNDZlOS1hOWQ4LWQxOTRhYTNkN2M4YSIsInB1ciI6ImJsb2JfaWQifX0=--5b2ff60aeff96a89badd80d3bce11f810fa07c4b/landed_front_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTUwOTU3LTZkZTUtNDZlOS1hOWQ4LWQxOTRhYTNkN2M4YSIsInB1ciI6ImJsb2JfaWQifX0=--5b2ff60aeff96a89badd80d3bce11f810fa07c4b",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTUwOTU3LTZkZTUtNDZlOS1hOWQ4LWQxOTRhYTNkN2M4YSIsInB1ciI6ImJsb2JfaWQifX0=--5b2ff60aeff96a89badd80d3bce11f810fa07c4b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_front_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTUwOTU3LTZkZTUtNDZlOS1hOWQ4LWQxOTRhYTNkN2M4YSIsInB1ciI6ImJsb2JfaWQifX0=--5b2ff60aeff96a89badd80d3bce11f810fa07c4b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_front_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTUwOTU3LTZkZTUtNDZlOS1hOWQ4LWQxOTRhYTNkN2M4YSIsInB1ciI6ImJsb2JfaWQifX0=--5b2ff60aeff96a89badd80d3bce11f810fa07c4b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_front_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTUwOTU3LTZkZTUtNDZlOS1hOWQ4LWQxOTRhYTNkN2M4YSIsInB1ciI6ImJsb2JfaWQifX0=--5b2ff60aeff96a89badd80d3bce11f810fa07c4b/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_front_colored.webp/",
+        "width": 4096,
+        "height": 2110,
+        "uploadedAt": "2026-10-29T22:53:41.402+01:00"
+      },
+      "landedAngledView": {
+        "name": "landed_angled.webp",
+        "contentType": "image/webp",
+        "size": 2546082,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImM1NzQxYWEzLTA4MjItNDA5My1hN2ZlLTYzYmYyZDdhNDQyNSIsInB1ciI6ImJsb2JfaWQifX0=--55e73ae2b3d3a783ae6f3acc339b3779428dd626/landed_angled.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImM1NzQxYWEzLTA4MjItNDA5My1hN2ZlLTYzYmYyZDdhNDQyNSIsInB1ciI6ImJsb2JfaWQifX0=--55e73ae2b3d3a783ae6f3acc339b3779428dd626",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImM1NzQxYWEzLTA4MjItNDA5My1hN2ZlLTYzYmYyZDdhNDQyNSIsInB1ciI6ImJsb2JfaWQifX0=--55e73ae2b3d3a783ae6f3acc339b3779428dd626/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_angled.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImM1NzQxYWEzLTA4MjItNDA5My1hN2ZlLTYzYmYyZDdhNDQyNSIsInB1ciI6ImJsb2JfaWQifX0=--55e73ae2b3d3a783ae6f3acc339b3779428dd626/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_angled.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImM1NzQxYWEzLTA4MjItNDA5My1hN2ZlLTYzYmYyZDdhNDQyNSIsInB1ciI6ImJsb2JfaWQifX0=--55e73ae2b3d3a783ae6f3acc339b3779428dd626/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_angled.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImM1NzQxYWEzLTA4MjItNDA5My1hN2ZlLTYzYmYyZDdhNDQyNSIsInB1ciI6ImJsb2JfaWQifX0=--55e73ae2b3d3a783ae6f3acc339b3779428dd626/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_angled.webp/",
+        "width": 3840,
+        "height": 2631,
+        "uploadedAt": "2026-10-29T22:53:35.814+01:00"
+      },
+      "landedAngledViewColored": {
+        "name": "landed_angled_colored.webp",
+        "contentType": "image/webp",
+        "size": 3955706,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjlhN2UxMDY0LTg0NjEtNGZjMy05OTgwLTM1YzBlNDIzMTBmMyIsInB1ciI6ImJsb2JfaWQifX0=--1a1f2b32d079fc8d762febbcfa11159dc9f3bdb6/landed_angled_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjlhN2UxMDY0LTg0NjEtNGZjMy05OTgwLTM1YzBlNDIzMTBmMyIsInB1ciI6ImJsb2JfaWQifX0=--1a1f2b32d079fc8d762febbcfa11159dc9f3bdb6",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjlhN2UxMDY0LTg0NjEtNGZjMy05OTgwLTM1YzBlNDIzMTBmMyIsInB1ciI6ImJsb2JfaWQifX0=--1a1f2b32d079fc8d762febbcfa11159dc9f3bdb6/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_angled_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjlhN2UxMDY0LTg0NjEtNGZjMy05OTgwLTM1YzBlNDIzMTBmMyIsInB1ciI6ImJsb2JfaWQifX0=--1a1f2b32d079fc8d762febbcfa11159dc9f3bdb6/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_angled_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjlhN2UxMDY0LTg0NjEtNGZjMy05OTgwLTM1YzBlNDIzMTBmMyIsInB1ciI6ImJsb2JfaWQifX0=--1a1f2b32d079fc8d762febbcfa11159dc9f3bdb6/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_angled_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjlhN2UxMDY0LTg0NjEtNGZjMy05OTgwLTM1YzBlNDIzMTBmMyIsInB1ciI6ImJsb2JfaWQifX0=--1a1f2b32d079fc8d762febbcfa11159dc9f3bdb6/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_angled_colored.webp/",
+        "width": 4096,
+        "height": 2806,
+        "uploadedAt": "2026-10-29T22:53:36.609+01:00"
+      },
+      "frontView": {
+        "name": "flight_front.webp",
+        "contentType": "image/webp",
+        "size": 1408862,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTIwMTUwLTY3ODYtNDAyNC1hZGE5LTM0ZjhiMzliOGU5ZCIsInB1ciI6ImJsb2JfaWQifX0=--4d622a6609895a2883aa43132979a67d2ac04e5e/flight_front.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTIwMTUwLTY3ODYtNDAyNC1hZGE5LTM0ZjhiMzliOGU5ZCIsInB1ciI6ImJsb2JfaWQifX0=--4d622a6609895a2883aa43132979a67d2ac04e5e",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTIwMTUwLTY3ODYtNDAyNC1hZGE5LTM0ZjhiMzliOGU5ZCIsInB1ciI6ImJsb2JfaWQifX0=--4d622a6609895a2883aa43132979a67d2ac04e5e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_front.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTIwMTUwLTY3ODYtNDAyNC1hZGE5LTM0ZjhiMzliOGU5ZCIsInB1ciI6ImJsb2JfaWQifX0=--4d622a6609895a2883aa43132979a67d2ac04e5e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_front.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTIwMTUwLTY3ODYtNDAyNC1hZGE5LTM0ZjhiMzliOGU5ZCIsInB1ciI6ImJsb2JfaWQifX0=--4d622a6609895a2883aa43132979a67d2ac04e5e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_front.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MTIwMTUwLTY3ODYtNDAyNC1hZGE5LTM0ZjhiMzliOGU5ZCIsInB1ciI6ImJsb2JfaWQifX0=--4d622a6609895a2883aa43132979a67d2ac04e5e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_front.webp/",
+        "width": 3840,
+        "height": 1708,
+        "uploadedAt": "2026-10-29T22:53:28.475+01:00"
+      },
+      "frontViewColored": {
+        "name": "flight_front_colored.webp",
+        "contentType": "image/webp",
+        "size": 2309944,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU5OWIyODlhLTcyODAtNGQ4NS05YjU0LWQyZmI0YjY5MmQzZiIsInB1ciI6ImJsb2JfaWQifX0=--0b6b87f5d2a693cd31606489bf3504dd0d3e66fc/flight_front_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImU5OWIyODlhLTcyODAtNGQ4NS05YjU0LWQyZmI0YjY5MmQzZiIsInB1ciI6ImJsb2JfaWQifX0=--0b6b87f5d2a693cd31606489bf3504dd0d3e66fc",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU5OWIyODlhLTcyODAtNGQ4NS05YjU0LWQyZmI0YjY5MmQzZiIsInB1ciI6ImJsb2JfaWQifX0=--0b6b87f5d2a693cd31606489bf3504dd0d3e66fc/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_front_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU5OWIyODlhLTcyODAtNGQ4NS05YjU0LWQyZmI0YjY5MmQzZiIsInB1ciI6ImJsb2JfaWQifX0=--0b6b87f5d2a693cd31606489bf3504dd0d3e66fc/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_front_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU5OWIyODlhLTcyODAtNGQ4NS05YjU0LWQyZmI0YjY5MmQzZiIsInB1ciI6ImJsb2JfaWQifX0=--0b6b87f5d2a693cd31606489bf3504dd0d3e66fc/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_front_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU5OWIyODlhLTcyODAtNGQ4NS05YjU0LWQyZmI0YjY5MmQzZiIsInB1ciI6ImJsb2JfaWQifX0=--0b6b87f5d2a693cd31606489bf3504dd0d3e66fc/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_front_colored.webp/",
+        "width": 4096,
+        "height": 1822,
+        "uploadedAt": "2026-10-29T22:53:29.650+01:00"
+      },
+      "portView": {
+        "name": "flight_port.webp",
+        "contentType": "image/webp",
+        "size": 1483126,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjlkOTUwNTNkLWRjYzktNGM4Yi1iODU4LTM3MWZmYjE3ZDc3MSIsInB1ciI6ImJsb2JfaWQifX0=--8a9821842d78c634eb8e86a35c069a69c1609ad7/flight_port.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjlkOTUwNTNkLWRjYzktNGM4Yi1iODU4LTM3MWZmYjE3ZDc3MSIsInB1ciI6ImJsb2JfaWQifX0=--8a9821842d78c634eb8e86a35c069a69c1609ad7",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjlkOTUwNTNkLWRjYzktNGM4Yi1iODU4LTM3MWZmYjE3ZDc3MSIsInB1ciI6ImJsb2JfaWQifX0=--8a9821842d78c634eb8e86a35c069a69c1609ad7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_port.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjlkOTUwNTNkLWRjYzktNGM4Yi1iODU4LTM3MWZmYjE3ZDc3MSIsInB1ciI6ImJsb2JfaWQifX0=--8a9821842d78c634eb8e86a35c069a69c1609ad7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_port.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjlkOTUwNTNkLWRjYzktNGM4Yi1iODU4LTM3MWZmYjE3ZDc3MSIsInB1ciI6ImJsb2JfaWQifX0=--8a9821842d78c634eb8e86a35c069a69c1609ad7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_port.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjlkOTUwNTNkLWRjYzktNGM4Yi1iODU4LTM3MWZmYjE3ZDc3MSIsInB1ciI6ImJsb2JfaWQifX0=--8a9821842d78c634eb8e86a35c069a69c1609ad7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_port.webp/",
+        "width": 3840,
+        "height": 1527,
+        "uploadedAt": "2026-10-29T22:53:30.061+01:00"
+      },
+      "portViewColored": {
+        "name": "flight_port_colored.webp",
+        "contentType": "image/webp",
+        "size": 2154494,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImZhMzM0N2Q2LTlmZjQtNDA0Ny1hZDkyLWVjMDRmYzRjZjZkZCIsInB1ciI6ImJsb2JfaWQifX0=--0ad5be815e731ba7c4ca982cb98743818dc60d05/flight_port_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImZhMzM0N2Q2LTlmZjQtNDA0Ny1hZDkyLWVjMDRmYzRjZjZkZCIsInB1ciI6ImJsb2JfaWQifX0=--0ad5be815e731ba7c4ca982cb98743818dc60d05",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImZhMzM0N2Q2LTlmZjQtNDA0Ny1hZDkyLWVjMDRmYzRjZjZkZCIsInB1ciI6ImJsb2JfaWQifX0=--0ad5be815e731ba7c4ca982cb98743818dc60d05/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_port_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImZhMzM0N2Q2LTlmZjQtNDA0Ny1hZDkyLWVjMDRmYzRjZjZkZCIsInB1ciI6ImJsb2JfaWQifX0=--0ad5be815e731ba7c4ca982cb98743818dc60d05/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_port_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImZhMzM0N2Q2LTlmZjQtNDA0Ny1hZDkyLWVjMDRmYzRjZjZkZCIsInB1ciI6ImJsb2JfaWQifX0=--0ad5be815e731ba7c4ca982cb98743818dc60d05/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_port_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImZhMzM0N2Q2LTlmZjQtNDA0Ny1hZDkyLWVjMDRmYzRjZjZkZCIsInB1ciI6ImJsb2JfaWQifX0=--0ad5be815e731ba7c4ca982cb98743818dc60d05/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_port_colored.webp/",
+        "width": 4096,
+        "height": 1629,
+        "uploadedAt": "2026-10-29T22:53:30.530+01:00"
+      },
+      "storeImage": {
+        "name": "source.jpg",
+        "contentType": "image/jpeg",
+        "size": 2377095,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjRmYWRhNzMwLThmOTAtNDdhMC04NmVlLTFhNzUzNGM5MWQ0ZiIsInB1ciI6ImJsb2JfaWQifX0=--ca6ec355184ae9bda95e247c5cee37efad4e5f6f/source.jpg/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjRmYWRhNzMwLThmOTAtNDdhMC04NmVlLTFhNzUzNGM5MWQ0ZiIsInB1ciI6ImJsb2JfaWQifX0=--ca6ec355184ae9bda95e247c5cee37efad4e5f6f",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjRmYWRhNzMwLThmOTAtNDdhMC04NmVlLTFhNzUzNGM5MWQ0ZiIsInB1ciI6ImJsb2JfaWQifX0=--ca6ec355184ae9bda95e247c5cee37efad4e5f6f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/source.jpg/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjRmYWRhNzMwLThmOTAtNDdhMC04NmVlLTFhNzUzNGM5MWQ0ZiIsInB1ciI6ImJsb2JfaWQifX0=--ca6ec355184ae9bda95e247c5cee37efad4e5f6f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/source.jpg/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjRmYWRhNzMwLThmOTAtNDdhMC04NmVlLTFhNzUzNGM5MWQ0ZiIsInB1ciI6ImJsb2JfaWQifX0=--ca6ec355184ae9bda95e247c5cee37efad4e5f6f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/source.jpg/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjRmYWRhNzMwLThmOTAtNDdhMC04NmVlLTFhNzUzNGM5MWQ0ZiIsInB1ciI6ImJsb2JfaWQifX0=--ca6ec355184ae9bda95e247c5cee37efad4e5f6f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/source.jpg/",
+        "width": 3840,
+        "height": 1646,
+        "uploadedAt": "2026-11-13T20:25:48.634+01:00"
+      },
+      "topView": {
+        "name": "flight_top.webp",
+        "contentType": "image/webp",
+        "size": 3489548,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEwNjUwMTc2LTM2MWEtNDhiZC04NWExLTkyZmQ5MTIwNTJjYSIsInB1ciI6ImJsb2JfaWQifX0=--5619108f5238af5ad1aea642138ad695563a46cf/flight_top.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjEwNjUwMTc2LTM2MWEtNDhiZC04NWExLTkyZmQ5MTIwNTJjYSIsInB1ciI6ImJsb2JfaWQifX0=--5619108f5238af5ad1aea642138ad695563a46cf",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEwNjUwMTc2LTM2MWEtNDhiZC04NWExLTkyZmQ5MTIwNTJjYSIsInB1ciI6ImJsb2JfaWQifX0=--5619108f5238af5ad1aea642138ad695563a46cf/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_top.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEwNjUwMTc2LTM2MWEtNDhiZC04NWExLTkyZmQ5MTIwNTJjYSIsInB1ciI6ImJsb2JfaWQifX0=--5619108f5238af5ad1aea642138ad695563a46cf/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_top.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEwNjUwMTc2LTM2MWEtNDhiZC04NWExLTkyZmQ5MTIwNTJjYSIsInB1ciI6ImJsb2JfaWQifX0=--5619108f5238af5ad1aea642138ad695563a46cf/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_top.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEwNjUwMTc2LTM2MWEtNDhiZC04NWExLTkyZmQ5MTIwNTJjYSIsInB1ciI6ImJsb2JfaWQifX0=--5619108f5238af5ad1aea642138ad695563a46cf/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_top.webp/",
+        "width": 3840,
+        "height": 3432,
+        "uploadedAt": "2026-10-29T22:53:33.815+01:00"
+      },
+      "topViewColored": {
+        "name": "flight_top_colored.webp",
+        "contentType": "image/webp",
+        "size": 5926140,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY2ODBlNzE0LTc2ZjYtNDczNy1hZGI4LWZhNjIwNjllNWZiNiIsInB1ciI6ImJsb2JfaWQifX0=--1fdbdff07a8d9b7ad2d77a43013456a3105a3b2d/flight_top_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjY2ODBlNzE0LTc2ZjYtNDczNy1hZGI4LWZhNjIwNjllNWZiNiIsInB1ciI6ImJsb2JfaWQifX0=--1fdbdff07a8d9b7ad2d77a43013456a3105a3b2d",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY2ODBlNzE0LTc2ZjYtNDczNy1hZGI4LWZhNjIwNjllNWZiNiIsInB1ciI6ImJsb2JfaWQifX0=--1fdbdff07a8d9b7ad2d77a43013456a3105a3b2d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_top_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY2ODBlNzE0LTc2ZjYtNDczNy1hZGI4LWZhNjIwNjllNWZiNiIsInB1ciI6ImJsb2JfaWQifX0=--1fdbdff07a8d9b7ad2d77a43013456a3105a3b2d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_top_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY2ODBlNzE0LTc2ZjYtNDczNy1hZGI4LWZhNjIwNjllNWZiNiIsInB1ciI6ImJsb2JfaWQifX0=--1fdbdff07a8d9b7ad2d77a43013456a3105a3b2d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_top_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY2ODBlNzE0LTc2ZjYtNDczNy1hZGI4LWZhNjIwNjllNWZiNiIsInB1ciI6ImJsb2JfaWQifX0=--1fdbdff07a8d9b7ad2d77a43013456a3105a3b2d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_top_colored.webp/",
+        "width": 4096,
+        "height": 3661,
+        "uploadedAt": "2026-10-29T22:53:34.646+01:00"
+      },
+      "holo": {
+        "name": "flight_holo.glb",
+        "contentType": "application/octet-stream",
+        "size": 2931368,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjU0NzRhYTE4LWU0YjctNGVjNS1hNTNlLTgxY2Y5NTI1MjgxNCIsInB1ciI6ImJsb2JfaWQifX0=--63263c66f94f018a3b4ce02e5eeeb980523e74b9/flight_holo.glb/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjU0NzRhYTE4LWU0YjctNGVjNS1hNTNlLTgxY2Y5NTI1MjgxNCIsInB1ciI6ImJsb2JfaWQifX0=--63263c66f94f018a3b4ce02e5eeeb980523e74b9",
+        "uploadedAt": "2026-10-29T22:53:49.685+01:00"
+      },
+      "holoLite": {
+        "name": "flight_holo_lite.glb",
+        "contentType": "application/octet-stream",
+        "size": 1858004,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjI1OGM0NGEzLTg4ODYtNGEyZC05MWVjLTlkMWYwNmEwMmIyNiIsInB1ciI6ImJsb2JfaWQifX0=--b62a1d7bc1ac80b92146e1755700db9d6513d1f5/flight_holo_lite.glb/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjI1OGM0NGEzLTg4ODYtNGEyZC05MWVjLTlkMWYwNmEwMmIyNiIsInB1ciI6ImJsb2JfaWQifX0=--b62a1d7bc1ac80b92146e1755700db9d6513d1f5",
+        "uploadedAt": "2026-10-30T22:34:06.618+01:00"
+      },
+      "landedHoloLite": {
+        "name": "landed_holo_lite.glb",
+        "contentType": "application/octet-stream",
+        "size": 1844656,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjgwMmIyZjliLWQ1MzUtNDcwNi05ZDgwLWM2Y2M2NjZiZTM2MSIsInB1ciI6ImJsb2JfaWQifX0=--d38be90b28a3b492b430172ab41f00e503ed8a0b/landed_holo_lite.glb/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjgwMmIyZjliLWQ1MzUtNDcwNi05ZDgwLWM2Y2M2NjZiZTM2MSIsInB1ciI6ImJsb2JfaWQifX0=--d38be90b28a3b492b430172ab41f00e503ed8a0b",
+        "uploadedAt": "2026-10-30T22:34:06.926+01:00"
+      },
+      "angledRearView": {
+        "name": "flight_angled_rear.webp",
+        "contentType": "image/webp",
+        "size": 2078204,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjdlMGUwZWUzLWE0ZjYtNDcyNy05NjI3LTNkNmViNDU0Mzc4MSIsInB1ciI6ImJsb2JfaWQifX0=--250ab0d27b8f1a3e8a47a0bbb802f2b6b08089e2/flight_angled_rear.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjdlMGUwZWUzLWE0ZjYtNDcyNy05NjI3LTNkNmViNDU0Mzc4MSIsInB1ciI6ImJsb2JfaWQifX0=--250ab0d27b8f1a3e8a47a0bbb802f2b6b08089e2",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjdlMGUwZWUzLWE0ZjYtNDcyNy05NjI3LTNkNmViNDU0Mzc4MSIsInB1ciI6ImJsb2JfaWQifX0=--250ab0d27b8f1a3e8a47a0bbb802f2b6b08089e2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_angled_rear.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjdlMGUwZWUzLWE0ZjYtNDcyNy05NjI3LTNkNmViNDU0Mzc4MSIsInB1ciI6ImJsb2JfaWQifX0=--250ab0d27b8f1a3e8a47a0bbb802f2b6b08089e2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_angled_rear.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjdlMGUwZWUzLWE0ZjYtNDcyNy05NjI3LTNkNmViNDU0Mzc4MSIsInB1ciI6ImJsb2JfaWQifX0=--250ab0d27b8f1a3e8a47a0bbb802f2b6b08089e2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_angled_rear.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjdlMGUwZWUzLWE0ZjYtNDcyNy05NjI3LTNkNmViNDU0Mzc4MSIsInB1ciI6ImJsb2JfaWQifX0=--250ab0d27b8f1a3e8a47a0bbb802f2b6b08089e2/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_angled_rear.webp/",
+        "width": 3840,
+        "height": 2356,
+        "uploadedAt": "2026-10-29T22:53:25.922+01:00"
+      },
+      "angledRearViewColored": {
+        "name": "flight_angled_rear_colored.webp",
+        "contentType": "image/webp",
+        "size": 3352004,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQyMTYyM2RkLTIxZTYtNDU5OS1iZGRjLWJhYTFmZDEyOTI2NSIsInB1ciI6ImJsb2JfaWQifX0=--78fbfdec90d700a6e84e9e3f2f9f96150e6156cf/flight_angled_rear_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImQyMTYyM2RkLTIxZTYtNDU5OS1iZGRjLWJhYTFmZDEyOTI2NSIsInB1ciI6ImJsb2JfaWQifX0=--78fbfdec90d700a6e84e9e3f2f9f96150e6156cf",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQyMTYyM2RkLTIxZTYtNDU5OS1iZGRjLWJhYTFmZDEyOTI2NSIsInB1ciI6ImJsb2JfaWQifX0=--78fbfdec90d700a6e84e9e3f2f9f96150e6156cf/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_angled_rear_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQyMTYyM2RkLTIxZTYtNDU5OS1iZGRjLWJhYTFmZDEyOTI2NSIsInB1ciI6ImJsb2JfaWQifX0=--78fbfdec90d700a6e84e9e3f2f9f96150e6156cf/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_angled_rear_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQyMTYyM2RkLTIxZTYtNDU5OS1iZGRjLWJhYTFmZDEyOTI2NSIsInB1ciI6ImJsb2JfaWQifX0=--78fbfdec90d700a6e84e9e3f2f9f96150e6156cf/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_angled_rear_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQyMTYyM2RkLTIxZTYtNDU5OS1iZGRjLWJhYTFmZDEyOTI2NSIsInB1ciI6ImJsb2JfaWQifX0=--78fbfdec90d700a6e84e9e3f2f9f96150e6156cf/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_angled_rear_colored.webp/",
+        "width": 4096,
+        "height": 2513,
+        "uploadedAt": "2026-10-29T22:53:26.498+01:00"
+      },
+      "bottomView": {
+        "name": "flight_bottom.webp",
+        "contentType": "image/webp",
+        "size": 3503078,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjdhYTkyNmM2LTIwMTAtNGY2ZC1iNzc4LWU1MzFkZDdiNzMwNiIsInB1ciI6ImJsb2JfaWQifX0=--4efc9c988131c67f0273f0a1c66990093075a508/flight_bottom.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjdhYTkyNmM2LTIwMTAtNGY2ZC1iNzc4LWU1MzFkZDdiNzMwNiIsInB1ciI6ImJsb2JfaWQifX0=--4efc9c988131c67f0273f0a1c66990093075a508",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjdhYTkyNmM2LTIwMTAtNGY2ZC1iNzc4LWU1MzFkZDdiNzMwNiIsInB1ciI6ImJsb2JfaWQifX0=--4efc9c988131c67f0273f0a1c66990093075a508/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_bottom.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjdhYTkyNmM2LTIwMTAtNGY2ZC1iNzc4LWU1MzFkZDdiNzMwNiIsInB1ciI6ImJsb2JfaWQifX0=--4efc9c988131c67f0273f0a1c66990093075a508/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_bottom.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjdhYTkyNmM2LTIwMTAtNGY2ZC1iNzc4LWU1MzFkZDdiNzMwNiIsInB1ciI6ImJsb2JfaWQifX0=--4efc9c988131c67f0273f0a1c66990093075a508/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_bottom.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjdhYTkyNmM2LTIwMTAtNGY2ZC1iNzc4LWU1MzFkZDdiNzMwNiIsInB1ciI6ImJsb2JfaWQifX0=--4efc9c988131c67f0273f0a1c66990093075a508/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_bottom.webp/",
+        "width": 3840,
+        "height": 3432,
+        "uploadedAt": "2026-10-29T22:53:26.925+01:00"
+      },
+      "bottomViewColored": {
+        "name": "flight_bottom_colored.webp",
+        "contentType": "image/webp",
+        "size": 5382570,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjRjNzhmZjM4LWFiMDktNGJiZC05MmEwLWIyZWI1MWMzY2YyZiIsInB1ciI6ImJsb2JfaWQifX0=--b4e6e903c77b80764f02bed8305371bfdb611314/flight_bottom_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjRjNzhmZjM4LWFiMDktNGJiZC05MmEwLWIyZWI1MWMzY2YyZiIsInB1ciI6ImJsb2JfaWQifX0=--b4e6e903c77b80764f02bed8305371bfdb611314",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjRjNzhmZjM4LWFiMDktNGJiZC05MmEwLWIyZWI1MWMzY2YyZiIsInB1ciI6ImJsb2JfaWQifX0=--b4e6e903c77b80764f02bed8305371bfdb611314/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_bottom_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjRjNzhmZjM4LWFiMDktNGJiZC05MmEwLWIyZWI1MWMzY2YyZiIsInB1ciI6ImJsb2JfaWQifX0=--b4e6e903c77b80764f02bed8305371bfdb611314/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_bottom_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjRjNzhmZjM4LWFiMDktNGJiZC05MmEwLWIyZWI1MWMzY2YyZiIsInB1ciI6ImJsb2JfaWQifX0=--b4e6e903c77b80764f02bed8305371bfdb611314/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_bottom_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjRjNzhmZjM4LWFiMDktNGJiZC05MmEwLWIyZWI1MWMzY2YyZiIsInB1ciI6ImJsb2JfaWQifX0=--b4e6e903c77b80764f02bed8305371bfdb611314/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_bottom_colored.webp/",
+        "width": 4096,
+        "height": 3661,
+        "uploadedAt": "2026-10-29T22:53:28.002+01:00"
+      },
+      "rearView": {
+        "name": "flight_rear.webp",
+        "contentType": "image/webp",
+        "size": 1388498,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImFmZDU5Yzc4LTQ2NmYtNGMxZi05ZTgyLTVlYmQyYjFmMWNiNyIsInB1ciI6ImJsb2JfaWQifX0=--57556abc4447555e8a9f38b10c99af0dd1874d77/flight_rear.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImFmZDU5Yzc4LTQ2NmYtNGMxZi05ZTgyLTVlYmQyYjFmMWNiNyIsInB1ciI6ImJsb2JfaWQifX0=--57556abc4447555e8a9f38b10c99af0dd1874d77",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImFmZDU5Yzc4LTQ2NmYtNGMxZi05ZTgyLTVlYmQyYjFmMWNiNyIsInB1ciI6ImJsb2JfaWQifX0=--57556abc4447555e8a9f38b10c99af0dd1874d77/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_rear.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImFmZDU5Yzc4LTQ2NmYtNGMxZi05ZTgyLTVlYmQyYjFmMWNiNyIsInB1ciI6ImJsb2JfaWQifX0=--57556abc4447555e8a9f38b10c99af0dd1874d77/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_rear.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImFmZDU5Yzc4LTQ2NmYtNGMxZi05ZTgyLTVlYmQyYjFmMWNiNyIsInB1ciI6ImJsb2JfaWQifX0=--57556abc4447555e8a9f38b10c99af0dd1874d77/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_rear.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImFmZDU5Yzc4LTQ2NmYtNGMxZi05ZTgyLTVlYmQyYjFmMWNiNyIsInB1ciI6ImJsb2JfaWQifX0=--57556abc4447555e8a9f38b10c99af0dd1874d77/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_rear.webp/",
+        "width": 3840,
+        "height": 1708,
+        "uploadedAt": "2026-10-29T22:53:31.032+01:00"
+      },
+      "rearViewColored": {
+        "name": "flight_rear_colored.webp",
+        "contentType": "image/webp",
+        "size": 2056766,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImYwZmUzNTJiLWZhMmQtNGJhZC04NWUyLWYyM2FhMzk4YTVmMyIsInB1ciI6ImJsb2JfaWQifX0=--023cfe5e90973ac8d442cf9459570f78543ffc03/flight_rear_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImYwZmUzNTJiLWZhMmQtNGJhZC04NWUyLWYyM2FhMzk4YTVmMyIsInB1ciI6ImJsb2JfaWQifX0=--023cfe5e90973ac8d442cf9459570f78543ffc03",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImYwZmUzNTJiLWZhMmQtNGJhZC04NWUyLWYyM2FhMzk4YTVmMyIsInB1ciI6ImJsb2JfaWQifX0=--023cfe5e90973ac8d442cf9459570f78543ffc03/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_rear_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImYwZmUzNTJiLWZhMmQtNGJhZC04NWUyLWYyM2FhMzk4YTVmMyIsInB1ciI6ImJsb2JfaWQifX0=--023cfe5e90973ac8d442cf9459570f78543ffc03/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_rear_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImYwZmUzNTJiLWZhMmQtNGJhZC04NWUyLWYyM2FhMzk4YTVmMyIsInB1ciI6ImJsb2JfaWQifX0=--023cfe5e90973ac8d442cf9459570f78543ffc03/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_rear_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImYwZmUzNTJiLWZhMmQtNGJhZC04NWUyLWYyM2FhMzk4YTVmMyIsInB1ciI6ImJsb2JfaWQifX0=--023cfe5e90973ac8d442cf9459570f78543ffc03/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_rear_colored.webp/",
+        "width": 4096,
+        "height": 1822,
+        "uploadedAt": "2026-10-29T22:53:31.392+01:00"
+      },
+      "starboardView": {
+        "name": "flight_starboard.webp",
+        "contentType": "image/webp",
+        "size": 1477962,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImNlYTZhY2IwLTkzNzMtNDI2Yi1hNGQzLWZmZGU2ZDQ1N2Q3OSIsInB1ciI6ImJsb2JfaWQifX0=--8b4d41e8acba8ccfa8b2547e285c06f14fbd1c04/flight_starboard.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImNlYTZhY2IwLTkzNzMtNDI2Yi1hNGQzLWZmZGU2ZDQ1N2Q3OSIsInB1ciI6ImJsb2JfaWQifX0=--8b4d41e8acba8ccfa8b2547e285c06f14fbd1c04",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImNlYTZhY2IwLTkzNzMtNDI2Yi1hNGQzLWZmZGU2ZDQ1N2Q3OSIsInB1ciI6ImJsb2JfaWQifX0=--8b4d41e8acba8ccfa8b2547e285c06f14fbd1c04/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_starboard.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImNlYTZhY2IwLTkzNzMtNDI2Yi1hNGQzLWZmZGU2ZDQ1N2Q3OSIsInB1ciI6ImJsb2JfaWQifX0=--8b4d41e8acba8ccfa8b2547e285c06f14fbd1c04/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_starboard.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImNlYTZhY2IwLTkzNzMtNDI2Yi1hNGQzLWZmZGU2ZDQ1N2Q3OSIsInB1ciI6ImJsb2JfaWQifX0=--8b4d41e8acba8ccfa8b2547e285c06f14fbd1c04/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_starboard.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImNlYTZhY2IwLTkzNzMtNDI2Yi1hNGQzLWZmZGU2ZDQ1N2Q3OSIsInB1ciI6ImJsb2JfaWQifX0=--8b4d41e8acba8ccfa8b2547e285c06f14fbd1c04/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_starboard.webp/",
+        "width": 3840,
+        "height": 1527,
+        "uploadedAt": "2026-10-29T22:53:31.978+01:00"
+      },
+      "starboardViewColored": {
+        "name": "flight_starboard_colored.webp",
+        "contentType": "image/webp",
+        "size": 2117420,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQ5YmQ3NWFiLTA3N2EtNDAzNC1hMWNmLWUxYjkwYTJkN2E5YiIsInB1ciI6ImJsb2JfaWQifX0=--38fb66c94b8242f4acd7be9571120892c9d2bb9d/flight_starboard_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImQ5YmQ3NWFiLTA3N2EtNDAzNC1hMWNmLWUxYjkwYTJkN2E5YiIsInB1ciI6ImJsb2JfaWQifX0=--38fb66c94b8242f4acd7be9571120892c9d2bb9d",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQ5YmQ3NWFiLTA3N2EtNDAzNC1hMWNmLWUxYjkwYTJkN2E5YiIsInB1ciI6ImJsb2JfaWQifX0=--38fb66c94b8242f4acd7be9571120892c9d2bb9d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/flight_starboard_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQ5YmQ3NWFiLTA3N2EtNDAzNC1hMWNmLWUxYjkwYTJkN2E5YiIsInB1ciI6ImJsb2JfaWQifX0=--38fb66c94b8242f4acd7be9571120892c9d2bb9d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/flight_starboard_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQ5YmQ3NWFiLTA3N2EtNDAzNC1hMWNmLWUxYjkwYTJkN2E5YiIsInB1ciI6ImJsb2JfaWQifX0=--38fb66c94b8242f4acd7be9571120892c9d2bb9d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/flight_starboard_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQ5YmQ3NWFiLTA3N2EtNDAzNC1hMWNmLWUxYjkwYTJkN2E5YiIsInB1ciI6ImJsb2JfaWQifX0=--38fb66c94b8242f4acd7be9571120892c9d2bb9d/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/flight_starboard_colored.webp/",
+        "width": 4096,
+        "height": 1629,
+        "uploadedAt": "2026-10-29T22:53:33.507+01:00"
+      },
+      "landedAngledRearView": {
+        "name": "landed_angled_rear.webp",
+        "contentType": "image/webp",
+        "size": 2452882,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQ0ZGMyZWI3LTEwYzgtNGU4NC04MTFmLTZjMjJiNTM5NGU5NCIsInB1ciI6ImJsb2JfaWQifX0=--d8500307d3e568a5d684b277741d6fbe0cb4ee49/landed_angled_rear.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImQ0ZGMyZWI3LTEwYzgtNGU4NC04MTFmLTZjMjJiNTM5NGU5NCIsInB1ciI6ImJsb2JfaWQifX0=--d8500307d3e568a5d684b277741d6fbe0cb4ee49",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQ0ZGMyZWI3LTEwYzgtNGU4NC04MTFmLTZjMjJiNTM5NGU5NCIsInB1ciI6ImJsb2JfaWQifX0=--d8500307d3e568a5d684b277741d6fbe0cb4ee49/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_angled_rear.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQ0ZGMyZWI3LTEwYzgtNGU4NC04MTFmLTZjMjJiNTM5NGU5NCIsInB1ciI6ImJsb2JfaWQifX0=--d8500307d3e568a5d684b277741d6fbe0cb4ee49/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_angled_rear.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQ0ZGMyZWI3LTEwYzgtNGU4NC04MTFmLTZjMjJiNTM5NGU5NCIsInB1ciI6ImJsb2JfaWQifX0=--d8500307d3e568a5d684b277741d6fbe0cb4ee49/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_angled_rear.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImQ0ZGMyZWI3LTEwYzgtNGU4NC04MTFmLTZjMjJiNTM5NGU5NCIsInB1ciI6ImJsb2JfaWQifX0=--d8500307d3e568a5d684b277741d6fbe0cb4ee49/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_angled_rear.webp/",
+        "width": 3840,
+        "height": 2734,
+        "uploadedAt": "2026-10-29T22:53:37.091+01:00"
+      },
+      "landedAngledRearViewColored": {
+        "name": "landed_angled_rear_colored.webp",
+        "contentType": "image/webp",
+        "size": 3836392,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjkzMDRhNTkzLThhOTctNGU0Yi04MjRmLWM0ZWQ2YTQ3M2JkZSIsInB1ciI6ImJsb2JfaWQifX0=--0535f999846e61296226ba73a2ff6b41a357bd98/landed_angled_rear_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjkzMDRhNTkzLThhOTctNGU0Yi04MjRmLWM0ZWQ2YTQ3M2JkZSIsInB1ciI6ImJsb2JfaWQifX0=--0535f999846e61296226ba73a2ff6b41a357bd98",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjkzMDRhNTkzLThhOTctNGU0Yi04MjRmLWM0ZWQ2YTQ3M2JkZSIsInB1ciI6ImJsb2JfaWQifX0=--0535f999846e61296226ba73a2ff6b41a357bd98/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_angled_rear_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjkzMDRhNTkzLThhOTctNGU0Yi04MjRmLWM0ZWQ2YTQ3M2JkZSIsInB1ciI6ImJsb2JfaWQifX0=--0535f999846e61296226ba73a2ff6b41a357bd98/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_angled_rear_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjkzMDRhNTkzLThhOTctNGU0Yi04MjRmLWM0ZWQ2YTQ3M2JkZSIsInB1ciI6ImJsb2JfaWQifX0=--0535f999846e61296226ba73a2ff6b41a357bd98/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_angled_rear_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjkzMDRhNTkzLThhOTctNGU0Yi04MjRmLWM0ZWQ2YTQ3M2JkZSIsInB1ciI6ImJsb2JfaWQifX0=--0535f999846e61296226ba73a2ff6b41a357bd98/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_angled_rear_colored.webp/",
+        "width": 4096,
+        "height": 2916,
+        "uploadedAt": "2026-10-29T22:53:37.506+01:00"
+      },
+      "landedBottomView": {
+        "name": "landed_bottom.webp",
+        "contentType": "image/webp",
+        "size": 3048686,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Ijg4MjM0NDg2LTU5M2YtNDU5Ni1hOTk5LTYyMjY5MDI2MWIwYiIsInB1ciI6ImJsb2JfaWQifX0=--fb13d3a8bc3afe406463d2cd9bd4cbeb84a60cc3/landed_bottom.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6Ijg4MjM0NDg2LTU5M2YtNDU5Ni1hOTk5LTYyMjY5MDI2MWIwYiIsInB1ciI6ImJsb2JfaWQifX0=--fb13d3a8bc3afe406463d2cd9bd4cbeb84a60cc3",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Ijg4MjM0NDg2LTU5M2YtNDU5Ni1hOTk5LTYyMjY5MDI2MWIwYiIsInB1ciI6ImJsb2JfaWQifX0=--fb13d3a8bc3afe406463d2cd9bd4cbeb84a60cc3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_bottom.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Ijg4MjM0NDg2LTU5M2YtNDU5Ni1hOTk5LTYyMjY5MDI2MWIwYiIsInB1ciI6ImJsb2JfaWQifX0=--fb13d3a8bc3afe406463d2cd9bd4cbeb84a60cc3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_bottom.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Ijg4MjM0NDg2LTU5M2YtNDU5Ni1hOTk5LTYyMjY5MDI2MWIwYiIsInB1ciI6ImJsb2JfaWQifX0=--fb13d3a8bc3afe406463d2cd9bd4cbeb84a60cc3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_bottom.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Ijg4MjM0NDg2LTU5M2YtNDU5Ni1hOTk5LTYyMjY5MDI2MWIwYiIsInB1ciI6ImJsb2JfaWQifX0=--fb13d3a8bc3afe406463d2cd9bd4cbeb84a60cc3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_bottom.webp/",
+        "width": 3840,
+        "height": 2557,
+        "uploadedAt": "2026-10-29T22:53:37.860+01:00"
+      },
+      "landedBottomViewColored": {
+        "name": "landed_bottom_colored.webp",
+        "contentType": "image/webp",
+        "size": 4823260,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImZjMDdhMWFlLWJlODEtNGRjNC05OTFmLTFmYjhhNjM2ZWNmYSIsInB1ciI6ImJsb2JfaWQifX0=--12c8e2eeb30330352ac23bca0976315123a7bf0e/landed_bottom_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImZjMDdhMWFlLWJlODEtNGRjNC05OTFmLTFmYjhhNjM2ZWNmYSIsInB1ciI6ImJsb2JfaWQifX0=--12c8e2eeb30330352ac23bca0976315123a7bf0e",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImZjMDdhMWFlLWJlODEtNGRjNC05OTFmLTFmYjhhNjM2ZWNmYSIsInB1ciI6ImJsb2JfaWQifX0=--12c8e2eeb30330352ac23bca0976315123a7bf0e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_bottom_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImZjMDdhMWFlLWJlODEtNGRjNC05OTFmLTFmYjhhNjM2ZWNmYSIsInB1ciI6ImJsb2JfaWQifX0=--12c8e2eeb30330352ac23bca0976315123a7bf0e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_bottom_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImZjMDdhMWFlLWJlODEtNGRjNC05OTFmLTFmYjhhNjM2ZWNmYSIsInB1ciI6ImJsb2JfaWQifX0=--12c8e2eeb30330352ac23bca0976315123a7bf0e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_bottom_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImZjMDdhMWFlLWJlODEtNGRjNC05OTFmLTFmYjhhNjM2ZWNmYSIsInB1ciI6ImJsb2JfaWQifX0=--12c8e2eeb30330352ac23bca0976315123a7bf0e/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_bottom_colored.webp/",
+        "width": 4096,
+        "height": 2727,
+        "uploadedAt": "2026-10-29T22:53:39.416+01:00"
+      },
+      "landedRearView": {
+        "name": "landed_rear.webp",
+        "contentType": "image/webp",
+        "size": 2308402,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjkzMTQxOTE0LTFjOGYtNGRjMC04ZDlkLTVhODYxMmNlZDBhMSIsInB1ciI6ImJsb2JfaWQifX0=--26b11436a171a031d3761b6ed23b03afee6ea2ea/landed_rear.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjkzMTQxOTE0LTFjOGYtNGRjMC04ZDlkLTVhODYxMmNlZDBhMSIsInB1ciI6ImJsb2JfaWQifX0=--26b11436a171a031d3761b6ed23b03afee6ea2ea",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjkzMTQxOTE0LTFjOGYtNGRjMC04ZDlkLTVhODYxMmNlZDBhMSIsInB1ciI6ImJsb2JfaWQifX0=--26b11436a171a031d3761b6ed23b03afee6ea2ea/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_rear.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjkzMTQxOTE0LTFjOGYtNGRjMC04ZDlkLTVhODYxMmNlZDBhMSIsInB1ciI6ImJsb2JfaWQifX0=--26b11436a171a031d3761b6ed23b03afee6ea2ea/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_rear.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjkzMTQxOTE0LTFjOGYtNGRjMC04ZDlkLTVhODYxMmNlZDBhMSIsInB1ciI6ImJsb2JfaWQifX0=--26b11436a171a031d3761b6ed23b03afee6ea2ea/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_rear.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjkzMTQxOTE0LTFjOGYtNGRjMC04ZDlkLTVhODYxMmNlZDBhMSIsInB1ciI6ImJsb2JfaWQifX0=--26b11436a171a031d3761b6ed23b03afee6ea2ea/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_rear.webp/",
+        "width": 3840,
+        "height": 1978,
+        "uploadedAt": "2026-10-29T22:53:45.213+01:00"
+      },
+      "landedRearViewColored": {
+        "name": "landed_rear_colored.webp",
+        "contentType": "image/webp",
+        "size": 3430044,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImFiYjY4YjkxLTMyYTAtNDQxOC1hOWVkLTQ3OTEzMjZmNGZmOCIsInB1ciI6ImJsb2JfaWQifX0=--c45a7f19bdd3041def065f00a5d0649e769b15b7/landed_rear_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImFiYjY4YjkxLTMyYTAtNDQxOC1hOWVkLTQ3OTEzMjZmNGZmOCIsInB1ciI6ImJsb2JfaWQifX0=--c45a7f19bdd3041def065f00a5d0649e769b15b7",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImFiYjY4YjkxLTMyYTAtNDQxOC1hOWVkLTQ3OTEzMjZmNGZmOCIsInB1ciI6ImJsb2JfaWQifX0=--c45a7f19bdd3041def065f00a5d0649e769b15b7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_rear_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImFiYjY4YjkxLTMyYTAtNDQxOC1hOWVkLTQ3OTEzMjZmNGZmOCIsInB1ciI6ImJsb2JfaWQifX0=--c45a7f19bdd3041def065f00a5d0649e769b15b7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_rear_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImFiYjY4YjkxLTMyYTAtNDQxOC1hOWVkLTQ3OTEzMjZmNGZmOCIsInB1ciI6ImJsb2JfaWQifX0=--c45a7f19bdd3041def065f00a5d0649e769b15b7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_rear_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImFiYjY4YjkxLTMyYTAtNDQxOC1hOWVkLTQ3OTEzMjZmNGZmOCIsInB1ciI6ImJsb2JfaWQifX0=--c45a7f19bdd3041def065f00a5d0649e769b15b7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_rear_colored.webp/",
+        "width": 4096,
+        "height": 2110,
+        "uploadedAt": "2026-10-29T22:53:46.048+01:00"
+      },
+      "landedStarboardView": {
+        "name": "landed_starboard.webp",
+        "contentType": "image/webp",
+        "size": 1463760,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImE2ZmE1YmZiLTZhODctNDBjZC1hMGE5LWM0MzUwOGM4NWRkOCIsInB1ciI6ImJsb2JfaWQifX0=--84a00342a779e5bdfe81b66d8e8e6a189936e2f4/landed_starboard.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImE2ZmE1YmZiLTZhODctNDBjZC1hMGE5LWM0MzUwOGM4NWRkOCIsInB1ciI6ImJsb2JfaWQifX0=--84a00342a779e5bdfe81b66d8e8e6a189936e2f4",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImE2ZmE1YmZiLTZhODctNDBjZC1hMGE5LWM0MzUwOGM4NWRkOCIsInB1ciI6ImJsb2JfaWQifX0=--84a00342a779e5bdfe81b66d8e8e6a189936e2f4/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_starboard.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImE2ZmE1YmZiLTZhODctNDBjZC1hMGE5LWM0MzUwOGM4NWRkOCIsInB1ciI6ImJsb2JfaWQifX0=--84a00342a779e5bdfe81b66d8e8e6a189936e2f4/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_starboard.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImE2ZmE1YmZiLTZhODctNDBjZC1hMGE5LWM0MzUwOGM4NWRkOCIsInB1ciI6ImJsb2JfaWQifX0=--84a00342a779e5bdfe81b66d8e8e6a189936e2f4/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_starboard.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImE2ZmE1YmZiLTZhODctNDBjZC1hMGE5LWM0MzUwOGM4NWRkOCIsInB1ciI6ImJsb2JfaWQifX0=--84a00342a779e5bdfe81b66d8e8e6a189936e2f4/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_starboard.webp/",
+        "width": 3840,
+        "height": 1317,
+        "uploadedAt": "2026-10-29T22:53:46.658+01:00"
+      },
+      "landedStarboardViewColored": {
+        "name": "landed_starboard_colored.webp",
+        "contentType": "image/webp",
+        "size": 2146000,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY2YTJlMDg4LTlmYWItNDFkYi1iNTgyLTczMDhhMTI3ZDZmNiIsInB1ciI6ImJsb2JfaWQifX0=--bf31ac43cc07b03e99fbf67ff23653934ea7d142/landed_starboard_colored.webp/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjY2YTJlMDg4LTlmYWItNDFkYi1iNTgyLTczMDhhMTI3ZDZmNiIsInB1ciI6ImJsb2JfaWQifX0=--bf31ac43cc07b03e99fbf67ff23653934ea7d142",
+        "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY2YTJlMDg4LTlmYWItNDFkYi1iNTgyLTczMDhhMTI3ZDZmNiIsInB1ciI6ImJsb2JfaWQifX0=--bf31ac43cc07b03e99fbf67ff23653934ea7d142/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/landed_starboard_colored.webp/",
+        "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY2YTJlMDg4LTlmYWItNDFkYi1iNTgyLTczMDhhMTI3ZDZmNiIsInB1ciI6ImJsb2JfaWQifX0=--bf31ac43cc07b03e99fbf67ff23653934ea7d142/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/landed_starboard_colored.webp/",
+        "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY2YTJlMDg4LTlmYWItNDFkYi1iNTgyLTczMDhhMTI3ZDZmNiIsInB1ciI6ImJsb2JfaWQifX0=--bf31ac43cc07b03e99fbf67ff23653934ea7d142/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/landed_starboard_colored.webp/",
+        "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjY2YTJlMDg4LTlmYWItNDFkYi1iNTgyLTczMDhhMTI3ZDZmNiIsInB1ciI6ImJsb2JfaWQifX0=--bf31ac43cc07b03e99fbf67ff23653934ea7d142/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/landed_starboard_colored.webp/",
+        "width": 4096,
+        "height": 1405,
+        "uploadedAt": "2026-10-29T22:53:47.075+01:00"
+      },
+      "holoTextured": {
+        "name": "flight_textured.glb",
+        "contentType": "application/octet-stream",
+        "size": 11678188,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Ijk1YzA2NTVkLWQ2YzItNDk4NC1hNmM3LWQ3Mjc2ZWExZGQ2YyIsInB1ciI6ImJsb2JfaWQifX0=--22171202badd922d2d38b26f1c92a15b5bba6d4e/flight_textured.glb/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6Ijk1YzA2NTVkLWQ2YzItNDk4NC1hNmM3LWQ3Mjc2ZWExZGQ2YyIsInB1ciI6ImJsb2JfaWQifX0=--22171202badd922d2d38b26f1c92a15b5bba6d4e",
+        "uploadedAt": "2026-11-11T22:48:39.359+01:00"
+      },
+      "holoTexturedLite": {
+        "name": "flight_textured_lite.glb",
+        "contentType": "application/octet-stream",
+        "size": 8851884,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImE3Mjc1NDhjLWZjNjYtNDVkOC04NjFjLWZhNTY4NzVmYmNiMCIsInB1ciI6ImJsb2JfaWQifX0=--4f604f8e952a76e0d6506755e9c6f823332f7838/flight_textured_lite.glb/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImE3Mjc1NDhjLWZjNjYtNDVkOC04NjFjLWZhNTY4NzVmYmNiMCIsInB1ciI6ImJsb2JfaWQifX0=--4f604f8e952a76e0d6506755e9c6f823332f7838",
+        "uploadedAt": "2026-11-11T22:48:40.299+01:00"
+      },
+      "landedHoloTextured": {
+        "name": "landed_textured.glb",
+        "contentType": "application/octet-stream",
+        "size": 11655596,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Ijk3NThiMDE3LTM1ODUtNDIxNS04YjUzLWY4MGIyMmQzYzFiMSIsInB1ciI6ImJsb2JfaWQifX0=--5cfca34623598d19d41ca75ffc930044810eba82/landed_textured.glb/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6Ijk3NThiMDE3LTM1ODUtNDIxNS04YjUzLWY4MGIyMmQzYzFiMSIsInB1ciI6ImJsb2JfaWQifX0=--5cfca34623598d19d41ca75ffc930044810eba82",
+        "uploadedAt": "2026-11-11T22:48:41.598+01:00"
+      },
+      "landedHoloTexturedLite": {
+        "name": "landed_textured_lite.glb",
+        "contentType": "application/octet-stream",
+        "size": 8834208,
+        "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjQ5MWEyOTQ4LWIwMTAtNGY0MC1iNTg2LTc5OWQ3YzQ0NWRlMSIsInB1ciI6ImJsb2JfaWQifX0=--11eb2d7d057115a09863179f6c10534ca117cf35/landed_textured_lite.glb/",
+        "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjQ5MWEyOTQ4LWIwMTAtNGY0MC1iNTg2LTc5OWQ3YzQ0NWRlMSIsInB1ciI6ImJsb2JfaWQifX0=--11eb2d7d057115a09863179f6c10534ca117cf35",
+        "uploadedAt": "2026-11-11T22:48:42.322+01:00"
+      }
+    },
+    "metrics": {
+      "beam": 6.1,
+      "beamLabel": "6.1 m",
+      "cargo": 0,
+      "maxCargo": 0,
+      "personalInventory": 0.93,
+      "personalInventoryLabel": "0.93 SCU",
+      "fleetchartOffsetLength": 6.82,
+      "fleetchartOffsetBeam": 6.1,
+      "landedLength": 7.08,
+      "landedLengthLabel": "7.08 m",
+      "landedBeam": 4.71,
+      "landedBeamLabel": "4.71 m",
+      "landedHeight": 2.43,
+      "landedHeightLabel": "2.43 m",
+      "height": 2.71,
+      "heightLabel": "2.71 m",
+      "hydrogenFuelTankSize": 0.8,
+      "isGroundVehicle": false,
+      "length": 6.82,
+      "lengthLabel": "6.82 m",
+      "mass": 14753,
+      "massLabel": "14753.0",
+      "hullHealth": 6230,
+      "hullParts": [
+        {
+          "name": "rsi_skylark",
+          "health": 0,
+          "category": "cosmetic"
+        },
+        {
+          "name": "geo_body",
+          "health": 1200,
+          "category": "vital"
+        },
+        {
+          "name": "dbr_light_fairing_right",
+          "health": 100,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_lower_fin_front_left",
+          "health": 200,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_rooftop_center_plate",
+          "health": 150,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_lower_fin_right",
+          "health": 200,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_missile_rack_mount_left",
+          "health": 30,
+          "category": "breakable"
+        },
+        {
+          "name": "anim_lg_front_panel_left",
+          "health": 0,
+          "category": "cosmetic"
+        },
+        {
+          "name": "dbr_weapon_mount_bottom_outer",
+          "health": 200,
+          "category": "breakable"
+        },
+        {
+          "name": "dbr_winglet_left",
+          "health": 300,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_weapon_mount_lower_left",
+          "health": 100,
+          "category": "breakable"
+        },
+        {
+          "name": "dbr_rootftop_intake_cover",
+          "health": 300,
+          "category": "subpart"
+        },
+        {
+          "name": "geo_cockpit_glass_upper_ext",
+          "health": 100,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_rear_wing_upper_element",
+          "health": 300,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_winglet_right",
+          "health": 300,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_weapon_mount_lower_right",
+          "health": 100,
+          "category": "breakable"
+        },
+        {
+          "name": "dbr_lower_fin_left",
+          "health": 200,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_light_fairing_left",
+          "health": 100,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_missile_rack_mount_right",
+          "health": 30,
+          "category": "breakable"
+        },
+        {
+          "name": "dbr_winglet_inner_left",
+          "health": 250,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_winglet_inner_right",
+          "health": 250,
+          "category": "subpart"
+        },
+        {
+          "name": "geo_cockpit_glass_lower_ext",
+          "health": 100,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_lower_fin_front_right",
+          "health": 200,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_wing_tip_upper_left",
+          "health": 300,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_wing_tip_lower_left",
+          "health": 250,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_wing_tip_lower_right",
+          "health": 250,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_lg_right_panel_left",
+          "health": 30,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_lg_left_panel_left",
+          "health": 30,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_lg_right_panel_right",
+          "health": 30,
+          "category": "subpart"
+        },
+        {
+          "name": "dbr_lg_left_panel_right",
+          "health": 30,
+          "category": "subpart"
+        },
+        {
+          "name": "anim_lg_front_panel_right",
+          "health": 0,
+          "category": "cosmetic"
+        },
+        {
+          "name": "dbr_wing_tip_upper_right",
+          "health": 300,
+          "category": "subpart"
+        },
+        {
+          "name": "anim_component_bay_door_top",
+          "health": 150,
+          "category": "subpart"
+        },
+        {
+          "name": "anim_component_bay_door_bottom",
+          "health": 150,
+          "category": "subpart"
+        }
+      ],
+      "hullDoors": [
+        {
+          "name": "hardpoint_docking_anims",
+          "health": 13500
+        }
+      ],
+      "weaponPoolSize": 4,
+      "signatureCrossSection": {
+        "x": 4268,
+        "y": 2416,
+        "z": 4863
+      },
+      "size": "small",
+      "sizeLabel": "Small",
+      "dockSize": "extra_extra_small"
+    },
+    "cargoHolds": [],
+    "hydrogenFuelTanks": [
+      {
+        "capacity": 0.8,
+        "powerRanges": {
+          "low": {
+            "start": 0,
+            "modifier": 1
+          },
+          "high": {
+            "start": 0,
+            "modifier": 1
+          },
+          "medium": {
+            "start": 0,
+            "modifier": 1
+          }
+        },
+        "signatureEm": 0,
+        "signatureIr": 0
+      }
+    ],
+    "storageContainers": [],
+    "weaponRacks": [],
+    "landingServices": [],
+    "servicingAreas": [],
+    "onSale": true,
+    "playerOwnable": true,
+    "ingameOnly": false,
+    "canLandOnPlanets": true,
+    "pledgePrice": 45,
+    "pledgePriceLabel": "$45",
+    "productionStatus": "flight-ready",
+    "rsiId": 326,
+    "rsiName": "Skylark",
+    "rsiSlug": "skylark",
+    "speeds": {
+      "maxSpeed": 1240,
+      "pitch": 70,
+      "pitchBoosted": 84,
+      "roll": 212,
+      "rollBoosted": 254.4,
+      "scmSpeed": 227,
+      "scmSpeedBoosted": 535,
+      "mainAcceleration": 168.24,
+      "retroAcceleration": 53.96,
+      "secondsToScmSpeed": 1.35,
+      "secondsToStopFromScmSpeed": 4.21,
+      "yaw": 58,
+      "yawBoosted": 69.6
+    },
+    "dockCounts": [],
+    "holo": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjU0NzRhYTE4LWU0YjctNGVjNS1hNTNlLTgxY2Y5NTI1MjgxNCIsInB1ciI6ImJsb2JfaWQifX0=--63263c66f94f018a3b4ce02e5eeeb980523e74b9/flight_holo.glb/",
+    "createdAt": "2026-10-10T13:23:56Z",
+    "updatedAt": "2026-11-13T23:54:42Z",
+    "maxWeaponSize": 2,
+    "weaponSizes": [
+      {
+        "size": 2,
+        "count": 3
+      }
+    ],
+    "alpha": 78.732,
+    "burstDps": 984.1500000000001,
+    "sustainedDpsMin": 360.9194499017682,
+    "sustainedDpsMax": 502.03196735249105,
+    "carriedBy": [
+      {
+        "slug": "orig-890-jump",
+        "name": "890 Jump",
+        "dockType": "hangar",
+        "storeImage": {
+          "name": "890Jump_Bay-4-4-c5877012-ee19-41b1-a152-710241064281-2d446bb1-2de7-4eae-be62-64f536f86012.jpg",
+          "contentType": "image/jpeg",
+          "size": 335699,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjA4ZDM0YmUzLTA5MmUtNDliMC1iZDdlLWRjYThiOThhZTIzNyIsInB1ciI6ImJsb2JfaWQifX0=--19c3de590d30d7099de768c4f96e904f91387e24/890Jump_Bay-4-4-c5877012-ee19-41b1-a152-710241064281-2d446bb1-2de7-4eae-be62-64f536f86012.jpg/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjA4ZDM0YmUzLTA5MmUtNDliMC1iZDdlLWRjYThiOThhZTIzNyIsInB1ciI6ImJsb2JfaWQifX0=--19c3de590d30d7099de768c4f96e904f91387e24",
+          "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjA4ZDM0YmUzLTA5MmUtNDliMC1iZDdlLWRjYThiOThhZTIzNyIsInB1ciI6ImJsb2JfaWQifX0=--19c3de590d30d7099de768c4f96e904f91387e24/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/890Jump_Bay-4-4-c5877012-ee19-41b1-a152-710241064281-2d446bb1-2de7-4eae-be62-64f536f86012.jpg/",
+          "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjA4ZDM0YmUzLTA5MmUtNDliMC1iZDdlLWRjYThiOThhZTIzNyIsInB1ciI6ImJsb2JfaWQifX0=--19c3de590d30d7099de768c4f96e904f91387e24/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/890Jump_Bay-4-4-c5877012-ee19-41b1-a152-710241064281-2d446bb1-2de7-4eae-be62-64f536f86012.jpg/",
+          "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjA4ZDM0YmUzLTA5MmUtNDliMC1iZDdlLWRjYThiOThhZTIzNyIsInB1ciI6ImJsb2JfaWQifX0=--19c3de590d30d7099de768c4f96e904f91387e24/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/890Jump_Bay-4-4-c5877012-ee19-41b1-a152-710241064281-2d446bb1-2de7-4eae-be62-64f536f86012.jpg/",
+          "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjA4ZDM0YmUzLTA5MmUtNDliMC1iZDdlLWRjYThiOThhZTIzNyIsInB1ciI6ImJsb2JfaWQifX0=--19c3de590d30d7099de768c4f96e904f91387e24/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/890Jump_Bay-4-4-c5877012-ee19-41b1-a152-710241064281-2d446bb1-2de7-4eae-be62-64f536f86012.jpg/",
+          "width": 1920,
+          "height": 1080,
+          "uploadedAt": "2026-04-03T03:43:47.562+02:00"
+        }
+      },
+      {
+        "slug": "anvl-carrack",
+        "name": "Carrack",
+        "dockType": "hangar",
+        "storeImage": {
+          "name": "Carrack-e22d3980-dba2-4e13-9269-20040c4feab9-d833f4ce-1ae3-43c9-8458-13d7da63d51e.png",
+          "contentType": "image/jpeg",
+          "size": 3924768,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjU5NDgxY2Y3LWM4MmQtNGI1ZS04N2I4LWE1ZmJhN2FkMmU0ZCIsInB1ciI6ImJsb2JfaWQifX0=--b7a433a5437e69cf88672580c6993e9892198258/Carrack-e22d3980-dba2-4e13-9269-20040c4feab9-d833f4ce-1ae3-43c9-8458-13d7da63d51e.png/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjU5NDgxY2Y3LWM4MmQtNGI1ZS04N2I4LWE1ZmJhN2FkMmU0ZCIsInB1ciI6ImJsb2JfaWQifX0=--b7a433a5437e69cf88672580c6993e9892198258",
+          "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjU5NDgxY2Y3LWM4MmQtNGI1ZS04N2I4LWE1ZmJhN2FkMmU0ZCIsInB1ciI6ImJsb2JfaWQifX0=--b7a433a5437e69cf88672580c6993e9892198258/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/Carrack-e22d3980-dba2-4e13-9269-20040c4feab9-d833f4ce-1ae3-43c9-8458-13d7da63d51e.png/",
+          "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjU5NDgxY2Y3LWM4MmQtNGI1ZS04N2I4LWE1ZmJhN2FkMmU0ZCIsInB1ciI6ImJsb2JfaWQifX0=--b7a433a5437e69cf88672580c6993e9892198258/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/Carrack-e22d3980-dba2-4e13-9269-20040c4feab9-d833f4ce-1ae3-43c9-8458-13d7da63d51e.png/",
+          "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjU5NDgxY2Y3LWM4MmQtNGI1ZS04N2I4LWE1ZmJhN2FkMmU0ZCIsInB1ciI6ImJsb2JfaWQifX0=--b7a433a5437e69cf88672580c6993e9892198258/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/Carrack-e22d3980-dba2-4e13-9269-20040c4feab9-d833f4ce-1ae3-43c9-8458-13d7da63d51e.png/",
+          "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjU5NDgxY2Y3LWM4MmQtNGI1ZS04N2I4LWE1ZmJhN2FkMmU0ZCIsInB1ciI6ImJsb2JfaWQifX0=--b7a433a5437e69cf88672580c6993e9892198258/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/Carrack-e22d3980-dba2-4e13-9269-20040c4feab9-d833f4ce-1ae3-43c9-8458-13d7da63d51e.png/",
+          "width": 3840,
+          "height": 2304,
+          "uploadedAt": "2026-04-03T03:34:07.116+02:00"
+        }
+      },
+      {
+        "slug": "rsi-galaxy",
+        "name": "Galaxy",
+        "dockType": "hangar",
+        "storeImage": {
+          "name": "source.jpg",
+          "contentType": "image/jpeg",
+          "size": 3594342,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjMyMTBkNzFjLTNiNDEtNGQwOS1iMTU3LWY2N2EzMmZiNDkwMyIsInB1ciI6ImJsb2JfaWQifX0=--b138bfe551d1514cc2394026c14c4c12a875c7e0/source.jpg/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjMyMTBkNzFjLTNiNDEtNGQwOS1iMTU3LWY2N2EzMmZiNDkwMyIsInB1ciI6ImJsb2JfaWQifX0=--b138bfe551d1514cc2394026c14c4c12a875c7e0",
+          "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjMyMTBkNzFjLTNiNDEtNGQwOS1iMTU3LWY2N2EzMmZiNDkwMyIsInB1ciI6ImJsb2JfaWQifX0=--b138bfe551d1514cc2394026c14c4c12a875c7e0/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/source.jpg/",
+          "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjMyMTBkNzFjLTNiNDEtNGQwOS1iMTU3LWY2N2EzMmZiNDkwMyIsInB1ciI6ImJsb2JfaWQifX0=--b138bfe551d1514cc2394026c14c4c12a875c7e0/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/source.jpg/",
+          "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjMyMTBkNzFjLTNiNDEtNGQwOS1iMTU3LWY2N2EzMmZiNDkwMyIsInB1ciI6ImJsb2JfaWQifX0=--b138bfe551d1514cc2394026c14c4c12a875c7e0/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/source.jpg/",
+          "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjMyMTBkNzFjLTNiNDEtNGQwOS1iMTU3LWY2N2EzMmZiNDkwMyIsInB1ciI6ImJsb2JfaWQifX0=--b138bfe551d1514cc2394026c14c4c12a875c7e0/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/source.jpg/",
+          "width": 3840,
+          "height": 1646,
+          "uploadedAt": "2026-11-13T20:19:43.669+01:00"
+        }
+      },
+      {
+        "slug": "aegs-idris-m",
+        "name": "Idris-M",
+        "dockType": "hangar",
+        "storeImage": {
+          "name": "Idris-M-Min-b78cb2bb-84ed-40e0-a268-cd0f16904716-385d6e7b-df2c-4e13-99b3-528f19cb2fbc.jpeg",
+          "contentType": "image/jpeg",
+          "size": 406554,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjhhMDI1ZWUzLTk5YzgtNDI4OC1hZTY2LThlOTg3NmY0Mzc1NCIsInB1ciI6ImJsb2JfaWQifX0=--27d51a22041df22a0ddc8bb4228db9c03cce5e59/Idris-M-Min-b78cb2bb-84ed-40e0-a268-cd0f16904716-385d6e7b-df2c-4e13-99b3-528f19cb2fbc.jpeg/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjhhMDI1ZWUzLTk5YzgtNDI4OC1hZTY2LThlOTg3NmY0Mzc1NCIsInB1ciI6ImJsb2JfaWQifX0=--27d51a22041df22a0ddc8bb4228db9c03cce5e59",
+          "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjhhMDI1ZWUzLTk5YzgtNDI4OC1hZTY2LThlOTg3NmY0Mzc1NCIsInB1ciI6ImJsb2JfaWQifX0=--27d51a22041df22a0ddc8bb4228db9c03cce5e59/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/Idris-M-Min-b78cb2bb-84ed-40e0-a268-cd0f16904716-385d6e7b-df2c-4e13-99b3-528f19cb2fbc.jpeg/",
+          "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjhhMDI1ZWUzLTk5YzgtNDI4OC1hZTY2LThlOTg3NmY0Mzc1NCIsInB1ciI6ImJsb2JfaWQifX0=--27d51a22041df22a0ddc8bb4228db9c03cce5e59/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/Idris-M-Min-b78cb2bb-84ed-40e0-a268-cd0f16904716-385d6e7b-df2c-4e13-99b3-528f19cb2fbc.jpeg/",
+          "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjhhMDI1ZWUzLTk5YzgtNDI4OC1hZTY2LThlOTg3NmY0Mzc1NCIsInB1ciI6ImJsb2JfaWQifX0=--27d51a22041df22a0ddc8bb4228db9c03cce5e59/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/Idris-M-Min-b78cb2bb-84ed-40e0-a268-cd0f16904716-385d6e7b-df2c-4e13-99b3-528f19cb2fbc.jpeg/",
+          "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjhhMDI1ZWUzLTk5YzgtNDI4OC1hZTY2LThlOTg3NmY0Mzc1NCIsInB1ciI6ImJsb2JfaWQifX0=--27d51a22041df22a0ddc8bb4228db9c03cce5e59/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/Idris-M-Min-b78cb2bb-84ed-40e0-a268-cd0f16904716-385d6e7b-df2c-4e13-99b3-528f19cb2fbc.jpeg/",
+          "width": 3840,
+          "height": 2160,
+          "uploadedAt": "2026-04-03T03:42:20.408+02:00"
+        }
+      },
+      {
+        "slug": "aegs-idris-p",
+        "name": "Idris-P",
+        "dockType": "hangar",
+        "storeImage": {
+          "name": "Star_Citizen_IDRIS_P_Top_Banner-000ed081-ade6-4fec-b9a2-de4f035cf728-877acefd-16c8-4f8d-b348-c67a6b392c38.jpg",
+          "contentType": "image/jpeg",
+          "size": 2343885,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEzY2U4MTFjLTdiMjktNDgzNC1iODY2LTU1YWQyYmEzMWUzYSIsInB1ciI6ImJsb2JfaWQifX0=--d0738755b77007f9621330ad09b0af4c2e713dcb/Star_Citizen_IDRIS_P_Top_Banner-000ed081-ade6-4fec-b9a2-de4f035cf728-877acefd-16c8-4f8d-b348-c67a6b392c38.jpg/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjEzY2U4MTFjLTdiMjktNDgzNC1iODY2LTU1YWQyYmEzMWUzYSIsInB1ciI6ImJsb2JfaWQifX0=--d0738755b77007f9621330ad09b0af4c2e713dcb",
+          "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEzY2U4MTFjLTdiMjktNDgzNC1iODY2LTU1YWQyYmEzMWUzYSIsInB1ciI6ImJsb2JfaWQifX0=--d0738755b77007f9621330ad09b0af4c2e713dcb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/Star_Citizen_IDRIS_P_Top_Banner-000ed081-ade6-4fec-b9a2-de4f035cf728-877acefd-16c8-4f8d-b348-c67a6b392c38.jpg/",
+          "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEzY2U4MTFjLTdiMjktNDgzNC1iODY2LTU1YWQyYmEzMWUzYSIsInB1ciI6ImJsb2JfaWQifX0=--d0738755b77007f9621330ad09b0af4c2e713dcb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/Star_Citizen_IDRIS_P_Top_Banner-000ed081-ade6-4fec-b9a2-de4f035cf728-877acefd-16c8-4f8d-b348-c67a6b392c38.jpg/",
+          "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEzY2U4MTFjLTdiMjktNDgzNC1iODY2LTU1YWQyYmEzMWUzYSIsInB1ciI6ImJsb2JfaWQifX0=--d0738755b77007f9621330ad09b0af4c2e713dcb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/Star_Citizen_IDRIS_P_Top_Banner-000ed081-ade6-4fec-b9a2-de4f035cf728-877acefd-16c8-4f8d-b348-c67a6b392c38.jpg/",
+          "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjEzY2U4MTFjLTdiMjktNDgzNC1iODY2LTU1YWQyYmEzMWUzYSIsInB1ciI6ImJsb2JfaWQifX0=--d0738755b77007f9621330ad09b0af4c2e713dcb/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/Star_Citizen_IDRIS_P_Top_Banner-000ed081-ade6-4fec-b9a2-de4f035cf728-877acefd-16c8-4f8d-b348-c67a6b392c38.jpg/",
+          "width": 3840,
+          "height": 1646,
+          "uploadedAt": "2026-04-03T03:44:06.281+02:00"
+        }
+      },
+      {
+        "slug": "aegs-javelin",
+        "name": "Javelin",
+        "dockType": "hangar",
+        "storeImage": {
+          "name": "Day06_Javelin_FINAL_052020-1-Min-225d057f-d5d6-4119-9dab-e34b182b781e.jpg",
+          "contentType": "image/jpeg",
+          "size": 827370,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjQ3M2EwNDdiLTYyMTQtNDY1MS05OTlkLTI5OWYyYWFmYThiNiIsInB1ciI6ImJsb2JfaWQifX0=--80df871238e7f6c477b7e6f1fae75525e660c970/Day06_Javelin_FINAL_052020-1-Min-225d057f-d5d6-4119-9dab-e34b182b781e.jpg/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6IjQ3M2EwNDdiLTYyMTQtNDY1MS05OTlkLTI5OWYyYWFmYThiNiIsInB1ciI6ImJsb2JfaWQifX0=--80df871238e7f6c477b7e6f1fae75525e660c970",
+          "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjQ3M2EwNDdiLTYyMTQtNDY1MS05OTlkLTI5OWYyYWFmYThiNiIsInB1ciI6ImJsb2JfaWQifX0=--80df871238e7f6c477b7e6f1fae75525e660c970/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/Day06_Javelin_FINAL_052020-1-Min-225d057f-d5d6-4119-9dab-e34b182b781e.jpg/",
+          "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjQ3M2EwNDdiLTYyMTQtNDY1MS05OTlkLTI5OWYyYWFmYThiNiIsInB1ciI6ImJsb2JfaWQifX0=--80df871238e7f6c477b7e6f1fae75525e660c970/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/Day06_Javelin_FINAL_052020-1-Min-225d057f-d5d6-4119-9dab-e34b182b781e.jpg/",
+          "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjQ3M2EwNDdiLTYyMTQtNDY1MS05OTlkLTI5OWYyYWFmYThiNiIsInB1ciI6ImJsb2JfaWQifX0=--80df871238e7f6c477b7e6f1fae75525e660c970/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/Day06_Javelin_FINAL_052020-1-Min-225d057f-d5d6-4119-9dab-e34b182b781e.jpg/",
+          "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjQ3M2EwNDdiLTYyMTQtNDY1MS05OTlkLTI5OWYyYWFmYThiNiIsInB1ciI6ImJsb2JfaWQifX0=--80df871238e7f6c477b7e6f1fae75525e660c970/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/Day06_Javelin_FINAL_052020-1-Min-225d057f-d5d6-4119-9dab-e34b182b781e.jpg/",
+          "width": 3840,
+          "height": 1604,
+          "uploadedAt": "2026-04-03T03:42:08.484+02:00"
+        }
+      },
+      {
+        "slug": "misc-odyssey",
+        "name": "Odyssey",
+        "dockType": "hangar",
+        "storeImage": {
+          "name": "MISC_Odyssey_Promo_Piece_05_v012-992a3cd4-8aa2-4d19-bc28-97e02ed00f2d.jpg",
+          "contentType": "image/jpeg",
+          "size": 5342813,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImJlMTJkZTc0LWUyZGYtNDNiOC1hZDNkLWQzYmMxYjk1NzU0OCIsInB1ciI6ImJsb2JfaWQifX0=--7d48080a143797ca064df2c46bb90cefbd0ab3f3/MISC_Odyssey_Promo_Piece_05_v012-992a3cd4-8aa2-4d19-bc28-97e02ed00f2d.jpg/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImJlMTJkZTc0LWUyZGYtNDNiOC1hZDNkLWQzYmMxYjk1NzU0OCIsInB1ciI6ImJsb2JfaWQifX0=--7d48080a143797ca064df2c46bb90cefbd0ab3f3",
+          "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImJlMTJkZTc0LWUyZGYtNDNiOC1hZDNkLWQzYmMxYjk1NzU0OCIsInB1ciI6ImJsb2JfaWQifX0=--7d48080a143797ca064df2c46bb90cefbd0ab3f3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/MISC_Odyssey_Promo_Piece_05_v012-992a3cd4-8aa2-4d19-bc28-97e02ed00f2d.jpg/",
+          "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImJlMTJkZTc0LWUyZGYtNDNiOC1hZDNkLWQzYmMxYjk1NzU0OCIsInB1ciI6ImJsb2JfaWQifX0=--7d48080a143797ca064df2c46bb90cefbd0ab3f3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/MISC_Odyssey_Promo_Piece_05_v012-992a3cd4-8aa2-4d19-bc28-97e02ed00f2d.jpg/",
+          "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImJlMTJkZTc0LWUyZGYtNDNiOC1hZDNkLWQzYmMxYjk1NzU0OCIsInB1ciI6ImJsb2JfaWQifX0=--7d48080a143797ca064df2c46bb90cefbd0ab3f3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/MISC_Odyssey_Promo_Piece_05_v012-992a3cd4-8aa2-4d19-bc28-97e02ed00f2d.jpg/",
+          "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImJlMTJkZTc0LWUyZGYtNDNiOC1hZDNkLWQzYmMxYjk1NzU0OCIsInB1ciI6ImJsb2JfaWQifX0=--7d48080a143797ca064df2c46bb90cefbd0ab3f3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/MISC_Odyssey_Promo_Piece_05_v012-992a3cd4-8aa2-4d19-bc28-97e02ed00f2d.jpg/",
+          "width": 3840,
+          "height": 2160,
+          "uploadedAt": "2026-04-03T03:38:06.192+02:00"
+        }
+      },
+      {
+        "slug": "rsi-polaris",
+        "name": "Polaris",
+        "dockType": "hangar",
+        "storeImage": {
+          "name": "Star_Citizen_Polaris_Banner_4k-a3d0875b-8fc5-4113-a7e1-1e34951a7955-701fae60-ae68-4e2c-b7cb-e986d56309ab.jpg",
+          "contentType": "image/jpeg",
+          "size": 3485632,
+          "url": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU0NTE3NzNiLWRjZmMtNGEyZS1hN2QwLWExYjgwNjQwM2I4OSIsInB1ciI6ImJsb2JfaWQifX0=--ff89b0b659bbb7dbc40111e513f17a9bb69aa169/Star_Citizen_Polaris_Banner_4k-a3d0875b-8fc5-4113-a7e1-1e34951a7955-701fae60-ae68-4e2c-b7cb-e986d56309ab.jpg/",
+          "signedId": "eyJfcmFpbHMiOnsiZGF0YSI6ImU0NTE3NzNiLWRjZmMtNGEyZS1hN2QwLWExYjgwNjQwM2I4OSIsInB1ciI6ImJsb2JfaWQifX0=--ff89b0b659bbb7dbc40111e513f17a9bb69aa169",
+          "smallUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU0NTE3NzNiLWRjZmMtNGEyZS1hN2QwLWExYjgwNjQwM2I4OSIsInB1ciI6ImJsb2JfaWQifX0=--ff89b0b659bbb7dbc40111e513f17a9bb69aa169/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTAwLDUwMF0sInNhdmVyIjp7InF1YWxpdHkiOjgwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--011157baae893c5ba6b4c93ee39e13a3f828513f/Star_Citizen_Polaris_Banner_4k-a3d0875b-8fc5-4113-a7e1-1e34951a7955-701fae60-ae68-4e2c-b7cb-e986d56309ab.jpg/",
+          "mediumUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU0NTE3NzNiLWRjZmMtNGEyZS1hN2QwLWExYjgwNjQwM2I4OSIsInB1ciI6ImJsb2JfaWQifX0=--ff89b0b659bbb7dbc40111e513f17a9bb69aa169/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTAwMCwxMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--ce93a210ce81026f9dacbf025cd9c3bddf72441a/Star_Citizen_Polaris_Banner_4k-a3d0875b-8fc5-4113-a7e1-1e34951a7955-701fae60-ae68-4e2c-b7cb-e986d56309ab.jpg/",
+          "largeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU0NTE3NzNiLWRjZmMtNGEyZS1hN2QwLWExYjgwNjQwM2I4OSIsInB1ciI6ImJsb2JfaWQifX0=--ff89b0b659bbb7dbc40111e513f17a9bb69aa169/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMjAwMCwyMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--9e4dde4ede53ae8d7aaa76291a526d5899d4a0fa/Star_Citizen_Polaris_Banner_4k-a3d0875b-8fc5-4113-a7e1-1e34951a7955-701fae60-ae68-4e2c-b7cb-e986d56309ab.jpg/",
+          "xlargeUrl": "https://api.fleetyards.net/files/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6ImU0NTE3NzNiLWRjZmMtNGEyZS1hN2QwLWExYjgwNjQwM2I4OSIsInB1ciI6ImJsb2JfaWQifX0=--ff89b0b659bbb7dbc40111e513f17a9bb69aa169/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMzAwMCwzMDAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODJ9fSwicHVyIjoidmFyaWF0aW9uIn19--5c321cebe8d7e430fe48ecc556b9e4e9a1ec0cd0/Star_Citizen_Polaris_Banner_4k-a3d0875b-8fc5-4113-a7e1-1e34951a7955-701fae60-ae68-4e2c-b7cb-e986d56309ab.jpg/",
+          "width": 3840,
+          "height": 1646,
+          "uploadedAt": "2026-04-03T03:46:23.908+02:00"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "checked_at": "2026-10-24T10:37:18.142Z",
+  "source": "闲鱼公开搜索 / 星际公民wbccu",
+  "currency": "CNY",
+  "scope": "当前可见搜索页；非全站或所有卖家",
+  "inspected": 29,
+  "matched_listing_rows": 24,
+  "excluded": 5,
+  "exclusions": [
+    "多型号共用标价无法确认具体规格",
+    "整船商品",
+    "数量不清的组合包",
+    "先驱等简称存在歧义"
+  ],
+  "data": [
+    {
+      "from": "183",
+      "to": "109",
+      "from_name": "Ballista",
+      "to_name": "Prospector",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        37,
+        38
+      ],
+      "min": 37,
+      "max": 38,
+      "observed_price_count": 2
+    },
+    {
+      "from": "228",
+      "to": "168",
+      "from_name": "Cutlass Steel",
+      "to_name": "Mercury",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        36,
+        37
+      ],
+      "min": 36,
+      "max": 37,
+      "observed_price_count": 2
+    },
+    {
+      "from": "168",
+      "to": "298",
+      "from_name": "Mercury",
+      "to_name": "Guardian MX",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        70
+      ],
+      "min": 70,
+      "max": 70,
+      "observed_price_count": 1
+    },
+    {
+      "from": "56",
+      "to": "234",
+      "from_name": "Cutlass Black",
+      "to_name": "C1 Spirit",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        91.99
+      ],
+      "min": 91.99,
+      "max": 91.99,
+      "observed_price_count": 1
+    },
+    {
+      "from": "101",
+      "to": "84",
+      "from_name": "Avenger Warlock",
+      "to_name": "Hull A",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        48.88,
+        49,
+        58.88
+      ],
+      "min": 48.88,
+      "max": 58.88,
+      "observed_price_count": 3
+    },
+    {
+      "from": "303",
+      "to": "299",
+      "from_name": "Stinger",
+      "to_name": "Asgard",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        69.8
+      ],
+      "min": 69.8,
+      "max": 69.8,
+      "observed_price_count": 1
+    },
+    {
+      "from": "117",
+      "to": "141",
+      "from_name": "Prowler",
+      "to_name": "600i Explorer",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        82
+      ],
+      "min": 82,
+      "max": 82,
+      "observed_price_count": 1
+    },
+    {
+      "from": "46",
+      "to": "310",
+      "from_name": "Constellation Mk IV Taurus",
+      "to_name": "Hermes",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        39,
+        50
+      ],
+      "min": 39,
+      "max": 50,
+      "observed_price_count": 2
+    },
+    {
+      "from": "95",
+      "to": "201",
+      "from_name": "Vanguard Harbinger",
+      "to_name": "MOLE",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        34.88
+      ],
+      "min": 34.88,
+      "max": 34.88,
+      "observed_price_count": 1
+    },
+    {
+      "from": "141",
+      "to": "163",
+      "from_name": "600i Explorer",
+      "to_name": "M2 Hercules",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        75
+      ],
+      "min": 75,
+      "max": 75,
+      "observed_price_count": 1
+    },
+    {
+      "from": "228",
+      "to": "287",
+      "from_name": "Cutlass Steel",
+      "to_name": "Guardian QI",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        45.55
+      ],
+      "min": 45.55,
+      "max": 45.55,
+      "observed_price_count": 1
+    },
+    {
+      "from": "117",
+      "to": "141",
+      "from_name": "Prowler",
+      "to_name": "600i Explorer",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "含 2953 BIS 涂装",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        98
+      ],
+      "min": 98,
+      "max": 98,
+      "observed_price_count": 1
+    },
+    {
+      "from": "226",
+      "to": "310",
+      "from_name": "RAFT",
+      "to_name": "Hermes",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        105
+      ],
+      "min": 105,
+      "max": 105,
+      "observed_price_count": 1
+    },
+    {
+      "from": "31",
+      "to": "85",
+      "from_name": "Freelancer DUR",
+      "to_name": "Hull B",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        239.9
+      ],
+      "min": 239.9,
+      "max": 239.9,
+      "observed_price_count": 1
+    },
+    {
+      "from": "234",
+      "to": "304",
+      "from_name": "C1 Spirit",
+      "to_name": "Shiv",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        73
+      ],
+      "min": 73,
+      "max": 73,
+      "observed_price_count": 1
+    },
+    {
+      "from": "154",
+      "to": "226",
+      "from_name": "Nova",
+      "to_name": "RAFT",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        222
+      ],
+      "min": 222,
+      "max": 222,
+      "observed_price_count": 1
+    },
+    {
+      "from": "217",
+      "to": "116",
+      "from_name": "Perseus",
+      "to_name": "Polaris",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        650
+      ],
+      "min": 650,
+      "max": 650,
+      "observed_price_count": 1
+    },
+    {
+      "from": "85",
+      "to": "303",
+      "from_name": "Hull B",
+      "to_name": "Stinger",
+      "type": "WB",
+      "currency": "CNY",
+      "variant": "标准升级包",
+      "checked_at": "2026-10-24T10:37:18.142Z",
+      "source": "闲鱼 · 可见卖家标价",
+      "verification": "listing_observed",
+      "stock_verified": false,
+      "transaction_verified": false,
+      "prices": [
+        70
+      ],
+      "min": 70,
+      "max": 70,
+      "observed_price_count": 1
+    }
+  ]
+}

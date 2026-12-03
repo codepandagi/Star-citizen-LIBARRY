@@ -1,0 +1,11 @@
+import fs from'node:fs';import{DatabaseSync}from'node:sqlite';
+const db=new DatabaseSync('storage/library.sqlite',{readOnly:true}),catalog=JSON.parse(fs.readFileSync('public/sandbox-catalog.json')),ships=db.prepare("SELECT slug,payload FROM details WHERE kind='ships'").all().map(r=>({...JSON.parse(r.payload),permalink:r.slug}));
+const sourcePath='sources/sandbox-extra-vehicles.json';
+if(!fs.existsSync(sourcePath)){const full=JSON.parse(fs.readFileSync('F:/ASTRBOT/03-项目/DSA资料库/raw/vehicles_all.json'));const wanted=new Set(ships.filter(s=>s.wikelo_variant||s.pyam_variant).map(s=>s.uuid));fs.writeFileSync(sourcePath,JSON.stringify(full.filter(s=>wanted.has(s.uuid))));}
+const raw=JSON.parse(fs.readFileSync(sourcePath)),bySlug=new Map(catalog.ships.map(s=>[s.permalink,s]));catalog.unavailableShips=[];
+const valid=d=>d&&['width','length','height'].every(k=>Number.isFinite(d[k])&&d[k]>0);
+for(const s of ships){if(bySlug.has(s.permalink))continue;const own=raw.find(r=>r.uuid===s.uuid)||s.raw;const dim=[own?.dimension,s.official_matrix?.dimension].find(valid);if(!dim){catalog.unavailableShips.push({id:s.permalink,permalink:s.permalink,name:s.name,zh:s.zh,production_status:s.status,reason:'缺少完整且有效的尺寸，暂不能作为基准模型'});continue;}
+ const base=bySlug.get(s.base_slug);const model=base&&['width','length','height'].every(k=>Math.abs(base.dim[k]-dim[k])/dim[k]<.05)?base:null;
+ const entry={id:s.permalink,kind:'ship',name:s.name,zh:s.zh,production_status:s.status||'flight-ready',dim,manufacturer:s.manufacturer,vehicle:base?.vehicle||s.type==='ground',permalink:s.permalink,grids:[],model_url:model?.model_url||null,model_bytes:model?.model_bytes,remote_model:model?.remote_model,game_version:own?.version||s.game_version,source_url:s.source_url||s.official_matrix?.source_url,model_source:model?'同船体原厂外形参考，非特殊版涂装':null,dimension_source:own?.version?'该型号自身游戏提取尺寸':'RSI 官网规划尺寸'};catalog.ships.push(entry);bySlug.set(s.permalink,entry);
+}
+catalog.coverage={encyclopedia:ships.length,usable:catalog.ships.length,unavailable:catalog.unavailableShips.length,checked_at:'2026-10-26'};fs.writeFileSync('public/sandbox-catalog.json',JSON.stringify(catalog));console.log(catalog.coverage,catalog.unavailableShips.map(s=>s.name));

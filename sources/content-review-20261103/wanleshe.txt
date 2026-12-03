@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta.title">星际公民 WB 升级路线计算器</title>
+    <link rel="icon" type="image/png" sizes="48x48" href="/static/images/icon48.png">
+    <link rel="stylesheet" href="/static/css/index.css?v=3">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 data-i18n="header.title">🚀 星际公民 WB 路线计算器</h1>
+            <p data-i18n="header.subtitle">Warbond CCU Chain Optimizer</p>
+            <div class="lang-switch">
+                <label for="languageSelect" data-i18n="lang.label">语言</label>
+                <select id="languageSelect">
+                    <option value="zh" data-i18n="lang.zh">中文</option>
+                    <option value="en" data-i18n="lang.en">English</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="tab-nav" id="mainTabs">
+            <button class="tab-btn active" data-tab="tab-ships" data-i18n="tabs.ships">选择起止飞船</button>
+            <button class="tab-btn" data-tab="tab-config" data-i18n="tabs.config">计算参数</button>
+            <button class="tab-btn" data-tab="tab-manual" data-i18n="tabs.manual">手动 WB 数据</button>
+            <button class="tab-btn" data-tab="tab-hangar" data-i18n="tabs.hangar">RSI 库存同步</button>
+        </div>
+
+        <div class="tab-panel active" id="tab-ships">
+            <div class="card">
+                <div class="card-title"><span class="icon">🛸</span><span data-i18n="cards.ships.title">选择起止飞船</span></div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="cards.ships.from">起始飞船</label>
+                        <div class="ship-select-wrap">
+                            <input type="text" class="ship-select-input" id="fromInput" placeholder="搜索起始飞船..."
+                                data-i18n-placeholder="ph.from" autocomplete="off">
+                            <button type="button" class="ship-clear-btn" id="fromClearBtn" title="Clear">&times;</button>
+                            <div class="ship-dropdown" id="fromDropdown"></div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="cards.ships.to">目标飞船</label>
+                        <div class="ship-select-wrap">
+                            <input type="text" class="ship-select-input" id="toInput" placeholder="搜索目标飞船..."
+                                data-i18n-placeholder="ph.to" autocomplete="off">
+                            <button type="button" class="ship-clear-btn" id="toClearBtn" title="Clear">&times;</button>
+                            <div class="ship-dropdown" id="toDropdown"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-panel" id="tab-config">
+            <div class="card">
+                <div class="card-title"><span class="icon">⚙️</span><span data-i18n="cards.config.title">计算参数</span></div>
+                <div class="config-row">
+                    <div class="form-group">
+                        <label data-i18n="cards.config.timeLimit">WB 限时 (最近X天内出过的优惠)</label>
+                        <input type="number" id="timeLimit" value="365" min="1">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="cards.config.maxMsrp">最高价格限制 ($)</label>
+                        <input type="number" id="maxMsrp" value="1000" step="10">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="cards.config.mode">计算规则</label>
+                        <select id="solveMode">
+                            <option value="default" selected data-i18n="mode.default">自动最优</option>
+                            <option value="cheapest" data-i18n="mode.cheapest">最省钱</option>
+                            <option value="prefer_hangar" data-i18n="mode.prefer_hangar">优先机库</option>
+                            <option value="no_hangar" data-i18n="mode.no_hangar">不使用机库</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="label-with-hint">
+                            <span data-i18n="cards.config.repriceCcu">使用涨价 CCU</span>
+                            <span class="hint-icon" data-i18n-title="cards.config.repriceCcuHint" title="开启后，将把手动维护的涨价前旧价入口纳入计算。">?</span>
+                        </label>
+                        <select id="useRepriceCcu">
+                            <option value="0" data-i18n="cards.config.repriceCcuOff">不使用</option>
+                            <option value="1" selected data-i18n="cards.config.repriceCcuOn">使用</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="label-with-hint">
+                            <span data-i18n="cards.config.exclude">排除飞船</span>
+                            <span class="hint-icon" data-i18n-title="cards.config.excludeHint" title="不可作为中间节点">?</span>
+                        </label>
+                        <div class="exclude-input-wrap">
+                            <div class="ship-select-wrap">
+                                <input type="text" class="ship-select-input" id="excludeInput" placeholder="搜索要排除的飞船..."
+                                    data-i18n-placeholder="ph.exclude" autocomplete="off">
+                                <div class="ship-dropdown" id="excludeDropdown"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="excluded-tags form-group" style="grid-column: 1 / -1; margin-top: 8px;" id="excludedTags"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-panel" id="tab-manual">
+            <div class="card">
+                <div class="card-title"><span class="icon">📝</span><span data-i18n="cards.manual.title">手动 WB 数据</span></div>
+                <div
+                    style="display: grid; grid-template-columns: 1fr 1fr 140px 80px; gap: 10px; align-items: stretch; margin-bottom: 4px;">
+                    <div class="ship-select-wrap">
+                        <input type="text" class="ship-select-input" id="manualWbFromInput" placeholder="WB 起始飞船..."
+                            data-i18n-placeholder="ph.manualFrom" autocomplete="off">
+                        <button type="button" class="ship-clear-btn" id="manualWbFromClearBtn" title="Clear">&times;</button>
+                        <div class="ship-dropdown" id="manualWbFromDropdown"></div>
+                    </div>
+                    <div class="ship-select-wrap">
+                        <input type="text" class="ship-select-input" id="manualWbInput" placeholder="WB 目标飞船..."
+                            data-i18n-placeholder="ph.manualTo" autocomplete="off">
+                        <button type="button" class="ship-clear-btn" id="manualWbClearBtn" title="Clear">&times;</button>
+                        <div class="ship-dropdown" id="manualWbDropdown"></div>
+                    </div>
+                    <div>
+                        <input type="number" id="manualWbPrice" placeholder="实际支付金额 ($)" data-i18n-placeholder="ph.manualPrice"
+                            step="0.5" style="height: 100%;">
+                    </div>
+                    <button class="btn" onclick="addManualWb()" data-i18n="cards.manual.add">添加</button>
+                </div>
+                <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:8px;" data-i18n="cards.manual.tip">
+                    起始飞船 = 你用来垫 WB 的第一艘船；目标飞船 = WB 要升级到的那艘船；售价 = WB 的全价金额。
+                </div>
+                <div class="manual-wb-list" id="manualWbList"></div>
+            </div>
+        </div>
+
+        <div class="tab-panel" id="tab-hangar">
+            <div class="card" id="hangarCard">
+                <div class="card-title"><span class="icon">📦</span><span data-i18n="cards.hangar.title">RSI 库存同步</span></div>
+                <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:8px;" data-i18n="cards.hangar.tip">
+                    机库同步完成后，请点击「查看并导入」选择要参与计算的 CCU/WB；未导入的库存不会用于计算。
+                </div>
+                <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom: 10px;">
+                    <button class="btn" id="syncBtn" onclick="syncHangar()" data-i18n="cards.hangar.sync">🔄 同步库存</button>
+                    <button class="btn" id="hangarImportBtn" onclick="openHangarModal()"
+                        style="display:none; background:var(--success)" data-i18n="cards.hangar.import">📋 查看并导入</button>
+                    <button class="btn" id="hangarClearBtn" onclick="clearSelectedHangarAll()"
+                        style="display:none; background:rgba(220,38,38,0.92);" data-i18n="cards.hangar.clear">🗑 清空已选</button>
+                    <span id="hangarStatus" style="color:var(--text-muted); font-size:0.85rem;" data-i18n="cards.hangar.statusIdle">未同步 · 需安装插件并在 RSI 官网登录</span>
+                </div>
+                <div class="manual-wb-list" id="selectedHangarList"></div>
+            </div>
+        </div>
+
+        <!-- 库存选择弹窗 -->
+        <div id="hangarModal" class="hangar-modal-overlay" style="display:none;">
+            <div class="hangar-modal-box">
+                <div class="hangar-modal-header">
+                    <h3 data-i18n="modal.title">📦 选择要导入的升级券</h3>
+                    <button onclick="closeHangarModal()"
+                        style="background:none;border:none;color:var(--text-muted);cursor:pointer;font-size:1.2rem;line-height:1;">✕</button>
+                </div>
+                <div class="hangar-modal-body" id="hangarModalBody"></div>
+                <div class="hangar-modal-footer">
+                    <button class="btn" style="padding:6px 12px;font-size:0.8rem;"
+                        onclick="selectAllHangar(true)" data-i18n="modal.selectAll">全选</button>
+                    <button class="btn" style="padding:6px 12px;font-size:0.8rem;"
+                        onclick="selectAllHangar(false)" data-i18n="modal.clearAll">取消全选</button>
+                    <button class="btn" style="padding:6px 12px;font-size:0.8rem;background:var(--success)"
+                        onclick="applySelectedHangarItems()" data-i18n="modal.apply">✅ 加入手动列表</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="hangarInstallModal" class="hangar-modal-overlay" style="display:none;">
+            <div class="hangar-modal-box">
+                <div class="hangar-modal-header">
+                    <h3 data-i18n="hangar.install.title">安装库存同步插件</h3>
+                    <button onclick="closeHangarInstallModal()"
+                        style="background:none;border:none;color:var(--text-muted);cursor:pointer;font-size:1.2rem;line-height:1;">✕</button>
+                </div>
+                <div class="hangar-modal-body">
+                    <p class="hangar-install-desc" data-i18n="hangar.install.desc">
+                        未检测到插件响应。请确认已安装“风雪姬 WB 计算器助手”；如果刚安装完成，请刷新当前页面后再同步。你可以根据当前浏览器前往 Chrome 商店或 Edge 插件商店安装。
+                    </p>
+                    <div class="hangar-install-note">
+                        <span data-i18n="hangar.install.nameLabel">插件名称</span>
+                        <strong id="hangarInstallName">风雪姬 WB 计算器助手</strong>
+                    </div>
+                </div>
+                <div class="hangar-modal-footer">
+                    <a class="btn hangar-install-link" id="hangarInstallChromeLink" href="#" target="_blank" rel="noopener noreferrer"
+                        data-i18n="hangar.install.chrome">前往 Chrome 商店安装</a>
+                    <a class="btn hangar-install-link" id="hangarInstallEdgeLink" href="#" target="_blank" rel="noopener noreferrer"
+                        data-i18n="hangar.install.edge">前往 Edge 插件商店安装</a>
+                    <button class="btn" style="padding:6px 12px;font-size:0.8rem;" onclick="closeHangarInstallModal()"
+                        data-i18n="hangar.install.close">我知道了</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="hangarLoginModal" class="hangar-modal-overlay" style="display:none;">
+            <div class="hangar-modal-box">
+                <div class="hangar-modal-header">
+                    <h3 data-i18n="hangar.login.title">登录 RSI 后继续同步</h3>
+                    <button onclick="closeHangarLoginModal()"
+                        style="background:none;border:none;color:var(--text-muted);cursor:pointer;font-size:1.2rem;line-height:1;">✕</button>
+                </div>
+                <div class="hangar-modal-body">
+                    <p class="hangar-install-desc" data-i18n="hangar.login.desc">
+                        插件已经连接成功，但当前浏览器里没有检测到 RSI 登录状态。请先打开 RSI 官网完成登录，再回到此页面重新同步。
+                    </p>
+                </div>
+                <div class="hangar-modal-footer">
+                    <a class="btn hangar-install-link" id="hangarLoginLink" href="#" target="_blank" rel="noopener noreferrer"
+                        data-i18n="hangar.login.openRsi">打开 RSI 官网</a>
+                    <button class="btn" style="padding:6px 12px;font-size:0.8rem;" onclick="closeHangarLoginModal()"
+                        data-i18n="hangar.login.close">我知道了</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="result-workspace">
+            <div class="result-workspace-head">
+                <div>
+                    <div class="result-mode-title" data-i18n="result.mode.title">结果模式</div>
+                </div>
+                <div class="result-mode-actions">
+                    <button class="result-mode-btn active" id="classicModeBtn" type="button" onclick="switchResultMode('classic')" data-i18n="result.mode.classic">经典模式</button>
+                    <button class="result-mode-btn" id="graphModeBtn" type="button" onclick="switchResultMode('graph')" data-i18n="result.mode.graph">图编辑器</button>
+                </div>
+            </div>
+
+            <div class="result-panel-body" id="classicResultPanel">
+                <button class="btn btn-calculate" id="calcBtn" onclick="calculate()" data-i18n="calc.start">🔍 开始计算</button>
+                <div class="error-msg" id="errorMsg"></div>
+
+                <!-- 结果区 -->
+                <div class="result-section" id="resultSection"></div>
+            </div>
+
+            <div class="graph-result-panel is-hidden" id="graphResultPanel">
+                <button class="btn btn-calculate graph-primary-btn" id="generateGraphBtn" type="button" data-i18n="calc.start">🔍 开始计算</button>
+                <div class="graph-validation-box is-hidden" id="validationBox"></div>
+
+                <section class="graph-canvas-card">
+                    <div class="graph-canvas-toolbar">
+                        <div>
+                            <p class="graph-eyebrow" data-i18n="graph.canvas.eyebrow">画布</p>
+                        </div>
+                        <div class="graph-canvas-actions">
+                            <button class="btn graph-icon-btn" id="zoomOutBtn" type="button">-</button>
+                            <span class="graph-zoom-readout" id="zoomReadout">100%</span>
+                            <button class="btn graph-icon-btn" id="zoomInBtn" type="button">+</button>
+                            <button class="btn graph-action-btn" id="graphFullscreenBtn" type="button">⛶ 沉浸全屏</button>
+                            <button class="btn graph-action-btn" id="exportGraphBtn" type="button" data-i18n="result.exportImage">🖼 生成图片</button>
+                            <button class="btn graph-action-btn" id="undoGraphBtn" type="button" disabled data-i18n="graph.undo.default">撤回上一步</button>
+                            <button class="btn graph-action-btn" id="redoGraphBtn" type="button" disabled data-i18n="graph.redo.default">重做上一步</button>
+                        </div>
+                    </div>
+                    <div class="graph-stage" id="graphStage">
+                        <div class="graph-placeholder is-hidden" id="graphPlaceholder"></div>
+                        <div class="graph-viewport" id="graphViewport"></div>
+                        <div class="graph-overlay-layer" id="graphOverlayLayer">
+                            <section class="node-inspector is-hidden" id="nodeInspector">
+                                <div class="node-inspector-head">
+                                    <p class="graph-eyebrow" data-i18n="graph.action.eyebrow">节点操作</p>
+                                    <h3 id="nodeInspectorTitle" data-i18n="graph.inspector.noSelection">未选择节点</h3>
+                                    <p class="node-inspector-desc" id="nodeInspectorDesc" data-i18n="graph.inspector.desc">选中某个节点后，这里会给出更自然的下一步。</p>
+                                </div>
+
+                                <div class="inspector-action-row is-hidden" id="branchDeleteActionRow">
+                                    <button class="candidate-btn candidate-btn-danger" id="branchDeleteBtn" type="button" data-i18n="graph.branch.delete">删除当前分支及后续</button>
+                                </div>
+
+                                <div class="inspector-tabs" role="tablist">
+                                    <button class="inspector-tab" type="button" data-inspector-tab="recommend" data-i18n="graph.tab.recommend">推荐</button>
+                                    <button class="inspector-tab is-active" type="button" data-inspector-tab="manual" data-i18n="graph.tab.manual">手动</button>
+                                    <button class="inspector-tab" type="button" data-inspector-tab="auto" data-i18n="graph.tab.auto">自动</button>
+                                </div>
+
+                                <section class="node-inspector-section inspector-tab-panel" data-inspector-panel="recommend">
+                                    <div class="section-title-row">
+                                        <h4 data-i18n="graph.recommend.title">推荐下一步</h4>
+                                    </div>
+                                    <div class="recommend-filter" role="group" aria-label="Recommendation filter">
+                                        <button class="recommend-filter-btn is-active" type="button" data-recommend-kind="all" data-i18n="graph.recommend.filterAll">全部</button>
+                                        <button class="recommend-filter-btn" type="button" data-recommend-kind="wb_only" data-i18n="graph.recommend.filterWb">只看 WB</button>
+                                    </div>
+                                    <div class="node-inspector-list" id="nodeSuggestionList">
+                                        <div class="empty-state" data-i18n="graph.recommend.empty">先选中一个节点。</div>
+                                    </div>
+                                    <button class="text-btn is-hidden" id="toggleSuggestionExpandBtn" type="button" data-i18n="graph.recommend.showMore">查看更多候选</button>
+                                </section>
+
+                                <section class="node-inspector-section inspector-tab-panel is-active" data-inspector-panel="manual">
+                                    <h4 data-i18n="graph.manual.title">手动选择</h4>
+                                    <div class="compact-form">
+                                        <label class="mini-field">
+                                            <span data-i18n="graph.manual.hangar">机库券</span>
+                                            <select id="manualHangarSelect"></select>
+                                        </label>
+                                        <label class="mini-field">
+                                            <span data-i18n="graph.targetShip">目标船</span>
+                                            <select id="manualTargetShipSelect"></select>
+                                        </label>
+                                        <label class="mini-field">
+                                            <span data-i18n="graph.manual.cost">自定义花费（美元）</span>
+                                            <input id="manualCostInput" type="number" min="0" step="0.01" placeholder="例如 10" data-i18n-placeholder="graph.manual.costPlaceholder">
+                                        </label>
+                                        <label class="check-field">
+                                            <input id="manualUsedWbInput" type="checkbox">
+                                            <span data-i18n="graph.manual.usedWb">按 WB/折扣记录</span>
+                                        </label>
+                                        <button class="candidate-btn" id="manualAddBtn" type="button" data-i18n="graph.manual.add">手动添加为下一级</button>
+                                    </div>
+                                </section>
+
+                                <section class="node-inspector-section inspector-tab-panel" data-inspector-panel="auto">
+                                    <h4 data-i18n="graph.auto.title">自动到目标船</h4>
+                                    <div class="compact-form">
+                                        <label class="mini-field">
+                                            <span data-i18n="graph.targetShip">目标船</span>
+                                            <select id="autoTargetShipSelect"></select>
+                                        </label>
+                                        <button class="candidate-btn candidate-btn-secondary" id="autoBuildRouteBtn" type="button" data-i18n="graph.auto.build">从这里自动计算</button>
+                                    </div>
+                                </section>
+                            </section>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <div class="card info-footer">
+            <div class="card-title">
+                <span class="icon">📘</span>
+                <span data-i18n="footer.title">使用说明与注意事项</span>
+            </div>
+            <div class="footer-sections">
+                <section class="footer-panel">
+                    <h4 class="footer-subtitle" data-i18n="footer.notesTitle">注意事项</h4>
+                    <ul class="footer-list">
+                        <li data-i18n="footer.note1">历史 WB 数据主要从 2025 年开始记录，2025 年之前的数据覆盖不完整，仅供参考。</li>
+                        <li data-i18n="footer.note2">当前计算结果会受到历史活动、手动 WB、机库库存等数据影响，结果仅代表当前条件下的推导方案。</li>
+                        <li data-i18n="footer.note3">当前算法暂未加入推荐权重 CCU 机制，部分链路可能与实际最优选择存在差异，请结合当前活动页面、个人库存和实际需求自行判断，勿直接照搬。</li>
+                    </ul>
+                </section>
+
+                <section class="footer-panel">
+                    <h4 class="footer-subtitle" data-i18n="footer.communityTitle">社群与支持</h4>
+                    <div class="footer-links">
+                        <div class="footer-link-item">
+                            <span class="footer-link-label" data-i18n="footer.qqPrefix">玩家交流群：QQ群</span>
+                            <strong>567712733</strong>
+                            <span class="footer-link-desc" data-i18n="footer.qqSuffix">（萌新和老玩家都可加入，日常可交流配船、WB链路、挖矿、任务、跑商等玩法）。</span>
+                        </div>
+                        <div class="footer-link-item">
+                            <span class="footer-link-label" data-i18n="footer.invitePrefix">邀请码</span>
+                            <strong>STAR-SXCB-S5QS</strong>
+                            <span class="footer-link-desc" data-i18n="footer.inviteSuffix">（如果你愿意支持一下，可在注册或绑定时使用）。</span>
+                        </div>
+                        <div class="footer-link-item">
+                            <span class="footer-link-label" data-i18n="footer.shopPrefix">闲鱼店铺（提供 CCU/WB/皮肤/整船等）</span>
+                            <span class="qr-hover">
+                                <strong data-i18n="footer.shopName">风吹风雨夜雨</strong>
+                                <span class="qr-popup">
+                                    <img src="/static/images/xy_qr.jpg"
+                                        alt="xianyu-qr">
+                                </span>
+                            </span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdmirror.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdn.jsdmirror.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+    <script src="/static/js/result_helpers.js?v=1"></script>
+    <script src="/static/js/index.js?v=9"></script>
+    <script src="/static/js/prototype_graph.js?v=29"></script>
+    <script>
+        var _hmt = _hmt || [];
+        (function() {
+          var hm = document.createElement("script");
+          hm.src = "https://hm.baidu.com/hm.js?139dcaed467a4ffaba0e10c0f5f62db3";
+          var s = document.getElementsByTagName("script")[0]; 
+          s.parentNode.insertBefore(hm, s);
+        })();
+    </script>
+
+</body>
+
+</html>

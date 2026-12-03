@@ -1,0 +1,328 @@
+Star Citizen Alpha 4.9 has been released onto the LIVE environment!
+Your launcher should now display: VERSION 4.9.0-LIVE.12232306
+Reminder. Citizens always imprint their ship loadouts before adventuring into the universe!
+Build Info
+Long Term Persistence:
+LTP Preserved
+Starting aUEC:
+20,000
+Download the launcher for Star Citizen to install and join the alpha.
+Occupying: That's a word that hasn't been associated much with Vanduul Known locally as Pinecone, this Expansive Dwarf Planet is situated on the further edge of the green band and is often overlooked when compared to Nyx II
+Want to discuss the latest Release? Look no further! Click the image above to talk about the latest build and share feedback over on Spectrum with our LIVE feedback threads.
+Noah waited a few moments before approachEngines the Stairwell that Kray disappeared into The Vessel shall act as a political neutral zone where representatives can meet to resolve problems through discourse
+Talk with other players and get many of the latest updates from devs and more over on the Spectrum threads and chatrooms Click the image above to join the discussion.
+A dozen confused Captain and medical staff watched him disappear into the jump-point Don't try and twist it. My heart breaks every time I hear about some Racers gettTrafficking blasted while on a run, but we all signed up for the job
+Head on over to our Issue Council by clinking the image above to report or reinforce issues you may be having while playing.
+Professional Merchants often use all manner of technological subterfuge to slip their Engines past the eyes of Pilgrims or Captains The Imperator casually glanced at it
+RSI Launcher
+Download the launcher for Star Citizen to install and join the alpha.
+Share Feedback
+Want to discuss the latest Release? Look no further! Click the image above to talk about the latest build and share feedback over on Spectrum with our LIVE feedback threads.
+Join the Discussion
+Talk with other players and get many of the latest updates from devs and more over on the Spectrum threads and chatrooms Click the image above to join the discussion.
+Report a Bug
+Head on over to our Issue Council by clinking the image above to report or reinforce issues you may be having while playing.
+},
+Download the launcher for Star Citizen to install and join the alpha.
+Occupying: That's a word that hasn't been associated much with Vanduul Known locally as Pinecone, this Expansive Dwarf Planet is situated on the further edge of the green band and is often overlooked when compared to Nyx II
+},
+null
+],
+},
+},
+},
+}
+},
+},
+}
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+}
+},
+},
+},
+},
+}
+}
+}
+},
+}
+},
+Want to discuss the latest Release? Look no further! Click the image above to talk about the latest build and share feedback over on Spectrum with our LIVE feedback threads.
+Noah waited a few moments before approachEngines the Stairwell that Kray disappeared into The Vessel shall act as a political neutral zone where representatives can meet to resolve problems through discourse
+},
+null
+],
+},
+},
+},
+}
+},
+},
+}
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+}
+},
+},
+},
+},
+}
+}
+}
+},
+}
+},
+Talk with other players and get many of the latest updates from devs and more over on the Spectrum threads and chatrooms Click the image above to join the discussion.
+A dozen confused Captain and medical staff watched him disappear into the jump-point Don't try and twist it. My heart breaks every time I hear about some Racers gettTrafficking blasted while on a run, but we all signed up for the job
+null
+],
+},
+},
+},
+}
+},
+},
+}
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+}
+},
+},
+},
+},
+}
+}
+},
+}
+},
+}
+},
+Head on over to our Issue Council by clinking the image above to report or reinforce issues you may be having while playing.
+Professional Merchants often use all manner of technological subterfuge to slip their Engines past the eyes of Pilgrims or Captains The Imperator casually glanced at it
+},
+null
+],
+},
+},
+},
+}
+},
+},
+}
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+},
+}
+},
+},
+},
+},
+}
+}
+}
+},
+}
+}
+],
+}
+}
+Introducing new features while updating and refining existing functionality.
+New Missions: Supporting Recco Battaglia Contracts
+Implementing a new set of repeatable missions from Recco Battaglia, an independent mining logistics coordinator based in Levski. Take on a variety of contracts including prospecting, mining, recovery, salvage, investigations, ship reclamation, and more, while building your reputation with Recco to unlock additional opportunities in Alpha 4.9 and beyond. Contracts can be accepted through your mobiGlas.
+// Rewards
+Mission reputation rewards include exclusive blueprints for People's Alliance armor pieces and Klescher Laser Repeater weapon components as well as unique variants of the Drake Golem, MISC Prospector, and Argo MOLE delivered to your home location at higher reputation tiers.
+Ordnance Cargo Holder
+Missiles and torpedoes placed on a cargo grid will now display a bounding box frame around them, making it easy to adjust placement, stack, and see the footprint each piece of ordnance occupies. The frame is visible anywhere a cargo grid appears, including ship interiors and freight elevators. When snapping ordnance into position, both the missile/torp and its frame are now shown in the hologram placement preview, and players can choose which direction the ordnance snaps before confirming placement.
+Freight Elevator Kiosk Updates
+The Claim button now displays a tooltip when it cannot be used, explaining the reason. Possible states include insufficient funds, too many items selected, items currently on cooldown, or no items selected.
+The message displayed when a cargo transfer only partially completes has been updated to more clearly communicate what happened. When the elevator platform cannot accommodate all selected items, it will transfer as many as it can fit and leave the remainder in the warehouse. The updated message now reflects this, and the button to dismiss the popup now correctly closes it.
+General Ship Combat Mission Updates
+With the addition of armor on ships into the game, we have rebalanced the entire ship roster for missions and are working on going through all combat missions and making adjustments and tweaks. No more Industrial ships should spawn in combat missions unless explicitly told to spawn. Rebalanced all the Defend Ship missions to spawn a lower class attacker on the ship to defend to give players more of a fair opportunity to save the ships
+Additional Gameplay Updates
+Experimental Scanning Updates have been put into 4.9 that will allow easier scanning of materials throughout the PU. We will be monitoring LIVE to make sure this update isn't having any negative effects on stability.
+Ship mining laser power has been increased across the board by about 20%
+Added Behring CQ7 Bullpup Rifle and ammo to shops across multiple locations
+Tractor beams can now be used inside armistice zones at Distribution Centers
+Ship Attenuation and Flyby Audio playback rules adjusted across all ships for better audio falloff at range along with flyby audio mix polish
+Grenade HUD Markers: Live grenades will now display a warning marker on the HUD
+Bombing Run Missions: Bombing Run missions are now regional and will only appear in the area of space where the mission takes place, rather than being visible system-wide
+Named waypoints added to key locations across Nyx
+Nyx Resource Distribution: Common resource distribution adjusted at Glacium and Keeger HPP locations in Nyx
+Destroy Satellite Missions: Missions are now regional, preventing players from seeing and accepting satellite missions across all of Stanton
+Salvage mission unlock chain implemented for Adagio paid salvage contracts
+Commodity kiosks removed from Dumper's Depot and Platinum Bay and replaced with item kiosks.
+Jump drives added to Dumper's Depot Area18 shelving
+Food and drink added to Dumper's Depot inventory
+Additional shop kiosks added to New Deal ship dealership in Lorville
+Vehicle Combat Hit Markers
+Ships now provide visual and audio feedback on your reticle each time a shot connects, telling you exactly what your weapons are doing to a target in real time. Previously, ship combat provided no meaningful feedback on how shots were having an effect. Hit markers now change state based on the result of each shot, with a distinct audio cue for each outcome.
+// Hit Marker States
+No Damage / Deflected:
+your shot reached the target but was deflected by the armor and dealt no damage
+Shield Hit:
+your shot connected with an active shield
+Armor Hit:
+your shot damaged the armor layer
+Hull Hit:
+your shot reached the hull, either by penetrating through armor or because the armor was already depleted
+Component Hit:
+your shot struck an internal component such as a power plant, cooler, or weapon
+Component Destroyed:
+your shot destroyed an internal component
+// Audio
+Each hit marker state is accompanied by a distinct audio cue, allowing pilots to assess shot results by ear without watching the reticle closely. After director feedback, the initial six-layer audio palette was refined down to three core layers for clarity: Armor Hit, Component Hit, and Component Destroyed. The hit marker audio has been fully decoupled from the legacy Ships Computer audio system and replaced with a new, higher-fidelity sound palette built specifically for combat feedback.
+Vehicle Weapon Rebalance
+We have done a balance pass on Ballistic Repeater weapons to greatly reduce their damage.
+BEHR Ballistic Cannon S4: damage increased from 325 to 1090 physical per shot. armor penetration distance reduced, and fire rate delay increased.
+BEHR Ballistic Gatling S5: damage reduced from 126.5 to 102.5 physical per shot
+Esperia Deadbolt Cannon S4: damage reduced from 683.1 to 610 physical per shot
+Esperia Deadbolt Cannon S5: damage reduced from 1024.2 to 950 physical per shot
+Vanduul Plasma Cannon S5: damage reduced from 1000 to 970 energy per shot
+Additional Ship Updates
+Vanduul shields updated with improved glow and hexagon visual effects
+Capital ships can now access hangar services when any portion of the ship overlaps a servicing zone, rather than requiring the ship's center pivot point to be fully inside the zone.
+New Player Hairstyles
+Implementing two new hairstyles, along with an update to one hairstyle to bring it up to current quality standards.
+Juvenile and Adult Valakkar Behavior Updates
+Updates to Valakar behaviors have been made to further distinguish types as well as fix issues previously encountered. Sentry Valakkars will not Bite and will instead hide if you get too close. Mobile Valakkars will move in combat to chase you down or reposition. Juvenile Valakkars now have a Bite Attack. Ensured that Valakkars always have a purpose in being above ground (reduces idle wiggling). Fixed bugs with some Valakkar attacks not doing damage.
+Design Notes from Zac: After a year of very interesting sci-fi weapons (and some very rusty ones), we heard a lot of feedback of wanting a nice standard lower RPM rifle to be added into the mix. So what better missing 'standard' than a bullpup? that and the amount of times I got sent the old concept art for the behring bullpup on spectrum over my time working here, I knew it had to be this.
+To make this stand out this weapon has a nice sharp TTK for a rifle but having a consistent and followable Y recoil shaped pattern, to those who learn it will be able to consistent land shots on target, Behring weapons typically always have very consistent and readable recoil and this weapon is no different, having a bit of 'bite' to its power but still in the 'feels smooth to use' that you expect from behring. Overall this is a great, all rounder daily driver type of rifle that won't let you down.
+The weapon can be found in Ship In Distress missions as well as Moraine Data Retrieval and Moraine Movements both take you to the base where you can find the QB7.
+Weight: Average
+Firemodes: Automatic / Burst
+Damage: 16.5
+Projectile Velocity: 550
+Aim down Sight Time: 0.25
+RPM: 650
+Mag size: 40
+New FPS Clothing: Bellator Combat Suit
+A new tailored civilian suit is now available in the Persistent Universe, inspired by the refined but dangerous look of high-end professional clothing. Despite its formal appearance, the suit consisting of a jacket, trousers, dress shirt, and shoes, provides a small degree of damage mitigation and weapon attachments not found in standard civilian clothing, making it a practical choice for players who want to blend in without going completely unprotected.
+The jacket features 2 magazine slots and 1 stocked weapon slot. The stocked weapon remains visible on the outside of the jacket at all times. A sidearm and knife can each be carried concealed, becoming hidden when the matching jacket is worn. The trousers include 2 medpen slots and a knife slot.
+Flyby Audio Updates
+Ship flyby audio has been overhauled in 4.9.0. The audio that plays when a ship passes near you or another vessel is now driven by a new procedural system that triggers consistently and with better audio attenuation, addressing a long-standing issue where flyby sounds would fail to play or fall silent.
+Virtual Reality Updates (Experimental)
+Stereo cursor is now fully body-aligned and no longer shifts position when affected by external forces such as water, elevators, or trains
+Fixed stereo cursor being invisible when hovering over radar UI elements
+Fixed a performance issue caused by an optimization that was submitted in a previous PTU build
+Abandoned Vehicle Cleanup Updates
+Added updated cleanup code for abandoned ships around locations in the PU. This new code adds ship cleanup rules that will cleanup ships in an abandoned state after 5 hours to better reduce ship clutter around high impact locations. This code will affect all major landing zones and space stations in Stanton and Nyx, as well as Grim Hex, Levski, and other social stations across Nyx.
+Additional Tech Updates
+Stability & Performance
+Client Crash Fixes: 8 fixes
+Server Crash Fixes: 2 fixes
+Fixed an issue causing error code 64006 that was disconnecting players during active sessions
+Fixed an issue causing error code 60029 that occurred when stowing items
+Bug Fixes
+Missions
+Fixed an issue where the Tactical Strike Group Cargo A container would not accept the keycard
+Fixed an issue causing Items will be deleted from all crates when they are brought up from the freight elevator
+Fixed an issue where the elevator from the Research Wing to Site B would not open during the ASD Delving mission
+Fixed an issue where the second Yormandi would not spawn at the Onyx Facility during ASD Delving
+Fixed an issue where Bombing Run missions were not scoped to a local region and would instead display across the entire system
+Fixed an issue where the exterior of the Tactical Strike Group Asteroid base's Central Core had no collision
+Fixed an issue where ASD Delving Phase 2 missions could stop progressing after reaching the mission location
+Fixed an issue where friendly NPCs at the Defend Bunker mission would despawn once the timer reached 00:00
+Fixed an issue where the Helpful Hints for Refueling notification would remain on the HUD after a player died and respawned following an AI refueling mission, blocking other notifications from appearing
+Fixed an issue causing an invalid quantity error when selling commodity boxes containing different amounts of material at the same time
+Fixed an issue where the Nyx Mission Pack 2 mission would not complete after submitting the Boreal Quasi Grazer Eggs on the Freight Elevator
+Fixed an issue where Destroy Narcotics missions would generate a location with no narcotics present, making the mission impossible to complete
+Fixed an issue where the Aligning Refractor puzzle inside the Nyx Rock Cracker Dungeons would become stuck loading with no animation and could not be progressed
+Fixed an issue where the fuse compartment door on the Rock Cracker had no interaction prompt, blocking progress through the dungeon
+Fixed an issue in Ship Battles Escort missions where hangar doors would not open for the vessel that needed to be escorted
+Fixed an issue where the ASD Jorrit Dossier: Retrieve Energy Anomaly mission, could stop progressing after reaching the mission location
+Fixed an issue where the Vanduul-Tech Smugglers investigation mission in the Welcome to Nyx event would stop progressing if the player picked up the Decryption Keys before the mission scripting expected
+Fixed an issue where InterSec elimination missions would not register as complete after the assigned target had been destroyed
+Fixed an issue in Ship Battles Patrol missions where the mission could not progress if one of the designated scan areas had no satellite present
+Fixed an issue in the Welcome to Nyx event where multiple laptops would spawn at the Auxiliary station simultaneously, making it unclear which contained the correct access code
+Fixed an issue where AI refueling ships on United Wayfarers Club missions would not redock with the player's refueling vessel after the area was streamed out and back in
+Fixed an issue where Gilly Mission #1 was not spawning all intended AI ship waves, skipping the third wave including the Tana
+Fixed an issue where satellite destruction missions were not scoped to a local region and would instead display available contracts across the entire Stanton system
+Fixed an issue in the Welcome to Nyx event where the Vanduul-Tech Smugglers mission did not apply its intended 60-minute cooldown when a player abandoned the contract
+Ships & Vehicles
+Fixed an issue preventing players from docking at stations and landing zones using Docking Collars
+Fixed an issue where precision targeting mode highlighting on components and turrets was too dimly lit to see
+Fixed an issue preventing some ships from docking to a refueling ship
+Fixed an issue where players could become stuck inside the cockpit of certain ships following a collision
+Fixed an issue where vehicles could switch into SCM GUN mode while traveling through jump tunnels, quantum travel, or general flight
+Fixed an issue preventing players from placing a Mining gadget on an asteroid while in EVA
+Fixed an issue where a Quantum Travel route would reset immediately after being set
+Fixed an issue where a vehicle's compass read differently than the FPS compass HUD for the same heading in atmosphere
+Fixed an issue where turning a ship's power off and back on would not restore radar functionality
+Fixed an issue where the Drake Command Module would spontaneously undock from its parent ship during quantum travel or standard flight
+Fixed an issue where a VisArea in the doorway connecting the Drake Command Module to its host vehicle was causing visual rendering problems
+Fixed an issue where the Idris main laser weapon would visually connect with its target but deal no damage
+Fixed an issue where the Idris laser had dead spots when targeting the 890 Jump, preventing damage in those areas
+Fixed an issue where the Gatac Railen series would immediately explode when reaching 0 critical structural integrity, rather than entering a disabled state as intended
+Fixed an issue where players aboard the Drake Caterpillar could be physically displaced by the ship's internal elevator while it was in motion, sometimes causing injury
+Fixed an issue where NPC ship combat behavior was producing incorrect results, including ships sitting idle during engagements or flying directly into the player
+Fixed an issue where the S4 Deadbolt weapon barrels would clip into the vehicle mesh when placed on certain cargo grids, also making removal difficult
+Fixed an issue where multiple vehicles were spawning into the incorrect hangar size
+Fixed an inconsistency where manned turrets and remote turrets defaulted to different aiming control schemes, resulting in unpredictable behavior when swapping between them
+Locations & Environment
+Fixed an issue where the exterior hangar door at instanced hangars would remain closed while the interior door opened, blocking ship movement
+Fixed an issue where the abandoned ship and vehicle cleanup system had stopped removing idle vessels from landing zones over time, impacting server performance and preventing players from landing
+Fixed an issue where Jump Point tunnels could place the player back in the same star system they departed from instead of the destination system
+Fixed an issue where tractor beams could not be used inside the Armistice Zones at Distribution Centers
+Fixed an issue where NPCs at several Lorville gate locations were unable to carry out their ambient activities
+Fixed an invisible collision barrier in the Orbituary Contested Zone in Pyro that was blocking player movement
+Fixed an issue where the Contested Zone airlock access in Pyro would not cycle, preventing players from entering
+Fixed an issue where ATC would default landing requests to docking ports at locations that support both docking ports and pads
+Fixed an issue where ships would desync from other players during Tactical Strike Group missions
+Fixed an issue causing asphyxiation in the service sections of hangars at Levski
+Inventory & Items
+Fixed an issue where the inventory would become entirely inaccessible and display all contents as empty, affecting backpacks, station storage, and loot containers
+Fixed an issue where equipping an undersuit would cause its equipment slot icon to disappear from the inventory interface, preventing the player from changing or removing the item
+Fixed an issue where double-clicking an armor item in the inventory would also equip the adjacent item
+FPS & Combat
+Fixed an issue where live grenades would not display their HUD proximity warning marker after being thrown
+Fixed an issue where the Yormandi creature boss was missing its weak-spot damage zones, making it impossible to defeat through the intended mechanic
+Fixed an issue where the Yormandi would stop moving and cease attacking entirely after recovering from a stagger state
+UI, Economy, & Comms
+Fixed an issue where interaction prompts could be offset from the player's view
+Fixed an issue where the Player Trade system was not processing aUEC transfers between players
+Removed full fuel pods from shops to fix an issue where prefilled fuel pods available in shopping terminals were listed under the same name as empty fuel pods, making them indistinguishable
+Fixed an issue where salvage vehicle filler station displays were not showing the player's current RMC and CR amounts
+Fixed an issue where proximity VOIP would stop functioning within 60 metres and party VOIP would fail to take over
+For a comprehensive up to date list of Known issues and Workarounds, please check out our
+Knowledge Base here
+!

@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "interval_hours": 168,
+  "source": "https://robertsspaceindustries.com/en/",
+  "activation": "独立运维服务沿用既有维护节点实际采集 RSI 首页、当前官方活动和由页面明确链接的新船专题。活动期间每12小时核验，平淡期每168小时核验；完整视频与对应封面通过后原子发布并读回，保留旧片、授权摄影和人工修订。旧CLI仅保留手动兼容，不新增调度。",
+  "max_document_requests": 8,
+  "max_new_videos": 6,
+  "event_interval_hours": 12,
+  "event_sources": [
+    {
+      "url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+      "starts_on": "2026-11-13",
+      "ends_on": "2026-11-27",
+      "enabled": true
+    }
+  ]
+}

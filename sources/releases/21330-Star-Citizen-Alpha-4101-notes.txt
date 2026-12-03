@@ -1,0 +1,29 @@
+
+Build Info
+Long Term Persistence: 
+LTP Preserved
+Starting aUEC: 
+20,000
+Orison Relief Support
+Crusader Industries' relief initiative is now live. In the wake of the Nine Tails attack, Orison needs rebuilding and its defenses need upgrading, and Crusader is paying anyone willing to help.
+Contracts come from four providers. Cornerstone Developments handles reconstruction, running resource gathering work into Orison and Seraphim alongside a crafted aid line built around the TH-01 Propulsor. Covalex and Ling cover the medical response, collecting medical supplies and iodine from New Babbage, the New Babbage rooftops and Port Tressler for delivery into Orison, the Orison rooftops and Seraphim. Foxwell handles security, with ship ambush and wave attack contracts in space and an Eliminate All contract clearing Nine Tails out of outposts on foot.
+Every contract you complete feeds your own progress track rather than paying out in isolation. Progress is personal, so you are working toward your own rewards at your own pace, and each reward is granted straight to your account as you pass its threshold. Six rewards are on offer, unlocking in this order:
+S-38 "SecondWind" Pistol
+FBL-8a SecondWind Light Armor
+P4-AR "SecondWind" Rifle
+ORC-mkX SecondWind Medium Armor
+Lumin V "SecondWind" SMG
+ADP-mk4 SecondWind Heavy Armor
+Rewards are granted as finished items rather than as blueprints to craft. Points earned on a contract completed as a party are divided between the party members.
+The crafted aid line needs an Item Fabricator. The TH-01 Propulsor blueprint is attached to the contract and can be found on the fabricator's own terminal, which will list the materials required. If you do not own a fabricator yet you will need to buy one from a shop, unload it at a freight elevator and set it up in a hangar or a ship's cargo bay.
+Ground Vehicle Soft Death
+Ground vehicles can now enter the soft death state, bringing them in line with ships. A disabled ground vehicle will now be left inert rather than going straight from working to destroyed.
+Creature and Plant Loot Quality
+Loot harvested from creatures and plants now comes in graded quality brackets. Kopion horns, Marok pearls, Valakkar fangs and pearls, Yormandi eyes, Quasigrazer eggs and tongues, gasping weevil eggs and ranta dung are all covered, alongside a wide range of harvestable plants including spiral fruit, sunset berries, jumping limes, degnous root and heart of the woods. What you bring back is worth checking before you sell it or craft with it.
+Weapon Attachment Availability
+Barrel compensators and stabilizers across all three sizes are now available from the general loot pool rather than being restricted to a narrow set of sources, so attachments turn up far more reliably while looting.
+Hauling and Delivery Cargo Distribution
+The way contract cargo is distributed across pickup locations has been reworked. Multi-pickup contracts now account for the SCU weight of each individual pickup when splitting a load, so cargo is spread across the markers the contract actually gives you instead of stacking into a single inventory, and percentile-based cargo amounts now resolve correctly.
+Audio
+Spaceship and shared audio work has been brought forward into this build, along with an Aegis Sabre series audio remake
+Audio has been added for the AMRS S3 and S4 laser cannons

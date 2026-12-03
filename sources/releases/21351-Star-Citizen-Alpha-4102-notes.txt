@@ -1,0 +1,191 @@
+
+Build Info
+Long Term Persistence: 
+LTP Preserved
+Starting aUEC: 
+20,000
+At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.
+Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.
+Ut Labore et Dolore
+Quis Nostrud Exercitation
+Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident.
+Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Quis Nostrud Exercitation
+Quis Nostrud Exercitation
+For a comprehensive up to date list of Known issues and Workarounds, please check out our 
+Knowledge Base here
+!
+Alpha 4.10.2 closes 71 issues since 4.10.1 went live, including multiple exploits.
+ These focus on long standing ship and item problems, vehicles going unresponsive coming out of quantum, contracts reporting themselves unavailable the moment you accepted them, landing gear and decals rendering badly across several hulls, armor and helmet sets with wrong names, missing parts or no storage, and vehicles coming out of a hangar tilted or with their engines already running. 
+13 of those came to us directly through the Issue Council
+, and each one carries a link to the original report.
+Stability and Performance
+This release closes five further crash and stability issues.
+Fixed a client crash in the vehicle landing gear system, triggered while it was handling an event from a component that was no longer in a valid state
+Resolved a client crash while mission modifiers were being applied to a player's mission log
+Fixed a hang in the mission generation service while it was building out the hierarchy of the universe, which could stall contract creation, alongside optimisations to that registration path
+Resolved a crash while the game was looking up a component on an object that had already been torn down
+Fixed a crash while converting a game data record to a more specific type that did not match
+Missions
+Orison Relief Support
+Resolved an issue where Orison Relief Support salvage contracts could be completed far faster than intended, making the reward track trivial to rush 
+STARC-219467
+The hand in quantities on these contracts were set far lower than the reward track was balanced around, small enough that the whole progression could be cleared in a handful of very short runs. The required amounts have been raised substantially across the small, medium and large versions, and their difficulty ratings have been updated to match the work now involved.
+Fixed an issue where the mission item TH-01 Propulsor was listed under Containers instead of Missions in the fabricator 
+STARC-217148
+Fixed an issue where the TH-01 Propulsor fabricator's description had overlapping text in the crafting item preview
+Siege of Orison
+Fixed an issue where some comms towers would not spin again after their nodes were reset during Siege of Orison
+Fixed a case where the entrance and exit doors of the Command Center airlock could suddenly open during the Siege of Orison boss fight
+The encounter runs in stages, and each stage ends when the commander's health drops to a set threshold, which is what repositions him for the next one. The final stage had no next position to move to, but the threshold still counted as the stage completing, so the doors opened and he stopped firing while he was still alive. The final stage now ends on his death instead.
+Hauling and delivery contracts
+Resolved an issue where handing in all mission cargo at the first delivery point of a multi-stop hauling contract could cause the remaining cargo to disappear
+When cargo is sent down on a freight elevator for a hand in, everything on the platform is taken and anything the objective did not need is meant to come straight back as a refund. That refund path was unreliable, so leftover cargo could go missing instead of being returned. Refunds now consistently give back everything that went in and was not consumed by the objective.
+Fixed an issue where players were marked as trespassing at Cry-Astro locations while on a legal delivery mission
+The pool of locations these delivery contracts could draw from included unlawful sites, so a perfectly legal contract could route you somewhere you had no permission to be. Unlawful locations and distribution centers are now excluded when a contract picks its pickup and drop off points.
+Other mission content
+Fixed an issue where animal hunting missions could send players to a location with no Kopion or Marok present 
+STARC-201484
+Animal hunting contracts are built as sub contracts that inherit their creature list from a parent contract, and that inheritance was not resolving, so the sub contract never learned which animals to place. The lookup has been fixed, so the mission now knows what to spawn at the location it sends you to.
+Fixed an issue where the refractor array codes displayed as zeros during the QV Breaker Station Mining Rights missions in Nyx
+The screens that show each array's code were displaying a placeholder value rather than the code the mission had generated for that run. They now read the generated code, so what is on the screen is the code the array expects.
+Fixed an issue where the salvage objective on Battaglia contracts could reach 0% before most or all of the target ship's hull had been scraped
+Fixed a problem where Eliminate Target bounty missions named the wrong vehicle for the assigned target
+The ship type in the title was taken from the contract's expected target rather than from the vehicle the target actually turned up in, and those two could differ. Rather than leave a name in there that might be wrong, the ship type has been dropped from Eliminate Target titles altogether.
+Fixed an issue where a range of contracts would report themselves as unavailable the moment you accepted them in mobiGlas
+The randomized seeding used when generating this family of contracts was interfering with the generation step itself, so the contracts it produced could not actually be taken on even though they appeared in the list. The seeding has been corrected so generation completes properly and accepted contracts stay available.
+Fixed an issue where players were missing the holographic skull head in the Arena Commander Kill Collector FPS mode while the Day of the Vara event was active
+Locations and Environment
+Stanton locations
+Corrected an issue where outdated textures could be seen in the reflections on helmet visors in New Babbage
+Reflections on surfaces like visors in New Babbage are drawn from a pre-baked snapshot of the surroundings rather than rendered live, and that snapshot still held an earlier version of the location's textures. The snapshot has been regenerated against the current textures, so reflections now match what is actually there.
+Corrected an issue where the exterior sections of Distribution Centers had no harvestable resources to collect 
+STARC-214936
+The harvestable resource points at Distribution Centers are generated by propagating loot setup out into the location's sub areas, and that step was failing to export for the exterior because of how the area volumes are scaled on a planet surface. The propagation and the underlying export error have both been fixed, so the outdoor sections now receive their harvestable points as intended.
+Fixed an issue where the fifth player entering a Siege of Orison instance could be left behind instead of being moved to join the rest of their party
+Late arrivals are supposed to be moved across to join the rest of their group, but the check that triggered the move looked at whether the player's data was streaming rather than at whether that machine had authority over the player. With the party owner already in the main instance, the fifth player's request was evaluated in the wrong place and never acted on. Requests are now routed to wherever authority genuinely lies.
+Fixed an issue where a strip of the landing pad at Orison had no collision 
+STARC-220532
+The doorways on the exterior lobby sections had no collision backing them on one side, so at the boundary between the interior and exterior physics grids there was a gap with nothing solid underneath. Invisible collision has been added to both sides of that transition. 
+Creatures
+Fixed an issue where removing a Yormandi's eye would leave the empty socket missing its red coloring
+Cargo and Freight Elevators
+Fixed an issue where a freight elevator loading platform could snap into a raised position with cargo still on it while the doors remained closed 
+STARC-211125
+Three separate problems were leaving the platform in a state that did not match reality: requests with nothing to move were still being processed, the recovery path could return items it was never meant to, and a closed platform was streaming back in using its raised position. All three have been corrected, so a platform now comes back matching the state it was actually left in.
+Resolved an issue where players could not submit cargo for several Orison Relief Support missions at once from the same freight elevator
+Two things were going wrong on the same submission path, the count of items a mission order still needed was not being tallied correctly, and stowed cargo was not checking whether an order had already been satisfied. Both have been corrected, so the elevator can now resolve several mission orders in one go instead of stalling after the first.
+Fixed an issue where carryable items lost their carry prompt once placed on a cargo grid, leaving them stuck in place
+Ships and Vehicles
+Flight, damage, and components
+Fixed an issue where equipping a gimbal mount to the Origin X1 series would leave the attached weapon unable to fire or move 
+STARC-109621
+The weapon hardpoint was described as holding a weapon directly, with no provision for a gimbal in between, and the pilot seat's control rules only covered a weapon mounted straight onto it. Fitting a gimbal put the weapon one step further out than the ship expected, leaving nothing for the pilot to aim or fire. The hardpoint now describes the gimbal with the weapon nested inside, and the seat's control rules cover that arrangement.
+Resolved an issue where a vehicle could become unresponsive after quantum travel on a poor connection 
+STARC-169695
+On a poor connection the messages that close out quantum travel could arrive late or out of order, leaving the drive stuck part way through its shutdown with the thrusters never handed back. The end of travel sequence now handles that case, so control returns to the ship even when traffic arrives out of order.
+Fixed an issue where shields configured with a flat damage resistance applied no resistance at all
+A resistance band was only treated as valid when its minimum sat strictly below its maximum, so any shield whose resistance was set as a single flat figure failed that check and was discarded entirely. The restriction has been removed, and a flat resistance now applies as intended.
+Resolved an issue where lowering the rear ramp on all Drake Cutlass variants would raise the vehicle, preventing players from climbing in through the side doors
+The rear ramp's collision geometry and surface settings meant that lowering it pushed against the ship instead of swinging clear, levering the whole vehicle upward on its landing gear. With the hull sitting higher than intended, the side doors were out of reach of the climb in animation. The ramp's collision setup and material settings have been corrected so deploying it no longer moves the ship.
+Fixed a case where the treads on ground vehicles did not move as the vehicle drove
+Tread movement is produced by applying a scrolling material to the tread surface, but a default material had been added to the part above it, and the outer assignment takes precedence over the one the tread system applies. That conflict has been resolved so the tread system's material is the one that actually takes effect, and the treads move with the vehicle again.
+Fixed an issue where the radar display on the Mirai Pulse and Pulse LX was inverted 
+STARC-166256
+Corrected an issue where the Lephari radar was listed as Grade A instead of Grade C in the mobiGlas Vehicle Loadout Manager
+Fixed an issue where hovering over component icons on the power management MFD displayed no name or temperature label
+Corrected an issue where some ship components displayed no manufacturer logo
+Resolved an issue where equipment worn by a player could deal fatal collision damage to a snub fighter docked to their ship
+Magazines on a weapon carried by the player were left without a physics parent, so while the player sat in a seat the game treated them as loose objects moving at the ship's speed. A snub docked to that ship could then be struck by them at full relative velocity. Carried magazines now stay parented to the player.
+Hangars, ASOP, and vehicle retrieval
+Fixed a case where the MISC Prospector could come out tilted when retrieved from a hangar 
+STARC-208824
+Not all of the Prospector's landing gear mounting points sat at the same height, so the ship could settle unevenly as it was lowered onto the pad and tip to one side. The mounting points have been levelled with one another. It only happened some of the time, which is part of why it went unresolved for so long.
+Fixed an issue where a vehicle's engines were already running when it was retrieved from a hangar 
+STARC-191084
+A stored ship's power state was not being reapplied when it was placed back on the pad, so it came back powered regardless of how it was left. Power assignment on retrieval has been corrected, so a ship now arrives in the state it was stored in.
+Fixed an issue where spawning a Drake Caterpillar with a crew manifest would leave the pilot seat empty
+The Caterpillar is flown from a detachable command module, which the game handles as a separate craft docked to the hull, and the crew manifest spawn path had no support for placing an AI pilot inside a docked sub craft, so the seat was simply left empty. Spawning now creates the host ship and its attached module together as a pair and tracks the link between them per vehicle instead of per seat, so manifest crew end up in the module's pilot seat as intended.
+Resolved an issue where abandoned vehicles at some stations were not being cleaned up over time, preventing other players from landing
+Everus Harbor, Seraphim Station, Bajini Point and Port Tressler were missing the lifetime setting that tells the cleanup pass when a vehicle left sitting at a station should be removed, so nothing parked there ever aged out and pads slowly filled with derelicts. Lifetime overrides have been added for those four stations and exported for the planets they orbit, so abandoned vehicles there are now cleared on a timer like everywhere else.
+Ship art and liveries
+Corrected an issue where the rear landing gear on all MISC Hull variants appeared pixelated while deploying or retracting
+The landing gear animates on its own skeleton attached to the ship, but the motion data it handed the renderer accounted only for its own animation and the ship's position, not the offset between the two from the previous frame. The renderer was therefore told the gear had moved somewhere it had not, which smeared the image while the gear travelled. That offset is now included.
+Fixed an issue where both the left and right landing gear on the Kruger Stingray appeared pixelated while retracting or deploying
+Fixed an issue where the Aegis Eclipse's landing gear appeared pixelated when retracted or deployed
+Fixed an issue where the Aegis Gladius Dunlevy was missing its decals on the rudders and rear wings when retrieved
+Corrected an issue where the decals on physicalized storage containers aboard ships disappeared at relatively short distances
+Ship interiors
+Resolved an issue where vehicle modules purchased with aUEC were missing collision and caused parts of the interior to render incorrectly 
+STARC-179602
+Modules were being attached as geometry hung off the vehicle's skeleton rather than as objects in their own right, so the module's collision and its interior visibility setup never travelled with it. Modules are now attached as full entities, which brings both along.
+Resolved an issue where some weapon racks in ship captain's quarters and armories appeared as placeholder objects and could not be interacted with
+Corrected an issue where the bathroom door in ship habitation areas would abruptly change detail when viewed from a distance
+Inventory and Items
+Weapons and attachments
+Fixed a problem where dropping a stowed heavy machine gun would place it nose down and could cause it to fall through the ground and disappear 
+STARC-218327
+Dropping an item from a held or stowed slot released it from a fixed starting position that took no account of how large the item was. For something as long as a heavy machine gun that meant the weapon appeared pivoted nose down and already partly inside the floor, and in some places the physics system resolved that overlap by pushing it all the way through. Dropped items now work out their starting height from their own dimensions.
+Corrected an issue where the word "Barrel" was missing from the attachment description of the Demeco "Streamline" LMG
+Armor and clothing
+Corrected an issue where exploration suits displayed four consumable leg slots but only two of them could be used
+The suit's leg consumable ports are set up in pairs, and the second port in each pair had not been configured to accept consumables the way the first one was, so the slot was drawn but nothing could go into it. Both of those ports now accept consumables like their counterparts, which makes all four slots usable.
+Fixed a case where the Monolith Backpack and its variants had no storage capacity
+The backpack was inheriting its properties from the wrong template, one that defines no storage volume at all, so the pack arrived with no inventory space. It now inherits from the correct heavy backpack template and carries its intended capacity.
+Fixed an issue where all Heavy Combat Hunter 3 helmet variants did not apply the accompanying cap and neck sock when equipped
+Fixed an issue where the Odyssey II Racing Helmet Alpha had no neck seal when worn with any undersuit
+Resolved an issue where the Nine Tails boss helmet and its variants appeared oversized on female characters
+Fixed an issue where one of the undersuit helmets appeared transparent when worn by a female character
+Fixed a case where some Zeus Exploration Helmets were missing the light bulbs on the built in flashlight
+Fixed an issue where the glowing red eyes on the Skullcap helmet disappeared when viewed from a distance
+Fixed an issue where the Monolith Arms Liquidator used the name of the Liquidator core armor
+Corrected an issue where the description for the Monolith Arms Liquidator did not match the rest of the set
+Fixed a case where the Monolith Core Liquidator used the description written for the Liquidator helmet
+Fixed an issue where the Morozov-CH Stronghold backpack had no name or description
+Corrected an issue where a black band appeared across the forehead of the September store helmet at distance 
+Props and flair
+Fixed an issue where the Bosco weapon display rack did not match its intended appearance
+Resolved an issue where the RSI Venture Executive Armor Display decoration showed a placeholder name 
+Crafting
+Fixed an issue where the crafting blueprints for a Juster quantum drive and a Sasu power plant pointed at the wrong components, so fabricating either produced the wrong part
+Props and flair
+Fixed an issue where the Bosco weapon display rack did not match its intended appearance
+Resolved an issue where the RSI Venture Executive Armor Display decoration showed a placeholder name
+Crafting
+Fixed an issue where the crafting blueprints for a Juster quantum drive and a Sasu power plant pointed at the wrong components, so fabricating either produced the wrong part
+Hotfixes Already Applied to Live
+The following went out to the Live environment in hotfix builds during the Alpha 4.10.1 window. Most of this batch was server stability work, greatly increasing server stability making shard crash loops and early server shutdowns a lot less common throughout 4.10.1.
+Server stability
+Server stability
+Fixed an issue where a mission prop carried in a player's inventory could crash the server and hold a shard in a repeating crash loop
+Resolved a server crash caused by two threads releasing the same queued entity at the same time
+Resolved an issue where territory encounters at a Nyx point of interest could chain into repeated server shutdowns
+Fixed an issue where game servers could shut down early while handing a player entity between them
+Resolved a server crash in the entity system while resolving a component that had already been released
+Fixed a crash in the physics system caused by visibility areas that were exported before a required flag existed
+Resolved a crash caused by a thruster reading its flight control owner while that owner was being cleared
+Added a limit on how many individual items can be unstowed onto a freight elevator platform at once, which was able to chain into server deadlocks
+Critical errors
+Corrected a critical error raised when an ARGO MOLE's turrets sent state updates the client could not read
+Fixed a critical error where the server sent a player a method call their client had no handler for
+Client crashes
+Fixed a client crash in the graphics layer caused by a texture view being used after it had been marked for deletion
+Performance
+Fixed an issue where the audio thread could cause frame rate drops 
+STARC-214091
+Improved memory handling for zone partitioning to cut down on repeated allocation cycles on both client and server
+Missions
+Fixed an issue where the second and third Battaglia story contracts were never created on populated shards, leaving players with no follow-up after the first
+Resolved an issue where contracts that rely on a Moraine Base as their location could fail to generate at all 
+STARC-216762
+Items and interface
+Fixed an issue where super heavy armor could not be unequipped into local inventory while items were still attached to it
+Resolved an issue where arrow key and gamepad navigation in mobiGlas lost focus one frame after every press
+Corrected an issue where the heavy footstep audio from the H4 superheavy suit stayed on the player after the armor was removed
+Visuals
+Corrected an issue where holographic displays could render incorrectly from certain angles with upscaling enabled
+Fixed several water problems, including missing simulation on ships and broken shading on water volumes and rivers

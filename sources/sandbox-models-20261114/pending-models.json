@@ -1,0 +1,76 @@
+{
+  "checked_at": "2026-11-14T03:53:34.252Z",
+  "scope": "Current local catalog completeness audit only; not proof that no public models exist.",
+  "pending": [
+    {
+      "id": "pitbull",
+      "name": "Pitbull",
+      "model_url": null,
+      "status": "pending-exact-model-verification",
+      "reason": "No exact verified local exterior asset in this catalog; do not substitute a related variant or infer flight status from mesh availability."
+    },
+    {
+      "id": "s-65-stingray",
+      "name": "S-65 Stingray",
+      "model_url": null,
+      "status": "pending-exact-model-verification",
+      "reason": "No exact verified local exterior asset in this catalog; do not substitute a related variant or infer flight status from mesh availability."
+    },
+    {
+      "id": "starlite",
+      "name": "Starlite",
+      "model_url": null,
+      "status": "pending-exact-model-verification",
+      "reason": "No exact verified local exterior asset in this catalog; do not substitute a related variant or infer flight status from mesh availability."
+    },
+    {
+      "id": "tyilui",
+      "name": "Tyilui",
+      "model_url": null,
+      "status": "pending-exact-model-verification",
+      "reason": "No exact verified local exterior asset in this catalog; do not substitute a related variant or infer flight status from mesh availability."
+    },
+    {
+      "id": "utv",
+      "name": "UTV",
+      "model_url": null,
+      "status": "pending-exact-model-verification",
+      "reason": "No exact verified local exterior asset in this catalog; do not substitute a related variant or infer flight status from mesh availability."
+    },
+    {
+      "id": "atls-ikti-akuma",
+      "name": "ATLS IKTI Akuma",
+      "model_url": null,
+      "status": "pending-exact-model-verification",
+      "reason": "No exact verified local exterior asset in this catalog; do not substitute a related variant or infer flight status from mesh availability."
+    },
+    {
+      "id": "basher",
+      "name": "Basher",
+      "model_url": null,
+      "status": "pending-exact-model-verification",
+      "reason": "No exact verified local exterior asset in this catalog; do not substitute a related variant or infer flight status from mesh availability."
+    },
+    {
+      "id": "aurora-mk-ii",
+      "name": "Aurora Mk II",
+      "model_url": null,
+      "status": "pending-exact-model-verification",
+      "reason": "No exact verified local exterior asset in this catalog; do not substitute a related variant or infer flight status from mesh availability."
+    },
+    {
+      "id": "hermes",
+      "name": "Hermes",
+      "model_url": null,
+      "status": "pending-exact-model-verification",
+      "reason": "No exact verified local exterior asset in this catalog; do not substitute a related variant or infer flight status from mesh availability."
+    },
+    {
+      "id": "tiburon",
+      "name": "Tiburon",
+      "model_url": null,
+      "status": "pending-exact-model-verification",
+      "reason": "No exact verified local exterior asset in this catalog; do not substitute a related variant or infer flight status from mesh availability."
+    }
+  ]
+}

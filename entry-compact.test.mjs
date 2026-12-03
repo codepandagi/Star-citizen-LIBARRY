@@ -1,0 +1,5 @@
+import fs from 'node:fs';
+import{test}from'node:test';import assert from'node:assert/strict';import{damageAt,cleanData,armorProtection}from'./public/entry-compact.js';
+test('伤害按类型单独衰减，抵达下限后不继续下降，不重复统计 total',()=>{const ammo={impact_damage_map:{physical:12,energy:8,total:20},damage_drop_min_distance:{physical:40,energy:20},damage_drop_per_meter:{physical:.05,energy:.1},damage_drop_min_damage:{physical:10,energy:4}};assert.equal(damageAt(ammo,0),20);assert.equal(damageAt(ammo,40),18);assert.equal(damageAt(ammo,80),14);assert.equal(damageAt(ammo,1000),14);});
+test('隐藏重复尺寸和无意义衰减等级，不误删零值或 false',()=>{assert.deepEqual(cleanData({dimensions:{length:1},damage_falloff_level_1:0,foo:null,health:0,editable:false}),{health:0,editable:false});});
+test('护甲承伤倍率换算为减免，保留零值和弱点，不把缺失抗性当成免伤',()=>{assert.deepEqual(armorProtection({suit_armor:{damage_resistance_map:{physical:.7,energy:0,thermal:1.2}}}),[{type:'physical',multiplier:.7,reduction:30},{type:'energy',multiplier:0,reduction:100},{type:'thermal',multiplier:1.2,reduction:-20}]);assert.deepEqual(armorProtection({}),[]);});

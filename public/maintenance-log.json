@@ -1,0 +1,2409 @@
+[
+  {
+    "id": "maintenance-20261123-official-first",
+    "date": "2026-11-23",
+    "title": "官方消息优先更新与在线机库计时",
+    "title_en": "Official-first updates and a live community hangar clock",
+    "changes": [
+      "00:05优先核对官网消息，Wiki资料在既有日间节点独立补全。",
+      "官方PTU版本支持核验后独立发布，保留人工历史及PTU标记。",
+      "行政机库接入在线来源时钟；非活动期轮播素材均匀随机，视频播完再切换。"
+    ],
+    "changes_en": [
+      "Official messages are checked first at 00:05; Wiki enrichment runs independently at existing daytime checkpoints.",
+      "Verified official PTU notes can be published independently while preserving reviewed history and PTU labels.",
+      "The Executive Hangar clock reads its live community source; quiet-period media is shuffled evenly and videos finish before advancing."
+    ]
+  },
+  {
+    "id": "maintenance-20261121-ended-videos",
+    "date": "2026-11-21",
+    "title": "首页状态展示精简与视频完整播放",
+    "title_en": "Cleaner status display and complete hero video playback",
+    "changes": [
+      "移除RSI服务状态卡片底部的核验说明行，保留服务状态与自动刷新。",
+      "轮播视频随实际播放结束切换，不再按固定秒数截断；图片继续使用原轮播间隔。",
+      "返回页面时继续未播完的视频，刷新可恢复播放位置；播放失败的素材可跳过。"
+    ],
+    "changes_en": [
+      "Removed the verification details beneath the RSI status card while retaining service states and automatic refresh.",
+      "Hero videos now advance when playback finishes instead of being cut off by a fixed interval. Photographs retain their existing timing.",
+      "Returning to the page resumes the unfinished clip, and refresh can restore playback progress. Failed media can be skipped."
+    ]
+  },
+  {
+    "id": "maintenance-20261121-official-media",
+    "date": "2026-11-21",
+    "title": "首页官方影像更新与增量核验路径补全",
+    "title_en": "Official hero videos and incremental verification improvements",
+    "changes": [
+      "新增五组官网与 IAE 活动视频及对应封面；近期视频优先，旧片与授权摄影继续保留。",
+      "维护任务接通视频实际采集与发布，活动期每12小时核验，平淡期每周核验。",
+      "升级报价增加官方精确方向的持续核验；保留账户资格、来源限制及未确认范围。"
+    ],
+    "changes_en": [
+      "Five official homepage and IAE video/poster pairs join the hero rotation. Recent clips are prioritized while older footage and authorized photography remain available.",
+      "The existing maintenance task now collects and publishes verified media, checking every 12 hours during confirmed events and weekly in quiet periods.",
+      "Exact official upgrade directions have a continuing verification path. Account eligibility, source restrictions and unconfirmed scopes remain separate."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方首页与 IAE 活动",
+        "url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+        "scope": "逐组核对视频与官方配对封面，保留真实来源、时间和历史素材。"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official homepage and IAE event",
+        "url": "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+        "scope": "Video and paired official poster verification, actual source records, timestamps and retained archival assets."
+      }
+    ]
+  },
+  {
+    "id": "maintenance-20261120-live-status",
+    "date": "2026-11-20",
+    "title": "官网服务状态实时核验与维护核查完善",
+    "title_en": "Live official service status and maintenance verification improvements",
+    "changes": [
+      "RSI 服务状态独立读取官方接口与公告，每分钟刷新；显示实际核验时间，取数失败时保留上次成功记录并明确提示过期。",
+      "活动检查复用官方总排期和正文，按展商日期与问答说明分别核验；保留冲突、来源限制及其它待核范围。",
+      "站点数据抽检改为顺序请求，避免并发超时；保留此前失败记录和后续核验结果。"
+    ],
+    "changes_en": [
+      "RSI service status checks the official API and announcements every minute. Actual check times are shown; failed retrieval retains the last successful snapshot with a stale notice.",
+      "Activity checks reuse the official manufacturer schedule and article bodies, verifying showcase dates and informational Q&A separately while retaining conflicts, source restrictions and other pending scopes.",
+      "Site data checks run sequentially to avoid concurrent request timeouts. Earlier failures and follow-up verification records are retained."
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方状态接口与公告",
+        "url": "https://status.robertsspaceindustries.com/",
+        "scope": "独立实时状态来源；源构建日期与实际核验时间分别显示。"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI official service status and announcements",
+        "url": "https://status.robertsspaceindustries.com/",
+        "scope": "Live status source; the upstream build date and actual check time are shown separately."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "title": "升级画布、四类方案与自定义操作修复",
+    "title_en": "Upgrade canvas, four planning strategies, and custom upgrade fixes",
+    "changes": [
+      "升级规划展示累计成本最低、额外支出最低、近期 WB／CCU、库存优先四类方案。画布支持拖动和滚轮缩放，同价替换重新核对共享库存、累计成本、新增支出与节省。",
+      "接入已核对的完整公开升级报价，普通 CCU 与 WB 分开标识，近期在售证据按原核验时间保留有效期。库存和自定义 WB 不受历史日期限制。",
+      "修复飞船清空、起点目标双向价格筛选和自定义列表按钮换行，保留既有库存与人工记录。补齐劫掠者中文检索、词条与规划跳转。"
+    ],
+    "changes_en": [
+      "The planner shows four strategies: lowest total cost, lowest additional payment, recent WB/CCU offers, and inventory first. Pan and zoom the canvas, and replace same-price ships with shared inventory and costs recalculated.",
+      "Added the verified public upgrade catalog, with standard CCU and Warbond quotes identified separately. Recent-sale evidence retains its original verification time and validity. Owned inventory and custom Warbond upgrades are not limited by historical date filters.",
+      "Fixed clearing ship selections, filtering starting and target prices in both directions, and custom-list button wrapping. Existing inventory and manual entries are retained. Added Marauder Chinese search, entry links, and planner navigation."
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "title": "德雷克 Marauder、海妖补货与 Alpha 5.0 PTU 更新",
+    "title_en": "Drake Marauder, Kraken waves, and Alpha 5.0 PTU updates",
+    "changes": [
+      "新增德雷克单人中型战斗机 Marauder 的官方说明与 LIVE 核验，撤下旧的「待公布」提示。官方参数列出 7 个可更换的 S3 武器挂点。",
+      "补入海妖与海妖私掠者的限量整船六波补货：北京时间 11 月 18 日 00:00、04:00、08:00、12:00、16:00、20:00，每款每账号限一艘。排期不保证结账库存，不代表 WB CCU 在售。",
+      "版本路线图同步德雷克展日和其他已公布的限量舰船排期；旧活动与报价历史保留。",
+      "新增 Alpha 5.0 PTU Wave 1 构建 13215521 的中英更新摘要，覆盖 Nyx I 任务、公会地点、Genesis 与稳定性；明确候选修复和暂时停用合同，旧 PTU 构建保留。"
+    ],
+    "changes_en": [
+      "Added official details and LIVE verification for the Drake Marauder single-pilot medium fighter, replacing the outdated announced-only notice. The official page lists seven interchangeable S3 weapon hardpoints.",
+      "Added six limited whole-ship waves for the Kraken and Kraken Privateer: November 17 at 16:00 and 20:00 UTC, then November 18 at 00:00, 04:00, 08:00, and 12:00 UTC. Each is limited to one per account. Scheduled waves do not guarantee checkout stock or a Warbond CCU offer.",
+      "Updated the release roadmap with the Drake showcase and other announced limited-ship waves, retaining previous event and price records.",
+      "Added bilingual notes for Alpha 5.0 PTU Wave 1 build 13215521, covering Nyx I missions, guild locations, Genesis, and stability. Potential fixes and the temporarily disabled contract are qualified, and previous PTU builds are retained."
+    ],
+    "sources": [
+      {
+        "name": "RSI · Marauder 官方专题与 LIVE 反馈",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21345-Drake-Marauder",
+        "scope": "11 月 18 日北京时间核对官方专题正文与 4.10.3 LIVE 反馈帖。"
+      },
+      {
+        "name": "RSI · IAE 2956 FAQ",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/iae-2956-faq-choose-your-adventure/575984",
+        "scope": "核对限量整船、每账号限制与六波 UTC 排期，再换算北京时间。"
+      },
+      {
+        "name": "RSI Spectrum · Alpha 5.0 PTU 13215521",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1-1/9240527",
+        "scope": "读取官方完整正文，核对 5.0.0-PTU.13215521、Wave 1 与发布日期。"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI · Marauder official feature and LIVE feedback",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21345-Drake-Marauder",
+        "scope": "Verified the official feature body and 4.10.3 LIVE feedback thread on November 18 Beijing time."
+      },
+      {
+        "name": "RSI · IAE 2956 FAQ",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/iae-2956-faq-choose-your-adventure/575984",
+        "scope": "Verified limited whole-ship offers, per-account limits, and all six UTC waves before converting to Beijing time."
+      },
+      {
+        "name": "RSI Spectrum · Alpha 5.0 PTU 13215521",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1-1/9240527",
+        "scope": "Read the full official body and verified 5.0.0-PTU.13215521, Wave 1, and publication time."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "title": "更新舰船标价与 WB／CCU 报价",
+    "title_en": "Updated ship list prices and Warbond / CCU quotes",
+    "changes": [
+      "同步 256 个船型的目录标价和购买状态。银河为 $400，解放者为 $600，M50 为 $100，本轮三款均开放购买。",
+      "舰船卡片、详情与升级规划使用同批目录标价。勘探者仍为 $155。",
+      "补入 18 个起点的实查升级报价。4 个目标档合计新增 63 条 WB 参考，另收录 741 条普通 CCU 报价。具体结账条件以实际页面为准。"
+    ],
+    "changes_en": [
+      "Updated list prices and pledge availability for 256 ship models. The Galaxy was listed at $400, the Liberator at $600, and the M50 at $100. All three were offered in this snapshot.",
+      "Ship listings, details, and the upgrade planner share the same price snapshot. The Prospector remains at $155.",
+      "Verified upgrade quotes from 18 starting ships. Added 63 Warbond references across four target ships and 741 standard CCU quotes. Check checkout for current availability and eligibility."
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "title": "IAE 2956 展程、Alpha 5.0 PTU 与资料巡检",
+    "title_en": "IAE 2956 schedule, Alpha 5.0 PTU, and reference fixes",
+    "changes": [
+      "补齐十字军工业与坦布里展日、后续展商轮换和 Best in Show 名单。入选载具的试玩时段按官方 48 小时规则计算。各舰船的购买时间与报价继续按商品核验。",
+      "新增 Alpha 5.0 PTU 构建 13201184，标为 Wave 1 测试。记录 4.10.3-LIVE.13165946 在北京时间 11 月 17 日 01:15 的部署。",
+      "恢复购买来源直达链接，补齐借船表中的准确型号链接。玩家报价与官方销售状态分别显示。",
+      "攻略按作者标注的版本显示适用性提示。追击碎刃任务保留一条对应物品待核的蓝图标识。",
+      "待核实新 PTU 的具体玩法改动与测试结束时间，以及 Marauder 和 Gatac Hyūn 的可飞状态、报价和销售窗口。"
+    ],
+    "changes_en": [
+      "Added the Crusader Industries and Tumbril showcase, the remaining exhibitor rotations, and the Best in Show lineup. Selected vehicles follow the official 48-hour test-drive window. Individual sale dates and prices are verified per offer.",
+      "Added Alpha 5.0 PTU build 13201184 as a Wave 1 test and recorded the deployment of 4.10.3-LIVE.13165946 on November 16 at 17:15 UTC.",
+      "Restored direct purchase evidence links and linked the loaner matrix to the exact ship variants. Player reports and official sale status are shown separately.",
+      "Guides now show how the author's version relates to the current LIVE release. The Shattered Blade mission lists a blueprint ID whose item is still unconfirmed.",
+      "Still to verify are the new PTU gameplay changes and test end time, along with flight readiness, prices, and offer windows for the Marauder and Gatac Hyūn."
+    ],
+    "sources": [
+      {
+        "name": "RSI Support · IAE 2956 展会指南与排期",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360056530134-Welcome-to-the-Intergalactic-Aerospace-Expo-2956",
+        "scope": "11 月 17 日核对轮换时间、官方排期图及 48 小时载具试玩规则。"
+      },
+      {
+        "name": "CIG · IAE 2956 新闻稿",
+        "url": "https://www.gamespress.com/pt/PLAY-STAR-CITIZEN-FOR-FREE-DURING-INTERGALACTIC-AEROSPACE-EXPO-2956-FE",
+        "scope": "11 月 17 日核对 Best in Show 舰船名单、新船公布安排。"
+      },
+      {
+        "name": "RSI · 开发者追踪",
+        "url": "https://robertsspaceindustries.com/en/community/devtracker/",
+        "scope": "11 月 17 日核对 5.0.0-PTU.13201184 构建和测试批次。"
+      },
+      {
+        "name": "RSI 状态页 · 4.10.3 正式服部署",
+        "url": "https://status.robertsspaceindustries.com/issues/2026-11-12_live-deployment/",
+        "scope": "11 月 17 日核对正式服部署时间与构建。"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI Support · IAE 2956 visitor guide and schedule",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360056530134-Welcome-to-the-Intergalactic-Aerospace-Expo-2956",
+        "scope": "Verified on November 17 Beijing time for rotation times, the official schedule graphic, and the 48-hour test-drive rule."
+      },
+      {
+        "name": "CIG · IAE 2956 press release",
+        "url": "https://www.gamespress.com/pt/PLAY-STAR-CITIZEN-FOR-FREE-DURING-INTERGALACTIC-AEROSPACE-EXPO-2956-FE",
+        "scope": "Verified on November 17 Beijing time for the Best in Show lineup and new-ship showcase announcements."
+      },
+      {
+        "name": "RSI · Dev Tracker",
+        "url": "https://robertsspaceindustries.com/en/community/devtracker/",
+        "scope": "Verified on November 17 Beijing time for build 5.0.0-PTU.13201184 and its testing wave."
+      },
+      {
+        "name": "RSI Status · 4.10.3 LIVE deployment",
+        "url": "https://status.robertsspaceindustries.com/issues/2026-11-12_live-deployment/",
+        "scope": "Verified on November 17 Beijing time for the live deployment time and build."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "title": "IAE 2956 · 铁砧航天展日",
+    "title_en": "IAE 2956: Anvil Aerospace showcase",
+    "changes": [
+      "铁砧航天展区于北京时间 11 月 16 日 00:00 开启，解放者是本轮展出的舰船之一。按官方排期，本轮入选载具可试玩 48 小时。商城报价与销售窗口另行核实。",
+      "4.10.3 版本路线图已补上铁砧展日和解放者专题入口。"
+    ],
+    "changes_en": [
+      "The Anvil Aerospace showcase opened November 15 at 16:00 UTC and features the Liberator. Selected vehicles are available to try for 48 hours under the official schedule. Store prices and offer windows are tracked separately.",
+      "Added the Anvil showcase and Liberator article to the 4.10.3 roadmap."
+    ],
+    "sources": [
+      {
+        "name": "RSI · IAE 2956 铁砧航天展出",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21410-IAE-2956-Anvil-Aerospace",
+        "scope": "11 月 16 日检查时已列于 RSI 官方新闻索引。"
+      },
+      {
+        "name": "RSI · 解放者舰船专题",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21348-Anvil-Liberator",
+        "scope": "11 月 16 日核对官方舰船专题。"
+      },
+      {
+        "name": "RSI · IAE 2956 免费试玩与展商排期",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21386-Intergalactic-Aerospace-Expo-2956-Free-Fly-And-Manufacturer-Schedule",
+        "scope": "展商轮换时段及当轮展船开放时间。"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI · IAE 2956 Anvil Aerospace Showcase",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21410-IAE-2956-Anvil-Aerospace",
+        "scope": "Listed in the official RSI news index when checked on November 16 Beijing time."
+      },
+      {
+        "name": "RSI · Anvil Liberator",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21348-Anvil-Liberator",
+        "scope": "Official Liberator article, checked November 16 Beijing time."
+      },
+      {
+        "name": "RSI · IAE 2956 Free Fly and Manufacturer Schedule",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21386-Intergalactic-Aerospace-Expo-2956-Free-Fly-And-Manufacturer-Schedule",
+        "scope": "Manufacturer rotations and exhibit availability."
+      }
+    ],
+    "pending": [
+      "商城整船报价、WB 和 CCU 价格及各自购买截止仍待核实。"
+    ],
+    "pending_en": [
+      "Standalone pledge offers, Warbond and CCU prices, and their purchase deadlines are pending verification."
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "title": "官方新闻日期按北京时间显示",
+    "title_en": "Official news dates follow Beijing time",
+    "changes": [
+      "首页和官方新闻归档按北京时间区分今天和昨天。源站只提供发布日期时按该日期显示，没有可核实的日期时留空。"
+    ],
+    "changes_en": [
+      "The home page and official news archive use Beijing calendar days for “today” and “yesterday.” Date-only sources keep their published date. Unverified dates stay blank."
+    ],
+    "sources": [
+      {
+        "name": "RSI Comm-Link",
+        "url": "https://robertsspaceindustries.com/en/comm-link",
+        "scope": "官方新闻出处。"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI Comm-Link",
+        "url": "https://robertsspaceindustries.com/en/comm-link",
+        "scope": "Official news source."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "title": "星河灯塔更新 Kitsune 的 IAE 快讯",
+    "title_en": "Creator Directory: Kitsune’s IAE news roundup",
+    "changes": [
+      "新增 Kitsune 泛星际报 11 月 14 日 23:38 发布的星际公民快讯，涉及 IAE 免费试玩、银河与解放者可飞和《42 中队》试玩纪录片。"
+    ],
+    "changes_en": [
+      "Added Kitsune’s November 14 Star Citizen roundup covering the IAE Free Fly, the Galaxy and Liberator going flight ready, and the Squadron 42 playtest documentary."
+    ],
+    "sources": [
+      {
+        "name": "Kitsune 泛星际报 · Bilibili 视频详情",
+        "url": "https://www.bilibili.com/video/BV1n5sV6qED6/",
+        "scope": "2026-11-15 核对 BV、上传者 UID、实际发布时间和原封面。"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "Kitsune on Bilibili",
+        "url": "https://www.bilibili.com/video/BV1n5sV6qED6/",
+        "scope": "Video ID, uploader UID, publication time, and original thumbnail verified on November 15, Beijing time."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "title": "4.10.3 游戏内舰船报价与新闻阅读",
+    "title_en": "4.10.3 in-game ship prices and news links",
+    "changes": [
+      "按 4.10.3 LIVE 补入铁甲、铁甲突袭版等八款新增游戏内在售舰船的商店和 aUEC 报价，并补入 M50 的洛维尔 New Deal 和 18 区 Astro Armada 报价。",
+      "舰船卡片区分游戏内购买和 RSI 官网销售快照。详情保留 UEX 社区报价的核验日期，历史 PTU 记录单列。",
+      "官方新闻有可读正文时提供站内阅读。视频、交互稿和正文缺失的条目直达对应的 RSI 页面。无可用封面时显示紧凑文字卡片。"
+    ],
+    "changes_en": [
+      "Added in-game dealers and aUEC prices for all eight ships named in the 4.10.3 LIVE patch notes, including the Ironclad and Ironclad Assault. Also added M50 prices at New Deal in Lorville and Astro Armada in Area18.",
+      "Ship cards distinguish in-game purchases from RSI store snapshots. Detail pages show when the UEX community prices were checked and list PTU observations separately.",
+      "News with readable text can be opened on DSA. Videos, interactive posts, and posts without readable text link directly to RSI. Posts without usable cover images use compact text cards."
+    ],
+    "sources": [
+      {
+        "name": "RSI · 4.10.3 LIVE.13165946 官方补丁",
+        "url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+        "scope": "补丁新增八款游戏内售卖及地区。"
+      },
+      {
+        "name": "UEX · 4.10.3 游戏内商店",
+        "url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/198/",
+        "scope": "这是高亮编号 198 的 UEX 目录入口。北京时间 11 月 15 日的各舰型、终端和 aUEC 社区报价见对应舰船详情的来源。"
+      },
+      {
+        "name": "UEX · M50 游戏内商店",
+        "url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/186/",
+        "scope": "两个购买点。"
+      },
+      {
+        "name": "RSI Comm-Link",
+        "url": "https://robertsspaceindustries.com/en/comm-link",
+        "scope": "核对官方新闻直达链接。"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI · 4.10.3 LIVE.13165946 patch",
+        "url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+        "scope": "New ships available for aUEC."
+      },
+      {
+        "name": "UEX · 4.10.3 in-game dealers",
+        "url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/198/",
+        "scope": "This UEX directory link highlights vehicle ID 198. For prices and dealers reviewed on November 15 (Beijing time), see the evidence links on each ship page."
+      },
+      {
+        "name": "UEX · M50 dealers",
+        "url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle_highlighted/186/",
+        "scope": "Two in-game purchase locations."
+      },
+      {
+        "name": "RSI Comm-Link",
+        "url": "https://robertsspaceindustries.com/en/comm-link",
+        "scope": "Original news articles."
+      }
+    ],
+    "pending": [
+      "展日后的 M50 官网现金在售状态待核实。UEX 页面标注 4.10.3，未提供精确到构建的报价记录时间。"
+    ],
+    "pending_en": [
+      "Current RSI cash availability for the M50 remains unverified. UEX labels the data as 4.10.3 and does not provide exact-build timestamps for individual prices."
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "title": "英文界面与官方新闻索引",
+    "title_en": "English interface and official news index",
+    "changes": [
+      "补齐首页、舰船与装备目录、任务、版本路线图、CCU 库存与报价、社区新闻、创作者和鸣谢中的主要英文界面文案。",
+      "首页与归档共用 RSI 官方新闻索引和缓存。保留最近一次有效响应，显示更新状态。只有核实发布日期时才显示发布时间。",
+      "根据 v1.1 运营计划加入版本更新执行模板，适用于预告、测试开放、正式上线、热修复与回退。"
+    ],
+    "changes_en": [
+      "Improved English interface text on the home page, ship and equipment catalogs, mission pages, roadmap, CCU inventory and quotes, news, and creator pages.",
+      "The home page and archive share the official RSI news index and cache. Both report when a refresh fails and show a publication date when verified.",
+      "Added a maintenance template for announcements, test releases, live releases, hotfixes, and rollbacks."
+    ],
+    "sources": [
+      {
+        "name": "RSI Comm-Link",
+        "url": "https://robertsspaceindustries.com/en/comm-link",
+        "scope": "官方新闻条目和来源日期。"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI Comm-Link",
+        "url": "https://robertsspaceindustries.com/en/comm-link",
+        "scope": "Official article identity and publication dates."
+      }
+    ],
+    "pending": [
+      "没有可核实的发布日期时保留空值。资料库深层条目和仅有原文的社区素材仍需逐项核对。"
+    ],
+    "pending_en": [
+      "Some posts have no verified publication date. Some detailed catalog entries and source-language community material still need individual review."
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "title": "IAE 2956 · 起源跃动展日与 Twitch 掉宝",
+    "title_en": "IAE 2956: Origin Jumpworks showcase and Twitch Drops",
+    "changes": [
+      "起源跃动展区于北京时间 11 月 15 日 00:00 开启，本轮展船按官方排期开放 48 小时。商城的销售窗口与价格另行核实。",
+      "关联 RSI 和 Twitch 账号后，可观看已启用掉宝的星际公民直播。累计看满 2 小时解锁 Venture 黑灰内衬服，4 小时解锁 Venture 黑色护甲套装，6 小时解锁橙色 MacFlex 背包。",
+      "补齐 4.10.3 LIVE「追击碎刃」的 QV 物流站目标、初级承包人声望门槛 800 与结算 +150 阵营声望，并核对斯卡诺夫「掠袭者迷彩」步枪蓝图的任务来源。"
+    ],
+    "changes_en": [
+      "The Origin Jumpworks showcase opened November 14 at 16:00 UTC. Its ships are on exhibit for 48 hours. Store offer windows and prices are tracked separately.",
+      "Link your RSI and Twitch accounts, then watch a Drops-enabled Star Citizen stream. At 2 hours you unlock the black and gray Venture undersuit, at 4 hours the black Venture armor set, and at 6 hours the orange MacFlex backpack.",
+      "Added the QV Logistics Station objective, the Junior Contractor requirement (800 reputation), and the +150 faction reputation reward for Target Shattered Blade in 4.10.3 LIVE. Verified the mission link for the Skarnov Raider Camo rifle blueprint."
+    ],
+    "sources": [
+      {
+        "name": "RSI · IAE 2956 起源跃动展区",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21411-IAE-2956-Origin-Jumpworks",
+        "scope": "展商换日，按官方排期核对。"
+      },
+      {
+        "name": "RSI · IAE 2956 Twitch 掉宝",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21434-Twitch-Drops-IAE-2956",
+        "scope": "活动参与规则，奖励名称按 CIG 新闻稿核对。"
+      },
+      {
+        "name": "CIG · IAE 2956 新闻稿",
+        "url": "https://www.gamespress.com/pt/PLAY-STAR-CITIZEN-FOR-FREE-DURING-INTERGALACTIC-AEROSPACE-EXPO-2956-FE",
+        "scope": "核对 2、4、6 小时奖励及物品名称。"
+      },
+      {
+        "name": "Star Citizen Wiki API · 追击碎刃",
+        "url": "https://api.star-citizen.wiki/api/missions/4c391efe-5591-404b-8da9-45a32c6e483a?version=4.10.3-LIVE.13165946",
+        "scope": "11 月 14 日 13:30（北京时间）采集，11 月 15 日按任务和蓝图 UUID 核对。"
+      }
+    ],
+    "sources_en": [
+      {
+        "name": "RSI · IAE 2956 Origin Jumpworks",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21411-IAE-2956-Origin-Jumpworks",
+        "scope": "Showcase opening confirmed against the official schedule."
+      },
+      {
+        "name": "RSI · Twitch Drops: IAE 2956",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21434-Twitch-Drops-IAE-2956",
+        "scope": "Participation rules. Reward names follow the CIG press release."
+      },
+      {
+        "name": "CIG · IAE 2956 press release",
+        "url": "https://www.gamespress.com/pt/PLAY-STAR-CITIZEN-FOR-FREE-DURING-INTERGALACTIC-AEROSPACE-EXPO-2956-FE",
+        "scope": "Confirms the 2-, 4-, and 6-hour reward tiers and exact item names."
+      },
+      {
+        "name": "Star Citizen Wiki API · Target Shattered Blade",
+        "url": "https://api.star-citizen.wiki/api/missions/4c391efe-5591-404b-8da9-45a32c6e483a?version=4.10.3-LIVE.13165946",
+        "scope": "Collected November 14 at 05:30 UTC. Mission and blueprint UUIDs verified November 15 Beijing time."
+      }
+    ],
+    "pending": [
+      "起源展日的整船、WB 和准确起止型号的 CCU 报价仍待官方核对。掉宝活动的精确截止时刻待核实。",
+      "「追击碎刃」奖励池中另有一个蓝图 UUID，具体物品待核。"
+    ],
+    "pending_en": [
+      "Origin standalone ship, Warbond, and exact-model CCU prices still need official confirmation. The exact end time for Twitch Drops is pending verification.",
+      "One other blueprint UUID in the Target Shattered Blade reward pools still needs an item match."
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "title": "联合升级方案、同价位换型与单船费用",
+    "title_en": "Fleet upgrade plans, same-price substitutions, and per-ship costs",
+    "changes_en": [
+      "Compare the plans with the lowest new spending and the lowest total cost first. Switch between routes that have the same costs within a plan.",
+      "Replace an intermediate ship with one at the same catalog price. The planner matches the upgrades on either side to the exact models, then recalculates shared inventory and costs for the whole plan.",
+      "Each target ship shows its total cost, new spending, and savings. The planner can exclude upgrades, separates starting ships from targets, and shows saved WB and standard CCU entries above the entry form."
+    ],
+    "sources_en": [
+      {
+        "url": "https://scdsa.wiki/ccu",
+        "name": "DSA Fleet Upgrade Planner",
+        "scope": "Costs use recorded historical quotes, catalog price differences, and the user's current inventory."
+      }
+    ],
+    "changes": [
+      "优先展示新增支出最低和累计成本最低。相同费用的路线可在同一方案内切换。",
+      "中间船型可以按相同目录价替换。两侧升级按准确型号匹配，整套方案重新核对共享库存与费用。",
+      "每艘目标旁显示累计、新增和节省。新增排除功能，起点与目标分区，已添加的 WB 与普通 CCU 归在表单上方。"
+    ],
+    "sources": [
+      {
+        "name": "DSA 舰队升级规划",
+        "url": "https://scdsa.wiki/ccu",
+        "scope": "费用按现有历史报价、目录差额和用户当前库存计算。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "title": "多起点、多目标联合叠船与库存分配",
+    "title_en": "Fleet-wide upgrade chains and inventory allocation",
+    "changes_en": [
+      "For each target, the planner looks for a chain combining owned upgrades, historical Warbond quotes, and standard CCUs. Standard CCUs used to bridge gaps are estimated from catalog price differences.",
+      "All targets in a plan share the starting ships and upgrade inventory. Results and HTML snapshots show the target assigned to each item and the available, used, remaining, and reserved quantities.",
+      "Verified a joint plan from ATLS and Skylark to Glaive and M80. The recorded historical quotes produced a multi-step chain for each target."
+    ],
+    "pending_en": [
+      "The return, available quantities, and eligibility for historical offers remain unverified."
+    ],
+    "sources_en": [
+      {
+        "url": "https://scdsa.wiki/ccu",
+        "name": "DSA ship catalog and upgrade price history",
+        "scope": "Compares historical Warbond, standard CCU, and catalog price differences for exact models and selected sale dates."
+      }
+    ],
+    "changes": [
+      "联合规划会为每个目标查找由已拥有升级包、历史 WB 和普通 CCU 组成的链路。普通衔接采用目录差额估算。",
+      "同一方案内所有目标共享起点船和升级包库存。结果和 HTML 快照列出分配给哪艘目标，以及可用、已用、剩余可用和预留数量。",
+      "按 ATLS 与云雀升级长刀和 M80 的案例验收，使用站内历史记录时可同时生成两条叠船链路。"
+    ],
+    "sources": [
+      {
+        "name": "DSA 舰船目录与历年升级报价",
+        "url": "https://scdsa.wiki/ccu",
+        "scope": "按准确型号与选定发售日期比较历史 WB、普通 CCU 和目录差额。"
+      }
+    ],
+    "pending": [
+      "历史报价的返场、实际可购数量与购买资格待核实。"
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "title": "普通 CCU 差额规划与活动更新",
+    "title_en": "Standard CCU estimates and event updates",
+    "changes_en": [
+      "If inventory and historical offers cannot connect a route, the planner estimates standard CCUs from catalog price differences. RSI determines purchase windows and eligibility.",
+      "Added the $5 historical Warbond upgrade from Scorpius Antares to Ares Ion at IAE 2955 and added planner gaps to the purchase-window review.",
+      "Creator Directory now checks for new uploads daily. Checks are more frequent around event milestones and live releases. Added rules for the IAE original video contest."
+    ],
+    "pending_en": [
+      "Purchase windows for four priority standard CCU paths still need evidence."
+    ],
+    "sources_en": [
+      {
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/115010056848-Ship-Upgrades-CCUs",
+        "name": "RSI Ship Upgrades (CCUs)",
+        "scope": "Standard CCUs, exact starting and target models, and purchase conditions."
+      },
+      {
+        "url": "https://testsquadron.com/threads/iae-2955-wb-ccu-watch.21888/",
+        "name": "TEST Squadron · IAE 2955 historical offers",
+        "scope": "Scorpius Antares to Ares Ion Warbond upgrade from December 1, 2025, reviewed November 14, 2026."
+      },
+      {
+        "url": "https://robertsspaceindustries.com/en/IAE-2956-All-In-A-Days-Work-Video-Contest",
+        "name": "RSI IAE original video contest",
+        "scope": "Entry rules and the submission deadline of November 28 at 04:00 Beijing time."
+      }
+    ],
+    "changes": [
+      "没有可接通的库存和历史路线时，按目录差额给出普通 CCU 参考方案。实际购买窗口和资格仍以 RSI 为准。",
+      "补录 IAE 2955 的 Scorpius Antares → Ares Ion 历史 WB $5，并将路线缺口纳入销售窗口核验。",
+      "星河灯塔改为每天核验最新投稿。活动和版本实装节点加密核验，同时补充 IAE 原创视频赛规则。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 舰船升级规则",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/115010056848-Ship-Upgrades-CCUs",
+        "scope": "普通 CCU、准确起止型号及购买条件。"
+      },
+      {
+        "name": "TEST Squadron · IAE 2955 历史观察",
+        "url": "https://testsquadron.com/threads/iae-2955-wb-ccu-watch.21888/",
+        "scope": "2025-12-01 Scorpius Antares → Ares Ion 历史 WB，2026-11-14 复核。"
+      },
+      {
+        "name": "RSI IAE 原创视频赛",
+        "url": "https://robertsspaceindustries.com/en/IAE-2956-All-In-A-Days-Work-Video-Contest",
+        "scope": "投稿规则及截至北京时间 11 月 28 日 04:00 的投稿窗口。"
+      }
+    ],
+    "pending": [
+      "四个优先方向的普通 CCU 可购窗口待补证。"
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "title": "同步 4.10.3 舰船与装备，新增 5.0 PTU 日志",
+    "title_en": "4.10.3 ships and equipment, plus 5.0 PTU notes",
+    "changes_en": [
+      "Marked Galaxy and Liberator as flyable on LIVE and updated their basic specifications and loaner status. Updated both models in the Scale Sandbox and added Skylark and M80.",
+      "Added three Skarnov rifle variants and the Raider Camo blueprint with links to InterSec unlock contracts. Added English and Chinese summaries for the new Alpha 5.0 PTU build and kept the first build in the archive.",
+      "CCU plans now identify the lowest new spending, lowest total cost, and same-cost alternatives. Estimates and missing prices carry separate labels."
+    ],
+    "pending_en": [
+      "LIVE availability for Marauder and Hyūn and official prices for the new ships still need verification.",
+      "Exact unlock contracts, recipes, variant UUIDs, and original images for the remaining InterSec blueprints are still being verified. Missing Sandbox models are tracked separately."
+    ],
+    "sources_en": [
+      {
+        "url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+        "name": "RSI Alpha 4.10.3 LIVE patch notes",
+        "scope": "Verified the LIVE build, ships, and InterSec rewards on November 14 Beijing time."
+      },
+      {
+        "url": "https://api.star-citizen.wiki/vehicles/rsi-galaxy",
+        "name": "Star Citizen Wiki · Galaxy",
+        "scope": "Standard hull technical data from 4.10.3 LIVE."
+      },
+      {
+        "url": "https://api.star-citizen.wiki/vehicles/anvl-liberator",
+        "name": "Star Citizen Wiki · Liberator",
+        "scope": "Technical data from 4.10.3 LIVE."
+      },
+      {
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix",
+        "name": "RSI Loaner Ship Matrix",
+        "scope": "Galaxy and Liberator no longer list their previous loaners as of 4.10.3."
+      },
+      {
+        "url": "https://api.star-citizen.wiki/api/items/84f56d17-9a02-4c3b-98b9-ac4d3b082078?version=4.10.3-LIVE.13165946",
+        "name": "Star Citizen Wiki API · Skarnov rifle",
+        "scope": "Equipment data checked against the specified build and UUID."
+      },
+      {
+        "url": "https://api.star-citizen.wiki/blueprints/skarnov-raider-camo-rifle",
+        "name": "Star Citizen Wiki · Raider Camo blueprint",
+        "scope": "Specified LIVE build, blueprint UUID, materials, and unlock contract summary."
+      },
+      {
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes/9230254",
+        "name": "RSI Spectrum · 5.0 PTU Wave 1",
+        "scope": "Public test build 13189690 and its English and Chinese summaries."
+      }
+    ],
+    "changes": [
+      "银河和解放者改为正式服可飞，更新基本参数和借用船状态。尺寸沙盒换新模型，并补入云雀与 M80。",
+      "补入三款斯卡诺夫步枪及掠袭者迷彩配方，关联 InterSec 解锁任务。收录 Alpha 5.0 PTU 新构建中英日志，保留首轮归档。",
+      "CCU 方案分别标明最低新增支出、最低累计总成本和同价替代，估算和缺失金额单独提示。"
+    ],
+    "sources": [
+      {
+        "name": "RSI Alpha 4.10.3 正式补丁",
+        "url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+        "scope": "北京时间 11 月 14 日核对正式构建、舰船与 InterSec 奖励。"
+      },
+      {
+        "name": "Star Citizen Wiki · 银河",
+        "url": "https://api.star-citizen.wiki/vehicles/rsi-galaxy",
+        "scope": "4.10.3 LIVE 标准船体技术数据。"
+      },
+      {
+        "name": "Star Citizen Wiki · 解放者",
+        "url": "https://api.star-citizen.wiki/vehicles/anvl-liberator",
+        "scope": "4.10.3 LIVE 技术数据。"
+      },
+      {
+        "name": "RSI 借用船表",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360003093114-Loaner-Ship-Matrix",
+        "scope": "4.10.3 版移除银河和解放者的旧借用关系。"
+      },
+      {
+        "name": "Star Citizen Wiki API · 斯卡诺夫步枪",
+        "url": "https://api.star-citizen.wiki/api/items/84f56d17-9a02-4c3b-98b9-ac4d3b082078?version=4.10.3-LIVE.13165946",
+        "scope": "按固定构建与 UUID 核对装备技术数据。"
+      },
+      {
+        "name": "Star Citizen Wiki · 掠袭者迷彩配方",
+        "url": "https://api.star-citizen.wiki/blueprints/skarnov-raider-camo-rifle",
+        "scope": "固定 LIVE 构建、配方 UUID、材料用量及解锁任务摘要。"
+      },
+      {
+        "name": "RSI Spectrum · 5.0 PTU Wave 1",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes/9230254",
+        "scope": "公开测试构建 13189690 与中英摘要。"
+      }
+    ],
+    "pending": [
+      "Marauder、Hyūn 的正式服可用状态和新舰船官方售价待核。",
+      "其余 InterSec 蓝图的精确任务、配方、变体 UUID 和原图继续补充；缺失的沙盒模型另列。"
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "title": "IAE 2956 开幕与 RSI 首日展出",
+    "title_en": "IAE 2956 opening and RSI's first-day showcase",
+    "changes_en": [
+      "The release roadmap now lists the opening at midnight on November 14 Beijing time, the Free Fly, the Aurora Mk II, and the exhibition rotation.",
+      "Added official links for the Galaxy's first-day RSI showcase, the Skylark introduction, and the IAE new-ship Q&A."
+    ],
+    "pending_en": [
+      "RSI confirmation is still needed for the exact first-day WB and CCU model pairs, pre-tax upgrade prices, and closing times.",
+      "The Wiki API lists 4.10.3-LIVE.13165946. The collection job had yet to obtain usable differences from 4.10.2-LIVE.12881860."
+    ],
+    "sources_en": [
+      {
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21386-Intergalactic-Aerospace-Expo-2956-Free-Fly-And-Manufacturer-Schedule",
+        "name": "RSI IAE 2956 Free Fly and manufacturer schedule",
+        "scope": "Opening date and manufacturer schedule checked on November 14 Beijing time."
+      },
+      {
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360056530134-Welcome-to-the-Intergalactic-Aerospace-Expo-2956",
+        "name": "RSI Support IAE guide",
+        "scope": "Opening time, how to attend, Free Fly, Aurora Mk II, and exhibition rotation."
+      },
+      {
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21412-IAE-2956-RSI",
+        "name": "RSI first-day showcase",
+        "scope": "RSI's first-day exhibit and the Galaxy."
+      },
+      {
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21347-RSI-Skylark",
+        "name": "RSI Skylark ship introduction",
+        "scope": "Public introduction to the new ship."
+      },
+      {
+        "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21448-Q-A-IAE-2956-New-Ships",
+        "name": "RSI IAE 2956 new-ship Q&A",
+        "scope": "Official manufacturer Q&A."
+      }
+    ],
+    "changes": [
+      "版本路线图补充北京时间 11 月 14 日 00:00 开幕、免费试玩与极光 Mk II，以及展馆轮换规则。",
+      "收录 RSI 首日银河展出、Skylark 舰船介绍和 IAE 新船问答的官方入口。"
+    ],
+    "sources": [
+      {
+        "name": "RSI IAE 2956 免费试玩与展商排期",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21386-Intergalactic-Aerospace-Expo-2956-Free-Fly-And-Manufacturer-Schedule",
+        "scope": "北京时间 11 月 14 日核对开幕日与展商排期。"
+      },
+      {
+        "name": "RSI Support 展会指南",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360056530134-Welcome-to-the-Intergalactic-Aerospace-Expo-2956",
+        "scope": "开幕时刻、参展路线、免费试玩、极光 Mk II 和展馆轮换。"
+      },
+      {
+        "name": "RSI 首日展台",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21412-IAE-2956-RSI",
+        "scope": "RSI 首日展出与银河。"
+      },
+      {
+        "name": "RSI Skylark 舰船介绍",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21347-RSI-Skylark",
+        "scope": "新船公开介绍。"
+      },
+      {
+        "name": "RSI IAE 2956 新船问答",
+        "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21448-Q-A-IAE-2956-New-Ships",
+        "scope": "厂商公开问答。"
+      }
+    ],
+    "pending": [
+      "首日 WB / CCU 的确切起止型号、税前升级费用和下架时刻待 RSI 核实。",
+      "Wiki API 已列出 4.10.3-LIVE.13165946，采集尚未取得与 4.10.2-LIVE.12881860 的有效差异。"
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "title": "修正指定库存和自定义升级规划",
+    "title_en": "Fixes for selected inventory and custom upgrades",
+    "changes_en": [
+      "When a route using selected inventory has gaps, see an estimate that preserves the selected upgrade cards and quantities. The gap notice distinguishes direct upgrades from bridging steps.",
+      "Warbond and standard CCUs now use one form. Manually entered Warbond upgrades are marked as owned and their paid amounts count toward total cost.",
+      "Aligned the starting-ship form and added a specific inventory sync link to the old RSI bookmark message."
+    ],
+    "changes": [
+      "指定库存出现缺口时，可查看保留所选升级包与数量的补齐估算。缺口提示区分直升和衔接。",
+      "合并 WB 和普通 CCU 录入。手动录入的 WB 标明已拥有，已付金额计入累计成本。",
+      "对齐起点表单，并为 RSI 旧书签提示补充明确的库存同步入口。"
+    ],
+    "sources": [],
+    "pending": []
+  },
+  {
+    "date": "2026-11-13",
+    "title": "收录 Alpha 4.10.3 正式补丁",
+    "title_en": "Alpha 4.10.3 LIVE patch notes",
+    "changes_en": [
+      "Updated the release roadmap to Alpha 4.10.3 LIVE, build 13165946. The summary covers Galaxy, Liberator, and InterSec contracts in Nyx.",
+      "Archived the earlier InterSec roadmap announcement. Its link remains available and directs readers to the official patch notes."
+    ],
+    "pending_en": [
+      "The Wiki API's LIVE catalog was still at 4.10.2. Build changes for ships, equipment, mission rewards, and blueprints still needed verification."
+    ],
+    "sources_en": [
+      {
+        "url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+        "name": "RSI Alpha 4.10.3 LIVE patch notes",
+        "scope": "Official notes and launcher build number checked on November 13 Beijing time."
+      }
+    ],
+    "changes": [
+      "版本路线图更新为 Alpha 4.10.3 LIVE，构建号 13165946。补丁摘要收录银河、解放者和 Nyx 的 InterSec 合同。",
+      "InterSec 原路线图公告移入存档，原链接可查看并跳转正式补丁。"
+    ],
+    "sources": [
+      {
+        "name": "RSI Alpha 4.10.3 正式补丁",
+        "url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+        "scope": "11 月 13 日北京时间核对官方补丁原文与启动器构建号。"
+      }
+    ],
+    "pending": [
+      "Wiki API 的 LIVE 目录仍停在 4.10.2。舰船、装备、任务奖励和蓝图的构建差异待核。"
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "title": "新增订阅礼物时间窗",
+    "title_en": "Subscription Gift Calendar",
+    "changes_en": [
+      "The Subscription Gift Calendar is available from the homepage and gameplay guides. View monthly gifts and estimate eligibility for two consecutive months in Beijing time."
+    ],
+    "sources_en": [
+      {
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions",
+        "name": "RSI November 2026 subscriber promotions",
+        "scope": "Gifts and the eligibility deadline for the month."
+      }
+    ],
+    "changes": [
+      "首页和玩法攻略可打开订阅礼物时间窗，查看每月礼物并按北京时间试算连续两期。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 2026 年 11 月订阅公告",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions",
+        "scope": "礼物与当月领取资格截止时间。"
+      }
+    ],
+    "pending": []
+  },
+  {
+    "date": "2026-11-13",
+    "title": "跟踪 IAE 2956 勘探者调价",
+    "title_en": "Tracking the IAE 2956 Prospector price change",
+    "changes_en": [
+      "The Prospector was still listed at $155. RSI announced an increase to $175 on MISC's exhibition day. The exact switch time remained unverified.",
+      "The ship entry and CCU page follow the official upgrade catalog. The dated notice is removed once the new price is confirmed.",
+      "Event and holiday information is checked every 12 hours under the schedule set in this update."
+    ],
+    "sources_en": [
+      {
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/iae-2956-faq-choose-your-adventure/575984",
+        "name": "RSI IAE 2956 FAQ",
+        "scope": "Prospector price change and the associated manufacturer day."
+      },
+      {
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21389-Countdown-To-IAE-2956",
+        "name": "RSI IAE 2956 manufacturer schedule",
+        "scope": "MISC exhibition schedule."
+      }
+    ],
+    "changes": [
+      "勘探者官网现价仍为 155 美元。RSI 已公告武藏展日调至 175 美元，具体切换时刻待核。",
+      "舰船档案和 CCU 页面跟随官方升级目录，确认新价格后撤下日期提示。",
+      "活动和节日的资料核验调整为每 12 小时一次。"
+    ],
+    "sources": [
+      {
+        "name": "RSI IAE 2956 活动 FAQ",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/iae-2956-faq-choose-your-adventure/575984",
+        "scope": "勘探者价格调整及关联展商日。"
+      },
+      {
+        "name": "RSI IAE 2956 展商排期",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21389-Countdown-To-IAE-2956",
+        "scope": "武藏厂商展程。"
+      }
+    ],
+    "pending": []
+  },
+  {
+    "date": "2026-11-12",
+    "title": "修复 RSI 库存识别与保存",
+    "title_en": "Fixed RSI inventory recognition and saving",
+    "changes_en": [
+      "A complete scan saves matched upgrades, ship hulls, and other assets. Entries that need review show separately and accept manual ship model, upgrade direction, and cost corrections.",
+      "Reopening the page restores inventory. Manual corrections persist when the same original record is synced again.",
+      "Added the Constellation Phoenix Emerald as a separate model. The historical quote date range does not limit Warbond or standard upgrades already owned."
+    ],
+    "sources_en": [
+      {
+        "url": "https://robertsspaceindustries.com/en/comm-link/spectrum-dispatch/19406-Whitleys-Guide-Constellation-Phoenix",
+        "name": "RSI Constellation Phoenix guide",
+        "scope": "Verified the Phoenix Emerald as its own variant and checked the model ID against the archived upgrade catalog."
+      }
+    ],
+    "changes": [
+      "完整扫描后保存已匹配的升级包、船体及其它资产。待核对条目单独列出，可补填船型、升级方向与金额。",
+      "重开页面可恢复库存，同一条原始记录重新同步时保留已填写的核对结果。",
+      "补充凤凰座翡翠版的独立型号。历史报价日期范围不限制已持有的 WB / CCU。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 凤凰座官方说明",
+        "url": "https://robertsspaceindustries.com/en/comm-link/spectrum-dispatch/19406-Whitleys-Guide-Constellation-Phoenix",
+        "scope": "核对凤凰座翡翠版的独立型号，结合既有升级目录档案确认型号编号。"
+      }
+    ],
+    "pending": []
+  },
+  {
+    "date": "2026-11-12",
+    "title": "全站页脚添加公安备案",
+    "title_en": "Public security registration in the site footer",
+    "changes_en": [
+      "The footer shows Beijing public security registration number 11010602203656 and its badge, with a link to the official lookup."
+    ],
+    "sources_en": [
+      {
+        "url": "https://beian.mps.gov.cn/#/query/webSearch?code=11010602203656",
+        "name": "Public security registration lookup",
+        "scope": "Registration number, link, and badge supplied by the site maintainer."
+      }
+    ],
+    "changes": [
+      "在页脚显示京公网安备11010602203656号和备案图标，并提供公安备案查询链接。"
+    ],
+    "sources": [
+      {
+        "name": "公安备案查询",
+        "url": "https://beian.mps.gov.cn/#/query/webSearch?code=11010602203656",
+        "scope": "站点维护者提供的备案号、链接和图标。"
+      }
+    ],
+    "pending": []
+  },
+  {
+    "date": "2026-11-12",
+    "title": "首页拆分飞船装配与 CCU / WB 规划入口",
+    "title_en": "Separate homepage links for Ship Loadouts and CCU / WB Planner",
+    "changes_en": [
+      "The Ship Loadouts card in Quick Access opens SPViewer in a new tab.",
+      "A separate CCU / WB Planner card opens DSA's upgrade tool. The two cards have distinct borders in both light and dark mode."
+    ],
+    "sources_en": [
+      {
+        "url": "https://www.spviewer.eu/performance",
+        "name": "SPViewer ship loadouts",
+        "scope": "The homepage link opens SPViewer's ship loadout tool."
+      }
+    ],
+    "changes": [
+      "常用入口新增独立的飞船装配卡，点击整张卡即可在新标签页打开 SPViewer。",
+      "CCU / WB 规划使用独立卡片进入站内升级工具，两项入口在浅色和深色模式中均用不同边框标识。"
+    ],
+    "sources": [
+      {
+        "name": "SPViewer 飞船装配",
+        "url": "https://www.spviewer.eu/performance",
+        "scope": "首页飞船装配入口。"
+      }
+    ],
+    "pending": []
+  },
+  {
+    "date": "2026-11-12",
+    "title": "首页更新记录、浅色封面与意见反馈",
+    "changes": [
+      "首页展示最近的内容新增和功能修复，常用入口集中提供飞船装配和 CCU / WB 规划。",
+      "调整首页浅色封面的遮罩，恢复背景图片细节。",
+      "关于我们提供在线反馈表和联系邮箱，欢迎提交建议、意见和遇到的问题。"
+    ],
+    "sources": [
+      {
+        "name": "SPViewer 飞船装配",
+        "url": "https://www.spviewer.eu/performance",
+        "scope": "首页飞船装配入口。"
+      },
+      {
+        "name": "腾讯文档在线反馈表",
+        "url": "https://docs.qq.com/sheet/DSFdzUG9HTURHVGtx?tab=BB08J2",
+        "scope": "站点维护者提供的意见与问题反馈入口。"
+      }
+    ],
+    "pending": []
+  },
+  {
+    "date": "2026-11-12",
+    "title": "Wiki API 首期与任务奖励排版",
+    "changes": [
+      "版本路线图接入 Wiki 构建核对和差异预览。实测仍为 4.10.2-LIVE.12881860。",
+      "首批补充 4 条任务详情。奖励卡片按各列内容高度排列，上下左右保持等距。",
+      "按 IAE 展前、展期和展后调整版本检查频率。上游出错时保留可用缓存。"
+    ],
+    "sources": [
+      {
+        "name": "Star Citizen Wiki API",
+        "url": "https://api.star-citizen.wiki/developers",
+        "scope": "版本目录、构建差异和指定版本的任务资料。"
+      },
+      {
+        "name": "RSI 官方开发动态",
+        "url": "https://robertsspaceindustries.com/en/community/devtracker",
+        "scope": "核对 IAE 2956 官方活动日期并确定采集窗口。"
+      }
+    ],
+    "pending": [
+      "新 LIVE 构建发布并可读后，核对实际的飞船、物品、任务和蓝图差异。",
+      "继续按日补齐待核的任务详情和奖励关系。"
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "title": "星河灯塔补充近期 B 站投稿",
+    "changes": [
+      "新增 10 条已核对投稿。各账号更新数量为 CIG云帝国游戏 3 条、Kitsune泛星际报 3 条、Anicat 4 条。",
+      "各账号最新发布按实际发布时间由新到旧展示，单个账号最多五条。原有最多播放列表沿用既有记录。"
+    ],
+    "sources": [
+      {
+        "name": "《42中队》| 走进CIG：社区实机试玩活动",
+        "url": "https://www.bilibili.com/video/BV1MeWU6mEey/",
+        "scope": "2026-11-12 核对 CIG云帝国游戏（UID 3707023877212604）的发布详情、实际上传时间与本地封面。"
+      },
+      {
+        "name": "《星际公民》舰船幕后：RSI银河",
+        "url": "https://www.bilibili.com/video/BV1FvWb6LE2f/",
+        "scope": "2026-11-12 核对 CIG云帝国游戏（UID 3707023877212604）的发布详情、实际上传时间与本地封面。"
+      },
+      {
+        "name": "《星际公民》IAE 2956 星际航天博览会定档！免费畅玩至11月27日（美国时间）",
+        "url": "https://www.bilibili.com/video/BV1Dd4L6PEUv/",
+        "scope": "2026-11-12 核对 CIG云帝国游戏（UID 3707023877212604）的发布详情、实际上传时间与本地封面。"
+      },
+      {
+        "name": "【星际公民快讯(11/7)】航展四新船亮相！IAE免费周倒计时 / 月度报告巴商开始动土 / 5.0新星球进入第一波测试 / SneakPeek与十月订阅等",
+        "url": "https://www.bilibili.com/video/BV1wk4J68Eqs/",
+        "scope": "2026-11-12 核对 Kitsune泛星际报（UID 3461580127734560）的发布详情、实际上传时间与本地封面。"
+      },
+      {
+        "name": "【星际公民快讯(10/31)】巴商或在IAE放出更多消息 / 礼物系统已更新 / 十月订阅者杂志 / Sneakpeek、星际公民近期测试新闻汇总",
+        "url": "https://www.bilibili.com/video/BV1qbxy6HETC/",
+        "scope": "2026-11-12 核对 Kitsune泛星际报（UID 3461580127734560）的发布详情、实际上传时间与本地封面。"
+      },
+      {
+        "name": "【星际公民快讯(10/25)】瓦拉节活动开启 / 4.10.3进入PTU，新武器与蓝图奖励 / 社区拾问技术专场重点汇总 / 外星小玩意Sneakpeek",
+        "url": "https://www.bilibili.com/video/BV1gQHG6kE1f/",
+        "scope": "2026-11-12 核对 Kitsune泛星际报（UID 3461580127734560）的发布详情、实际上传时间与本地封面。"
+      },
+      {
+        "name": "【星际公民寰宇周刊#350】航展活动将在14号开启 巴商飞船重启制作 5.0版本新星球开启第一波测试每周要闻（11月8日）🚀",
+        "url": "https://www.bilibili.com/zh-Hans/video/BV1uSWp6rExw/",
+        "scope": "2026-11-12 核对 Anicat（UID 27976358）的发布详情、实际上传时间与本地封面。"
+      },
+      {
+        "name": "【Anicat】星际公民测试服航展活动展厅游览直播切片",
+        "url": "https://www.bilibili.com/zh-Hans/video/BV1Gs4H6SEnp/",
+        "scope": "2026-11-12 核对 Anicat（UID 27976358）的发布详情、实际上传时间与本地封面。"
+      },
+      {
+        "name": "【星际公民寰宇周刊#349】游戏新送礼机制实装 新版本全民测试 社区十问第2期总结 每周要闻（11月1日）🚀",
+        "url": "https://www.bilibili.com/zh-Hans/video/BV13Dxt6AErd/",
+        "scope": "2026-11-12 核对 Anicat（UID 27976358）的发布详情、实际上传时间与本地封面。"
+      },
+      {
+        "name": "【星际公民寰宇周刊#348】万圣节系列活动开启有飞船优惠升级 4.10.3小版本开始测试 新星球再次测试 每周要闻（10月25日）🚀",
+        "url": "https://www.bilibili.com/zh-Hans/video/BV1KvnU6KERD/",
+        "scope": "2026-11-12 核对 Anicat（UID 27976358）的发布详情、实际上传时间与本地封面。"
+      }
+    ],
+    "pending": [
+      "未能从公开详情核对 BV、实际上传者或时间的候选保留待核。"
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "title": "补录历史 WB 与普通 CCU 报价",
+    "changes": [
+      "新增 2 条半人马座 Mk V 的 WB 和 6 条 IAE 2955 普通 CCU 历史观察，其中巴努护卫者至莱伦的 $5 报价有两个观察日。全库 342 条，2025 年起 234 条。",
+      "补录批次按实际核验日期合并。同日同方向的 WB 和普通 CCU 分别记录，人工修订继续保留。",
+      "升级规划可按日期、舰型和报价类型浏览历史观察及来源。"
+    ],
+    "sources": [
+      {
+        "name": "IAE 2955 官方活动资料",
+        "url": "https://robertsspaceindustries.com/community-hub/post/showtime-iae-2955-bi8exCH4ODWqC",
+        "scope": "2026-11-12 核对活动日期。"
+      },
+      {
+        "name": "IAE 2955 玩家升级报价",
+        "url": "https://www.reddit.com/r/starcitizen/comments/1p5qygk/reminder_that_shell_be_more_expensive_after_iae/",
+        "scope": "2026-11-12 核对至 Hull B 的普通升级配对。其他普通配对的来源见各报价。"
+      },
+      {
+        "name": "莱伦普通升级配对",
+        "url": "https://www.reddit.com/r/starcitizen/comments/1paq3t3/railen_price_increase/",
+        "scope": "2026-11-12 核对同期讨论及 TEST Squadron 活动表中的护卫者至莱伦报价。"
+      },
+      {
+        "name": "RSI 半人马座 Mk V",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21335-RSI-Constellation-Mk-V-Centaurus",
+        "scope": "2026-11-12 核对目标舰型。具体升级费用来自交叉核对的玩家报价。"
+      },
+      {
+        "name": "半人马座 Mk V 玩家购买记录",
+        "url": "https://www.reddit.com/r/starcitizen/comments/1x5wtym/i_cant_get_over_this/",
+        "scope": "2026-11-12 核对仙女座 Mk IV 的具体升级报价。"
+      },
+      {
+        "name": "先锋典狱长玩家报价",
+        "url": "https://www.reddit.com/r/starcitizen/comments/1xccyq5/first_time_ship_buyer/",
+        "scope": "2026-11-12 核对至半人马座 Mk V 的具体升级报价。"
+      }
+    ],
+    "pending": [
+      "补齐普通 CCU 历史覆盖。凤凰座普通升级的配对费用、护卫者作为目标的 WB 配对、社区报价的结算税费待核。",
+      "IAE 2956 官方活动日期已核对，结束时刻待官网直接核对。"
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "title": "首页轮播视频按周检查",
+    "changes": [
+      "保留 6 条已有视频，新增 Epoque Geist Store Bundle 和 IAE 2956 is Coming。",
+      "近期视频优先展示，旧视频继续轮播。每周检查 RSI 公开首页，先验证视频和封面，再更新目录。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方首页",
+        "url": "https://robertsspaceindustries.com/en/",
+        "scope": "2026-11-12 核对官方公开轮播及本地缓存文件。"
+      }
+    ],
+    "pending": []
+  },
+  {
+    "date": "2026-11-12",
+    "title": "飞船装配入口移至首页",
+    "changes": [
+      "首页「飞船工具」链接到 SPViewer 的飞船装配页面，旧装配链接会回到这个入口。",
+      "制造与矿物展示装备、配方、品质和矿物资料。移除顶部离线提示与首页星际动态的缓存提示。"
+    ],
+    "sources": [
+      {
+        "name": "SPViewer 飞船装配",
+        "url": "https://www.spviewer.eu/performance",
+        "scope": "2026-11-12 核对用户指定的装配入口。"
+      }
+    ],
+    "pending": []
+  },
+  {
+    "date": "2026-11-11",
+    "title": "尺寸沙盒补充半人马座 Mk V 和银河新外形",
+    "changes": [
+      "半人马座 Mk V 使用同型号的 FleetYards 外形参考，并采用轻量显示版本。",
+      "银河切换到新版 FleetYards 外形，沙盒显示按模型实测外廓 119.99 × 62.89 × 20.83 米。"
+    ],
+    "sources": [
+      {
+        "name": "FleetYards 半人马座 Mk V 模型",
+        "url": "https://api.fleetyards.net/v1/models/rsi-constellation-mk-v-centaurus",
+        "scope": "2026-11-11 核对舰型标识、RSI ID 325 与外形文件。"
+      },
+      {
+        "name": "FleetYards 银河模型",
+        "url": "https://api.fleetyards.net/v1/models/rsi-galaxy",
+        "scope": "2026-11-11 核对舰型标识、RSI ID 244 和新版 GLB 外廓，来源未标为游戏正式版本。"
+      }
+    ],
+    "pending": []
+  },
+  {
+    "date": "2026-11-11",
+    "title": "恢复船体和商品回购报价",
+    "changes": [
+      "扩展 2.3.2 直接读取 RSI 同一条目的英文详情。船体、涂装、装备和礼包有页面报价时按原币种显示及导出。",
+      "机库连接等待十秒无应答时恢复同步按钮，并提示刷新 My Hangar。扫描已开始时继续显示进度。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 回购指南",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/115013195207-Pledge-Buy-Back-Tool",
+        "scope": "2026-11-11 核对官方回购规则及报价口径。同日核对官网重定向和商品详情价格字段。"
+      }
+    ],
+    "pending": [
+      "扩展 2.3.2 安装后的真实账户全量报价同步。"
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "title": "修复 RSI 扩展失效后的同步反馈",
+    "changes": [
+      "第一次点击即尝试连接扩展。2.3.1 处理旧页面的扩展连接失效，提示重新加载和刷新。收到机库端回应后才延长等待时间。",
+      "在原有 Edge 配置中刷新页面，恢复 2.3.0 的连接，并验证实际机库与回购成功同步到本地库存。"
+    ],
+    "sources": [
+      {
+        "name": "Chrome 扩展消息文档",
+        "url": "https://developer.chrome.com/docs/extensions/develop/concepts/messaging",
+        "scope": "沿用现有网页与扩展之间的请求方式及 RSI 资料口径。"
+      }
+    ],
+    "pending": [
+      "用 2.3.1 在用户原有浏览器配置中复测。"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "title": "修复正式站尺寸沙盒模型加载",
+    "changes": [
+      "补齐正式站静态路径缺少的模型加载链路。按目录中的原始文件和固定哈希验证后显示外形，加载失败时保留尺寸参考框。"
+    ],
+    "sources": [
+      {
+        "name": "SC Ships 公开模型目录",
+        "url": "https://huggingface.co/datasets/scsh/sc-ships",
+        "scope": "沿用既有 LFS 文件身份与哈希。2026-11-10 检查站点模型路径与资源发送方式。"
+      }
+    ],
+    "pending": [
+      "发布后复核正式站上的冷缓存模型加载。"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "title": "正式域名 RSI 库存与自定义升级链",
+    "changes": [
+      "RSI 扩展 2.3.0 支持在 scdsa.wiki 当前 CCU 页同步机库与回购，并在浏览器内计算升级规划。",
+      "自定义 WB、CCU 和已授权普通 CCU 可参与联合规划。单独标记需要核实的目录差额补齐段，保留可执行路线和历史参考。"
+    ],
+    "sources": [
+      {
+        "name": "Chrome 扩展内容脚本文档",
+        "url": "https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts",
+        "scope": "2026-11-10 核对按地址匹配的注入规则。机库与报价继续使用已收录来源。"
+      }
+    ],
+    "pending": [
+      "用户真实 RSI 账号在发布后的正式站验收。"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "title": "修正线上 CCU 库存入口",
+    "changes": [
+      "RSI 扩展 2.2.0 从线上 CCU 打开浏览器内的库存工作区并带入起止船。",
+      "库存工作区沿用已核对的机库、回购和保险字段，在浏览器内完成库存规划和导出。报价参考采用随扩展发布的目录资料。"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "title": "补充 RSI 回购价格和机库保险",
+    "changes": [
+      "RSI 同步扩展 2.1.1 读取清单原始回购详情地址的报价并保留原币种。没有详情报价的升级包可单独显示正向目录差额估算，导出快照采用同一口径。",
+      "已入库船体采用 RSI 礼包明确列出的最高保险期限。只有店内升级入口的回购条目仍待核实实际结算报价。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 回购说明",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/115013195207-Pledge-Buy-Back-Tool",
+        "scope": "2026-11-09 核对回购升级价格会变化及部分升级失效的规则。"
+      },
+      {
+        "name": "RSI 舰船升级说明",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/115010056848-Ship-Upgrades-CCUs",
+        "scope": "2026-11-09 核对原保险和升级保险同时显示时的生效规则。"
+      },
+      {
+        "name": "Open Hangar 回购页面样例",
+        "url": "https://github.com/Draco-Foundry/open-hangar/blob/main/test/fixtures/corpus/buybacks-page-1.html",
+        "scope": "2026-11-09 核对直接回购详情链接和店内升级入口的区别。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "title": "RSI 库存扩展与机库布局适配",
+    "changes": [
+      "本机库存页使用 Edge 和 Chrome 只读扩展。点击「识别并同步」后读取已打开的 RSI My Hangar，机库与回购完整核对后保存到当前浏览器。",
+      "兼容两种 RSI 机库列表结构。分页中断或账号无法核对时保留原库存。实际账号导入待安装后验证。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方机库说明",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360042417814-Where-is-the-ship-that-I-pledged-for",
+        "scope": "2026-11-09 核对 My Hangar 官方入口。"
+      },
+      {
+        "name": "Open Hangar 公开机库样例",
+        "url": "https://github.com/Draco-Foundry/open-hangar/blob/main/test/fixtures/pledges.sample.html",
+        "scope": "2026-11-09 核对脱敏的机库条目结构。"
+      },
+      {
+        "name": "Chromium 扩展消息文档",
+        "url": "https://developer.chrome.com/docs/extensions/develop/concepts/messaging",
+        "scope": "2026-11-09 核对扩展页面消息和标签通信。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "title": "补充 RSI 浏览器授权设置入口",
+    "changes": [
+      "本机库存页在当前浏览器没有可授权连接时显示可复制的设置地址，提示检查远程调试是否已监听。"
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Edge 浏览器连接授权",
+        "url": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/devtools-mcp-server#step-1-enable-remote-debugging-in-edge",
+        "scope": "2026-11-09 核对桌面 Edge 的设置入口与连接要求。"
+      },
+      {
+        "name": "Chrome 浏览器连接授权",
+        "url": "https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session",
+        "scope": "2026-11-09 核对 Chrome 的设置入口与逐次授权方式。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "title": "简化升级包库存数量",
+    "changes": [
+      "升级包库存的数量列只显示合计件数，数据继续沿用已有库存来源。"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "title": "复用 RSI 官网标签与单件节省",
+    "changes": [
+      "本机同步在浏览器授权后识别并使用同一浏览器配置中已打开的 RSI 官网。机库与回购核对完整后自动导入，浏览器连接不可用时保留库存并显示原因。",
+      "升级包列表的节省列统一显示单件金额，份数由数量列单独展示。"
+    ],
+    "sources": [
+      {
+        "name": "RSI My Hangar",
+        "url": "https://robertsspaceindustries.com/en/account/pledges",
+        "scope": "继续使用已登录的官方机库与回购资料。"
+      },
+      {
+        "name": "Microsoft Edge 当前浏览器连接说明",
+        "url": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/devtools-mcp-server#auto-connect-to-a-running-edge-instance",
+        "scope": "2026-11-09 核对浏览器连接授权及版本配置目录。"
+      },
+      {
+        "name": "Chrome 当前浏览器连接说明",
+        "url": "https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session",
+        "scope": "2026-11-09 核对浏览器连接授权。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": "RSI 自动识别当前窗口",
+    "changes": [
+      "点击「识别并同步」后请求当前 Edge 或 Chrome 的浏览器授权。授权通过后在发起窗口打开 RSI，机库与回购核对完整后自动导入。",
+      "拒绝授权、取消或核对失败时显示原因并保留原库存。"
+    ],
+    "sources": [
+      {
+        "name": "RSI My Hangar",
+        "url": "https://robertsspaceindustries.com/en/account/pledges",
+        "scope": "沿用 RSI 官方机库与回购来源，本次更新为连接与导入流程。"
+      },
+      {
+        "name": "Microsoft Edge 当前浏览器连接说明",
+        "url": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/devtools-mcp-server#auto-connect-to-a-running-edge-instance",
+        "scope": "2026-11-08 核对浏览器连接授权。"
+      },
+      {
+        "name": "Chrome 当前浏览器连接说明",
+        "url": "https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session",
+        "scope": "2026-11-08 核对浏览器连接授权。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": "RSI 连接当前普通浏览器",
+    "changes": [
+      "本机 CCU 可经浏览器自带的授权连接已打开的 Edge 或 Chrome，随后在同一个普通浏览器内打开 RSI 与 DSA 确认标签。",
+      "同步结束断开连接，浏览器原有窗口与标签保留。库存来源继续使用 RSI 官方机库与回购。"
+    ],
+    "sources": [
+      {
+        "name": "Microsoft Edge 当前浏览器连接说明",
+        "url": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/devtools-mcp-server#auto-connect-to-a-running-edge-instance",
+        "scope": "核对 Edge 的浏览器调试授权和连接方式，检查日 2026-11-08。"
+      },
+      {
+        "name": "Chrome 当前浏览器连接说明",
+        "url": "https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session",
+        "scope": "核对 Chrome 内置调试连接及授权提示，检查日 2026-11-08。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": "公网 CCU 本机同步入口",
+    "changes": [
+      "公网 CCU 库存区增加打开本机 RSI 同步按钮，保留有效的起点和目标，直达本机库存标签。",
+      "本机打开 RSI 登录窗口并接收同步结果。沿用已登录的 RSI 官方机库与回购来源。"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": "RSI 专用目录识别与同窗确认",
+    "changes": [
+      "修复 Windows 透明目录重定向导致专用浏览器目录被误判无效。",
+      "专用窗口同时打开 RSI 官网和 DSA 确认标签。用户登录后在同一窗口确认同步，完整结果回到发起页面。"
+    ],
+    "sources": [
+      {
+        "name": "RSI My Hangar",
+        "url": "https://robertsspaceindustries.com/en/account/pledges",
+        "scope": "沿用登录后的机库与回购数据，未调整来源口径。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": "RSI 机库与回购免扩展本机同步",
+    "changes": [
+      "本机 Windows DSA 从原 8080 地址发起自动读取，首次在专用浏览器的 RSI 官方窗口登录，之后可复用仍有效的登录。",
+      "机库与回购完整匹配后一次写入本地库存。读取失败、取消和不完整快照保留旧库存。",
+      "本地预览已改用专用浏览器读取，真实用户账号待登录验收。"
+    ],
+    "sources": [
+      {
+        "name": "RSI My Hangar",
+        "url": "https://robertsspaceindustries.com/en/account/pledges",
+        "scope": "机库、回购及回购详情继续沿用用户登录后的官方页面。"
+      },
+      {
+        "name": "Chromium 独立浏览器配置",
+        "url": "https://developer.chrome.com/blog/remote-debugging-port",
+        "scope": "核对浏览器自动化的配置隔离要求，检查日 2026-11-08。"
+      },
+      {
+        "name": "CCU Game 同步说明",
+        "url": "https://ccugame.app/sign-up",
+        "scope": "核对 RSI 登录与机库、回购同步流程。CCU Game 的读取依赖扩展，本站参考其操作流程。检查日 2026-11-08。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": "制造与矿物子页样式统一",
+    "changes": [
+      "材料与矿物、矿物分布、精炼站与方式统一使用工作台样式的页头、导航、筛选和面板，适配浅色、深色与窄屏。",
+      "材料、分布和精炼沿用原有数据来源，保留查询、档案与矩阵交互。"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "title": "飞船选项、品质即时反馈与 RSI 自动同步",
+    "changes": [
+      "装配飞船选项改为靠左单行，保留制造商搜索。",
+      "材料品质调节即时更新配置摘要。已装入的组件自动保存品质，尚未装入的组件可先预览。",
+      "本地 CCU 页通过只读扩展一键读取机库与回购。两类记录完整校验后同时更新，真实账号同步待登录态验收。"
+    ],
+    "sources": [
+      {
+        "name": "RSI My Hangar",
+        "url": "https://robertsspaceindustries.com/en/account/pledges",
+        "scope": "沿用已登录的官方机库、回购页面及详情作为个人库存来源。"
+      },
+      {
+        "name": "Microsoft Edge 扩展安装文档",
+        "url": "https://learn.microsoft.com/en-us/microsoft-edge/extensions/getting-started/extension-sideloading",
+        "scope": "核对本地安装与重新加载扩展的流程，检查日 2026-11-08。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "精炼站按星系分组与星河灯塔三天核验",
+    "changes": [
+      "精炼站按斯坦顿、尼克斯、派罗排列。中文页显示同版完整译名，保留英文和站号搜索。",
+      "星河灯塔改为每三天核验公开投稿，核对 BV 和上传者 UID 后更新对应创作者的最新发布。"
+    ],
+    "sources": [
+      {
+        "name": "SC 汉化盒子 4.10.2 LIVE 12881860 简体中文文本",
+        "url": "https://github.com/StarCitizenToolBox/LocalizationData/commit/7994dd1cac9453883c3297c03d7cb9c936a4692a",
+        "scope": "核对 20 个精炼站的中文名，实际检查日 2026-11-07。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "装配选项单列与获取方式合并",
+    "changes": [
+      "飞船与装备候选单列浏览，装备按尺寸、类别与等级、英文名与中文名显示。缩小装入按钮并收紧间距。",
+      "电源组保持同排，信号档标明雷达。已更换组件置于电源管理下方，移除 A/B 对比及其 CSV 和重复计算明细。",
+      "装配模式将所选装备详情移到左侧，购买和任务产出合为一个折叠区，沿用现有来源和数据版本。",
+      "矿物与精炼入口移至工作台标题下方。装配与货舱堆放默认等待选船，明确的船型链接继续生效。"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "装配下拉合并与信号摘要",
+    "changes": [
+      "飞船、匹配装备各合并为一个可搜索下拉框，可直接展开浏览，确认选项后更新当前装配。",
+      "收紧材料卡和配置区，信号特征纳入配置摘要，电源面板去除独立提示栏。",
+      "电源竖列按武器、引擎、护盾、量子、特殊设备、信号、维生、冷却排序。引擎沿用同版类型翻译，信号对应雷达供电。"
+    ],
+    "sources": [
+      {
+        "name": "4.10.2 LIVE 12881860 简体中文游戏文本",
+        "url": "https://github.com/StarCitizenToolBox/LocalizationData/commit/7994dd1cac9453883c3297c03d7cb9c936a4692a",
+        "scope": "核对引擎及特殊设备的组件名称，检查日 2026-11-07。"
+      },
+      {
+        "name": "RSI Alpha 4.10 更新说明",
+        "url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21293-Star-Citizen-Alpha-410",
+        "scope": "核对已收录舰船的座舱供电指示类型。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "飞船下拉与竖向供电分配",
+    "changes": [
+      "在飞船主体加入原生下拉选择，保留中文、英文和制造商搜索。",
+      "电源格改为逐组竖向操作。已收录额定功耗的舰载武器、牵引光束及生命维持支持整组调节，仍受当前船体发电预算限制。",
+      "飞行控制器内部功耗计入预算。独立分配组和游戏界面名称待核验，供电面板暂不列为可调项。"
+    ],
+    "sources": [
+      {
+        "name": "RSI Engineering Gameplay Guide",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/20935-Engineering-Gameplay-Guide",
+        "scope": "核对电源格、武器池及生命维持开关规则，检查日 2026-11-07。"
+      },
+      {
+        "name": "Star Citizen Wiki 4.10.2 LIVE 游戏资料",
+        "url": "https://api.star-citizen.wiki/",
+        "scope": "核对 C1 分组额定功耗，保持既有数据版本。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "装配工作台紧凑排版、电源格与品质分项",
+    "changes": [
+      "移除额外的零电量按钮。电源格显示预算内分配，复点最高亮格退一格，撤完后停止可调供电。来源预留及超额请求单独标记。",
+      "配置摘要分列组件基础值与材料 Q 增减。压缩装配留白，蓝图产出途径默认折叠，并修复指定装备与配方的直达链接。",
+      "飞船与配方沿用已收录版本。原厂逐组电源分配缺失时保留预算参考，缺失参数待核验。"
+    ],
+    "sources": [
+      {
+        "name": "RSI Engineering Gameplay Guide",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/20935-Engineering-Gameplay-Guide",
+        "scope": "核对发电预算、分组限制和组件启动门槛，检查日 2026-11-07。"
+      },
+      {
+        "name": "Star Citizen Wiki 4.10.2 LIVE 游戏资料",
+        "url": "https://api.star-citizen.wiki/",
+        "scope": "使用现有舰船、组件与配方快照计算预算和品质差值。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "装备与制造工作台重排及电源预算修正",
+    "changes": [
+      "合并选船、挂点、兼容装备和装入操作。桌面双栏、手机单列，装配详情、A/B 对比和购买资料按需展开。",
+      "电源预算从已知启动需求计算，增加供电时尊重发电上限，保留其他分组设置和组件开关。缺失资料标为需核验，确认越界时才提示降级。",
+      "区分护盾并发组件数与武器电量上限。多发电机更换或关闭先校验原装预算，无法复核的变化标为未知。",
+      "供电预算为参考模拟。飞船和组件继续采用已收录的游戏快照，未补填缺失的供电参数。"
+    ],
+    "sources": [
+      {
+        "name": "RSI Engineering Gameplay Guide",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/20935-Engineering-Gameplay-Guide",
+        "scope": "核对发电预算和组件启动需求，检查日 2026-11-07。"
+      },
+      {
+        "name": "RSI 2025 年 11–12 月月报",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/20972-Star-Citizen-Monthly-Report-November-December-2025",
+        "scope": "核对分组手动调整和可选的自动分配，检查日 2026-11-07。"
+      },
+      {
+        "name": "Star Citizen Wiki 游戏数据解析器",
+        "url": "https://github.com/octfx/ScDataDumper/blob/120a728639bdd1b06525a0f8574cb0e91d0fbf8d/src/Services/Vehicle/EmissionAggregator.php",
+        "scope": "核对护盾与武器资源池字段口径及多发电机预算计算，检查日 2026-11-07。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "机库升级包数量统一为只读",
+    "changes": [
+      "单条和合并库存均显示实际件数，保留启用开关。打开时校正带明确 RSI 同步标记的单个升级包数量。导入数量与规划器指定使用件数继续按各自口径计算。"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "修复公网 HTTP 首次打开 CCU 页面",
+    "changes": [
+      "机库同步改用普通 HTTP 可用的安全随机数生成书签令牌，首次进入可正常使用规划器。已有同步书签继续兼容。"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "CCU 方案按累计成本排序与首飞报价区分",
+    "changes": [
+      "同一组方案按已知累计成本升序编号，同价比较新增支出。累计金额未定的方案列在后面，HTML 快照同步。",
+      "标记已核实的可飞前、可飞后及首飞当日报价，区分历史价格与当前能否购买。首飞当日报价先后未核实，不从金额推断阶段。",
+      "依赖已知可飞前旧价的最低完整历史路线会另列避开旧价的同组方案，保留真实库存并重新计算全链成本。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 4.8.2 LIVE 部署记录",
+        "url": "https://status.robertsspaceindustries.com/issues/2026-06-17_live-service-content-update/",
+        "scope": "与锐伦发布资料对照首飞日期。"
+      },
+      {
+        "name": "RSI 4.8.0 LIVE 部署记录",
+        "url": "https://status.robertsspaceindustries.com/issues/2026-05-14_live-deployment/",
+        "scope": "与官方补丁对照铁甲及铁甲突袭首飞日期。"
+      },
+      {
+        "name": "RSI 4.4.0 LIVE 部署记录",
+        "url": "https://status.robertsspaceindustries.com/issues/2025-11-19_live-deployment/",
+        "scope": "与官方补丁对照英仙座首飞日期。"
+      },
+      {
+        "name": "本站已收录的精确历史报价",
+        "url": "/ccu",
+        "scope": "按报价原日期分类，未更新历史成交金额或当前在售状态。"
+      }
+    ],
+    "pending": [
+      "水龟及医疗水龟升锐伦的首飞后对应报价待核实；未取得首飞证据的型号不强行标记。"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "库存混合自定义与同价位分支对比",
+    "changes": [
+      "指定库存、全部库存模式可一起保存并使用自定义 WB，按待支付费用计算且不重复占用数量。",
+      "同价位准确型号连同接入费用、后续库存和全部目标联合比较。新增折叠式分支及完整路线，显示累计成本与新增支出变化；不创建零元换型。",
+      "额外分支检查显示实际范围及搜索上限，未知金额保留待核实，重复方案合并。自动补齐候选超限时仍保留原有库存规划。",
+      "HTML 快照包含相同的分支对比。隔离 Edge 已验证保存、刷新、模式切换、多目标占用、完整路线与离线导出。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方 CCU 型号与价值规则",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/115010056848-Ship-Upgrades-CCUs",
+        "scope": "2026-11-07 核对准确型号及等价目标限制，检查时间不是发售日期。"
+      },
+      {
+        "name": "DSA 现有目录与历史 WB / CCU",
+        "url": "/ccu",
+        "scope": "沿用已收录报价及用户日期范围；本次没有更新销售价格。"
+      }
+    ],
+    "pending": [
+      "历史报价与目录补差仍需确认购买条件。额外同价位诊断有界，检查数量与结果一起显示。"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "库存分组合并与实际库存补齐",
+    "changes": [
+      "功能交付前增加从页面入口到请求、结果、保存或导出和刷新恢复的全链路验收要求。",
+      "已同步库存与船体金额改为只读。重复升级包按起止船、属性与保险期限合并展示，各原件成本与数量继续用于规划。",
+      "四种规划方式统一排版，选中方式与输出保持一致。全部库存模式生成使用实际库存的补齐建议，已拥有、待回购和待补齐步骤有明确标记。",
+      "仅保留可直接阅读的 HTML 快照导出。RSI 完成弹层移除扫描文件下载，明确的保险期限随同步传递。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 本人机库同步",
+        "url": "https://robertsspaceindustries.com/en/account/pledges",
+        "scope": "仅采用已同步资产的型号、数量、金额及明确保险文字。"
+      },
+      {
+        "name": "DSA 规划与历史报价",
+        "url": "/ccu",
+        "scope": "补齐建议使用库存与所选日期内的既有报价，目录差额为待确认估算。"
+      }
+    ],
+    "pending": [
+      "RSI 条目未提供保险文字时保持未记录，需用新版同步书签重新读取可用资料。"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "空库存规划恢复历史参考",
+    "changes": [
+      "全部库存或自定义模式为空且没有完整路线时，主计算会展示可衔接的历史参考路线。",
+      "参考路线单独标记历史报价和目录差额估算。实际规划仍按库存与逐步授权求解。"
+    ],
+    "sources": [
+      {
+        "name": "DSA WB / CCU 历史报价",
+        "url": "/ccu",
+        "scope": "沿用已收录报价及所选日期范围。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "库存升级补链、舰船售价与 5.0 PTU",
+    "changes": [
+      "联合规划提供指定库存、试用全部库存后补齐和自定义 WB。库存可用路线优先，保留绕行对照，累计成本与新增支出分别比较，回购单列。",
+      "普通 CCU 逐方向授权。未能衔接时展示缺口，舰队部分闭合时列出已完成路线和待补目标。库存变动后重算并标明费用变化。",
+      "金牛座 Mk IV 的游戏内购买信息标明 LIVE 4.10.2。铁甲、铁甲突袭、M80 另列 PTU 玩家商店报价。",
+      "版本资料加入 5.0 PTU Wave 1 官方构建 13119881，独立显示测试频道。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方 CCU 说明",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/115010056848-Ship-Upgrades-CCUs",
+        "scope": "核对准确型号、升级资格和保险。"
+      },
+      {
+        "name": "UEX 金牛座游戏内商店",
+        "url": "https://uexcorp.space/vehicles/home/list/in_game_sell/id_vehicle/49/",
+        "scope": "核对 LIVE 游戏内购买点及报价。"
+      },
+      {
+        "name": "PTU 玩家商店观察",
+        "url": "https://www.reddit.com/r/starcitizen/comments/1xom3uw/new_ships_available_to_buy_ingame_in_ptu/",
+        "scope": "11 月 6 日的铁甲、铁甲突袭和 M80 价格与店铺观察。"
+      },
+      {
+        "name": "RSI 官方 5.0 PTU 公告",
+        "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-genesis-qdsm-starchitec/9213778",
+        "scope": "5.0 PTU Wave 1 和测试构建。"
+      }
+    ],
+    "pending": [
+      "公开 RSI 工具暂未核实新星到木筏的当前 WB 报价。",
+      "铁甲系列和 M80 商店观察的具体 PTU 构建待核实。",
+      "5.0 PTU 仅收录公开可核实的公告和反馈摘要，完整补丁正文待核实。"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "title": "WB / CCU 首屏加载加速",
+    "changes": [
+      "规划器先读取船型。升级报价和官方核验摘要在对应标签或详情打开后再读取。",
+      "中文界面跳过英文词典，英文词典与市场请求并行。服务端复用公开目录，原全量接口继续可用。",
+      "同一本地数据库的首屏目录 gzip 体积约从 131 KiB 降至 34 KiB。北京节点发布后抽测首屏船型接口约 24 KiB，首字节约 35 毫秒。"
+    ],
+    "sources": [
+      {
+        "name": "DSA WB / CCU 页面与公开目录",
+        "url": "/ccu",
+        "scope": "按需读取船型、报价及现有官方核验摘要。此项是加载方式更新。"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "title": "回购报价、紧凑机库与库存最省路线",
+    "changes": [
+      "库存同步尝试读取精确匹配的 RSI 回购详情报价。只读 GET 串行有界，遇拒绝或限流时停止补价，库存提交仍检查完整性。页面报价与机库累计成本独立，按原币展示，缺价留空。只有可确认的税前 USD 参与税前规划。",
+      "回购默认折叠，船体、升级包与其他商品统一展示。其他商品保存在浏览器中，规划继续只采用可匹配的资产。同步书签隐藏版本号，替换旧书签后启用详情补价。",
+      "机库卡片同行显示实际累计成本、节省额和紧凑的可选成本输入。同步金额直接进入规划，真实零元和人工修改保留。目录原价减累计成本得到节省额。多船礼包整体成本不分摊。",
+      "同型号有多份机库船时自动采用最低已知成本的可用船，保留明确点名的船和人工值。未持有的起点用目录价估算，并在路线标明。",
+      "规划独立搜索已知报价路线，标明累计成本最低和新增支出最低的方案。同条件的未定价回购归并候选，实际分配仍逐件核对数量和指定记录。含未定费用的方案折叠展示，页面省略重复公式。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 官方回购说明",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/115013195207-Pledge-Buy-Back-Tool",
+        "scope": "回购价格可能与历史购买金额不同。"
+      },
+      {
+        "name": "RSI Companion 公开回购实现",
+        "url": "https://github.com/waibcam/RSI_Companion/blob/master/js/background.js",
+        "scope": "核对回购详情只读 GET 与独立加车 POST。详情只有返回明确报价时才录入。"
+      },
+      {
+        "name": "RSI Companion 回购页面说明",
+        "url": "https://github.com/waibcam/RSI_Companion/blob/v3/packages/extension/entrypoints/popup/lib/modules/BuyBack.svelte",
+        "scope": "当前列表不提供通用价格。未从购物车或结账流程推断价格。"
+      }
+    ],
+    "pending": [
+      "补价流程使用模拟账户和报价验证。现有真实 RSI 账户的报价覆盖率待重扫确认。",
+      "无只读详情的回购 CCU 或税费口径未确认的金额不能当作税前实价。"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "title": "RSI 库存回传修复与尺寸沙盒模型巡查",
+    "changes": [
+      "旧版书签保存为 javascript: URL 时，浏览器会移除脚本换行并令行注释截断脚本。V4 将脚本编码后保存。另页登录后在 RSI 机库运行 V4，可打开接收页并看到读取进度，只有收到保存回执才显示成功。",
+      "RSI 机库列表与回购卡片分别读取。重复引用的回购 CCU 各自保留。可确认的原始回购型号单独归类，未知回购内容列为待核，不计入规划。分区不完整、分页重复、身份变化时保留原库存。",
+      "完整扫描可下载本地 JSON，并从规划器的库存页导入。导入和自动回传使用同一校验和保存流程，文件留在用户设备。",
+      "正式站目录检查 305 条尺寸记录，43 条没有可用外形模型。有模型的 219 个不同 URL 中，46 个已有本地文件，173 个需要首次下载。旧下载路径对 100i 和 F8C 两个实测样本约 11 秒后返回失败。",
+      "100i 和 F8C 补齐原模型的本地文件。首次下载使用原始 LFS 哈希验证备用镜像，成功后缓存。尺寸沙盒分别显示正在加载、加载失败和无外形资料，并为失败模型提供重试。"
+    ],
+    "sources": [
+      {
+        "name": "RSI Companion 公开回购解析",
+        "url": "https://github.com/waibcam/RSI_Companion/blob/v3/packages/shared/src/rsi/buyback.ts",
+        "scope": "核对回购卡片、标题、分页和共享升级引用。未访问私有机库。"
+      },
+      {
+        "name": "RSI 官方回购说明",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/115013195207-Pledge-Buy-Back-Tool",
+        "scope": "回购对应原始 pledge，已应用升级会剥除。仅分类能精确确认的回购型号。"
+      },
+      {
+        "name": "scsh/sc-ships 模型索引",
+        "url": "https://huggingface.co/datasets/scsh/sc-ships",
+        "scope": "使用既有原始 LFS 索引核对文件大小及 SHA-256，备用镜像只用于取得校验一致的模型。"
+      }
+    ],
+    "pending": [
+      "使用模拟机库和回购卡片验证了保存和错误状态。真实已登录 RSI 账号仍需替换 V4 书签后确认回传。",
+      "43 条没有外形源的尺寸记录继续提供尺寸参考。其他首次加载的模型取决于经校验的外部文件可用性。"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": "2025起历史升级补录、RSI账号识别、搜索回填、蓝图折叠及解放者模型",
+    "changes": [
+      "历史升级库254条补到334条，新增78条WB及2条普通CCU；补入2025 ILW、Alien Week及2026 Ship Showdown/Discovery Month明确配对。默认从2025-01-01至北京时间今天，现有226条位于默认区间，108条更早记录保留供自选查询。实际收录观察日期与所选区间分别记录，未声称全量。",
+      "医疗水龟→锐伦、普通水龟→锐伦的2025年5美元记录按普通CCU归档。56个目标价档、5项可飞前后价变、6项整船观察单独记录，不能替代具体升级费。来源冲突、型号不匹配及未证实的2026锐伦配对继续待核。",
+      "路线日期只统计所选区间内同方向同类型记录；历史普通CCU可参与条件估算，不冒充当前可买。历史合法但当前目录不再增值的方向留档而不入规划图；已有资产和自定义WB跨区间使用，$1,000项目限制保留。重建合并保留补录与人工记录。",
+      "历史选择区统一命名“历年 WBCCU 数据 · 2025 年起”，公共说明缩短；移除预算、最多升级次数与两个高级选项，保留内部默认规划条件和日期筛选。既有每周维护加入2025起新WBCCU补录，站点每6小时/确认活动每30分钟核验继续运行；正式本地网址固定8080。",
+      "RSI同步书签版本3改用只读账户查询确认昵称，不再要求旧侧栏标签。全部机库和回购分页完成、账号及首屏复核成功才提交；内容不完整或同礼包船体无法识别时保留原库存。请用页面的新版书签替换旧版。未读取用户私有机库做实机验证。",
+      "资料库模糊建议和无结果建议点击后回填原搜索框并按原筛选重查；普通结果卡仍进入详情。蓝图产出改为可展开收起，记住本次浏览选择，展开时不再固定子列表高度。行政机库灯条整组同步呼吸，已亮灯颜色、亮度及光晕统一。",
+      "用户提供Anvil-Lib.ctm重新转换并绑定解放者模型，刷新模型缓存哈希。附件与旧源字节一致，几何未宣称提升；保留119×67×25米规划参考、独立型号和概念状态，修复零法线，未改货舱结论。来源审计不包含私人路径。",
+      "285项Node全站回归、5项Python补录测试通过。发布前差异及备份，三份镜像和既有ZIP按哈希/CRC核对；私有账户、库存、凭据、反馈与机器配置不打包。"
+    ],
+    "sources": [
+      {
+        "name": "TEST Squadron · ILW 2955及社区当日升级记录",
+        "url": "https://testsquadron.com/threads/ilw-2955-wb-ccu-watch.21692/",
+        "scope": "2026-11-05核验公开摘录与当日直接报价；准确原链接和逐项证据以sources/wb-2025-review-20261105/targeted-evidence.json、broad-evidence.json为准。无法直读原站时未绕过反爬，采集/核验与发售日期分开。"
+      },
+      {
+        "name": "2026 Ship Showdown Alums / Centaurus社区直接报价",
+        "url": "https://www.reddit.com/r/LowSodiumStarCitizen/comments/1v937c8/ship_showdown_alums/",
+        "scope": "5笔明确起止型号/费用，附独立来源层级，未冒充官网订单或当前实售。"
+      },
+      {
+        "name": "RSI新版账户只读查询参考",
+        "url": "https://github.com/waibcam/RSI_Companion/blob/v3/packages/shared/src/rsi/dashboard.ts",
+        "scope": "2026-11-05核对accountDashboard.account.nickname接口；本站仅查昵称，不读取账户余额或Cookie字段。审计sources/rsi-ui-review-20261105.json。"
+      },
+      {
+        "name": "维护者提供的解放者模型",
+        "url": "/sandbox",
+        "scope": "Anvil-Lib.ctm；本地检查2026-11-05，SHA、几何、缓存与版本限制见sources/liberator-user-model-review-20261105.json；模型生成时间和对应游戏版本未知。"
+      },
+      {
+        "name": "用户截图与交互修订",
+        "url": "/library",
+        "scope": "仅本地搜索、折叠和灯效调整，不作为游戏数据更新时间。"
+      }
+    ],
+    "pending": [
+      "历史库仍为可核实活动样本，不代表2025年至今所有WB/普通CCU；尚无完整官方历史索引。来源冲突、缺日期和仅目标价档资料未凑成配对。",
+      "本轮浏览器控制工具无法可靠识别当前网址而停止操作，目视验收未完成；真实RSI登录账号与不同页面结构仍待用户端核验，未将模拟测试写成实机通过。",
+      "解放者附件与旧缓存为同源几何，未增加纹理；概念模型不能作为4.10实机、内舱边界或超载证据。"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": "窄屏标签排版、发售日期分行、柔和轮换及孟加拉高细节模型",
+    "changes": [
+      "首页与资料库飞船状态标签按完整标签换行，不再均分窄列挤碎文字；保留13px字号。手机560px及以下资料库卡片改为单列，长名称与正文继续自然折行。已核对390px手机和桌面中英文，无横向溢出。",
+      "WB路线卡片与采购清单将库内首次发售、最近发售分成独立两行，完整日期不从中间拆开。历史日期来源、报价、规划金额与全局提醒保持原口径；无库存泰坦到木筏历史估算仍为110美元、节省80美元。",
+      "行政机库七船图标改为1.8秒柔和交叉淡入淡出；保留8秒轮换、统一灯效和系统减弱动态设置。浏览器检查七张素材正常加载与交叉过渡。",
+      "孟加拉改用FleetYards公开Bengal高细节外形GLB，原文件10.7MB不改写；本地Draco解码、哈希缓存与旧bengal-length场景ID兼容。透视/俯视真实模型已显示，刷新重选命中浏览器缓存。",
+      "新模型含两套几何与材质，无贴图。有效非零面积三角面约177.7万；不将源文件退化面数冒充细节。990米为保留的长度参考，宽高依模型同比例，不用于货舱、碰撞或超载计算。",
+      "本地解码资源固定白名单；模型与vendor安全支持HEAD，非法路径仍拒绝，POST/PUT不放开。269项全站回归通过；部署前差异和备份，主站、两份离线镜像与分享包按哈希校验。"
+    ],
+    "sources": [
+      {
+        "name": "用户截图与排版要求",
+        "url": "/ccu",
+        "scope": "2026-11-05本地UI调整和浏览器验收；不作为新游戏数据或价格采集。"
+      },
+      {
+        "name": "FleetYards · RSI Bengal",
+        "url": "https://fleetyards.net/ships/rsi-bengal/",
+        "scope": "2026-11-05取得公开API与压缩GLB；精确链接、SHA、几何、来源日期边界见sources/bengal-detail-review-20261105.json。API目录更新时间不等于模型生成时间或游戏版本。"
+      },
+      {
+        "name": "Three.js r180 / Draco本地解码器",
+        "url": "https://github.com/mrdoob/three.js/tree/r180/examples/jsm/libs/draco",
+        "scope": "固定r180资源与许可证本地保存，逐文件来源与哈希见sources/bengal-detail-20261105/decoder-sources.json；浏览器无需请求第三方CDN。"
+      }
+    ],
+    "pending": [
+      "孟加拉源GLB未标注精确游戏版本或模型生成日期，不能宣称4.10实机核实；公开文件无原始贴图。",
+      "本次不增加WB价格或货舱实测数据，历史发售样本完整性、真实内舱边界与巴努商船模型继续待补。"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "title": "沙盒模型修复与本地缓存、七船机库轮换及自定义 WB",
+    "changes": [
+      "北极星、伊德里斯M/P由RSI公开CTM转换为本地GLB，补齐缺失文件及两款同船体配置引用。孟加拉接入公开Wiki缓存的2016历史外形，保留原bengal-length场景ID；只按990米长度等比校准，宽高为模型包围盒比例，非4.10实机或货舱测量。普通北极星中文名称去掉误混入的维克洛版本。",
+      "模型增加按内容哈希校验的浏览器持久缓存，最多8项/256MiB，拒绝或配额不足时仍可加载；并发请求和解析复用，闲置模型释放。转动视角时临时降低像素比，惯性结束后恢复；保持外形和尺寸。修复模型别名路由、HEAD及ETag/版本缓存。",
+      "用户提供的六张原始透明蓝图与原F8A图标共同轮换，保持像素和长宽比；七船共用行政机库灯效与闪烁，跟随系统减弱动态效果设置。",
+      "规划器新增自定义WB，只填起点、终点和成本，本机保存并可删除，不受历史日期区间限制；只进入条件估算，不冒充已拥有或当前可购。库存费用与人工零元继续保留。",
+      "路线和条件清单去掉内部技术编号、出处链接及逐条重复警示，统一说明只显示一次。WB卡片显示库内首次和最近一次准确方向的发售记录日期；不将采集日当发售日，不宣称覆盖完整首售史。Shiv统一更正为锈刃。",
+      "WB后台维护默认每6小时有界核验；已确认官方活动窗口或明确当日准确升级报价证据可切换30分钟。单轮最多3次请求、同主机至少15秒间隔，尊重robots和缓存，403/429及人机验证进入退避，不绕过限制。只接受准确起止型号、升级费和日期证据，新增记录时自动备份并同步来源更新记录、离线镜像和分享包；冲突暂停交付。",
+      "浏览器核对四船真实模型、本地缓存命中与交互清晰度恢复、七图轮换、自定义WB跨区间保存及删除、无库存110美元历史路线；清单无内部编号，统一说明仅一次。个人库存、私有配置与交付备份不进入分享包。",
+      "验证完成：261项Node全站回归及10项Python交付事务测试通过；同步前生成白名单差异与备份，三份镜像及ZIP按SHA-256核对。"
+    ],
+    "sources": [
+      {
+        "name": "RSI Polaris/Idris 公开模型",
+        "url": "https://robertsspaceindustries.com/pledge/ships/polaris/Polaris",
+        "scope": "2026-11-04取得三个公开CTM并转换，逐文件URL、SHA和几何校验见sources/sandbox-model-repair-20261104.json；2026-11-05浏览器验证。外形展示不提供内舱或碰撞证据。"
+      },
+      {
+        "name": "Star Citizen Wiki · RSI Bengal Carrier CTM",
+        "url": "https://star-citizen.wiki/Datei:RSI_Bengal_Carrier.ctm",
+        "scope": "来源标注2016-10-24的RSI历史展示外形，Wiki缓存于2026-11-04取得；原RSI下载地址已不可用。sources/bengal-model-review-20261104.json记录来源和轻量化误差，非4.10模型。"
+      },
+      {
+        "name": "维护者提供的六张飞船蓝图",
+        "url": "/",
+        "scope": "2026-11-04原文件入库，既有F8A保留，逐图尺寸/透明通道/哈希见sources/hangar-ships-review-20261104.json；未重新编码或虚标为游戏数据核验。"
+      },
+      {
+        "name": "RSI Comm-Link / WB后台核验",
+        "url": "https://robertsspaceindustries.com/en/comm-link/rss",
+        "scope": "实际采集2026-11-04 23:59上海时间；旧RSS入口返回HTML，仅发现官方文章候选，未取得新的准确升级配对费用。检查日期与取得日期分开，历史库254条未改变。"
+      },
+      {
+        "name": "TEST Squadron · DefenceCon 2956 WB CCU Watch",
+        "url": "https://testsquadron.com/threads/i-l-w-drake-defence-con-2956-wb-ccu-watch.22038/",
+        "scope": "本轮robots获取失败，未继续抓正文；已有摘录保留原取得日。后台状态与待核验记录见sources/wb-refresh-review-20261105.json。"
+      },
+      {
+        "name": "用户要求的规划、名称和性能修订",
+        "url": "/library?kind=quality",
+        "scope": "仅修改本地展示和估算逻辑；自定义记录与个人库存留在用户浏览器，公开状态接口不暴露私有交付路径。"
+      }
+    ],
+    "pending": [
+      "未取得本轮最新、可采纳的准确WB升级配对报价，新增0条；历史254条为已核对活动样本，三年全量继续补齐。IAE2956明确官方起止时间尚未核实，不能凭年度规律开启活动高频。",
+      "孟加拉为公开历史外形；当前4.10实机形状、真实内舱、货舱边界、净高和超载容量未由此确认。",
+      "巴努商船仍缺可用公开模型，维持尺寸框与待补；不以其他船替代。",
+      "真实RSI登录机库与回购页面的不同账户结构仍待实机兼容性核验；个人费用不会打包交付。"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "title": "历史 WB 升级库、统一库存与紧凑路线展示",
+    "changes": [
+      "新增254条带准确升级起终型号、历史费用和发售日期的WB记录，覆盖IAE 2023/2024/2025与DefenceCon 2026四场活动、45个日期。默认最近三年，可自行选择起止时间；尚非三年全量。仅保留明确升级费用，不能用整船WB售价替代。",
+      "未同步库存也能把历史WB与普通目录差额连接为折扣参考链；有库存时继续比较历史链和已拥有包。单目标采用双成本动态规划，避免报价密集时漏掉低价路线；指定包和真实累计成本仍保留。",
+      "路线改为横向换行步骤卡片，型号、每步费用、节省、发售日期和来源集中展示；汇总相对目标原价节省。自定义起点与终点在同一行，保留手机窄屏适配。",
+      "机库与回购改为同一次完整扫描，所有分页成功并核对账户、身份与金额一致后一次回填，再分类展示。任何一类失败保留原库存，人工成本、真实零元和停用状态不覆盖。新版书签版本为2，旧书签需在首次设置中替换。",
+      "库存采用全页列表，增加型号搜索、资产分类、WB属性及金额/节省排序，取消内部短滚动窗和不明移除按钮；保存成本会同步规划器，已消失的必选库存包不再留下不可见约束。",
+      "手机主导航改为横向滚动且不压缩文字，点击高度至少44像素；尺寸沙盒场景对象各有独立删除按钮，删除其他对象后保留当前选中对象。",
+      "完成214项全站回归；浏览器核对历史折扣链、同一行方向选择、手机中英导航及沙盒单项删除。泰坦到木筏历史参考总成本110美元、节省80美元，不能理解为当前可直接购买报价。",
+      "修复旧离线包缺失的cargo服务模块与10个货舱依赖，补齐测试入口文件；重新验证主站与两份离线镜像启动、历史规划和Excel导出。",
+      "离线交付目录发现同名嵌套旧包与外层增量错位，保留嵌套旧版；由已校验分享包补齐外层缺失文件。同时对齐空基准沙盒恢复逻辑、翻译词典与旧版扩展下载资源。",
+      "起点真实成本未填时，同一起点路径共享未知成本变量，仍使用精确求解；不退回稠密枚举，不拿目录价或零冒充实际成本。未知升级费继续保留符号条件。"
+    ],
+    "sources": [
+      {
+        "name": "TEST Squadron · IAE 2953 WB CCU Watch",
+        "url": "https://testsquadron.com/threads/iae-2953-wb-ccu-watch.20705/",
+        "scope": "51条准确升级方向；2026-11-03取得的公开线程摘录，本次2026-11-04逐段归属、日期及算式审计。"
+      },
+      {
+        "name": "TEST Squadron · IAE 2954 WB CCU Watch",
+        "url": "https://testsquadron.com/threads/iae-2954-wb-ccu-watch.21503/",
+        "scope": "57条准确升级方向；源摘录保留历史发售日期。当前直连403，不把本次审计日当数据更新日。"
+      },
+      {
+        "name": "TEST Squadron · IAE 2955 WB CCU Watch",
+        "url": "https://testsquadron.com/threads/iae-2955-wb-ccu-watch.21888/",
+        "scope": "73条准确升级方向；修复仅读取首个摘录导致的遗漏。划线到期报价仍为历史记录，不能称当前在售。"
+      },
+      {
+        "name": "TEST Squadron · DefenceCon 2956 WB CCU Watch",
+        "url": "https://testsquadron.com/threads/i-l-w-drake-defence-con-2956-wb-ccu-watch.22038/",
+        "scope": "73条准确升级方向；与其他活动合计254条，逐条保留原方向、原费用、日期和证据。"
+      },
+      {
+        "name": "玩乐社公开查询接口",
+        "url": "https://sc-wb.wanleshe.com/",
+        "scope": "已保存42条无逐条发售日期的配对响应，不混入时间筛选历史库；整船wb_price_cents不能代替具体升级费price_cents。"
+      },
+      {
+        "name": "HF scsh/sc-ships 与公开模型来源核查",
+        "url": "https://huggingface.co/datasets/scsh/sc-ships",
+        "scope": "2026-11-04核对全部5个公开历史提交，Merchantman仅有图片；RSI、MyFleet及其他社区公开下载进一步核查见sources/merchantman-model-review-20261104.json。未恢复模型，不更改尺寸。"
+      },
+      {
+        "name": "本地回归与用户授权交互修订",
+        "url": "/library?kind=quality",
+        "scope": "211项测试通过；真实RSI私有账户未用于测试，个人库存不进入服务器资料库或分享包。"
+      }
+    ],
+    "pending": [
+      "历史WB仍只覆盖已核对活动样本；三年全量继续补齐。15项型号版别或算式问题隔离待核实，尤其BIS不与基础型号混配。",
+      "历史费用是原发售条件参考，不保证今日能够以该价取得旧包；普通补差为目录估算，当前可执行仍须独立在售证据。",
+      "真实RSI登录账户的机库和回购分页、不同账户页面结构仍待实机兼容性验证；当前已通过完整性、原子保存、账户切换和金额变化模拟回归。",
+      "巴努商船模型仍未取得公开可用文件：部分来源仅展示、没有下载或返回403/连接错误。保持尺寸框与待补状态，不虚标恢复。",
+      "真实货舱内边界、非网格空间和未核实层高仍待游戏版本证据，不能由SCU推算。普通Polaris现存中文标签混入维克洛版另列待修，不改动本次求解使用的准确英文身份和ID。"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": "无库存升级链估算、限量船门槛与输入区精简",
+    "changes": [
+      "未同步库存时自动按目录 MSRP 差额连接普通升级步骤，生成可读路线；起点成本留空时按目录原价估算，明确区别于已核实实付。已有库存的人工成本不覆盖。",
+      "原价达到或超过 $1,000 的船只按维护者规则仅限限时抢购，禁止作为 CCU 目标、中转及起点；联合和旧规划接口均拦截，页面即时提示并停用计算。",
+      "删除前置链、回购记录与完整输入 JSON 的整个输入面板及相关操作，保留结果导出。",
+      "修复型号入口与规划器所选起点/终点联动，保留初始链接参数；刷新时不再清除本次浏览器库存活动标记。"
+    ],
+    "sources": [
+      {
+        "name": "维护者规则与本轮反馈",
+        "scope": "2026-11-03：$1,000 门槛为用户指定的项目规划规则；未据此声称重新独立核验全部官网销售政策。"
+      },
+      {
+        "name": "既有 RSI 目录 MSRP 与已收录销售证据",
+        "scope": "沿用已记录目录数据日期；本次为计算和交互修复，未重新采集当前报价。目录差额不证明升级包在售。"
+      }
+    ],
+    "pending": [
+      "指定期限内完整 WB 历史库仍缺逐条发售日期证据，现有已核实日期记录为0；普通基线路线不是已核实当前可购买方案。",
+      "真实账户机库和回购全分页兼容性仍待用户登录环境实测；不打包个人库存或草稿。"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": "规划界面精简、成本联动、回购展示和五条投稿核验",
+    "changes": [
+      "起点默认一艘，点击添加才增加；取消起点数量、保留、已消耗，显示当前船累计成本，保险默认 LTI，使用条件突出显示。同步库存不会再将全部船体展开为起点。",
+      "右侧改为指定使用升级包：从库存添加方向，以中文型号及官网目录价值展示，保留数量和移除；删除记录类型、价格属性、费用编辑、保留、已消耗、来源及确认复选项。",
+      "指定升级包按所填数量约束联合路线，不能为降低成本而悄悄跳过。库存保存的船体与升级包成本自动更新规划器，重新同步仍保留人工保存的成本。",
+      "回购船体与升级包在库存页独立列出类型、数量、金额和回购状态，不当成已拥有资产；机库与回购分开保留。",
+      "未同步库存时提供历史 WB 起止日期，默认示例 2025-01-01 至 2026-11-01，可修改；统一范围说明，不在每一步重复警告。没有发售日期证据的记录不纳入所选范围。",
+      "70 个候选逐一经 Bilibili 单视频接口核对 BV、上传者 UID、标题、发布日期、播放量及对应封面，全部通过。七位授权创作者的最新收录/最多播放各展示五条，不重复 BV；原错误归属仍隔离。",
+      "列表明确属于已收录核验范围；列表接口受限时不声称抓取了 UP 的完整最新投稿，保留原列表日期与本次归属核验日期。"
+    ],
+    "sources": [
+      {
+        "name": "Bilibili 单视频接口",
+        "url": "https://api.bilibili.com/x/web-interface/view",
+        "scope": "2026-11-03 核验70个候选；sources/content-review-20261103/video-owner-audit.json 逐条记录UID、BV和封面。"
+      },
+      {
+        "name": "玩乐社公开计算与图形接口",
+        "url": "https://sc-wb.wanleshe.com/",
+        "scope": "公开 ships/config/calculate/graph-seed/branch-candidates 检查；接口历史金额未提供逐条发售日期，未作为期限内完整历史库。"
+      },
+      {
+        "name": "用户修正意见",
+        "scope": "2026-11-03 当前机库金额按叠船实际累计成本使用，字段和展示按用户截图精简；个人记录只留浏览器。"
+      }
+    ],
+    "pending": [
+      "WB 指定日期范围内的完整历史库仍缺逐条发售时间证据；当前已核实日期库为空，不把第三方查询天数当作每条发售日期。",
+      "Bilibili 投稿列表接口返回频率限制/412；当前五条取自独立核验的已收录候选范围，不宣称完整最新列表。",
+      "CIG 官方现有4条可靠投稿，继续按实际数量展示，不用其它作者补足。",
+      "免扩展同步仍需首次设置书签、在 RSI 点击一次；真实登录会话的全部回购分页兼容性待实测。"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": "按用户确认的叠船实际成本计价与同步简化",
+    "changes": [
+      "按维护者对当前机库金额的确认，将单船条目金额和已拥有升级包金额记为实际累计成本，直接传入联合规划，不再只作参考值。",
+      "兼容浏览器已同步数据：从已保存参考金额恢复成本；保留明确编辑过的成本及零元条目。多船礼包仅保存整体金额，不逐船重复计入。",
+      "库存页合并重复金额列，显示实际累计成本；官网目录 MSRP 保持独立。",
+      "获取入口收为一个主要同步按钮；首次书签设置收在折叠区，之后重复使用同一 RSI 窗口并将结果自动回传原页。已同步库存可继续使用，不要求重复获取。"
+    ],
+    "sources": [
+      {
+        "name": "用户确认的成本口径",
+        "scope": "2026-11-03：用户明确当前展示的机库金额为叠船后的实际支付累计成本；属于本项目计价规则，不扩大为对所有账户订单的独立核实。"
+      },
+      {
+        "name": "RSI My Hangar",
+        "url": "https://robertsspaceindustries.com/account/pledges",
+        "scope": "原有只读机库条目字段；本次未重新读取用户私有机库，不将修改日期冒充采集日期。"
+      }
+    ],
+    "pending": [
+      "首次仍需保存并在 RSI 页面点击只读书签；免扩展网页不能直接跨站读取登录后的私有库存。",
+      "多船礼包各船的成本分配未确认时保持未知；不按官网价比例擅自分摊。",
+      "回购记录的当前回购金额与支付条件保持单独核实，不作为已拥有库存。"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "title": "机库同步价格标记修复",
+    "changes": [
+      "同步升级包的 RSI 参考金额改为独立价格列，不再仅放在备注中；兼容旧同步记录中的已读取参考值。",
+      "船体卡片显示官网目录原价，保留所属礼包整体参考金额与礼包名称；不把礼包总额均摊为单船实付。",
+      "参考价格与实际已付成本分别保存及展示；金额为零仍显示，缺失不填零。",
+      "当前浏览器会话内恢复上次明确同步的库存，刷新不再清空展示；未重新读取时仍为上次同步记录。"
+    ],
+    "sources": [
+      {
+        "name": "RSI My Hangar",
+        "url": "https://robertsspaceindustries.com/account/pledges",
+        "scope": "只读书签已读取的条目参考价值；个人记录留在浏览器，不进入分享包。"
+      },
+      {
+        "name": "RSI 官网舰船目录",
+        "url": "https://robertsspaceindustries.com/ship-matrix",
+        "scope": "船体官网原价使用已记录目录值；本次修复未声称重新采集实时售价。"
+      }
+    ],
+    "pending": [
+      "真实历史支付成本及礼包内单船成本未由参考价值推定；缺失时继续保留未知。"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "title": "联合升级规划与免扩展机库同步",
+    "changes": [
+      "升级规划分开累计成本与新增支付，按实际数量联合分配多艘目标，不重复使用起点船和升级包；保留非支配方案，不将未知成本按零计算。",
+      "当前、已公布等待活动和历史未定价条件分别展示；普通补差只使用逐方向授权记录，未核实官网报价不能标为当前可执行。",
+      "无需导入库存也可选起点、目标和候选方向，保留未知费用表达式与缺口；导出七张中文工作表，公式联动成本，修改条件后需重新规划。",
+      "库存改为免扩展只读书签自动回填，首次添加书签后在已登录 RSI 页面点击；不要求上传或粘贴库存。机库与回购分别记录，完整扫描才更新；实际支付成本缺失不采用融船价值代替。",
+      "首页轮播压低高度并铺满横向画面，保持素材比例，顶部贴合、左右及底部柔化；卡片小字增加约两像素，长名称按型号和版本分段。",
+      "医疗大熊座作为自由摆放对象，不参与货物网格吸附和已占用网格计算；仍检查碰撞、支撑与已有边界。"
+    ],
+    "sources": [
+      {
+        "name": "RSI Ship Upgrades 官方规则",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/115010056848-Ship-Upgrades-CCUs",
+        "scope": "升级方向和具体保险条件；检查日期与原规则发布日期分别记录于 ccu-official-review.json。"
+      },
+      {
+        "name": "RSI Warbond 规则",
+        "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360043504053-What-is-a-Warbond-Pledge",
+        "scope": "WB 支付条件；整船 WB 价格不替代升级包价格。"
+      },
+      {
+        "name": "Shipyard SC 公开同步方式说明",
+        "url": "https://www.shipyardsc.com/",
+        "scope": "确认存在书签读取机库的免扩展交互方式；本站脚本独立实现，未复制其代码或收录用户机库。"
+      }
+    ],
+    "pending": [
+      "未使用用户登录会话验证真实 RSI 私有机库分页；本轮通过脚本语法、来源窗口校验、快照匹配及不完整扫描回归，实际兼容性仍待确认。",
+      "尚无可采纳的当前官网 WB 升级包配对报价；历史或第三方价格不会冒充当前报价。",
+      "真实货舱内舱边界与未核实分区仍待来源，不据 SCU 推算超载容量。"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "title": "沙盒双模式入口与创作者归属核验",
+    "changes": [
+      "尺寸对比与货舱堆放改为同等醒目的双模式入口，两个界面均可相互切换；尺寸场景在本标签页切换后恢复。",
+      "首页轮播按示意图压低约五分之一，桌面约 3:1；素材保持原比例，顶部贴合，左右和底部柔化。",
+      "对七位授权创作者和 CIG 官方的 68 个在列视频逐一核对 BV 与上传者 UID，66 个通过，移除 2 处错误归属。",
+      "展示时再次检查视频归属证据；后续公开 feed 候选需独立请求上传者接口，通过后整批提交。",
+      "核验时间与原列表采集日期分别记录，保留人工标题、封面和原有排序。",
+      "逐项核查 20 个缺图奖励；上游未提供可确认原图的条目保留待补，不使用近似涂装替代。"
+    ],
+    "sources": [
+      {
+        "name": "Bilibili 单视频公开元资料",
+        "url": "https://api.bilibili.com/x/web-interface/view",
+        "scope": "按 BV 核对上传者 UID，核查 68 个，66 个通过，2 处错误归属隔离；2026-11-02 实际检查。"
+      },
+      {
+        "name": "RSI 官方版本目录",
+        "url": "https://robertsspaceindustries.com/en/patch-notes",
+        "scope": "本轮官网仍列 4.10.2；检查时间不替代补丁发布日期。"
+      },
+      {
+        "name": "Star Citizen Wiki 紫色 IAE 帽子身份",
+        "url": "https://api.star-citizen.wiki/items/iae-2954-hat-purple-3",
+        "scope": "UUID 29a75b64-4a86-423c-98e8-feccd35e6809；4.10.2 API 图集为空。"
+      },
+      {
+        "name": "CStone UUID 图标目录",
+        "url": "https://cstone.space/",
+        "scope": "20 个奖励的 UUID 图标检查，返回缺失、连接失败或非图片响应；未采纳为新图片。"
+      }
+    ],
+    "pending": [
+      "20 个缺图奖励的可确认图片仍待补齐；本轮未发布新图片。",
+      "铁甲、小刀、锐伦、克拉克实际空间坐标、朝向与内舱边界仍待证据，不扩大为已确认布局。"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "title": "货舱分层实验与扩大来源核查",
+    "changes": [
+      "打捞者处理甲板和货物甲板独立摆放；加入分层总览，避免跨层碰撞或错误落地。",
+      "分层方案按甲板局部高度导入导出，旧布局方案独立保留。",
+      "扩大官方、社区工具及提取数据检查，公开核查结果与仍缺失的空间证据。"
+    ],
+    "sources": [
+      {
+        "name": "RSI 新舰问答",
+        "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21086-Q-A-DefenseCon-2956-New-Ships",
+        "scope": "结构调整说明，无货舱坐标"
+      },
+      {
+        "name": "RSI 锐伦介绍",
+        "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21140-Gatac-Railen",
+        "scope": "官方外观与装卸参考，无空间变换表"
+      },
+      {
+        "name": "Star Citizen Wiki 提取数据",
+        "url": "https://api.star-citizen.wiki/vehicles/drak-ironclad",
+        "scope": "4.10 网格尺寸与分区，不能确认舱壁和间距"
+      },
+      {
+        "name": "scunpacked-data",
+        "url": "https://github.com/StarCitizenWiki/scunpacked-data/tree/1340c8303709904165e2da0fa7060bce0624260b",
+        "scope": "货架骨骼引用；未包含被引用的 CGA / SOCPAK 几何"
+      },
+      {
+        "name": "Reclaimer 数据",
+        "url": "https://api.star-citizen.wiki/vehicles/aegs-reclaimer",
+        "scope": "总量 420 SCU"
+      },
+      {
+        "name": "Reclaimer 甲板资料",
+        "url": "https://starcitizen.tools/Reclaimer",
+        "scope": "处理甲板 240、货物甲板 180；未实测层高"
+      },
+      {
+        "name": "SC Cargo",
+        "url": "https://sc-cargo.space",
+        "scope": "布局示意坐标，无同版本实舱测量证明"
+      },
+      {
+        "name": "Ratjack",
+        "url": "https://ratjack.net/Star-Citizen/Cargo-Grids/",
+        "scope": "箱体排布参考，非舱壁测量"
+      },
+      {
+        "name": "Cargo Grid Reference Guide",
+        "url": "https://robertsspaceindustries.com/community-hub/post/cargo-grid-reference-guide-vqkv5cQI8ZCLC",
+        "scope": "作者说明为优化装箱数量的等距示意图"
+      },
+      {
+        "name": "Schaulers",
+        "url": "https://schaulers.space/manifest",
+        "scope": "二维区域与箱型容量；缺少高度、朝向和碰撞边界"
+      },
+      {
+        "name": "Jokers Gambit",
+        "url": "https://jokersgambit.org/trade?tab=cargo",
+        "scope": "4.10.2 网格尺寸；缺少空间位置"
+      },
+      {
+        "name": "VerseToolkit",
+        "url": "https://versetoolkit.com/cargo/?ship=gama-railen",
+        "scope": "尺寸装箱计算，不能证明倾斜货架位置"
+      },
+      {
+        "name": "SC DataHub",
+        "url": "https://www.sc-datahub.com/tools/cargo/planner",
+        "scope": "公开规划页，无可验证的实舱坐标"
+      },
+      {
+        "name": "GLS Companion",
+        "url": "https://github.com/OmegaTron75/GLSCompanion",
+        "scope": "声称支持货物几何，未取得可复核的坐标资料"
+      },
+      {
+        "name": "SCMDB",
+        "url": "https://scmdb.net/",
+        "scope": "首页可读，资源请求失败；本轮未取得坐标"
+      },
+      {
+        "name": "SPViewer",
+        "url": "https://www.spviewer.eu/performance",
+        "scope": "请求遇到跳转或连接失败；本轮未取得新坐标"
+      },
+      {
+        "name": "Erkul",
+        "url": "https://www.erkul.games/",
+        "scope": "连接失败；本轮未取得新坐标"
+      },
+      {
+        "name": "Ironclad 社区实装反馈",
+        "url": "https://www.reddit.com/r/starcitizen/comments/1tbex9f/ironclad_secure_cargo_storage/",
+        "scope": "安全舱在主舱上方；未给出测量高度"
+      },
+      {
+        "name": "Railen 社区装载反馈",
+        "url": "https://www.reddit.com/r/starcitizen/comments/1u951qr/railen_cargo_grid/",
+        "scope": "倾斜区与间隙反馈；无可核验角度"
+      }
+    ],
+    "pending": [
+      "同版本货舱局部坐标与旋转",
+      "活动货架展开状态",
+      "舱壁、门洞、净高、非网格可摆放空间",
+      "铁甲容量差异复核"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "title": "撤下有误的货舱布局并记录校准范围",
+    "changes": [
+      "铁甲、小刀、锐伦、克拉克及远征版暂停错误布局的摆放实验，保留原方案与原始网格尺寸。",
+      "铁甲补齐主舱与安全舱的分区名称；锐伦记录三角立体结构校准要求；克拉克记录分舱及分段网格要求。"
+    ],
+    "sources": [
+      {
+        "name": "Star Citizen Wiki 4.10.2 铁甲网格及分区",
+        "url": "https://api.star-citizen.wiki/vehicles/drak-ironclad",
+        "scope": "九个网格尺寸及名称；无真实空间变换"
+      },
+      {
+        "name": "Star Citizen Wiki 4.10.2 锐伦网格",
+        "url": "https://api.star-citizen.wiki/vehicles/gama-railen",
+        "scope": "六块网格；无倾斜面角度与坐标"
+      }
+    ],
+    "pending": [
+      "尚未取得上述型号同版本的网格空间位置、旋转、舱壁与门洞数据；实舱复刻未完成。"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "title": "页面修正与货舱摆放交互更新",
+    "changes": [
+      "轮播顶部贴合，仅左右和底部柔化；英文顶栏换行避免重叠。",
+      "货舱堆放并入尺寸沙盒模式，保留主站顶部导航。尺寸对比默认空场景。",
+      "修正浅色装备列表；资料库标题随分类变化；奖励卡片取消等高拉伸。",
+      "WB/CCU 增加明确标记的标准差额估算衔接，不冒充当前在售；取消税款计算与展示。",
+      "货物再次点击取消；吸附采用用户要求的半格步进模拟；加入医疗大熊座比例简模。",
+      "隔离三个跨账号重复 BV，后续采集必须验证 owner UID；统一九位来源的鸣谢名单。",
+      "补齐 Mk V 半人马座中文简介；每周维护加入缺图补齐与来源更新要求。",
+      "RSI 只读扩展 v1.0.2 支持船只详情页接收，修正含冒号升级标题、禁用分页箭头判断和扩展握手重试；真实账号同步未实测。"
+    ],
+    "sources": [
+      {
+        "name": "Star Citizen Wiki 4.10.2 资料",
+        "url": "https://api.star-citizen.wiki/vehicles/rsi-ursa-medivac",
+        "scope": "医疗大熊座尺寸；当前简模采用包围盒，非真实碰撞模型"
+      },
+      {
+        "name": "Jokers Gambit Cargo",
+        "url": "https://jokersgambit.org/trade?tab=cargo",
+        "scope": "4.10.2 网格交叉核对；该站明确不提供网格在舱内位置"
+      },
+      {
+        "name": "Shadow Guardians Cargo Viewer",
+        "url": "https://sg-cargo-grid.pages.dev/",
+        "scope": "新增候选布局参考，未直接替换本地网格"
+      },
+      {
+        "name": "玩乐社 WB",
+        "url": "https://sc-wb.wanleshe.com/",
+        "scope": "连接失败，未导入数据"
+      },
+      {
+        "name": "Bilibili 视频归属校验",
+        "url": "https://www.bilibili.com/",
+        "scope": "API 412；三个跨账号 BV 暂停展示，不能确认上传者"
+      }
+    ],
+    "pending": [
+      "4.10 各船真实舱壁、净高、通道与坡道仍未取得完整可靠数据，不能证明超载量。",
+      "0.625 m 吸附为细排模拟设定，尚未验证为所有船的游戏锁定步进。",
+      "缺图与其它英文简介继续维护，不宣称全站补齐。"
+    ]
+  }
+]

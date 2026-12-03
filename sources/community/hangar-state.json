@@ -1,0 +1,11 @@
+{
+  "startTime": 1791910178233,
+  "isRunning": true,
+  "lastUpdateTime": 1791915938233,
+  "lastUpdateTimeString": "2026-10-13T18:25:38.233Z",
+  "adminSettings": {
+    "powerUpDuration": 24,
+    "powerDownDuration": 12,
+    "cooldownDuration": 5.005833333333333
+  }
+}

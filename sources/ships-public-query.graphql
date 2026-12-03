@@ -1,0 +1,94 @@
+query GetShipList($query: SearchQuery!, $storeFront: String = "pledge") {
+  store(name: $storeFront, browse: true) {
+    search(query: $query) {
+      shipFiltersOptions {
+        classification {
+          label
+          value
+          __typename
+        }
+        sale {
+          label
+          value
+          __typename
+        }
+        msrp {
+          from
+          to
+          __typename
+        }
+        status {
+          label
+          value
+          __typename
+        }
+        maxCrew {
+          from
+          to
+          __typename
+        }
+        minCrew {
+          from
+          to
+          __typename
+        }
+        size
+        __typename
+      }
+      count
+      totalCount
+      resources {
+        ...RSIShipListFragment
+        __typename
+      }
+      __typename
+    }
+    __typename
+  }
+}
+
+fragment ImageComposerFragment on ImageComposer {
+  name
+  slot
+  url
+  __typename
+}
+
+fragment RSIManufacturerMinimalFragment on RSIManufacturer {
+  name
+  __typename
+}
+
+fragment RSIShipBaseFragment on RSIShip {
+  id
+  title
+  name
+  url
+  slug
+  type
+  focus
+  msrp
+  purchasable
+  productionStatus
+  lastUpdate
+  publishStart
+  isWishlisted
+  __typename
+}
+
+fragment RSIShipListFragment on RSIShip {
+  ...RSIShipBaseFragment
+  manufacturerId
+  featuredForShipList
+  minCrew
+  maxCrew
+  manufacturer {
+    ...RSIManufacturerMinimalFragment
+    __typename
+  }
+  imageComposer {
+    ...ImageComposerFragment
+    __typename
+  }
+  __typename
+}

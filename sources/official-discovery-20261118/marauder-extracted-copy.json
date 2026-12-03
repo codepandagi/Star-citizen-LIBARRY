@@ -1,0 +1,38 @@
+[
+  [
+    "properties.componentProps.gridOptions.uiData.elements.4.data.text",
+    "<h2 class=\"semantic-p\">ARMED &amp; RUTHLESS</h2><p class=\"semantic-p\">Seven guns. Zero restraint. Drake built a medium fighter, loaded it with more weapons than any other currently on the market, and put all that firepower under one pilot’s thumb. Take the stick, go where you please, and if anyone gets in your way... well, you know the rest.</p>"
+  ],
+  [
+    "properties.componentProps.gridOptions.uiData.elements.4.data.text",
+    "<h2 class=\"semantic-p\">UNLUCKY FOR SOME</h2><h4 class=\"semantic-p\">Seven-Gun Loadout</h4><p class=\"semantic-p\">Some say over-gunned, Drake says just right. Seven weapon hardpoints: fill them however you like. If anyone sticks around long enough to count them, send in the missiles.</p>"
+  ],
+  [
+    "properties.componentProps.gridOptions.uiData.elements.4.data.text",
+    "<h2 class=\"semantic-p\">KILLING TIME</h2><h4 class=\"semantic-p\">Speed</h4><p class=\"semantic-p\">Hit boost to reach straight-line speeds few medium fighters can match. The Marauder closes the gap before they know what’s hit them.</p>"
+  ],
+  [
+    "data.options.optionsItems.0.text",
+    "<p>Grey with yellow highlights</p>"
+  ],
+  [
+    "data.options.optionsItems.1.text",
+    "<p>Black with gold highlights</p>"
+  ],
+  [
+    "data.options.optionsItems.2.text",
+    "<p>Black and yellow</p>"
+  ],
+  [
+    "data.options.optionsItems.3.text",
+    "<p>Black and red</p>"
+  ],
+  [
+    "data.options.optionsItems.4.text",
+    "<p>Metallic teal with yellow highlights</p><p>Exclusive to members of the Chairman’s Club</p>"
+  ],
+  [
+    "properties.componentProps.gridOptions.uiData.elements.1.data.text.content",
+    "<h2 class=\"semantic-p\">DRAKE MARAUDER</h2><h4 class=\"semantic-p\">Welcome to the Gun Show</h4>"
+  ]
+]

@@ -1,0 +1,1 @@
+import fs from 'node:fs';const p='build-offline.mjs';let s=fs.readFileSync(p,'utf8');s=s.replace("fs.mkdirSync(path.join(target,'runtime')", "for(const name of ['photography.config.json','build-photography.py','MAINTENANCE.md','package.json'])fs.copyFileSync(name,path.join(target,name));fs.mkdirSync(path.join(target,'runtime')");fs.writeFileSync(p,s);

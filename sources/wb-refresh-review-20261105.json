@@ -1,0 +1,148 @@
+{
+  "checked_at": "2026-11-05",
+  "acquired_at": "2026-11-04T15:59:50.816Z",
+  "timezone": "Asia/Shanghai",
+  "actual_collection_local": "2026-11-04 23:59:23–23:59:50 Asia/Shanghai",
+  "status": "bounded_collection_completed_no_new_verified_pair",
+  "changes": [
+    "Added site-background refresh service; normal interval six hours, verified official event interval thirty minutes, one host at a time, minimum fifteen seconds between requests, at most three requests including robots per run.",
+    "HTTP validators, limited bodies and timeouts; 403/429 or human challenges cause a persistent host backoff of at least twenty-four hours, exponential on consecutive blocks, respecting longer Retry-After. No proxy, alternate domain or human-challenge bypass.",
+    "Offline mode and disabled configuration perform no network access. Historical exact quotes only; no inference of upgrade fee from standalone price or sale date from collection time.",
+    "Human records and existing audit dates preserved; new exact pairs update the two libraries and append a maintenance source entry through a backed-up atomic file transaction.",
+    "A freshly retrieved exact upgrade quote explicitly dated to the current UTC natural day enables thirty-minute polling only for that day; the next date returns to six-hour cadence without extending an unannounced sale. All quotes remain historical conditional references, not current purchase claims."
+  ],
+  "confirmed_future_event_windows": [],
+  "future_event_note": "No accepted primary RSI source with explicit IAE 2956 start/end was found. Merchant forecasts, leaked dates, annual patterns and /orgs user pages were excluded. The thirty-minute cadence is implemented but not currently active.",
+  "actual_run": {
+    "status": "complete",
+    "started_at": "2026-11-04T15:59:23.086Z",
+    "cadence_ms": 21600000,
+    "requests": 3,
+    "added": 0,
+    "sources": [
+      {
+        "id": "rsi-commlink",
+        "url": "https://robertsspaceindustries.com/en/comm-link/rss",
+        "status": "received",
+        "http_status": 200,
+        "bytes": 65216,
+        "content_sha256": "9fd03f3cb188fd44ed58468c3a46a7e239d13063acb84065b061e05adb275d93",
+        "format": "html_archive",
+        "exact_pairs": 0,
+        "pending": 0,
+        "discovered_articles": 10
+      },
+      {
+        "id": "test-defencecon-2956",
+        "status": "robots_unavailable",
+        "http_status": null,
+        "reason": "fetch failed",
+        "retry_at": null
+      }
+    ],
+    "pending": [],
+    "discoveries": [
+      {
+        "url": "https://robertsspaceindustries.com/comm-link/transmission/21311-November-2026-Subscriber-Promotions",
+        "kind": "official_article_candidate",
+        "checked_at": "2026-11-04T15:59:40.154Z",
+        "status": "requires_explicit_dates_and_exact_upgrade_fee"
+      },
+      {
+        "url": "https://robertsspaceindustries.com/comm-link/transmission/21431-This-Week-In-Star-Citizen",
+        "kind": "official_article_candidate",
+        "checked_at": "2026-11-04T15:59:40.154Z",
+        "status": "requires_explicit_dates_and_exact_upgrade_fee"
+      },
+      {
+        "url": "https://robertsspaceindustries.com/comm-link/transmission/21427-Jump-Point-Now-Available",
+        "kind": "official_article_candidate",
+        "checked_at": "2026-11-04T15:59:40.154Z",
+        "status": "requires_explicit_dates_and_exact_upgrade_fee"
+      },
+      {
+        "url": "https://robertsspaceindustries.com/comm-link/transmission/21421-This-Week-In-Star-Citizen",
+        "kind": "official_article_candidate",
+        "checked_at": "2026-11-04T15:59:40.154Z",
+        "status": "requires_explicit_dates_and_exact_upgrade_fee"
+      },
+      {
+        "url": "https://robertsspaceindustries.com/comm-link/transmission/21423-10-From-The-Community",
+        "kind": "official_article_candidate",
+        "checked_at": "2026-11-04T15:59:40.154Z",
+        "status": "requires_explicit_dates_and_exact_upgrade_fee"
+      },
+      {
+        "url": "https://robertsspaceindustries.com/comm-link/transmission/21390-Roadmap-Roundup-October-21-2026",
+        "kind": "official_article_candidate",
+        "checked_at": "2026-11-04T15:59:40.154Z",
+        "status": "requires_explicit_dates_and_exact_upgrade_fee"
+      },
+      {
+        "url": "https://robertsspaceindustries.com/comm-link/transmission/21337-Day-Of-The-Vara-2956",
+        "kind": "official_article_candidate",
+        "checked_at": "2026-11-04T15:59:40.154Z",
+        "status": "requires_explicit_dates_and_exact_upgrade_fee"
+      },
+      {
+        "url": "https://robertsspaceindustries.com/comm-link/transmission/21388-This-Week-In-Star-Citizen",
+        "kind": "official_article_candidate",
+        "checked_at": "2026-11-04T15:59:40.154Z",
+        "status": "requires_explicit_dates_and_exact_upgrade_fee"
+      },
+      {
+        "url": "https://robertsspaceindustries.com/comm-link/transmission/21381-Star-Citizen-Behind-The-Ships-RSI-Constellation-Mk-V-Centaurus-Video",
+        "kind": "official_article_candidate",
+        "checked_at": "2026-11-04T15:59:40.154Z",
+        "status": "requires_explicit_dates_and_exact_upgrade_fee"
+      },
+      {
+        "url": "https://robertsspaceindustries.com/comm-link/engineering/21377-Q-A-RSI-Constellation-Mk-V-Centaurus",
+        "kind": "official_article_candidate",
+        "checked_at": "2026-11-04T15:59:40.154Z",
+        "status": "requires_explicit_dates_and_exact_upgrade_fee"
+      }
+    ],
+    "confirmed_event_count": 0,
+    "completed_at": "2026-11-04T15:59:50.816Z"
+  },
+  "web_verification": [
+    {
+      "url": "https://robertsspaceindustries.com/robots.txt",
+      "checked_at": "2026-11-04",
+      "status": "accessible",
+      "fact": "Wildcard policy disallows /media/; Comm-Link path is not disallowed."
+    },
+    {
+      "url": "https://robertsspaceindustries.com/en/comm-link/rss",
+      "checked_at": "2026-11-04",
+      "status": "accessible_as_html",
+      "fact": "Archive returned ten official article links; no exact dated starting-ship upgrade-price pairs accepted."
+    },
+    {
+      "url": "https://testsquadron.com/threads/i-l-w-drake-defence-con-2956-wb-ccu-watch.22038/",
+      "checked_at": "2026-11-04",
+      "status": "web_fetch_403",
+      "fact": "Saved prior excerpts retain their original acquisition date. Background run could not fetch robots and did not request thread content."
+    }
+  ],
+  "existing_history_unchanged": true,
+  "pending": [
+    "Continue verified exact-pair coverage; this collector is not a claim of complete three-year history.",
+    "For an announced multi-day sale, maintainers add the primary RSI announcement and explicit timestamped start/end to confirmed_events. Fresh exact same-day quotes can automatically enable only that natural day; future new CCU Watch threads still require source allowlist review.",
+    "The historic RSS endpoint currently serves HTML. Candidate official articles are discovery records until their exact sale dates and upgrade package prices are independently verified."
+  ],
+  "tests": {
+    "passed": 16,
+    "scope": "Cadence evidence and expiry, robots rules and redirects, 3-request budget, serial minimum delay, HTTP validators/304, persistent 403/429 backoff, robots-success preserving block count, size/challenge rejection, offline disable, exact fee/date/identity arithmetic, manual-price conflicts, backups and rollback of a partial multi-file commit."
+  },
+  "runtime_api": {
+    "create": "createWbRefreshService({root,onDataChanged,onStatus})",
+    "start": "service.start() — only from primary website process startup, never per visitor request.",
+    "stop": "await service.stop() — server shutdown; aborts pending wait/fetch and waits for cleanup.",
+    "run_once": "await service.runOnce() — coalesces concurrent calls; protected by per-root cross-process lock.",
+    "disable": "DSA_WB_REFRESH=0 for preview/test servers; DSA_OFFLINE=1 or OFFLINE marker always disables network.",
+    "on_data_changed": "Called only after successful backed-up commit of wb-history, ccu-official-review and appended public maintenance source log. Callback receives added, offers, files, entry, backup.",
+    "on_status": "Receives bounded result; not a front-end polling loop."
+  }
+}

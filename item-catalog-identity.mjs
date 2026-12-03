@@ -1,0 +1,7 @@
+import {createHash} from 'node:crypto';
+const caches=new WeakMap();
+export function itemCatalogIdentity(db){if(caches.has(db))return caches.get(db);const aliases=new Map(),technical=new Set(),groups=new Map(),canonicalSlugs=new Set(db.prepare('SELECT slug FROM equipment_items').all().map(x=>x.slug));
+ for(const r of db.prepare("SELECT slug,json_extract(payload,'$.raw') raw FROM details WHERE kind='items'").all()){const raw=JSON.parse(r.raw||'{}');if(raw.uuid){const key=raw.uuid+'|'+(raw.version||'')+'|'+createHash('sha256').update(r.raw||'').digest('hex');if(!groups.has(key))groups.set(key,[]);groups.get(key).push(r.slug);}const purchases=raw.uex_prices?.purchase||[];const playerEvidence=purchases.some(p=>p.price_buy>0);const kind=raw.type||'',cls=raw.class_name||'';if(!playerEvidence&&(['SeatAccess','Seat','SeatDashboard','ShieldController','Display','TurretBase','Door'].includes(kind)||kind==='Usable'&&/^(Seat_|Bed_)/i.test(cls)||['FuelTank','QuantumFuelTank'].includes(kind)&&/^(HTNK_|QTNK_)/i.test(cls)))technical.add(r.slug);}
+ for(const slugs of groups.values()){if(slugs.length<2)continue;const preferred=slugs.find(s=>canonicalSlugs.has(s))||[...slugs].sort((a,b)=>a.length-b.length||a.localeCompare(b))[0];for(const slug of slugs)if(slug!==preferred)aliases.set(slug,preferred);}
+ const result={aliases,technical};caches.set(db,result);return result;}
+export function canonicalItemSlug(db,slug){return itemCatalogIdentity(db).aliases.get(slug)||slug;}

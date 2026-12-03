@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-11-12",
+  "periods": [
+    {
+      "month": "2026-11",
+      "checkedOn": "2026-11-12",
+      "announcedOn": "2026-11-03",
+      "opens": {
+        "date": "2026-11-03",
+        "precision": "date",
+        "status": "confirmed",
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21431-This-Week-In-Star-Citizen",
+        "basis": "The official weekly schedule lists November Subscriber Comm-Link on Tuesday, November 3. No opening time is stated."
+      },
+      "cutoff": {
+        "at": "2026-11-10T20:00:00Z",
+        "status": "confirmed",
+        "inclusive": false,
+        "basis": "Official subscriber promotion states subscription must start before November 10, 2026 (20:00 UTC).",
+        "precision": "instant",
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions"
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "Li’tova 冥想 T 恤",
+            "nameEn": "Li'tova Meditation T-Shirt",
+            "imageKey": "li-tova-meditation-shirt",
+            "imageUrl": "https://robertsspaceindustries.com/i/78908fc6f974d73d7b0dee93e17151b5ffd505db/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjen7oGRDhxm6ftXb6ZXcRCbUTGboWHe1c))/85/nov-subflair-litova-meditation-t-shirt-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/li-tova-meditation-shirt.webp",
+            "imageSha256": "77153345c2ca716b3857209ec067a41b3ed2849c1483b0e84e3c22d1adf3bff6"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "Li’tova 冥想 T 恤",
+            "nameEn": "Li'tova Meditation T-Shirt",
+            "imageKey": "li-tova-meditation-shirt",
+            "imageUrl": "https://robertsspaceindustries.com/i/78908fc6f974d73d7b0dee93e17151b5ffd505db/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjen7oGRDhxm6ftXb6ZXcRCbUTGboWHe1c))/85/nov-subflair-litova-meditation-t-shirt-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/li-tova-meditation-shirt.webp",
+            "imageSha256": "77153345c2ca716b3857209ec067a41b3ed2849c1483b0e84e3c22d1adf3bff6"
+          },
+          {
+            "name": "Hyaoklo 冥想仪",
+            "nameEn": "Hyaoklo Meditation Focus",
+            "imageKey": "hyaoklo-meditation-focus",
+            "imageUrl": "https://robertsspaceindustries.com/i/b30b07bf71102cedc8b389216616b018454bb29c/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPNLWm6aAg72aRDDHANqg2Uu2wFtb1ZQr))/85/nov-subflair-playerdeco-flair-xian-incense-burner-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/hyaoklo-meditation-focus.webp",
+            "imageSha256": "5b512aeb633f2ee79344b174fa4781817259755b9157cf15eb9309763cc75f0d"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21311-November-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/6a987a373e7a49d5ba3cde2b/6aea2c21d210d18833eaa551/6qv0AimEDcRtlIDS4c_q-DJRLhI-en-mw11hqcg-54e77fe4"
+      }
+    },
+    {
+      "month": "2026-10",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2026-10-13T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21279-October-2026-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before October 13, 2026 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "Behring CQ7「Skullcap」步枪",
+            "nameEn": "Behring CQ7 ‘Skullcap’ Rifle",
+            "imageKey": "2026-10-cq7-skullcap-rifle",
+            "imageUrl": "https://robertsspaceindustries.com/i/576676ba151de2a60c2a7bf80b1cf1e9a150548c/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk7DGjeFPsAkN3vi1ejMWPRgPdNH5Knv4W))/85/behring-cq7-skullcap-rifle-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21279-October-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-10-cq7-skullcap-rifle.webp",
+            "imageSha256": "f948a655c26da8c8ec3243f24d8834db3c510a8448ad6ba6675a235c3568838c"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "Behring CQ7「Skullcap」步枪",
+            "nameEn": "Behring CQ7 ‘Skullcap’ Rifle",
+            "imageKey": "2026-10-cq7-skullcap-rifle",
+            "imageUrl": "https://robertsspaceindustries.com/i/576676ba151de2a60c2a7bf80b1cf1e9a150548c/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResk7DGjeFPsAkN3vi1ejMWPRgPdNH5Knv4W))/85/behring-cq7-skullcap-rifle-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21279-October-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-10-cq7-skullcap-rifle.webp",
+            "imageSha256": "f948a655c26da8c8ec3243f24d8834db3c510a8448ad6ba6675a235c3568838c"
+          },
+          {
+            "name": "Virgil ForceFlex「Skeleton」紧身服与 Doomsday 头盔",
+            "nameEn": "Virgil ForceFlex ‘Skeleton’ Suit & Doomsday Helmet",
+            "imageKey": "2026-10-skeleton-suit-doomsday-helmet",
+            "imageUrl": "https://robertsspaceindustries.com/i/500e6fe8f95d05051000320b66cb8d7cd2d268e6/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResieqsjUaubRNaQ1cv9pF5srY9WxJu3iFxr))/85/dustup-helmet-skeleton-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21279-October-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-10-skeleton-suit-doomsday-helmet.webp",
+            "imageSha256": "ba9f4dbc5dba0458fc8f10c72a24e80a223f4a806c5a583c6990f9e90812b492"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21279-October-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/6a70f15cfe6b3139729104a6/6ac528edfcd4fc949f9bc349/YeEMRchT8jSPEm0MfyOGD0Ll3a8-en-muwxbklt-5d7efa96",
+        "contentSha256": "bd87bf6efd0732f3c374eac4aa49e86a9b738e420b07008ce64cb23dd70c73b5"
+      }
+    },
+    {
+      "month": "2026-09",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2026-09-08T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21193-September-2026-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before September 8, 2026 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "硬币展示盒",
+            "nameEn": "Coin Display Case",
+            "imageKey": "2026-09-coin-display-case",
+            "imageUrl": "https://robertsspaceindustries.com/i/979ce38afa6c99273b307ec849dbc0ad76547c51/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTnPdWv5nnhUCCem5QDAzU64VJzjAGyjU))/85/coin-display-case-empty-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21193-September-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-09-coin-display-case.webp",
+            "imageSha256": "cd14e9498cfd3243976afe3e0cb09228772351a8dffeeb27a96a2604fc2bb3cf"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "硬币展示盒",
+            "nameEn": "Coin Display Case",
+            "imageKey": "2026-09-coin-display-case",
+            "imageUrl": "https://robertsspaceindustries.com/i/979ce38afa6c99273b307ec849dbc0ad76547c51/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseTnPdWv5nnhUCCem5QDAzU64VJzjAGyjU))/85/coin-display-case-empty-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21193-September-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-09-coin-display-case.webp",
+            "imageSha256": "cd14e9498cfd3243976afe3e0cb09228772351a8dffeeb27a96a2604fc2bb3cf"
+          },
+          {
+            "name": "Bosco 武器展示架",
+            "nameEn": "Bosco Weapon Display Rack",
+            "imageKey": "2026-09-bosco-weapon-display-rack",
+            "imageUrl": "https://robertsspaceindustries.com/i/f89448003c34854a91f42f255876455228c34d3b/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj1vxVynoUAsbkpkJra2WmkdDVNtYybBCJ))/85/bosco-weapon-display-rack-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21193-September-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-09-bosco-weapon-display-rack.webp",
+            "imageSha256": "cfdd699bc52aeb4a4f64a6fad0661e072976882846caf4cd55907f8aafd497cb"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21193-September-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/6a1f1c8622a4d1401f76b05c/6a9052fc8829a01269c9c68a/osrUMMgo0zAwwzj6eCsiqqbjbIE-en",
+        "contentSha256": "768f01f9b7e5327008cf55477c04a5950b98b42b32fa133367e7582b8dd22150"
+      }
+    },
+    {
+      "month": "2026-08",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2026-08-11T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21178-August-2026-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before August 11, 2026 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "Alejo Brothers Volatus「Stealth Kitten」头套",
+            "nameEn": "Alejo Brothers Volatus ‘Stealth Kitten’ Balaclava",
+            "imageKey": "2026-08-stealth-kitten-balaclava",
+            "imageUrl": "https://robertsspaceindustries.com/i/47492eb7c45f0327aae25e8fb3ba250a269bf7bc/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseurCKpNKgxbNDXgbWhq9tr6frbjpi9PjU))/85/stealth-kitten-balaclava-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21178-August-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-08-stealth-kitten-balaclava.webp",
+            "imageSha256": "a3119d678da44d249e0470ceaec9476f9ef9206cb4eb33557143dc8850b4191c"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "Alejo Brothers Volatus「Stealth Kitten」头套",
+            "nameEn": "Alejo Brothers Volatus ‘Stealth Kitten’ Balaclava",
+            "imageKey": "2026-08-stealth-kitten-balaclava",
+            "imageUrl": "https://robertsspaceindustries.com/i/47492eb7c45f0327aae25e8fb3ba250a269bf7bc/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseurCKpNKgxbNDXgbWhq9tr6frbjpi9PjU))/85/stealth-kitten-balaclava-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21178-August-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-08-stealth-kitten-balaclava.webp",
+            "imageSha256": "a3119d678da44d249e0470ceaec9476f9ef9206cb4eb33557143dc8850b4191c"
+          },
+          {
+            "name": "Behring P4-AR「Star Kitten」步枪",
+            "nameEn": "Behring P4-AR 'Star Kitten' Rifle",
+            "imageKey": "2026-08-p4-ar-star-kitten-rifle",
+            "imageUrl": "https://robertsspaceindustries.com/i/2b0183a5b2a9f7d26c02c9859c60ab0a13d8617a/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResj1m7vAApN6QCaCgK9WwWgL5M7rL8SDViW))/85/star-kitten-rifle-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21178-August-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-08-p4-ar-star-kitten-rifle.webp",
+            "imageSha256": "6a854dee7bd4f565f224f47c841ea26bfe1981989c3b617913ee17aa66a211ba"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21178-August-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/6a04b854ac32a312a03893f6/6a74b339f74ec1523a1efdae/Rhe3dSZG5A-V-4KLcN5oagO2U-0-en",
+        "contentSha256": "b5f49ca6b6d52b2512231b5cea06ab2a2a968540d1b41b3bb2c894880d1bc9a0"
+      }
+    },
+    {
+      "month": "2026-07",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2026-07-14T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21107-July-2026-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before July 14, 2026 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "Emoto 仪表台机器人",
+            "nameEn": "Emoto Dashbot",
+            "imageKey": "2026-07-emoto-dashbot",
+            "imageUrl": "https://robertsspaceindustries.com/i/73753b6950e66ccac9214fe5e29b8a64711194ff/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResetre39x24P3MVHZ5UjErBLcR67p2zdM18))/85/emote-dashbot-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21107-July-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-07-emoto-dashbot.webp",
+            "imageSha256": "5120f9d16c2cd329025c4f44f51b7964840a954e28dafe65a725fae5d56b10ef"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "Emoto 仪表台机器人",
+            "nameEn": "Emoto Dashbot",
+            "imageKey": "2026-07-emoto-dashbot",
+            "imageUrl": "https://robertsspaceindustries.com/i/73753b6950e66ccac9214fe5e29b8a64711194ff/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResetre39x24P3MVHZ5UjErBLcR67p2zdM18))/85/emote-dashbot-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21107-July-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-07-emoto-dashbot.webp",
+            "imageSha256": "5120f9d16c2cd329025c4f44f51b7964840a954e28dafe65a725fae5d56b10ef"
+          },
+          {
+            "name": "Klaus & Werner Gallant「Conviction Camo」步枪",
+            "nameEn": "Klaus & Werner Gallant ‘Conviction Camo’ Rifle",
+            "imageKey": "2026-07-gallant-conviction-camo-rifle",
+            "imageUrl": "https://robertsspaceindustries.com/i/efb781cf385fba7c6178a63ab5acdf8e7e72f0e0/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResezCw1uaivD3W9J7WQZEjKunMCCJWw2fjc))/85/gallant-conviction-camo-rifle-grill-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21107-July-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-07-gallant-conviction-camo-rifle.webp",
+            "imageSha256": "dad563f55b09616fa457eae79949c66b24675b2aa32d92af83ad9d38869d7ad6"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21107-July-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/69d5552c58503764b661893f/6a4d2fd67051a1a3e827b772/6GfWQHzGM325WXMjct-QyYmAqYI-en",
+        "contentSha256": "fa0440274bb8b02c1afac037928c25abe6d52df21f8ee9d708d5bb730b4efc12"
+      }
+    },
+    {
+      "month": "2026-06",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2026-06-09T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21052-June-2026-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before June 9, 2026 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "Ochelo 乐器",
+            "nameEn": "Ochelo",
+            "imageKey": "2026-06-ochelo",
+            "imageUrl": "https://robertsspaceindustries.com/i/f0612e1177e8884d5a51cb38a22b2db79735bdb8/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResidfaYcgFE6v83YavseH5YdHkM8wYY5q4A))/85/star-citizen-subflair-june-banu-instrument-4k-1.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21052-June-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-06-ochelo.webp",
+            "imageSha256": "70cc5bab4a61679e5d9d25a608dbe82dc9090488b63981b92783950bc9129e49"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "Ochelo 乐器",
+            "nameEn": "Ochelo",
+            "imageKey": "2026-06-ochelo",
+            "imageUrl": "https://robertsspaceindustries.com/i/f0612e1177e8884d5a51cb38a22b2db79735bdb8/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResidfaYcgFE6v83YavseH5YdHkM8wYY5q4A))/85/star-citizen-subflair-june-banu-instrument-4k-1.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21052-June-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-06-ochelo.webp",
+            "imageSha256": "70cc5bab4a61679e5d9d25a608dbe82dc9090488b63981b92783950bc9129e49"
+          },
+          {
+            "name": "Gemini C54「Ochelo」冲锋枪",
+            "nameEn": "Gemini C54 ‘Ochelo’ SMG",
+            "imageKey": "2026-06-c54-ochelo-smg",
+            "imageUrl": "https://robertsspaceindustries.com/i/258a3d8571166c044a97cfe720f6c9454211d790/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskjCJfjZBamJP1fryDkJTGgPctMcSoN42z))/85/star-citizen-subflair-gmni-smg-ballistic-01-sf01-4k-1.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21052-June-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-06-c54-ochelo-smg.webp",
+            "imageSha256": "9674ac624376173d958ecdb426e9250921e72bbb606588d47b9fc59d521ce6e6"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21052-June-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/69a7235b19a7156df5349dbf/6a1f0fd40e17b191cea6179c/3Q9AG-UfPNRXkryjhPOGDcszlJk-en",
+        "contentSha256": "37f40cf2dc48628a796fa292791075cfbc532504a34f1e9318a290429697ae33"
+      }
+    },
+    {
+      "month": "2026-05",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2026-05-12T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21023-May-2026-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before May 12, 2026 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "R6 Pro Yaeger 飞行员眼镜",
+            "nameEn": "R6 Pro Yaeger Aviator Glasses",
+            "imageKey": "2026-05-yaeger-aviator-glasses",
+            "imageUrl": "https://robertsspaceindustries.com/i/fb88f21fe5f1d87670a89c777e048330bb112481/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskwDcjAMwYatgydC3HiAcRUUTVY75xTx8N))/85/star-citizen-subscriber-flair-2026-may-r6p-glasses-sku.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21023-May-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-05-yaeger-aviator-glasses.webp",
+            "imageSha256": "d7050a022dd244028bb8c491e70cd50a3a048dbc694b3fef87250d786162f019"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "R6 Pro Yaeger 飞行员眼镜",
+            "nameEn": "R6 Pro Yaeger Aviator Glasses",
+            "imageKey": "2026-05-yaeger-aviator-glasses",
+            "imageUrl": "https://robertsspaceindustries.com/i/fb88f21fe5f1d87670a89c777e048330bb112481/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskwDcjAMwYatgydC3HiAcRUUTVY75xTx8N))/85/star-citizen-subscriber-flair-2026-may-r6p-glasses-sku.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21023-May-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-05-yaeger-aviator-glasses.webp",
+            "imageSha256": "d7050a022dd244028bb8c491e70cd50a3a048dbc694b3fef87250d786162f019"
+          },
+          {
+            "name": "Behring P8-AR「Dominion Camo」步枪",
+            "nameEn": "Behring P8-AR ‘Dominion Camo’ Rifle",
+            "imageKey": "2026-05-p8-ar-dominion-camo-rifle",
+            "imageUrl": "https://robertsspaceindustries.com/i/11e0310857beb9e73f695f732088c5068f622dde/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseNPiyWuH78jpKfxRQDgbNEfNsC4s77P3C))/85/star-citizen-subscriber-flair-2026-may-behr-rifle-sku.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21023-May-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-05-p8-ar-dominion-camo-rifle.webp",
+            "imageSha256": "05f0039a070fc266be5c775e4014aabc63a2d8292373bf88299dd2f0ae04a454"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/21023-May-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/698cad4b9ea9446ef0562c13/69fbb49d09ed33f0a6b4d119/r_1BfULBpIHzMnNQH4dgcgap29w-en",
+        "contentSha256": "70514e6f59351cd73405188af53b812b9eb851b9672e308bc6aa0a64e2355473"
+      }
+    },
+    {
+      "month": "2026-04",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2026-04-14T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20977-April-2026-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before April 14, 2026 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "CC’s Conversions Azrael「Sapphire」头盔",
+            "nameEn": "CC’s Conversions Azrael ‘Sapphire’ Helmet",
+            "imageKey": "2026-04-azrael-sapphire-helmet",
+            "imageUrl": "https://robertsspaceindustries.com/i/cc5bded708db1cd4b1a0d475dbbb43b054d31fef/resize(1000,563,cover,crop(2926,1646,0,457,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpGvmmdmbzQ6BdLMxbKFLFiqVg6EjqSke))/85/blue-skull-holo-helmet-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20977-April-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-04-azrael-sapphire-helmet.webp",
+            "imageSha256": "2b251f7e35de79efd1d92597321cbd7e428e969473c984c9d91f6fa873ae6963"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "CC’s Conversions Azrael「Sapphire」头盔",
+            "nameEn": "CC’s Conversions Azrael ‘Sapphire’ Helmet",
+            "imageKey": "2026-04-azrael-sapphire-helmet",
+            "imageUrl": "https://robertsspaceindustries.com/i/cc5bded708db1cd4b1a0d475dbbb43b054d31fef/resize(1000,563,cover,crop(2926,1646,0,457,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjpGvmmdmbzQ6BdLMxbKFLFiqVg6EjqSke))/85/blue-skull-holo-helmet-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20977-April-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-04-azrael-sapphire-helmet.webp",
+            "imageSha256": "2b251f7e35de79efd1d92597321cbd7e428e969473c984c9d91f6fa873ae6963"
+          },
+          {
+            "name": "PSX 手枪盒",
+            "nameEn": "PSX Pistol Case",
+            "imageKey": "2026-04-psx-pistol-case",
+            "imageUrl": "https://robertsspaceindustries.com/i/23c1c3a212b64e113ff4f395b2dca5b2fbe2e936/resize(1000,563,cover,crop(2926,1646,0,457,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskPM6rUxrWp9szP37jDAmKCENsyeNPdbre))/85/hitman-briefcase-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20977-April-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-04-psx-pistol-case.webp",
+            "imageSha256": "087f995c49ec62b68d5365f8e05a23f1ebe37ca279f0be9852b0dd9c254620d0"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20977-April-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/6972977cb68f70cd54382fd9/69d5370658503764b6618904/JGSVIb0qyZfXXFw3g4Iq0wGe3zY-en",
+        "contentSha256": "f44ff0f4928de6eab5514fa05b6484ccfb10cd050a73f17837fb929fc2ddc29d"
+      }
+    },
+    {
+      "month": "2026-03",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2026-03-10T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20962-March-2026-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before March 10, 2026 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "ParaMed「Cyanosis」医疗装置",
+            "nameEn": "ParaMed ‘Cyanosis’ Medical Device",
+            "imageKey": "2026-03-paramed-cyanosis-medical-device",
+            "imageUrl": "https://robertsspaceindustries.com/i/8bffe59152af5beefa181783a8b48a502afd2597/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZvfid8zKxwrxcJuoVEtsTUrDFFDUuzCN))/85/medgun-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20962-March-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-03-paramed-cyanosis-medical-device.webp",
+            "imageSha256": "cf305efc4b86b375c411e8fbf06bd3876fdd85ceb51b0627ec3552e69b2ba001"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "ParaMed「Cyanosis」医疗装置",
+            "nameEn": "ParaMed ‘Cyanosis’ Medical Device",
+            "imageKey": "2026-03-paramed-cyanosis-medical-device",
+            "imageUrl": "https://robertsspaceindustries.com/i/8bffe59152af5beefa181783a8b48a502afd2597/resize(1000,429,cover,crop(3840,1646,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZvfid8zKxwrxcJuoVEtsTUrDFFDUuzCN))/85/medgun-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20962-March-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-03-paramed-cyanosis-medical-device.webp",
+            "imageSha256": "cf305efc4b86b375c411e8fbf06bd3876fdd85ceb51b0627ec3552e69b2ba001"
+          },
+          {
+            "name": "CureLife 野战医疗包",
+            "nameEn": "CureLife Field Medic Kit",
+            "imageKey": "2026-03-curelife-field-medic-kit",
+            "imageUrl": "https://robertsspaceindustries.com/i/d575e38f44f7000bed90e83722d03902bd373ee3/resize(1000,563,cover,crop(2926,1646,0,457,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskHygzz4gAQrWvbbjECW6KGTZ4Hye9j2YE))/85/field-medic-kit-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20962-March-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-03-curelife-field-medic-kit.webp",
+            "imageSha256": "9d77ddac94adf0b173c76d9354591a0881331eb35961d404e4239b96998cbe23"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20962-March-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/695d2bde8fde9394e26057f8/69a07ac803bd7c350c5c9325/-c8LZAzslsCIMwja2lekyfm-DqM-en",
+        "contentSha256": "e0670eae5bd8094eea4f70e9171bceb4a408d8bf19f5d075e9c576b41bc3018d"
+      }
+    },
+    {
+      "month": "2026-02",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2026-02-10T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20961-February-2026-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before February 10, 2026 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "粉色爱心灯",
+            "nameEn": "Pink Heart Lamp",
+            "imageKey": "2026-02-pink-heart-lamp",
+            "imageUrl": "https://robertsspaceindustries.com/i/315f9c5df3a51cfabdf2005f4b743d2d288811ba/resize(1000,563,cover,crop(2926,1646,0,457,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseZ7UGPF47GgTQB5KhED9FwZYEDGYT2yRp))/85/heart-lamp-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20961-February-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-02-pink-heart-lamp.webp",
+            "imageSha256": "ed321887eb3f86bd6a9f7d591aa260d2e36ec35e82a98f229c2a1c368614f46f"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "粉色爱心灯",
+            "nameEn": "Pink Heart Lamp",
+            "imageKey": "2026-02-pink-heart-lamp",
+            "imageUrl": "https://robertsspaceindustries.com/i/315f9c5df3a51cfabdf2005f4b743d2d288811ba/resize(1000,563,cover,crop(2926,1646,0,457,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseZ7UGPF47GgTQB5KhED9FwZYEDGYT2yRp))/85/heart-lamp-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20961-February-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-02-pink-heart-lamp.webp",
+            "imageSha256": "ed321887eb3f86bd6a9f7d591aa260d2e36ec35e82a98f229c2a1c368614f46f"
+          },
+          {
+            "name": "Carmilla 床头柜",
+            "nameEn": "Carmilla Nightstand",
+            "imageKey": "2026-02-carmilla-nightstand",
+            "imageUrl": "https://robertsspaceindustries.com/i/1d843729121bb23371d3dd776f3d00ac7e554e7f/resize(1000,563,cover,crop(2926,1646,0,457,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResief8uHmZ9JGwkKRi9E6bVYhHXbmT8c3Xk))/85/heart-table-sku-4k.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20961-February-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-02-carmilla-nightstand.webp",
+            "imageSha256": "ff8b3916b589c4e815356563f36cda7fb394959a28d255a2d9fe90c5a74765a7"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20961-February-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/695d231a8fde9394e26057d9/698246599ea9446ef0561f62/DR3zLt_odvgWbhhk9ndujrkywxI-en",
+        "contentSha256": "cd98e97809ae9969c8a9c96c68e632956a5fbeb647030627310e8c5ce670d0c8"
+      }
+    },
+    {
+      "month": "2026-01",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2026-01-13T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20913-January-2026-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before January 13, 2026 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "CC’s Conversions Azreal 头盔",
+            "nameEn": "CC’s Conversions Azreal Helmet",
+            "imageKey": "2026-01-azreal-helmet",
+            "imageUrl": "https://robertsspaceindustries.com/i/ab9cfcab82e4f340550dd9b60cc9f5d87878ecc9/resize(1000,429,cover,crop(3843,1647,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZjprYAcueQXZknsHm8ZfAUYZqwgy7bnW))/85/star-citizen-subscriber-2026-jan-sku-centurion.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20913-January-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-01-azreal-helmet.webp",
+            "imageSha256": "06548b71be6920997812e82bbf88b98b84b0209aa503f69da381e402ca49023b"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "CC’s Conversions Azreal 头盔",
+            "nameEn": "CC’s Conversions Azreal Helmet",
+            "imageKey": "2026-01-azreal-helmet",
+            "imageUrl": "https://robertsspaceindustries.com/i/ab9cfcab82e4f340550dd9b60cc9f5d87878ecc9/resize(1000,429,cover,crop(3843,1647,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjZjprYAcueQXZknsHm8ZfAUYZqwgy7bnW))/85/star-citizen-subscriber-2026-jan-sku-centurion.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20913-January-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-01-azreal-helmet.webp",
+            "imageSha256": "06548b71be6920997812e82bbf88b98b84b0209aa503f69da381e402ca49023b"
+          },
+          {
+            "name": "CC’s Conversions Azreal「Ruby」头盔",
+            "nameEn": "CC’s Conversions Azreal ‘Ruby’ Helmet",
+            "imageKey": "2026-01-azreal-ruby-helmet",
+            "imageUrl": "https://robertsspaceindustries.com/i/945ec76aef3dbcf17eb8f1f82195e73b85ac5cab/resize(1000,429,cover,crop(3843,1647,0,0,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReskumT4acHsXTTUgw5BU1o6KPKRNzfBWvKx))/85/star-citizen-subscriber-2026-jan-sku-imperator.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20913-January-2026-Subscriber-Promotions",
+            "imagePath": "/subscription/2026-01-azreal-ruby-helmet.webp",
+            "imageSha256": "72081b067d484292f4d054eed9e6b8d0380fe1db66ac31cb7dfe33c8a012752e"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20913-January-2026-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/6924b80db63f2982cc4b6803/695d2ef38fde9394e260581b/4fJp42-NIph5iuQT2tSTYQl-FVw-en",
+        "contentSha256": "25690004442f55383e033392073f12d2f9426adcec664e591349ea62b11c330b"
+      }
+    },
+    {
+      "month": "2025-12",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2025-12-09T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20877-December-2025-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before December 9, 2025 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "CBD Malenky「Skullsplitter」T 恤",
+            "nameEn": "CBD Malenky ‘Skullsplitter’ T-Shirt",
+            "imageKey": "2025-12-malenky-skullsplitter-shirt",
+            "imageUrl": "https://robertsspaceindustries.com/i/dce3213be8bc904f2da371a0984bc99c257f105d/resize(1000,563,cover,crop(2926,1646,0,457,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseSSVSZmfoAiWQqyZgHmTD8JCM7RfitrUW))/85/star-citizen-subscriber-dec-2025-sku-centurion.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20877-December-2025-Subscriber-Promotions",
+            "imagePath": "/subscription/2025-12-malenky-skullsplitter-shirt.webp",
+            "imageSha256": "e11827e7c93808dbf6b1f1746b4eb3ed2401d998cf9f9ddfd68e8e3b2a26cc2d"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "CBD Malenky「Skullsplitter」T 恤",
+            "nameEn": "CBD Malenky ‘Skullsplitter’ T-Shirt",
+            "imageKey": "2025-12-malenky-skullsplitter-shirt",
+            "imageUrl": "https://robertsspaceindustries.com/i/dce3213be8bc904f2da371a0984bc99c257f105d/resize(1000,563,cover,crop(2926,1646,0,457,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjReseSSVSZmfoAiWQqyZgHmTD8JCM7RfitrUW))/85/star-citizen-subscriber-dec-2025-sku-centurion.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20877-December-2025-Subscriber-Promotions",
+            "imagePath": "/subscription/2025-12-malenky-skullsplitter-shirt.webp",
+            "imageSha256": "e11827e7c93808dbf6b1f1746b4eb3ed2401d998cf9f9ddfd68e8e3b2a26cc2d"
+          },
+          {
+            "name": "Shattered Blade 全息旗帜",
+            "nameEn": "Shattered Blade Holographic Banner",
+            "imageKey": "2025-12-shattered-blade-holographic-banner",
+            "imageUrl": "https://robertsspaceindustries.com/i/fae62dd51e4abff14d86956c3e878dbcaf6359ff/resize(1000,563,cover,crop(2926,1646,0,457,ADdPNihJzmPbNuTnFsH1DqUeqBRpXdSXVVtgJTyDDgscGKrzJuoFjResjCFvYepnYksqhe8GhfbqvrMhGTyzFRNrS))/85/star-citizen-subscriber-dec-2025-sku-imperator.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20877-December-2025-Subscriber-Promotions",
+            "imagePath": "/subscription/2025-12-shattered-blade-holographic-banner.webp",
+            "imageSha256": "b93f69d58f1aac76518e0b133ee6dacc0469885d1e5bb6469bf361f5a7d4bae5"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20877-December-2025-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/690a4ab00e86d74b53df83a3/693c43f98fde9394e2604ac1/q__Pepl-Vcpx3nwI32SL2fMQcp0-en",
+        "contentSha256": "779bae808fa394e3d9be38e54a7e829f2a72c97857f9003623752bb8fc7f14ce"
+      }
+    },
+    {
+      "month": "2025-11",
+      "checkedOn": "2026-11-12",
+      "cutoff": {
+        "at": "2025-11-11T20:00:00Z",
+        "precision": "instant",
+        "status": "confirmed",
+        "inclusive": false,
+        "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20853-November-2025-Subscriber-Promotions",
+        "basis": "Official promotion requires subscribing before November 11, 2025 (20:00 UTC)."
+      },
+      "gifts": {
+        "centurion": [
+          {
+            "name": "Misfit「Bonefire」夹克",
+            "nameEn": "Misfit ‘Bonefire’ Jacket",
+            "imageKey": "2025-11-misfit-bonefire-jacket",
+            "imageUrl": "https://robertsspaceindustries.com/i/cc7b3f2c683d7f0c83083629ea3d81b968a0abc2/resize(1000,563,cover,crop(2926,1646,0,457,4HFqJv9qRjVf8XYVXiXjQvzJo5pwz91h8KjcyDCQUeQuiTot65hz7W6JPEnW9M3R68iFyKEvQazFXksnFeKbPzUHUwqqg86Xa7QSLEdvE5RFnZfv26Zpf3VdWPFxnQBtKVM5W1bohySDSfC2c9ioQZxxjv68nNieuSv))/85/star-citizen-subscriber-flair-2025-nov-sku-centurion.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20853-November-2025-Subscriber-Promotions",
+            "imagePath": "/subscription/2025-11-misfit-bonefire-jacket.webp",
+            "imageSha256": "d96475f727bc44f6922c912b6e5db3980580a91b9249d12bc3b8f0019a66f715"
+          }
+        ],
+        "imperator": [
+          {
+            "name": "Misfit「Bonefire」夹克",
+            "nameEn": "Misfit ‘Bonefire’ Jacket",
+            "imageKey": "2025-11-misfit-bonefire-jacket",
+            "imageUrl": "https://robertsspaceindustries.com/i/cc7b3f2c683d7f0c83083629ea3d81b968a0abc2/resize(1000,563,cover,crop(2926,1646,0,457,4HFqJv9qRjVf8XYVXiXjQvzJo5pwz91h8KjcyDCQUeQuiTot65hz7W6JPEnW9M3R68iFyKEvQazFXksnFeKbPzUHUwqqg86Xa7QSLEdvE5RFnZfv26Zpf3VdWPFxnQBtKVM5W1bohySDSfC2c9ioQZxxjv68nNieuSv))/85/star-citizen-subscriber-flair-2025-nov-sku-centurion.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20853-November-2025-Subscriber-Promotions",
+            "imagePath": "/subscription/2025-11-misfit-bonefire-jacket.webp",
+            "imageSha256": "d96475f727bc44f6922c912b6e5db3980580a91b9249d12bc3b8f0019a66f715"
+          },
+          {
+            "name": "Warlord 王座",
+            "nameEn": "Warlord Throne",
+            "imageKey": "2025-11-warlord-throne",
+            "imageUrl": "https://robertsspaceindustries.com/i/16ff0089b2a6bf633424a9d7b4df624bacbb0f54/resize(1000,563,cover,crop(2926,1646,0,457,4HFqJv9qRjVf8XYVXiXjQvzJo5pwz91h8KjcyDCQUeQuiTot65hz7W6JP5MSJDHtEK3J5knybpaT4r4TX87Zrwq37kZPJeuZHxkct3HL7pMnZeg26rwQEvELiRV1CEtBmSMZaf89RTyzbnN9fHG2ivvCB2zZgiMFxyk))/85/star-citizen-subscriber-flair-2025-nov-sku-imperator.webp",
+            "sourceUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20853-November-2025-Subscriber-Promotions",
+            "imagePath": "/subscription/2025-11-warlord-throne.webp",
+            "imageSha256": "edc0b8b9f2b6f49697b7e917526b5355fbc408d232958f0aef7edd4638e3136b"
+          }
+        ]
+      },
+      "provenance": {
+        "articleUrl": "https://robertsspaceindustries.com/en/comm-link/transmission/20853-November-2025-Subscriber-Promotions",
+        "contentUrl": "https://robertsspaceindustries.com/alexandria/html/68ed51c0f50ae0169a1b0a60/690a4d240e86d74b53df83b4/TFBpIni8ZW-3OU77hqJFaxzmYDc-en",
+        "contentSha256": "c2a86c4f9899dc9e49c120376a8976c493786c9c2741da70a30c2b0502de0c28"
+      }
+    }
+  ],
+  "provenance": {
+    "authority": "Roberts Space Industries / Cloud Imperium Games",
+    "suppliedPackage": "starcitizen-subscription-widget-2026-11-12.zip",
+    "originalCatalogSha256": "0228305367369b458f43b42389ffdd3a360847413b3f428e36a3aca6191cb109",
+    "imageProcessing": "Official WebP assets resized proportionally to 640 px wide with quality 84; no crop or illustration changes.",
+    "imageRights": "Original game artwork belongs to Cloud Imperium Games; attribution is not a separate image license grant."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-11-11T16:22:35.369Z",
+  "source": "https://robertsspaceindustries.com/en/",
+  "discovered": 6,
+  "added": 2,
+  "retained": 6,
+  "pending": 0,
+  "videos": [
+    {
+      "name": "RSI Constellation Mk V Centaurus",
+      "url": "https://media.robertsspaceindustries.com/wx96iv38alexc/mp4_1920.mp4",
+      "page": "https://robertsspaceindustries.com/en/comm-link/transmission/21335-RSI-Constellation-Mk-V-Centaurus",
+      "homepage_current": true
+    },
+    {
+      "name": "Runic Store Bundle",
+      "url": "https://media.robertsspaceindustries.com/l5dxhevtkt934/mp4_1920.mp4",
+      "page": "https://robertsspaceindustries.com/en/comm-link/transmission/20943-Monthly-Store-Bundle-2026",
+      "homepage_current": false
+    },
+    {
+      "name": "RSI Discovery Month",
+      "url": "https://media.robertsspaceindustries.com/e3h9p07mm3yb1/mp4_1920.mp4",
+      "page": "https://robertsspaceindustries.com/en/comm-link/transmission/21334-Alpha-4102-RSI-Discovery-Month",
+      "homepage_current": true
+    },
+    {
+      "name": "RSI Constellation Mk IV Celebration",
+      "url": "https://media.robertsspaceindustries.com/oy8enyvm899eo/mp4_1920.mp4",
+      "page": "https://robertsspaceindustries.com/en/comm-link/transmission/21336-RSI-Constellation-Mk-IV-Celebration",
+      "homepage_current": true
+    },
+    {
+      "name": "Alpha 4.10: Siege of Orison",
+      "url": "https://media.robertsspaceindustries.com/5enjla0ebn3js/mp4_1920.mp4",
+      "page": "https://robertsspaceindustries.com/en/comm-link/transmission/21242-Alpha-410-Siege-Of-Orison",
+      "homepage_current": true
+    },
+    {
+      "name": "Day of the Vara 2956",
+      "url": "https://media.robertsspaceindustries.com/fqahewf3l5px8/mp4_1920.mp4",
+      "page": "https://robertsspaceindustries.com/comm-link/transmission/21337-Day-Of-The-Vara-2956",
+      "homepage_current": false
+    },
+    {
+      "name": "Epoque Geist Store Bundle",
+      "url": "https://media.robertsspaceindustries.com/10m1gly4d2fu8/mp4_1920.mp4",
+      "page": "https://robertsspaceindustries.com/en/comm-link/transmission/20943-Monthly-Store-Bundle-2026",
+      "homepage_current": true
+    },
+    {
+      "name": "IAE 2956 is Coming",
+      "url": "https://media.robertsspaceindustries.com/u3qmnqbymf1bm/mp4_1920.mp4",
+      "page": "https://robertsspaceindustries.com/comm-link/transmission/21389-Countdown-To-IAE-2956",
+      "homepage_current": true
+    }
+  ]
+}

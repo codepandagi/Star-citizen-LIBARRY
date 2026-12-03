@@ -1,0 +1,2522 @@
+{
+  "checked_at": "2026-11-03T10:54:49.746Z",
+  "query": {
+    "from_id": 215,
+    "to_id": 116,
+    "time_limit_days": 730,
+    "excluded_ship_ids": [],
+    "wb_max_msrp_cents": 100000,
+    "use_reprice_ccu": false,
+    "manual_wb": [],
+    "hangar_items": [],
+    "solve_mode": "default",
+    "branch_target_ship_id": null,
+    "candidate_kind": "all"
+  },
+  "ships": [
+    {
+      "id": 215,
+      "msrp_cents": 1500,
+      "name": "PTV",
+      "name_zh": "PTV"
+    },
+    {
+      "id": 1,
+      "msrp_cents": 2000,
+      "name": "Aurora Mk I ES",
+      "name_zh": "极光ES Mk1"
+    },
+    {
+      "id": 92,
+      "msrp_cents": 2500,
+      "name": "P-52 Merlin",
+      "name_zh": "P-52梅林"
+    },
+    {
+      "id": 4,
+      "msrp_cents": 3000,
+      "name": "Aurora Mk I MR",
+      "name_zh": "极光MR Mk1"
+    },
+    {
+      "id": 65,
+      "msrp_cents": 3000,
+      "name": "Mustang Alpha",
+      "name_zh": "野马阿尔法"
+    },
+    {
+      "id": 172,
+      "msrp_cents": 3000,
+      "name": "Mustang Alpha Vindicator",
+      "name_zh": "野马阿尔法维护者"
+    },
+    {
+      "id": 229,
+      "msrp_cents": 3000,
+      "name": "HoverQuad",
+      "name_zh": "悬浮驷"
+    },
+    {
+      "id": 271,
+      "msrp_cents": 3000,
+      "name": "Pulse",
+      "name_zh": "脉冲"
+    },
+    {
+      "id": 272,
+      "msrp_cents": 3000,
+      "name": "Pulse LX",
+      "name_zh": "脉冲LX"
+    },
+    {
+      "id": 3,
+      "msrp_cents": 3500,
+      "name": "Aurora Mk I LX",
+      "name_zh": "极光LX Mk1"
+    },
+    {
+      "id": 104,
+      "msrp_cents": 3500,
+      "name": "P-72 Archimedes",
+      "name_zh": "P-72阿基米德"
+    },
+    {
+      "id": 114,
+      "msrp_cents": 3500,
+      "name": "MPUV Cargo",
+      "name_zh": "MPUV货运"
+    },
+    {
+      "id": 180,
+      "msrp_cents": 3500,
+      "name": "Ranger RC",
+      "name_zh": "游侠RC"
+    },
+    {
+      "id": 182,
+      "msrp_cents": 3500,
+      "name": "Ranger CV",
+      "name_zh": "游侠CV"
+    },
+    {
+      "id": 6,
+      "msrp_cents": 4000,
+      "name": "Aurora Mk I LN",
+      "name_zh": "极光LN Mk1"
+    },
+    {
+      "id": 66,
+      "msrp_cents": 4000,
+      "name": "Mustang Beta",
+      "name_zh": "野马贝塔"
+    },
+    {
+      "id": 111,
+      "msrp_cents": 4000,
+      "name": "Dragonfly Yellowjacket",
+      "name_zh": "黄蜻蜓"
+    },
+    {
+      "id": 112,
+      "msrp_cents": 4000,
+      "name": "Dragonfly Black",
+      "name_zh": "黑蜻蜓"
+    },
+    {
+      "id": 113,
+      "msrp_cents": 4000,
+      "name": "MPUV Personnel",
+      "name_zh": "MPUV运兵"
+    },
+    {
+      "id": 181,
+      "msrp_cents": 4000,
+      "name": "Ranger TR",
+      "name_zh": "游侠TR"
+    },
+    {
+      "id": 207,
+      "msrp_cents": 4000,
+      "name": "P-72 Archimedes Emerald",
+      "name_zh": "P-72阿基米德 翡翠版"
+    },
+    {
+      "id": 240,
+      "msrp_cents": 4000,
+      "name": "STV",
+      "name_zh": "STV"
+    },
+    {
+      "id": 268,
+      "msrp_cents": 4000,
+      "name": "MPUV Tractor",
+      "name_zh": "MPUV牵引"
+    },
+    {
+      "id": 277,
+      "msrp_cents": 4000,
+      "name": "ATLS",
+      "name_zh": "ATLS"
+    },
+    {
+      "id": 314,
+      "msrp_cents": 4000,
+      "name": "UTV",
+      "name_zh": "UTV"
+    },
+    {
+      "id": 5,
+      "msrp_cents": 4500,
+      "name": "Aurora Mk I CL",
+      "name_zh": "极光CL Mk1"
+    },
+    {
+      "id": 131,
+      "msrp_cents": 4500,
+      "name": "Nox",
+      "name_zh": "Nox"
+    },
+    {
+      "id": 132,
+      "msrp_cents": 4500,
+      "name": "Nox Kue",
+      "name_zh": "Nox Kue"
+    },
+    {
+      "id": 143,
+      "msrp_cents": 4500,
+      "name": "X1",
+      "name_zh": "X1"
+    },
+    {
+      "id": 191,
+      "msrp_cents": 4500,
+      "name": "C8 Pisces",
+      "name_zh": "C8双鱼座"
+    },
+    {
+      "id": 192,
+      "msrp_cents": 4500,
+      "name": "C8X Pisces Expedition ",
+      "name_zh": "C8X双鱼座远征"
+    },
+    {
+      "id": 231,
+      "msrp_cents": 4500,
+      "name": "Mule",
+      "name_zh": "骡"
+    },
+    {
+      "id": 242,
+      "msrp_cents": 4500,
+      "name": "Cutter",
+      "name_zh": "小刀"
+    },
+    {
+      "id": 281,
+      "msrp_cents": 4500,
+      "name": "CSV-SM",
+      "name_zh": "CSV-SM"
+    },
+    {
+      "id": 296,
+      "msrp_cents": 4500,
+      "name": "ATLS GEO",
+      "name_zh": "ATLS GEO"
+    },
+    {
+      "id": 312,
+      "msrp_cents": 4500,
+      "name": "Aurora Mk II",
+      "name_zh": "极光Mk2"
+    },
+    {
+      "id": 326,
+      "msrp_cents": 4500,
+      "name": "Skylark",
+      "name_zh": "云雀"
+    },
+    {
+      "id": 123,
+      "msrp_cents": 5000,
+      "name": "85X",
+      "name_zh": "85X"
+    },
+    {
+      "id": 139,
+      "msrp_cents": 5000,
+      "name": "Ursa",
+      "name_zh": "大熊座"
+    },
+    {
+      "id": 145,
+      "msrp_cents": 5000,
+      "name": "X1 Velocity",
+      "name_zh": "X1竞速"
+    },
+    {
+      "id": 159,
+      "msrp_cents": 5000,
+      "name": "100i",
+      "name_zh": "100i"
+    },
+    {
+      "id": 259,
+      "msrp_cents": 5000,
+      "name": "Cutter Scout",
+      "name_zh": "小刀侦察"
+    },
+    {
+      "id": 266,
+      "msrp_cents": 5000,
+      "name": "Cutter Rambler",
+      "name_zh": "小刀漫步者"
+    },
+    {
+      "id": 297,
+      "msrp_cents": 5000,
+      "name": "MTC",
+      "name_zh": "MTC"
+    },
+    {
+      "id": 306,
+      "msrp_cents": 5000,
+      "name": "MDC",
+      "name_zh": "MDC"
+    },
+    {
+      "id": 327,
+      "msrp_cents": 5000,
+      "name": "ATLS IKTI Akuma",
+      "name_zh": "ATLS IKTI 恶魔"
+    },
+    {
+      "id": 67,
+      "msrp_cents": 5500,
+      "name": "Mustang Gamma",
+      "name_zh": "野马伽马"
+    },
+    {
+      "id": 70,
+      "msrp_cents": 5500,
+      "name": "Mustang Omega",
+      "name_zh": "野马欧米茄"
+    },
+    {
+      "id": 134,
+      "msrp_cents": 5500,
+      "name": "Cyclone",
+      "name_zh": "旋风"
+    },
+    {
+      "id": 147,
+      "msrp_cents": 5500,
+      "name": "X1 Force",
+      "name_zh": "X1武装"
+    },
+    {
+      "id": 179,
+      "msrp_cents": 5500,
+      "name": "Ursa Fortuna",
+      "name_zh": "大熊座 福尔图娜"
+    },
+    {
+      "id": 214,
+      "msrp_cents": 5500,
+      "name": "ROC",
+      "name_zh": "ROC"
+    },
+    {
+      "id": 246,
+      "msrp_cents": 5500,
+      "name": "Fury",
+      "name_zh": "狂怒"
+    },
+    {
+      "id": 248,
+      "msrp_cents": 5500,
+      "name": "Fury MX",
+      "name_zh": "狂怒MX"
+    },
+    {
+      "id": 250,
+      "msrp_cents": 5500,
+      "name": "Fury LX",
+      "name_zh": "狂怒LX"
+    },
+    {
+      "id": 318,
+      "msrp_cents": 5500,
+      "name": "Pitbull",
+      "name_zh": "斗牛犬"
+    },
+    {
+      "id": 7,
+      "msrp_cents": 6000,
+      "name": "300i",
+      "name_zh": "300i"
+    },
+    {
+      "id": 100,
+      "msrp_cents": 6000,
+      "name": "Avenger Stalker",
+      "name_zh": "复仇者追猎者"
+    },
+    {
+      "id": 102,
+      "msrp_cents": 6000,
+      "name": "Avenger Titan",
+      "name_zh": "复仇者泰坦"
+    },
+    {
+      "id": 160,
+      "msrp_cents": 6000,
+      "name": "125a",
+      "name_zh": "125a"
+    },
+    {
+      "id": 208,
+      "msrp_cents": 6000,
+      "name": "G12",
+      "name_zh": "G12"
+    },
+    {
+      "id": 209,
+      "msrp_cents": 6000,
+      "name": "G12r",
+      "name_zh": "G12r"
+    },
+    {
+      "id": 245,
+      "msrp_cents": 6000,
+      "name": "Lynx ",
+      "name_zh": "猞猁"
+    },
+    {
+      "id": 273,
+      "msrp_cents": 6000,
+      "name": "Ursa Medivac",
+      "name_zh": "大熊座医疗"
+    },
+    {
+      "id": 295,
+      "msrp_cents": 6000,
+      "name": "Golem",
+      "name_zh": "魔像"
+    },
+    {
+      "id": 307,
+      "msrp_cents": 6000,
+      "name": "Salvation",
+      "name_zh": "拯救"
+    },
+    {
+      "id": 313,
+      "msrp_cents": 6000,
+      "name": "Aurora Mk I SE",
+      "name_zh": "极光SE Mk1"
+    },
+    {
+      "id": 319,
+      "msrp_cents": 6000,
+      "name": "Starlite",
+      "name_zh": "星光"
+    },
+    {
+      "id": 8,
+      "msrp_cents": 6500,
+      "name": "315p",
+      "name_zh": "315p"
+    },
+    {
+      "id": 69,
+      "msrp_cents": 6500,
+      "name": "Mustang Delta",
+      "name_zh": "野马德尔塔"
+    },
+    {
+      "id": 90,
+      "msrp_cents": 6500,
+      "name": "Reliant Kore",
+      "name_zh": "信赖基础"
+    },
+    {
+      "id": 135,
+      "msrp_cents": 6500,
+      "name": "Cyclone TR",
+      "name_zh": "旋风TR"
+    },
+    {
+      "id": 136,
+      "msrp_cents": 6500,
+      "name": "Cyclone RC",
+      "name_zh": "旋风RC"
+    },
+    {
+      "id": 137,
+      "msrp_cents": 6500,
+      "name": "Cyclone RN",
+      "name_zh": "旋风RN"
+    },
+    {
+      "id": 161,
+      "msrp_cents": 6500,
+      "name": "135c",
+      "name_zh": "135c"
+    },
+    {
+      "id": 210,
+      "msrp_cents": 6500,
+      "name": "G12a",
+      "name_zh": "G12a"
+    },
+    {
+      "id": 241,
+      "msrp_cents": 6500,
+      "name": "C8R Pisces",
+      "name_zh": "C8R双鱼座"
+    },
+    {
+      "id": 280,
+      "msrp_cents": 6500,
+      "name": "Intrepid",
+      "name_zh": "无畏"
+    },
+    {
+      "id": 9,
+      "msrp_cents": 7000,
+      "name": "325a",
+      "name_zh": "325a"
+    },
+    {
+      "id": 265,
+      "msrp_cents": 7000,
+      "name": "Syulen",
+      "name_zh": "速伦"
+    },
+    {
+      "id": 107,
+      "msrp_cents": 7500,
+      "name": "Reliant Tana",
+      "name_zh": "信赖武装"
+    },
+    {
+      "id": 124,
+      "msrp_cents": 7500,
+      "name": "Avenger Titan Renegade",
+      "name_zh": "复仇者泰坦变节者"
+    },
+    {
+      "id": 173,
+      "msrp_cents": 7500,
+      "name": "Arrow",
+      "name_zh": "箭矢"
+    },
+    {
+      "id": 218,
+      "msrp_cents": 7500,
+      "name": "Cyclone MT",
+      "name_zh": "旋风MT"
+    },
+    {
+      "id": 219,
+      "msrp_cents": 7500,
+      "name": "ROC-DS",
+      "name_zh": "ROC-DS"
+    },
+    {
+      "id": 138,
+      "msrp_cents": 8000,
+      "name": "Cyclone AA",
+      "name_zh": "旋风AA"
+    },
+    {
+      "id": 216,
+      "msrp_cents": 8000,
+      "name": "Nomad",
+      "name_zh": "游牧"
+    },
+    {
+      "id": 225,
+      "msrp_cents": 8000,
+      "name": "Spartan",
+      "name_zh": "斯巴达"
+    },
+    {
+      "id": 61,
+      "msrp_cents": 8500,
+      "name": "Herald",
+      "name_zh": "信使"
+    },
+    {
+      "id": 101,
+      "msrp_cents": 8500,
+      "name": "Avenger Warlock",
+      "name_zh": "复仇者术士"
+    },
+    {
+      "id": 106,
+      "msrp_cents": 8500,
+      "name": "Reliant Sen",
+      "name_zh": "信赖科考"
+    },
+    {
+      "id": 60,
+      "msrp_cents": 9000,
+      "name": "Gladius",
+      "name_zh": "短剑"
+    },
+    {
+      "id": 249,
+      "msrp_cents": 9000,
+      "name": "Storm",
+      "name_zh": "风暴"
+    },
+    {
+      "id": 309,
+      "msrp_cents": 9000,
+      "name": "Golem OX",
+      "name_zh": "魔像 OX"
+    },
+    {
+      "id": 105,
+      "msrp_cents": 9500,
+      "name": "Reliant Mako",
+      "name_zh": "信赖新闻"
+    },
+    {
+      "id": 22,
+      "msrp_cents": 10000,
+      "name": "M50",
+      "name_zh": "M50"
+    },
+    {
+      "id": 84,
+      "msrp_cents": 10000,
+      "name": "Hull A",
+      "name_zh": "货船A"
+    },
+    {
+      "id": 150,
+      "msrp_cents": 10000,
+      "name": "Hawk",
+      "name_zh": "猎鹰"
+    },
+    {
+      "id": 264,
+      "msrp_cents": 10000,
+      "name": "Storm AA",
+      "name_zh": "风暴AA"
+    },
+    {
+      "id": 302,
+      "msrp_cents": 10000,
+      "name": "L-21 Wolf",
+      "name_zh": "L-21 狼"
+    },
+    {
+      "id": 16,
+      "msrp_cents": 11000,
+      "name": "Freelancer",
+      "name_zh": "自由枪骑兵"
+    },
+    {
+      "id": 56,
+      "msrp_cents": 11000,
+      "name": "Cutlass Black",
+      "name_zh": "黑弯刀"
+    },
+    {
+      "id": 110,
+      "msrp_cents": 11000,
+      "name": "Buccaneer",
+      "name_zh": "掠夺者"
+    },
+    {
+      "id": 121,
+      "msrp_cents": 11000,
+      "name": "Gladius Valiant",
+      "name_zh": "短剑勇士"
+    },
+    {
+      "id": 188,
+      "msrp_cents": 11000,
+      "name": "Gladius Pirate Edition",
+      "name_zh": "海盗短剑"
+    },
+    {
+      "id": 233,
+      "msrp_cents": 11000,
+      "name": "Centurion",
+      "name_zh": "百夫长"
+    },
+    {
+      "id": 321,
+      "msrp_cents": 11000,
+      "name": "Basher",
+      "name_zh": "重锤"
+    },
+    {
+      "id": 211,
+      "msrp_cents": 11500,
+      "name": "Talon",
+      "name_zh": "利爪"
+    },
+    {
+      "id": 212,
+      "msrp_cents": 11500,
+      "name": "Talon Shrike",
+      "name_zh": "利爪伯劳"
+    },
+    {
+      "id": 154,
+      "msrp_cents": 12000,
+      "name": "Nova",
+      "name_zh": "新星"
+    },
+    {
+      "id": 232,
+      "msrp_cents": 12000,
+      "name": "Legionnaire",
+      "name_zh": "军团兵"
+    },
+    {
+      "id": 305,
+      "msrp_cents": 12000,
+      "name": "L-22 Alpha Wolf",
+      "name_zh": "L-22 头狼"
+    },
+    {
+      "id": 10,
+      "msrp_cents": 12500,
+      "name": "350r",
+      "name_zh": "350r"
+    },
+    {
+      "id": 11,
+      "msrp_cents": 12500,
+      "name": "F7C Hornet Mk I",
+      "name_zh": "F7C大黄蜂 Mk I"
+    },
+    {
+      "id": 234,
+      "msrp_cents": 12500,
+      "name": "C1 Spirit",
+      "name_zh": "星灵C1"
+    },
+    {
+      "id": 269,
+      "msrp_cents": 12500,
+      "name": "F7A Hornet Mk I",
+      "name_zh": "F7A大黄蜂 Mk I"
+    },
+    {
+      "id": 31,
+      "msrp_cents": 13500,
+      "name": "Freelancer DUR",
+      "name_zh": "自由枪骑兵DUR"
+    },
+    {
+      "id": 57,
+      "msrp_cents": 13500,
+      "name": "Cutlass Red",
+      "name_zh": "红弯刀"
+    },
+    {
+      "id": 13,
+      "msrp_cents": 14000,
+      "name": "F7C-S Hornet Ghost Mk I",
+      "name_zh": "F7C-S大黄蜂幽灵 Mk I"
+    },
+    {
+      "id": 183,
+      "msrp_cents": 14000,
+      "name": "Ballista ",
+      "name_zh": "弩炮"
+    },
+    {
+      "id": 184,
+      "msrp_cents": 14000,
+      "name": "Anvil Ballista Snowblind",
+      "name_zh": "铁砧弩炮雪盲"
+    },
+    {
+      "id": 185,
+      "msrp_cents": 14000,
+      "name": "Anvil Ballista Dunestalker",
+      "name_zh": "铁砧弩炮雪盲"
+    },
+    {
+      "id": 126,
+      "msrp_cents": 14500,
+      "name": "Razor",
+      "name_zh": "剃刀"
+    },
+    {
+      "id": 14,
+      "msrp_cents": 15000,
+      "name": "F7C-R Hornet Tracker Mk I",
+      "name_zh": "F7C-R大黄蜂追踪者 Mk I"
+    },
+    {
+      "id": 32,
+      "msrp_cents": 15000,
+      "name": "Freelancer MAX",
+      "name_zh": "自由枪骑兵MAX"
+    },
+    {
+      "id": 158,
+      "msrp_cents": 15000,
+      "name": "Razor LX",
+      "name_zh": "剃刀LX"
+    },
+    {
+      "id": 189,
+      "msrp_cents": 15000,
+      "name": "Mantis",
+      "name_zh": "螳螂"
+    },
+    {
+      "id": 230,
+      "msrp_cents": 15000,
+      "name": "Expanse",
+      "name_zh": "无垠"
+    },
+    {
+      "id": 239,
+      "msrp_cents": 15000,
+      "name": "E1 Spirit",
+      "name_zh": "星灵E1"
+    },
+    {
+      "id": 304,
+      "msrp_cents": 15000,
+      "name": "Shiv",
+      "name_zh": "锈刃"
+    },
+    {
+      "id": 308,
+      "msrp_cents": 15000,
+      "name": "Clipper",
+      "name_zh": "快帆"
+    },
+    {
+      "id": 109,
+      "msrp_cents": 15500,
+      "name": "Prospector",
+      "name_zh": "勘探者"
+    },
+    {
+      "id": 157,
+      "msrp_cents": 15500,
+      "name": "Razor EX",
+      "name_zh": "剃刀EX"
+    },
+    {
+      "id": 64,
+      "msrp_cents": 16500,
+      "name": "Gladiator",
+      "name_zh": "角斗士"
+    },
+    {
+      "id": 176,
+      "msrp_cents": 16500,
+      "name": "SRV",
+      "name_zh": "SRV"
+    },
+    {
+      "id": 33,
+      "msrp_cents": 17500,
+      "name": "Freelancer MIS",
+      "name_zh": "自由枪骑兵MIS"
+    },
+    {
+      "id": 35,
+      "msrp_cents": 17500,
+      "name": "Khartu-Al",
+      "name_zh": "卡图-Al"
+    },
+    {
+      "id": 58,
+      "msrp_cents": 17500,
+      "name": "Cutlass Blue",
+      "name_zh": "蓝弯刀"
+    },
+    {
+      "id": 98,
+      "msrp_cents": 17500,
+      "name": "Sabre",
+      "name_zh": "军刀"
+    },
+    {
+      "id": 99,
+      "msrp_cents": 17500,
+      "name": "Retaliator",
+      "name_zh": "报复者"
+    },
+    {
+      "id": 122,
+      "msrp_cents": 17500,
+      "name": "F7C Hornet Wildfire Mk I",
+      "name_zh": "F7C大黄蜂野火 Mk I"
+    },
+    {
+      "id": 165,
+      "msrp_cents": 17500,
+      "name": "Vulture",
+      "name_zh": "秃鹫"
+    },
+    {
+      "id": 251,
+      "msrp_cents": 17500,
+      "name": "Zeus Mk II ES",
+      "name_zh": "宙斯ES Mk II"
+    },
+    {
+      "id": 257,
+      "msrp_cents": 17500,
+      "name": "Zeus Mk II CL",
+      "name_zh": "宙斯CL Mk II"
+    },
+    {
+      "id": 270,
+      "msrp_cents": 17500,
+      "name": "F7C Hornet Mk II",
+      "name_zh": "F7C大黄蜂 Mk II"
+    },
+    {
+      "id": 288,
+      "msrp_cents": 17500,
+      "name": "Fortune",
+      "name_zh": "财富"
+    },
+    {
+      "id": 322,
+      "msrp_cents": 17500,
+      "name": "S-65 Stingray",
+      "name_zh": "S-65 刺鳐"
+    },
+    {
+      "id": 15,
+      "msrp_cents": 18000,
+      "name": "F7C-M Super Hornet Mk I",
+      "name_zh": "F7C-M超级大黄蜂 Mk I"
+    },
+    {
+      "id": 120,
+      "msrp_cents": 18500,
+      "name": "Sabre Comet",
+      "name_zh": "军刀彗星"
+    },
+    {
+      "id": 267,
+      "msrp_cents": 18500,
+      "name": "Sabre Firebird",
+      "name_zh": "军刀火鸟"
+    },
+    {
+      "id": 276,
+      "msrp_cents": 18500,
+      "name": "Sabre Peregrine",
+      "name_zh": "军刀游隼"
+    },
+    {
+      "id": 284,
+      "msrp_cents": 18500,
+      "name": "F7C-R Hornet Tracker Mk II",
+      "name_zh": "F7C-R大黄蜂追踪者 Mk II"
+    },
+    {
+      "id": 285,
+      "msrp_cents": 18500,
+      "name": "F7C-S Hornet Ghost Mk II",
+      "name_zh": "F7C-S大黄蜂幽灵 Mk II"
+    },
+    {
+      "id": 328,
+      "msrp_cents": 18500,
+      "name": "Sabre Raven EX",
+      "name_zh": "军刀渡鸦EX"
+    },
+    {
+      "id": 226,
+      "msrp_cents": 19000,
+      "name": "RAFT",
+      "name_zh": "木筏"
+    },
+    {
+      "id": 256,
+      "msrp_cents": 19000,
+      "name": "Zeus Mk II MR",
+      "name_zh": "宙斯MR Mk II"
+    },
+    {
+      "id": 46,
+      "msrp_cents": 20000,
+      "name": "Constellation Mk IV Taurus",
+      "name_zh": "金牛座"
+    },
+    {
+      "id": 148,
+      "msrp_cents": 20000,
+      "name": "Sabre Raven",
+      "name_zh": "军刀渡鸦"
+    },
+    {
+      "id": 155,
+      "msrp_cents": 20000,
+      "name": "Vulcan",
+      "name_zh": "火神"
+    },
+    {
+      "id": 177,
+      "msrp_cents": 20000,
+      "name": "F7C-M Super Hornet Heartseeker Mk I",
+      "name_zh": "F7C-M超级大黄蜂 寻心者 Mk I"
+    },
+    {
+      "id": 237,
+      "msrp_cents": 20000,
+      "name": "A1 Spirit ",
+      "name_zh": "星灵A1"
+    },
+    {
+      "id": 128,
+      "msrp_cents": 21000,
+      "name": "Hurricane",
+      "name_zh": "飓风"
+    },
+    {
+      "id": 115,
+      "msrp_cents": 22000,
+      "name": "Terrapin",
+      "name_zh": "水龟"
+    },
+    {
+      "id": 129,
+      "msrp_cents": 22000,
+      "name": "Defender",
+      "name_zh": "防卫者"
+    },
+    {
+      "id": 283,
+      "msrp_cents": 22000,
+      "name": "Terrapin Medic",
+      "name_zh": "水龟医疗"
+    },
+    {
+      "id": 310,
+      "msrp_cents": 22000,
+      "name": "Hermes",
+      "name_zh": "赫尔墨斯"
+    },
+    {
+      "id": 243,
+      "msrp_cents": 23000,
+      "name": "Scorpius Antares",
+      "name_zh": "天蝎座蝎心"
+    },
+    {
+      "id": 228,
+      "msrp_cents": 23500,
+      "name": "Cutlass Steel",
+      "name_zh": "钢弯刀"
+    },
+    {
+      "id": 45,
+      "msrp_cents": 24000,
+      "name": "Constellation Mk IV Andromeda",
+      "name_zh": "仙女座"
+    },
+    {
+      "id": 127,
+      "msrp_cents": 24000,
+      "name": "Vanguard Hoplite",
+      "name_zh": "先锋重装兵"
+    },
+    {
+      "id": 174,
+      "msrp_cents": 24000,
+      "name": "San'tok.yāi",
+      "name_zh": "桑托起亚"
+    },
+    {
+      "id": 221,
+      "msrp_cents": 24000,
+      "name": "Scorpius",
+      "name_zh": "天蝎座"
+    },
+    {
+      "id": 293,
+      "msrp_cents": 24000,
+      "name": "F7C-M Super Hornet Mk II ",
+      "name_zh": "F7C-M超级大黄蜂 MkII"
+    },
+    {
+      "id": 178,
+      "msrp_cents": 25000,
+      "name": "Corsair",
+      "name_zh": "海盗船"
+    },
+    {
+      "id": 198,
+      "msrp_cents": 25000,
+      "name": "Ares Inferno ",
+      "name_zh": "战神地狱火"
+    },
+    {
+      "id": 200,
+      "msrp_cents": 25000,
+      "name": "Ares Ion",
+      "name_zh": "战神离子光"
+    },
+    {
+      "id": 223,
+      "msrp_cents": 25000,
+      "name": "400i",
+      "name_zh": "400i"
+    },
+    {
+      "id": 278,
+      "msrp_cents": 25000,
+      "name": "Starlancer MAX",
+      "name_zh": "星际枪骑兵MAX"
+    },
+    {
+      "id": 286,
+      "msrp_cents": 25000,
+      "name": "Guardian",
+      "name_zh": "守护者"
+    },
+    {
+      "id": 75,
+      "msrp_cents": 26000,
+      "name": "Vanguard Warden",
+      "name_zh": "先锋典狱长"
+    },
+    {
+      "id": 166,
+      "msrp_cents": 26000,
+      "name": "Apollo Triage",
+      "name_zh": "阿波罗分诊"
+    },
+    {
+      "id": 168,
+      "msrp_cents": 26000,
+      "name": "Mercury",
+      "name_zh": "水星"
+    },
+    {
+      "id": 287,
+      "msrp_cents": 26000,
+      "name": "Guardian QI",
+      "name_zh": "守护者QI"
+    },
+    {
+      "id": 301,
+      "msrp_cents": 26000,
+      "name": "Meteor",
+      "name_zh": "流星"
+    },
+    {
+      "id": 96,
+      "msrp_cents": 27500,
+      "name": "Vanguard Sentinel",
+      "name_zh": "先锋哨兵"
+    },
+    {
+      "id": 108,
+      "msrp_cents": 27500,
+      "name": "Blade",
+      "name_zh": "刀锋"
+    },
+    {
+      "id": 85,
+      "msrp_cents": 28000,
+      "name": "Hull B",
+      "name_zh": "货船B"
+    },
+    {
+      "id": 95,
+      "msrp_cents": 29000,
+      "name": "Vanguard Harbinger",
+      "name_zh": "先锋先驱"
+    },
+    {
+      "id": 167,
+      "msrp_cents": 29000,
+      "name": "Apollo Medivac",
+      "name_zh": "阿波罗医疗"
+    },
+    {
+      "id": 298,
+      "msrp_cents": 29000,
+      "name": "Guardian MX",
+      "name_zh": "守护者MX"
+    },
+    {
+      "id": 26,
+      "msrp_cents": 30000,
+      "name": "Scythe",
+      "name_zh": "死镰"
+    },
+    {
+      "id": 88,
+      "msrp_cents": 30000,
+      "name": "Starfarer",
+      "name_zh": "星际远航者"
+    },
+    {
+      "id": 130,
+      "msrp_cents": 30000,
+      "name": "Eclipse",
+      "name_zh": "日蚀"
+    },
+    {
+      "id": 261,
+      "msrp_cents": 30000,
+      "name": "F8C Lightning",
+      "name_zh": "F8C闪电"
+    },
+    {
+      "id": 263,
+      "msrp_cents": 30000,
+      "name": "F8C Lightning Executive Edition",
+      "name_zh": "F8C闪电行政版"
+    },
+    {
+      "id": 300,
+      "msrp_cents": 30000,
+      "name": "Prowler Utility",
+      "name_zh": "徘徊多功能"
+    },
+    {
+      "id": 315,
+      "msrp_cents": 30000,
+      "name": "M80",
+      "name_zh": "M80"
+    },
+    {
+      "id": 325,
+      "msrp_cents": 30000,
+      "name": "Constellation Mk V Centaurus",
+      "name_zh": "半人马座"
+    },
+    {
+      "id": 47,
+      "msrp_cents": 31500,
+      "name": "Constellation Mk IV Aquila",
+      "name_zh": "天鹰座"
+    },
+    {
+      "id": 201,
+      "msrp_cents": 31500,
+      "name": "MOLE",
+      "name_zh": "鼹鼠"
+    },
+    {
+      "id": 202,
+      "msrp_cents": 31500,
+      "name": "Argo Mole Carbon Edition",
+      "name_zh": "南船鼹鼠炭黑版"
+    },
+    {
+      "id": 203,
+      "msrp_cents": 31500,
+      "name": "Argo Mole Talus Edition",
+      "name_zh": "南船鼹鼠岩白版"
+    },
+    {
+      "id": 303,
+      "msrp_cents": 31500,
+      "name": "Stinger",
+      "name_zh": "毒刺"
+    },
+    {
+      "id": 311,
+      "msrp_cents": 31500,
+      "name": "MOTH",
+      "name_zh": "飞蛾"
+    },
+    {
+      "id": 24,
+      "msrp_cents": 33000,
+      "name": "Caterpillar",
+      "name_zh": "毛虫"
+    },
+    {
+      "id": 59,
+      "msrp_cents": 33000,
+      "name": "Redeemer",
+      "name_zh": "救赎者"
+    },
+    {
+      "id": 89,
+      "msrp_cents": 34000,
+      "name": "Starfarer Gemini",
+      "name_zh": "星际远航者 双子座"
+    },
+    {
+      "id": 49,
+      "msrp_cents": 35000,
+      "name": "Constellation Mk IV Phoenix",
+      "name_zh": "凤凰座"
+    },
+    {
+      "id": 93,
+      "msrp_cents": 35000,
+      "name": "Glaive",
+      "name_zh": "长刀"
+    },
+    {
+      "id": 97,
+      "msrp_cents": 35000,
+      "name": "Endeavor",
+      "name_zh": "奋进"
+    },
+    {
+      "id": 103,
+      "msrp_cents": 35000,
+      "name": "Crucible",
+      "name_zh": "坩埚"
+    },
+    {
+      "id": 156,
+      "msrp_cents": 35000,
+      "name": "Constellation Phoenix Emerald",
+      "name_zh": "凤凰座翡翠版"
+    },
+    {
+      "id": 282,
+      "msrp_cents": 35000,
+      "name": "Paladin",
+      "name_zh": "圣骑士"
+    },
+    {
+      "id": 299,
+      "msrp_cents": 35000,
+      "name": "Asgard",
+      "name_zh": "阿斯加德"
+    },
+    {
+      "id": 169,
+      "msrp_cents": 37500,
+      "name": "Valkyrie",
+      "name_zh": "女武神"
+    },
+    {
+      "id": 171,
+      "msrp_cents": 37500,
+      "name": "Valkyrie Liberator Edition",
+      "name_zh": "女武神解放者版"
+    },
+    {
+      "id": 279,
+      "msrp_cents": 37500,
+      "name": "Starlancer TAC",
+      "name_zh": "星际枪骑兵TAC"
+    },
+    {
+      "id": 244,
+      "msrp_cents": 38000,
+      "name": "Galaxy",
+      "name_zh": "银河"
+    },
+    {
+      "id": 51,
+      "msrp_cents": 40000,
+      "name": "Reclaimer",
+      "name_zh": "回收者"
+    },
+    {
+      "id": 91,
+      "msrp_cents": 40000,
+      "name": "Genesis",
+      "name_zh": "创世纪"
+    },
+    {
+      "id": 162,
+      "msrp_cents": 40000,
+      "name": "C2 Hercules",
+      "name_zh": "大力神C2"
+    },
+    {
+      "id": 222,
+      "msrp_cents": 40000,
+      "name": "Railen",
+      "name_zh": "锐伦"
+    },
+    {
+      "id": 320,
+      "msrp_cents": 42500,
+      "name": "Tyilui",
+      "name_zh": "缇律"
+    },
+    {
+      "id": 140,
+      "msrp_cents": 43500,
+      "name": "600i Touring",
+      "name_zh": "600i旅行"
+    },
+    {
+      "id": 117,
+      "msrp_cents": 44000,
+      "name": "Prowler",
+      "name_zh": "徘徊"
+    },
+    {
+      "id": 141,
+      "msrp_cents": 47500,
+      "name": "600i Explorer",
+      "name_zh": "600i探险"
+    },
+    {
+      "id": 41,
+      "msrp_cents": 50000,
+      "name": "Hull C",
+      "name_zh": "货船C"
+    },
+    {
+      "id": 163,
+      "msrp_cents": 52000,
+      "name": "M2 Hercules",
+      "name_zh": "大力神M2"
+    },
+    {
+      "id": 86,
+      "msrp_cents": 55000,
+      "name": "Hull D",
+      "name_zh": "货船D"
+    },
+    {
+      "id": 224,
+      "msrp_cents": 57500,
+      "name": "Liberator",
+      "name_zh": "解放者"
+    },
+    {
+      "id": 260,
+      "msrp_cents": 57500,
+      "name": "Arrastra",
+      "name_zh": "阿拉斯塔"
+    },
+    {
+      "id": 62,
+      "msrp_cents": 60000,
+      "name": "Carrack",
+      "name_zh": "克拉克"
+    },
+    {
+      "id": 274,
+      "msrp_cents": 60000,
+      "name": "Ironclad",
+      "name_zh": "铁甲"
+    },
+    {
+      "id": 204,
+      "msrp_cents": 62000,
+      "name": "Carrack w/C8X",
+      "name_zh": "克拉克(含C8X)"
+    },
+    {
+      "id": 206,
+      "msrp_cents": 62500,
+      "name": "Carrack Expedition",
+      "name_zh": "克拉克远征"
+    },
+    {
+      "id": 205,
+      "msrp_cents": 64500,
+      "name": "Carrack Expedition w/C8X",
+      "name_zh": "克拉克远征(含C8X)"
+    },
+    {
+      "id": 36,
+      "msrp_cents": 65000,
+      "name": "Merchantman",
+      "name_zh": "巴奴商船"
+    },
+    {
+      "id": 71,
+      "msrp_cents": 65000,
+      "name": "Orion",
+      "name_zh": "猎户座"
+    },
+    {
+      "id": 275,
+      "msrp_cents": 65000,
+      "name": "Ironclad Assault",
+      "name_zh": "铁甲突袭"
+    },
+    {
+      "id": 227,
+      "msrp_cents": 70000,
+      "name": "Odyssey",
+      "name_zh": "奥德赛"
+    },
+    {
+      "id": 151,
+      "msrp_cents": 72500,
+      "name": "Hammerhead",
+      "name_zh": "锤头鲨"
+    },
+    {
+      "id": 186,
+      "msrp_cents": 72500,
+      "name": "Nautilus ",
+      "name_zh": "鹦鹉螺"
+    },
+    {
+      "id": 187,
+      "msrp_cents": 72500,
+      "name": "Nautilus Solstice Edition",
+      "name_zh": "鹦鹉螺冬至版"
+    },
+    {
+      "id": 87,
+      "msrp_cents": 75000,
+      "name": "Hull E",
+      "name_zh": "货船E"
+    },
+    {
+      "id": 164,
+      "msrp_cents": 75000,
+      "name": "A2 Hercules",
+      "name_zh": "大力神A2"
+    },
+    {
+      "id": 316,
+      "msrp_cents": 77500,
+      "name": "Tiburon",
+      "name_zh": "狂鲨"
+    },
+    {
+      "id": 217,
+      "msrp_cents": 80000,
+      "name": "Perseus",
+      "name_zh": "英仙座"
+    },
+    {
+      "id": 149,
+      "msrp_cents": 92500,
+      "name": "Pioneer",
+      "name_zh": "开拓者"
+    },
+    {
+      "id": 55,
+      "msrp_cents": 95000,
+      "name": "890 Jump",
+      "name_zh": "890跃动"
+    },
+    {
+      "id": 116,
+      "msrp_cents": 97500,
+      "name": "Polaris",
+      "name_zh": "北极星"
+    },
+    {
+      "id": 27,
+      "msrp_cents": 100000,
+      "name": "Idris-M",
+      "name_zh": "伊德里斯-M"
+    },
+    {
+      "id": 170,
+      "msrp_cents": 165000,
+      "name": "Kraken",
+      "name_zh": "海妖"
+    },
+    {
+      "id": 28,
+      "msrp_cents": 190000,
+      "name": "Idris-P",
+      "name_zh": "伊德里斯-P"
+    },
+    {
+      "id": 175,
+      "msrp_cents": 200000,
+      "name": "Kraken Privateer",
+      "name_zh": "海妖私掠"
+    },
+    {
+      "id": 63,
+      "msrp_cents": 300000,
+      "name": "Javelin",
+      "name_zh": "标枪"
+    },
+    {
+      "id": 317,
+      "msrp_cents": 590000,
+      "name": "Odin",
+      "name_zh": "奥丁"
+    }
+  ],
+  "pairs": [
+    {
+      "candidate_id": "wb-9-225-历史 WB",
+      "from_id": 9,
+      "from_label": "325a",
+      "from_msrp_cents": 7000,
+      "from_name": "325a",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.749148,
+      "savings_cents": 500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 1000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 8000,
+      "title": "325a → 斯巴达",
+      "to_id": 225,
+      "to_label": "斯巴达",
+      "to_name": "Spartan",
+      "used_wb": true,
+      "wb_price_cents": 7500
+    },
+    {
+      "candidate_id": "wb-9-150-历史 WB",
+      "from_id": 9,
+      "from_label": "325a",
+      "from_msrp_cents": 7000,
+      "from_name": "325a",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2500,
+      "recommend_score": 0.555738,
+      "savings_cents": 500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 10000,
+      "title": "325a → 猎鹰",
+      "to_id": 150,
+      "to_label": "猎鹰",
+      "to_name": "Hawk",
+      "used_wb": true,
+      "wb_price_cents": 9500
+    },
+    {
+      "candidate_id": "wb-60-56-历史 WB",
+      "from_id": 60,
+      "from_label": "短剑",
+      "from_msrp_cents": 9000,
+      "from_name": "Gladius",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1000,
+      "recommend_score": 0.860449,
+      "savings_cents": 1000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 11000,
+      "title": "短剑 → 黑弯刀",
+      "to_id": 56,
+      "to_label": "黑弯刀",
+      "to_name": "Cutlass Black",
+      "used_wb": true,
+      "wb_price_cents": 10000
+    },
+    {
+      "candidate_id": "wb-60-150-历史 WB",
+      "from_id": 60,
+      "from_label": "短剑",
+      "from_msrp_cents": 9000,
+      "from_name": "Gladius",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.804808,
+      "savings_cents": 500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 1000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 10000,
+      "title": "短剑 → 猎鹰",
+      "to_id": 150,
+      "to_label": "猎鹰",
+      "to_name": "Hawk",
+      "used_wb": true,
+      "wb_price_cents": 9500
+    },
+    {
+      "candidate_id": "wb-60-264-历史 WB",
+      "from_id": 60,
+      "from_label": "短剑",
+      "from_msrp_cents": 9000,
+      "from_name": "Gladius",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.729167,
+      "savings_cents": 500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 1000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 10000,
+      "title": "短剑 → 风暴AA",
+      "to_id": 264,
+      "to_label": "风暴AA",
+      "to_name": "Storm AA",
+      "used_wb": true,
+      "wb_price_cents": 9500
+    },
+    {
+      "candidate_id": "wb-60-302-历史 WB",
+      "from_id": 60,
+      "from_label": "短剑",
+      "from_msrp_cents": 9000,
+      "from_name": "Gladius",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.702244,
+      "savings_cents": 500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 1000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 10000,
+      "title": "短剑 → L-21 狼",
+      "to_id": 302,
+      "to_label": "L-21 狼",
+      "to_name": "L-21 Wolf",
+      "used_wb": true,
+      "wb_price_cents": 9500
+    },
+    {
+      "candidate_id": "wb-60-154-历史 WB",
+      "from_id": 60,
+      "from_label": "短剑",
+      "from_msrp_cents": 9000,
+      "from_name": "Gladius",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2000,
+      "recommend_score": 0.651474,
+      "savings_cents": 1000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 12000,
+      "title": "短剑 → 新星",
+      "to_id": 154,
+      "to_label": "新星",
+      "to_name": "Nova",
+      "used_wb": true,
+      "wb_price_cents": 11000
+    },
+    {
+      "candidate_id": "wb-60-234-历史 WB",
+      "from_id": 60,
+      "from_label": "短剑",
+      "from_msrp_cents": 9000,
+      "from_name": "Gladius",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2500,
+      "recommend_score": 0.560577,
+      "savings_cents": 1000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 12500,
+      "title": "短剑 → 星灵C1",
+      "to_id": 234,
+      "to_label": "星灵C1",
+      "to_name": "C1 Spirit",
+      "used_wb": true,
+      "wb_price_cents": 11500
+    },
+    {
+      "candidate_id": "wb-109-99-历史 WB",
+      "from_id": 109,
+      "from_label": "勘探者",
+      "from_msrp_cents": 15500,
+      "from_name": "Prospector",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.842438,
+      "savings_cents": 1500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 17500,
+      "title": "勘探者 → 报复者",
+      "to_id": 99,
+      "to_label": "报复者",
+      "to_name": "Retaliator",
+      "used_wb": true,
+      "wb_price_cents": 16000
+    },
+    {
+      "candidate_id": "wb-109-288-历史 WB",
+      "from_id": 109,
+      "from_label": "勘探者",
+      "from_msrp_cents": 15500,
+      "from_name": "Prospector",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.719361,
+      "savings_cents": 1500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 17500,
+      "title": "勘探者 → 财富",
+      "to_id": 288,
+      "to_label": "财富",
+      "to_name": "Fortune",
+      "used_wb": true,
+      "wb_price_cents": 16000
+    },
+    {
+      "candidate_id": "wb-109-322-历史 WB",
+      "from_id": 109,
+      "from_label": "勘探者",
+      "from_msrp_cents": 15500,
+      "from_name": "Prospector",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.698848,
+      "savings_cents": 1500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 17500,
+      "title": "勘探者 → S-65 刺鳐",
+      "to_id": 322,
+      "to_label": "S-65 刺鳐",
+      "to_name": "S-65 Stingray",
+      "used_wb": true,
+      "wb_price_cents": 16000
+    },
+    {
+      "candidate_id": "wb-109-33-历史 WB",
+      "from_id": 109,
+      "from_label": "勘探者",
+      "from_msrp_cents": 15500,
+      "from_name": "Prospector",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1000,
+      "recommend_score": 0.68152,
+      "savings_cents": 1000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 17500,
+      "title": "勘探者 → 自由枪骑兵MIS",
+      "to_id": 33,
+      "to_label": "自由枪骑兵MIS",
+      "to_name": "Freelancer MIS",
+      "used_wb": true,
+      "wb_price_cents": 16500
+    },
+    {
+      "candidate_id": "wb-109-58-历史 WB",
+      "from_id": 109,
+      "from_label": "勘探者",
+      "from_msrp_cents": 15500,
+      "from_name": "Prospector",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1000,
+      "recommend_score": 0.664426,
+      "savings_cents": 1000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 17500,
+      "title": "勘探者 → 蓝弯刀",
+      "to_id": 58,
+      "to_label": "蓝弯刀",
+      "to_name": "Cutlass Blue",
+      "used_wb": true,
+      "wb_price_cents": 16500
+    },
+    {
+      "candidate_id": "wb-109-284-历史 WB",
+      "from_id": 109,
+      "from_label": "勘探者",
+      "from_msrp_cents": 15500,
+      "from_name": "Prospector",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1000,
+      "recommend_score": 0.629127,
+      "savings_cents": 2000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 18500,
+      "title": "勘探者 → F7C-R大黄蜂追踪者 Mk II",
+      "to_id": 284,
+      "to_label": "F7C-R大黄蜂追踪者 Mk II",
+      "to_name": "F7C-R Hornet Tracker Mk II",
+      "used_wb": true,
+      "wb_price_cents": 16500
+    },
+    {
+      "candidate_id": "wb-109-285-历史 WB",
+      "from_id": 109,
+      "from_label": "勘探者",
+      "from_msrp_cents": 15500,
+      "from_name": "Prospector",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1000,
+      "recommend_score": 0.627418,
+      "savings_cents": 2000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 18500,
+      "title": "勘探者 → F7C-S大黄蜂幽灵 Mk II",
+      "to_id": 285,
+      "to_label": "F7C-S大黄蜂幽灵 Mk II",
+      "to_name": "F7C-S Hornet Ghost Mk II",
+      "used_wb": true,
+      "wb_price_cents": 16500
+    },
+    {
+      "candidate_id": "wb-109-328-历史 WB",
+      "from_id": 109,
+      "from_label": "勘探者",
+      "from_msrp_cents": 15500,
+      "from_name": "Prospector",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1000,
+      "recommend_score": 0.598358,
+      "savings_cents": 2000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 18500,
+      "title": "勘探者 → 军刀渡鸦EX",
+      "to_id": 328,
+      "to_label": "军刀渡鸦EX",
+      "to_name": "Sabre Raven EX",
+      "used_wb": true,
+      "wb_price_cents": 16500
+    },
+    {
+      "candidate_id": "wb-168-130-历史 WB",
+      "from_id": 168,
+      "from_label": "水星",
+      "from_msrp_cents": 26000,
+      "from_name": "Mercury",
+      "is_on_sale": true,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1000,
+      "recommend_score": 0.828982,
+      "savings_cents": 3000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 4000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 30000,
+      "title": "水星 → 日蚀",
+      "to_id": 130,
+      "to_label": "日蚀",
+      "to_name": "Eclipse",
+      "used_wb": true,
+      "wb_price_cents": 27000
+    },
+    {
+      "candidate_id": "wb-168-95-历史 WB",
+      "from_id": 168,
+      "from_label": "水星",
+      "from_msrp_cents": 26000,
+      "from_name": "Mercury",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1000,
+      "recommend_score": 0.740195,
+      "savings_cents": 2000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 29000,
+      "title": "水星 → 先锋先驱",
+      "to_id": 95,
+      "to_label": "先锋先驱",
+      "to_name": "Vanguard Harbinger",
+      "used_wb": true,
+      "wb_price_cents": 27000
+    },
+    {
+      "candidate_id": "wb-168-298-历史 WB",
+      "from_id": 168,
+      "from_label": "水星",
+      "from_msrp_cents": 26000,
+      "from_name": "Mercury",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1000,
+      "recommend_score": 0.622013,
+      "savings_cents": 2000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 29000,
+      "title": "水星 → 守护者MX",
+      "to_id": 298,
+      "to_label": "守护者MX",
+      "to_name": "Guardian MX",
+      "used_wb": true,
+      "wb_price_cents": 27000
+    },
+    {
+      "candidate_id": "wb-168-300-历史 WB",
+      "from_id": 168,
+      "from_label": "水星",
+      "from_msrp_cents": 26000,
+      "from_name": "Mercury",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1500,
+      "recommend_score": 0.585254,
+      "savings_cents": 2500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 4000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 30000,
+      "title": "水星 → 徘徊多功能",
+      "to_id": 300,
+      "to_label": "徘徊多功能",
+      "to_name": "Prowler Utility",
+      "used_wb": true,
+      "wb_price_cents": 27500
+    },
+    {
+      "candidate_id": "wb-168-167-历史 WB",
+      "from_id": 168,
+      "from_label": "水星",
+      "from_msrp_cents": 26000,
+      "from_name": "Mercury",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1500,
+      "recommend_score": 0.584345,
+      "savings_cents": 1500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 29000,
+      "title": "水星 → 阿波罗医疗",
+      "to_id": 167,
+      "to_label": "阿波罗医疗",
+      "to_name": "Apollo Medivac",
+      "used_wb": true,
+      "wb_price_cents": 27500
+    },
+    {
+      "candidate_id": "wb-168-315-历史 WB",
+      "from_id": 168,
+      "from_label": "水星",
+      "from_msrp_cents": 26000,
+      "from_name": "Mercury",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1500,
+      "recommend_score": 0.576163,
+      "savings_cents": 2500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 4000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 30000,
+      "title": "水星 → M80",
+      "to_id": 315,
+      "to_label": "M80",
+      "to_name": "M80",
+      "used_wb": true,
+      "wb_price_cents": 27500
+    },
+    {
+      "candidate_id": "wb-168-325-历史 WB",
+      "from_id": 168,
+      "from_label": "水星",
+      "from_msrp_cents": 26000,
+      "from_name": "Mercury",
+      "is_on_sale": true,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1500,
+      "recommend_score": 0.567072,
+      "savings_cents": 2500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 4000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 30000,
+      "title": "水星 → 半人马座",
+      "to_id": 325,
+      "to_label": "半人马座",
+      "to_name": "Constellation Mk V Centaurus",
+      "used_wb": true,
+      "wb_price_cents": 27500
+    },
+    {
+      "candidate_id": "wb-244-320-历史 WB",
+      "from_id": 244,
+      "from_label": "银河",
+      "from_msrp_cents": 38000,
+      "from_name": "Galaxy",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.719677,
+      "savings_cents": 4000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 4500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 42500,
+      "title": "银河 → 缇律",
+      "to_id": 320,
+      "to_label": "缇律",
+      "to_name": "Tyilui",
+      "used_wb": true,
+      "wb_price_cents": 38500
+    },
+    {
+      "candidate_id": "wb-117-141-历史 WB",
+      "from_id": 117,
+      "from_label": "徘徊",
+      "from_msrp_cents": 44000,
+      "from_name": "Prowler",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.837375,
+      "savings_cents": 3000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 47500,
+      "title": "徘徊 → 600i探险",
+      "to_id": 141,
+      "to_label": "600i探险",
+      "to_name": "600i Explorer",
+      "used_wb": true,
+      "wb_price_cents": 44500
+    },
+    {
+      "candidate_id": "wb-224-36-历史 WB",
+      "from_id": 224,
+      "from_label": "解放者",
+      "from_msrp_cents": 57500,
+      "from_name": "Liberator",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2500,
+      "recommend_score": 0.901385,
+      "savings_cents": 5000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 7500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 65000,
+      "title": "解放者 → 巴奴商船",
+      "to_id": 36,
+      "to_label": "巴奴商船",
+      "to_name": "Merchantman",
+      "used_wb": true,
+      "wb_price_cents": 60000
+    },
+    {
+      "candidate_id": "wb-224-275-历史 WB",
+      "from_id": 224,
+      "from_label": "解放者",
+      "from_msrp_cents": 57500,
+      "from_name": "Liberator",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2500,
+      "recommend_score": 0.722438,
+      "savings_cents": 5000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 7500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 65000,
+      "title": "解放者 → 铁甲突袭",
+      "to_id": 275,
+      "to_label": "铁甲突袭",
+      "to_name": "Ironclad Assault",
+      "used_wb": true,
+      "wb_price_cents": 60000
+    },
+    {
+      "candidate_id": "wb-227-217-历史 WB",
+      "from_id": 227,
+      "from_label": "奥德赛",
+      "from_msrp_cents": 70000,
+      "from_name": "Odyssey",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2000,
+      "recommend_score": 0.759167,
+      "savings_cents": 8000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 10000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 80000,
+      "title": "奥德赛 → 英仙座",
+      "to_id": 217,
+      "to_label": "英仙座",
+      "to_name": "Perseus",
+      "used_wb": true,
+      "wb_price_cents": 72000
+    },
+    {
+      "candidate_id": "wb-228-168-历史 WB",
+      "from_id": 228,
+      "from_label": "钢弯刀",
+      "from_msrp_cents": 23500,
+      "from_name": "Cutlass Steel",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.802651,
+      "savings_cents": 2000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 26000,
+      "title": "钢弯刀 → 水星",
+      "to_id": 168,
+      "to_label": "水星",
+      "to_name": "Mercury",
+      "used_wb": true,
+      "wb_price_cents": 24000
+    },
+    {
+      "candidate_id": "wb-228-287-历史 WB",
+      "from_id": 228,
+      "from_label": "钢弯刀",
+      "from_msrp_cents": 23500,
+      "from_name": "Cutlass Steel",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.727042,
+      "savings_cents": 2000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 26000,
+      "title": "钢弯刀 → 守护者QI",
+      "to_id": 287,
+      "to_label": "守护者QI",
+      "to_name": "Guardian QI",
+      "used_wb": true,
+      "wb_price_cents": 24000
+    },
+    {
+      "candidate_id": "wb-228-301-历史 WB",
+      "from_id": 228,
+      "from_label": "钢弯刀",
+      "from_msrp_cents": 23500,
+      "from_name": "Cutlass Steel",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 500,
+      "recommend_score": 0.714847,
+      "savings_cents": 2000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 26000,
+      "title": "钢弯刀 → 流星",
+      "to_id": 301,
+      "to_label": "流星",
+      "to_name": "Meteor",
+      "used_wb": true,
+      "wb_price_cents": 24000
+    },
+    {
+      "candidate_id": "wb-228-85-历史 WB",
+      "from_id": 228,
+      "from_label": "钢弯刀",
+      "from_msrp_cents": 23500,
+      "from_name": "Cutlass Steel",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2500,
+      "recommend_score": 0.616916,
+      "savings_cents": 2000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 4500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 28000,
+      "title": "钢弯刀 → 货船B",
+      "to_id": 85,
+      "to_label": "货船B",
+      "to_name": "Hull B",
+      "used_wb": true,
+      "wb_price_cents": 26000
+    },
+    {
+      "candidate_id": "wb-228-75-历史 WB",
+      "from_id": 228,
+      "from_label": "钢弯刀",
+      "from_msrp_cents": 23500,
+      "from_name": "Cutlass Steel",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1500,
+      "recommend_score": 0.60393,
+      "savings_cents": 1000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 26000,
+      "title": "钢弯刀 → 先锋典狱长",
+      "to_id": 75,
+      "to_label": "先锋典狱长",
+      "to_name": "Vanguard Warden",
+      "used_wb": true,
+      "wb_price_cents": 25000
+    },
+    {
+      "candidate_id": "wb-228-96-历史 WB",
+      "from_id": 228,
+      "from_label": "钢弯刀",
+      "from_msrp_cents": 23500,
+      "from_name": "Cutlass Steel",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2500,
+      "recommend_score": 0.577404,
+      "savings_cents": 1500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 4000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 27500,
+      "title": "钢弯刀 → 先锋哨兵",
+      "to_id": 96,
+      "to_label": "先锋哨兵",
+      "to_name": "Vanguard Sentinel",
+      "used_wb": true,
+      "wb_price_cents": 26000
+    },
+    {
+      "candidate_id": "wb-228-166-历史 WB",
+      "from_id": 228,
+      "from_label": "钢弯刀",
+      "from_msrp_cents": 23500,
+      "from_name": "Cutlass Steel",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1500,
+      "recommend_score": 0.542954,
+      "savings_cents": 1000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2500,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 26000,
+      "title": "钢弯刀 → 阿波罗分诊",
+      "to_id": 166,
+      "to_label": "阿波罗分诊",
+      "to_name": "Apollo Triage",
+      "used_wb": true,
+      "wb_price_cents": 25000
+    },
+    {
+      "candidate_id": "wb-57-64-历史 WB",
+      "from_id": 57,
+      "from_label": "红弯刀",
+      "from_msrp_cents": 13500,
+      "from_name": "Cutlass Red",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1500,
+      "recommend_score": 0.861128,
+      "savings_cents": 1500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 16500,
+      "title": "红弯刀 → 角斗士",
+      "to_id": 64,
+      "to_label": "角斗士",
+      "to_name": "Gladiator",
+      "used_wb": true,
+      "wb_price_cents": 15000
+    },
+    {
+      "candidate_id": "wb-57-109-历史 WB",
+      "from_id": 57,
+      "from_label": "红弯刀",
+      "from_msrp_cents": 13500,
+      "from_name": "Cutlass Red",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1000,
+      "recommend_score": 0.832393,
+      "savings_cents": 1000,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 15500,
+      "title": "红弯刀 → 勘探者",
+      "to_id": 109,
+      "to_label": "勘探者",
+      "to_name": "Prospector",
+      "used_wb": true,
+      "wb_price_cents": 14500
+    },
+    {
+      "candidate_id": "wb-57-176-历史 WB",
+      "from_id": 57,
+      "from_label": "红弯刀",
+      "from_msrp_cents": 13500,
+      "from_name": "Cutlass Red",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1500,
+      "recommend_score": 0.789915,
+      "savings_cents": 1500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 3000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 16500,
+      "title": "红弯刀 → SRV",
+      "to_id": 176,
+      "to_label": "SRV",
+      "to_name": "SRV",
+      "used_wb": true,
+      "wb_price_cents": 15000
+    },
+    {
+      "candidate_id": "wb-57-99-历史 WB",
+      "from_id": 57,
+      "from_label": "红弯刀",
+      "from_msrp_cents": 13500,
+      "from_name": "Cutlass Red",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2500,
+      "recommend_score": 0.715869,
+      "savings_cents": 1500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 4000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 17500,
+      "title": "红弯刀 → 报复者",
+      "to_id": 99,
+      "to_label": "报复者",
+      "to_name": "Retaliator",
+      "used_wb": true,
+      "wb_price_cents": 16000
+    },
+    {
+      "candidate_id": "wb-57-288-历史 WB",
+      "from_id": 57,
+      "from_label": "红弯刀",
+      "from_msrp_cents": 13500,
+      "from_name": "Cutlass Red",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2500,
+      "recommend_score": 0.591627,
+      "savings_cents": 1500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 4000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 17500,
+      "title": "红弯刀 → 财富",
+      "to_id": 288,
+      "to_label": "财富",
+      "to_name": "Fortune",
+      "used_wb": true,
+      "wb_price_cents": 16000
+    },
+    {
+      "candidate_id": "wb-57-322-历史 WB",
+      "from_id": 57,
+      "from_label": "红弯刀",
+      "from_msrp_cents": 13500,
+      "from_name": "Cutlass Red",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 2500,
+      "recommend_score": 0.570415,
+      "savings_cents": 1500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 4000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 17500,
+      "title": "红弯刀 → S-65 刺鳐",
+      "to_id": 322,
+      "to_label": "S-65 刺鳐",
+      "to_name": "S-65 Stingray",
+      "used_wb": true,
+      "wb_price_cents": 16000
+    },
+    {
+      "candidate_id": "wb-102-225-历史 WB",
+      "from_id": 102,
+      "from_label": "复仇者泰坦",
+      "from_msrp_cents": 6000,
+      "from_name": "Avenger Titan",
+      "is_on_sale": false,
+      "node_kind": "upgrade",
+      "option_type": "wb",
+      "price_cents": 1500,
+      "recommend_score": 0.744552,
+      "savings_cents": 500,
+      "source_key": "历史 WB",
+      "standard_cost_cents": 2000,
+      "subtitle": "历史 WB",
+      "target_msrp_cents": 8000,
+      "title": "复仇者泰坦 → 斯巴达",
+      "to_id": 225,
+      "to_label": "斯巴达",
+      "to_name": "Spartan",
+      "used_wb": true,
+      "wb_price_cents": 7500
+    }
+  ]
+}

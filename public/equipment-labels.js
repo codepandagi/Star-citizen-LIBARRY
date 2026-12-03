@@ -1,0 +1,2 @@
+export function componentGrade(value){const text=String(value??'').toUpperCase();return /^[ABCD]$/.test(text)?text:({1:'A',2:'B',3:'C',4:'D'})[text]||'';}
+export function componentTier(item){const type=item.component_class||item.class||'',grade=componentGrade(item.component_grade??item.grade),short={Military:'军',Stealth:'隐',Civilian:'民',Industrial:'工',Competition:'竞',Racing:'竞'}[type];return short?short+(grade||' · 等级未收录'):grade?'等级 '+grade:'';}

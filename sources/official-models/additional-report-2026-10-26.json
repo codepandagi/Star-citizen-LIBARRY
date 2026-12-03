@@ -1,0 +1,48 @@
+{
+  "checked": "2026-10-26",
+  "discovery": "https://www.reddit.com/r/starcitizen/comments/1tmimsy/rsi_3d_model_download_links_odin_model_added/",
+  "models": [
+    {
+      "id": "odin",
+      "url": "https://media.robertsspaceindustries.com/mhwmpvt2e8h0w/source.ctm",
+      "input_sha256": "eae61175d595463e1b4821837c810ca7ae25df980d4c1552963043c973cb898b",
+      "input_bytes": 3239067,
+      "output_bytes": 17465296,
+      "triangles": 706429,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "fury",
+      "url": "https://media.robertsspaceindustries.com/kjtrayxqls6wk/source.ctm",
+      "input_sha256": "2ee977c7fd405079362ae5f03b295b7b059b37760629519d3d8793c22e8ed2a1",
+      "input_bytes": 815982,
+      "output_bytes": 5109388,
+      "triangles": 204227,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "mantis",
+      "url": "https://media.robertsspaceindustries.com/czulnarwojmb1/source.ctm",
+      "input_sha256": "da1a4b9385d0f6742544f991877f08e0539f1a97a86f7b3f172decee77dc730c",
+      "input_bytes": 378190,
+      "output_bytes": 2216724,
+      "triangles": 88094,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-11-17T23:27:51.985Z",
+  "sources": [
+    {
+      "key": "marauder",
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21345-Drake-Marauder",
+      "contentUrl": "https://robertsspaceindustries.com/alexandria/html/6abe30863e53684420e0bd9f/6afb4b86b153459bd9459834/5bEHd1boHFFKqVJIMqjxbYiud9g-en-mwjlla14-1435af06",
+      "raw": "marauder.html",
+      "publicationTimeVerified": false,
+      "facts": {
+        "manufacturer": "Drake Interplanetary",
+        "model": "Marauder",
+        "role": "medium fighter",
+        "pilot": 1,
+        "lengthMeters": 20.5,
+        "widthMeters": 18.5,
+        "heightMeters": 6.1,
+        "guns": "7x S3 (Swappable)",
+        "missilesLiteral": "2x S2 Rack <br>w/ 2x S1 Missiles",
+        "shields": "2x S1",
+        "cta": "FLY NOW"
+      },
+      "localizedSummary": "Marauder 是德雷克新推出的单人中型战斗机，配有 7 个可更换的 S3 武器挂点，强调火力和直线加速能力。官方销售页列出的尺寸为长 20.5 米、宽 18.5 米、高 6.1 米，配备 2 面 S1 护盾。保留 Marauder 英文型号，中文专名尚未核实。",
+      "limitations": [
+        "Do not infer exact launch/publication time from relative Comm-Link listing age.",
+        "Tech specs are sales-page evidence; game build values may change.",
+        "Exact missile-count wording should remain literal until separately verified."
+      ],
+      "rawSha256": "ecb2cd1a94aa9cc8bcf637c30fbc17ba7d2821190add94aef789e02500679cea",
+      "rawSavedAt": "2026-11-17T23:20:21.840Z"
+    },
+    {
+      "key": "iae-faq",
+      "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/iae-2956-faq-choose-your-adventure/575984",
+      "raw": "iae-faq-shell.html",
+      "extracted": "iae-faq-extracted.json",
+      "officialPublishedAt": "2026-11-10T21:00:00+00:00",
+      "officialModifiedAt": "2026-11-16T12:13:58+00:00",
+      "facts": {
+        "stockLimitedModels": [
+          "Drake Kraken",
+          "Drake Kraken Privateer"
+        ],
+        "startsOnOfficialDate": "2026-11-17",
+        "maxPerAccount": 1,
+        "waveTimesUtc": [
+          "2026-11-17T16:00:00Z",
+          "2026-11-17T20:00:00Z",
+          "2026-11-18T00:00:00Z",
+          "2026-11-18T04:00:00Z",
+          "2026-11-18T08:00:00Z",
+          "2026-11-18T12:00:00Z"
+        ],
+        "waveTimesBeijing": [
+          "2026-11-18T00:00:00+08:00",
+          "2026-11-18T04:00:00+08:00",
+          "2026-11-18T08:00:00+08:00",
+          "2026-11-18T12:00:00+08:00",
+          "2026-11-18T16:00:00+08:00",
+          "2026-11-18T20:00:00+08:00"
+        ]
+      },
+      "localizedSummary": "海妖与海妖私掠者在 IAE 德雷克展日分 6 波限量补货，每款每个账号限购一艘。北京时间为 2026 年 11 月 18 日 00:00、04:00、08:00、12:00、16:00、20:00。排期表示补货窗口，不保证到点后仍有库存；应分别核对整船、WB 与升级购买项。",
+      "limitations": [
+        "FAQ specifies limited whole-ship waves; do not treat these dates as verified WB CCU sale windows.",
+        "Fresh GetShipList purchasable=false is not evidence that scheduled limited whole-ship waves were cancelled."
+      ],
+      "rawSha256": "a49f5aaf2b6db811192f5522f121f0fcc80ad7ce889e39b98b696629d10cf42e",
+      "rawSavedAt": "2026-11-17T23:19:34.112Z"
+    },
+    {
+      "key": "iae-landing",
+      "url": "https://robertsspaceindustries.com/iae2956",
+      "raw": "iae-landing.html",
+      "facts": {
+        "drakeDays": "NOV 17-18",
+        "teaser": "Duck and cover, the Marauder’s taking aim."
+      },
+      "rawSha256": "33886083730aec69c28cd06a124bdd303547aaa19275ca1bbf316051390c0505",
+      "rawSavedAt": "2026-11-17T23:20:23.149Z"
+    },
+    {
+      "key": "ptu-13215521",
+      "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1-1/9240527",
+      "raw": "ptu-13215521-shell.html",
+      "extracted": "ptu-13215521-extracted.json",
+      "officialPublishedAt": "2026-11-17T16:56:24+00:00",
+      "officialModifiedAt": "2026-11-17T23:25:37+00:00",
+      "facts": {
+        "build": "5.0.0-PTU.13215521",
+        "audience": "Wave 1 testers",
+        "server": "PTU Channel - US Only",
+        "longTermPersistence": "Enabled"
+      },
+      "limitations": [
+        "Mark as PTU, not LIVE.",
+        "Potential Fix items are tentative and should not be stated as confirmed resolutions."
+      ],
+      "rawSha256": "5a985edbe0099f198e91bd6479b27269b411344cf8181621b2f11d412f3a8ecb",
+      "rawSavedAt": "2026-11-17T23:26:35.887Z"
+    },
+    {
+      "key": "marauder-live-feedback",
+      "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/4-10-3-live-feedback-drake-marauder/9226472",
+      "raw": "marauder-live-feedback-shell.html",
+      "extracted": "marauder-live-feedback-extracted.json",
+      "officialPublishedAt": "2026-11-17T16:00:00+00:00",
+      "officialModifiedAt": "2026-11-17T23:16:22+00:00",
+      "rawSha256": "172ab5ba7fa72981356f8a6a3355f9ff859f7098bbb840ee9fb1898c1a9ed673",
+      "rawSavedAt": "2026-11-17T23:28:30.623Z",
+      "facts": {
+        "title": "[4.10.3 LIVE Feedback] Drake Marauder",
+        "channel": "4.10.3 LIVE",
+        "author": {
+          "@type": "Person",
+          "@id": "#author-Shark-CIG",
+          "name": "Shark-CIG",
+          "identifier": "Shark-CIG",
+          "url": "https://robertsspaceindustries.com/en/citizens/Shark-CIG"
+        }
+      }
+    }
+  ]
+}

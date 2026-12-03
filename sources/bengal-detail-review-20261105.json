@@ -1,0 +1,180 @@
+{
+  "checkedOn": "2026-11-05",
+  "scope": "公开孟加拉高细节外形搜集、真实几何验证及本机尺寸沙盒接入",
+  "status": "implemented-local-public-detailed-exterior",
+  "gameVersionVerified": false,
+  "completed": [
+    "发现并下载FleetYards公开无加密Bengal GLB",
+    "通过公开模型API核对Bengal/scIdentifier/原始GLB链接",
+    "离线Draco解码验证两套几何、法线与索引",
+    "新旧模型三视图比较确认外形和细节差异",
+    "本地Draco worker解析与原有模型持久缓存接通",
+    "旧场景ID和990米长度参考保持，宽高取新模型包围盒同比例",
+    "32项沙盒/资源白名单/缓存回归通过"
+  ],
+  "source": {
+    "website": "FleetYards",
+    "page": "https://fleetyards.net/ships/rsi-bengal/",
+    "api": "https://api.fleetyards.net/v1/models/rsi-bengal/",
+    "modelId": "485e6bd1-d922-4b5e-9cd9-bd6cadc3ee45",
+    "slug": "rsi-bengal",
+    "scIdentifier": "rsi_bengal_pu_ai_uee",
+    "holoToScale": true,
+    "assetUrl": "https://api.fleetyards.net/files/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6IjM1ZDQyYjVjLTY2NDUtNDc0NS1hN2ZhLWQ3NzYzMTViZDA2YyIsInB1ciI6ImJsb2JfaWQifX0=--228b465f104813732d179fb0dffe1dc39cad5c64/flight_holo.glb/",
+    "assetResolvedUrl": "https://storage.fltyrd.net/1rm6f5s79uuttvn19zryd3tn9ok9?origin=",
+    "recordUpdatedAt": "2026-11-04T21:32:05Z",
+    "recordLastUpdatedAt": "2026-05-05T18:58:37Z",
+    "dateBoundary": "API目录更新时间与检查日期不是模型创建日期或游戏版本，未据此标记4.10精模",
+    "discovery": "https://verse.mintmotive.com.au/ships/rsi-bengal"
+  },
+  "asset": {
+    "path": "public/models/bengal-detailed.glb",
+    "bytes": 10716360,
+    "sha256": "4c90a211508c9d3cbd775d991a0730858c569bcb6b8c475c9aaae0933c2c6565",
+    "preservedOriginalBytes": true,
+    "compression": "KHR_draco_mesh_compression",
+    "generator": "Khronos glTF Blender I/O v5.1.19",
+    "vertices": 3622872,
+    "trianglesInSource": 3715553,
+    "nonzeroAreaTriangles": 1776998,
+    "zeroAreaTriangles": 1938555,
+    "degenerateBoundary": "源压缩几何有零面积面；不能把全部三角面数视为有效细节；保留源文件原样未用加面或人工网格冒充精度",
+    "materials": [
+      "ship_views_clay",
+      "ship_views_glass"
+    ],
+    "textures": 0,
+    "nodes": [
+      "RSI_Bengal_PU_AI_UEE_body",
+      "RSI_Bengal_PU_AI_UEE_window"
+    ],
+    "sourceBoundsMeters": {
+      "width": 534.078857421875,
+      "height": 347.6114196777344,
+      "length": 985.4503784179688
+    }
+  },
+  "catalog": {
+    "identity": "bengal-length",
+    "displayName": "孟加拉舰队航母 · 高细节外形",
+    "lengthReferenceMeters": 990,
+    "scaling": "所有轴按990/985.4503784179688等比校准，不以新包围盒覆盖公开长度参考",
+    "geometryScope": "外形尺寸参考，不是4.10实机测量，不涉及碰撞、舱内、货格、通道或超载容量",
+    "legacyFilePreserved": "public/models/bengal.glb",
+    "legacyReview": "sources/bengal-model-review-20261104.json"
+  },
+  "validation": {
+    "geometry": "sources/bengal-detail-20261105/geometry-validation.json",
+    "finitePositions": true,
+    "finiteNormals": true,
+    "indexRange": true,
+    "normalsUnitWithin": 1e-06,
+    "softwareViews": "outputs/bengal-detail-model-validation-20261105.png",
+    "visualFinding": "相比2016简化源，舰桥、甲板面板与后部发动机结构明显更详细；文件为不同几何，不是旧模重新打包",
+    "tests": {
+      "command": "node --test sandbox.test.mjs sandbox-controls.test.mjs sandbox-asset-routes.test.mjs sandbox-model-cache.test.mjs",
+      "passed": 32,
+      "failed": 0
+    },
+    "browser": {
+      "checkedOn": "2026-11-05",
+      "firstLoad": "真实模型显示；modelSource=network；无控制台错误",
+      "reload": "重新打开后modelSource=browser-cache；本地Draco解码成功",
+      "render": "透视及俯视可见，renderTriangles=3715555，clear/scale=1",
+      "screenshot": "outputs/bengal-detailed-browser-20261105.png"
+    },
+    "fullRegression": {
+      "passed": 269,
+      "failed": 0,
+      "scope": "全部 *.test.mjs 及 test.mjs"
+    }
+  },
+  "decoder": {
+    "release": "Three.js r180 bundled glTF Draco decoder",
+    "matchingViewer": "Three.js r180",
+    "nodeAuditDecoder": "draco3d 1.5.7",
+    "runtimeVersionBoundary": "runtime binaries are pinned to three.js r180 with recorded hash; do not infer semantic Draco release from package used only for audit",
+    "loaderLicense": "MIT (public/vendor/THREE-LICENSE.txt)",
+    "codecLicense": "Apache-2.0 (public/vendor/DRACO-LICENSE.txt)",
+    "workers": 1,
+    "resources": [
+      "public/vendor/DRACOLoader.js",
+      "public/vendor/draco/draco_wasm_wrapper.js",
+      "public/vendor/draco/draco_decoder.wasm",
+      "public/vendor/draco/draco_decoder.js",
+      "public/vendor/DRACO-LICENSE.txt"
+    ],
+    "network": "所有解码器与精模均本地路径；无需浏览器请求FleetYards/CDN；沿用公开GLB SHA缓存和1worker后台解码"
+  },
+  "rights": {
+    "copyrightOwner": "Cloud Imperium / Roberts Space Industries",
+    "thirdPartyAssetLicense": "FleetYards API返回公开GLB链接，未附模型独立再分发许可；FleetYards代码GPLv3不能视作模型许可",
+    "personalLocalUse": "按用户已授权本机网站和离线镜像任务实施，未新增公网发布或对外发送",
+    "rsiPolicy": "https://support.robertsspaceindustries.com/hc/en-us/articles/360006895793-Star-Citizen-Fankit-and-Fandom-FAQ",
+    "policyScope": "官方FAQ区分个人使用、粉丝站、图片/视频和3D文件提供他人下载；不把公开可下载等同任意再分发授权",
+    "notClaimed": [
+      "官方模型下载授权",
+      "第三方模型GPL授权",
+      "当前4.10资产版本",
+      "带有官方游戏原贴图"
+    ]
+  },
+  "otherSourcesReviewed": [
+    {
+      "source": "RSI旧Bengal CTM",
+      "url": "https://robertsspaceindustries.com/rsi/static/ctm/Bengal.ctm",
+      "finding": "原官网旧直链先前404；Wiki缓存2016源仍可读，但不是此次新的高细节来源",
+      "used": false
+    },
+    {
+      "source": "Star Citizen Wiki历史缓存",
+      "url": "https://star-citizen.wiki/Datei:RSI_Bengal_Carrier.ctm",
+      "finding": "2016历史源7297785原三角面，现站948492面轻量化；保留原资产，未以还原面数冒称新版",
+      "used": false
+    },
+    {
+      "source": "MyFleet",
+      "url": "https://myfleet.gg/",
+      "publicCatalog": "https://db.myfleet.gg/data/ships.json?v=0.50.0",
+      "publicManifest": "https://db.myfleet.gg/data/lod-manifest.json?v=0.50.0",
+      "finding": "有Bengal新旧模型与贴图LOD记录；新模型经站点保护加载且未提供独立公开下载，未绕过或解密，不作为本地精模来源",
+      "used": false
+    },
+    {
+      "source": "SC Holoviewer",
+      "url": "https://starcitizen-community.de/en/holoviewer/archive",
+      "finding": "归档记载2022 Bengal rework；完整2026桌面程序zip约4.48GB，没有确认独立模型分发。未下载整套程序或从内提取",
+      "used": false
+    },
+    {
+      "source": "Imperium Bengal Project作者说明",
+      "url": "https://www.reddit.com/r/starcitizen/comments/17ymh14/the_imperium_bengal_project_v1_citizencon_2953/",
+      "finding": "2023实体打印项目作者说明2022参考资料及文件共享限制，没有公开模型下载",
+      "used": false
+    },
+    {
+      "source": "RSI社区旧Sketchfab展示",
+      "url": "https://robertsspaceindustries.com/community-hub/post/star-citizen-bengal-close-look-gPsf7WNzapnIA",
+      "finding": "旧展示链接非当前游戏精模，关联Sketchfab v3请求不可用",
+      "used": false
+    },
+    {
+      "source": "RSI社区实体打印展示",
+      "url": "https://robertsspaceindustries.com/community-hub/post/see-you-in-s42-bengal-1-1000-scale-3-d-print-model-bssi8WSXXM09J",
+      "finding": "实物展示图片，没有3D文件下载",
+      "used": false
+    }
+  ],
+  "pending": [
+    "无法核实来源GLB精确游戏版本与生成日期",
+    "原始贴图未在公开GLB提供，不宣称已获得贴图精模"
+  ],
+  "filesChanged": [
+    "public/sandbox.js",
+    "public/sandbox-catalog.json",
+    "sandbox-assets.mjs",
+    "sandbox.test.mjs",
+    "sandbox-controls.test.mjs"
+  ],
+  "backup": "work/bengal-detail-20261105/before/"
+}

@@ -1,0 +1,2281 @@
+{
+  "checked_at": "2026-10-24",
+  "categories": {
+    "event": "活动",
+    "dungeon": "副本",
+    "poi": "兴趣点",
+    "mission": "任务",
+    "systems": "玩法与系统"
+  },
+  "guides": [
+    {
+      "id": "orison-siege",
+      "title": "围攻奥里森",
+      "category": "dungeon",
+      "version": "4.10",
+      "summary": "常驻实例化副本的地图与目标流程，按图集页序查阅。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "article_url": "https://www.bilibili.com/opus/1237547074961014793",
+      "license_url": "https://www.kitsuneint.com/guides",
+      "checked_at": "2026-10-24",
+      "published_ts": 1786977282,
+      "images": [
+        {
+          "src": "/guides/orison-siege-01.webp",
+          "preview": "/guides/orison-siege-01-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/5f161516bbd17ae4b08e3bc6294c8dbb3461580127734560.jpg",
+          "page": 1
+        },
+        {
+          "src": "/guides/orison-siege-02.webp",
+          "preview": "/guides/orison-siege-02-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/9da97932e9d0258e3a7d5644ef831f9d3461580127734560.jpg",
+          "page": 2
+        },
+        {
+          "src": "/guides/orison-siege-03.webp",
+          "preview": "/guides/orison-siege-03-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/c3719a11f3828ac88b093a9ff38d2f2c3461580127734560.jpg",
+          "page": 3
+        },
+        {
+          "src": "/guides/orison-siege-04.webp",
+          "preview": "/guides/orison-siege-04-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/59dfa9e15bf7f335290d31a7d980fed53461580127734560.jpg",
+          "page": 4
+        },
+        {
+          "src": "/guides/orison-siege-05.webp",
+          "preview": "/guides/orison-siege-05-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/ad1de32d2179f48dc4a480f41d8ebe1d3461580127734560.jpg",
+          "page": 5
+        }
+      ],
+      "tags": [
+        "围攻奥里森",
+        "dungeon"
+      ],
+      "local_url": "/guides?guide=orison-siege",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "banu-checklist",
+      "title": "维克洛兑换与材料清单",
+      "category": "mission",
+      "version": "4.10.2 / 4.10 LIVE",
+      "summary": "按顺序查看六页4.10.2兑换清单与两页4.10 LIVE材料清单，包含前置任务、百货地图、载具兑换和材料获取途径。材料图注明数据采自4.10.0 PTU 12456044，实际要求以当前游戏任务界面为准。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "article_url": "https://qr10.cn/CJ5wtZ",
+      "license_url": "https://www.kitsuneint.com/guides",
+      "checked_at": "2026-10-26",
+      "published_ts": null,
+      "images": [
+        {
+          "src": "/guides/wikelo-exchange-01-intro.webp",
+          "preview": "/guides/wikelo-exchange-01-intro-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://www.kitsuneint.com/guides",
+          "source_filename": "5c21f59a8f693a339fb67a6501e79c60.jpg",
+          "original_filename": "5c21f59a8f693a339fb67a6501e79c60.jpg",
+          "page": 1,
+          "caption": "兑换清单 01 · 阅前须知与前置任务",
+          "page_version": "4.10.2"
+        },
+        {
+          "src": "/guides/wikelo-exchange-02-map.webp",
+          "preview": "/guides/wikelo-exchange-02-map-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://www.kitsuneint.com/guides",
+          "source_filename": "e2304d89a91db97fd2f5208f28be796b.jpg",
+          "original_filename": "e2304d89a91db97fd2f5208f28be796b.jpg",
+          "page": 2,
+          "caption": "兑换清单 02 · 百货地图",
+          "page_version": "4.10.2"
+        },
+        {
+          "src": "/guides/wikelo-exchange-03-ships.webp",
+          "preview": "/guides/wikelo-exchange-03-ships-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://www.kitsuneint.com/guides",
+          "source_filename": "006d0ba9fe4a7a4351b674c7b3b636cb.jpg",
+          "original_filename": "006d0ba9fe4a7a4351b674c7b3b636cb.jpg",
+          "page": 3,
+          "caption": "兑换清单 03 · 维克洛载具",
+          "page_version": "4.10.2"
+        },
+        {
+          "src": "/guides/wikelo-exchange-04-large.webp",
+          "preview": "/guides/wikelo-exchange-04-large-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://www.kitsuneint.com/guides",
+          "source_filename": "ca48e845167ac54325ae63ca673467ab.jpg",
+          "original_filename": "ca48e845167ac54325ae63ca673467ab.jpg",
+          "page": 4,
+          "caption": "兑换清单 04 · 大型载具与特殊兑换",
+          "page_version": "4.10.2"
+        },
+        {
+          "src": "/guides/wikelo-exchange-05-other.webp",
+          "preview": "/guides/wikelo-exchange-05-other-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://www.kitsuneint.com/guides",
+          "source_filename": "dcfe2813108499217b1eb70faafdab13.jpg",
+          "original_filename": "dcfe2813108499217b1eb70faafdab13.jpg",
+          "page": 5,
+          "caption": "兑换清单 05 · 维克洛其他兑换",
+          "page_version": "4.10.2"
+        },
+        {
+          "src": "/guides/wikelo-exchange-06-other.webp",
+          "preview": "/guides/wikelo-exchange-06-other-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://www.kitsuneint.com/guides",
+          "source_filename": "54c3a9018c132c276637cfeaf1b6e496.jpg",
+          "original_filename": "54c3a9018c132c276637cfeaf1b6e496.jpg",
+          "page": 6,
+          "caption": "兑换清单 06 · 维克洛其他兑换（续）",
+          "page_version": "4.10.2"
+        },
+        {
+          "src": "/guides/wikelo-material-01.webp",
+          "preview": "/guides/wikelo-material-01-preview.webp",
+          "width": 3105,
+          "height": 4150,
+          "source_url": "https://www.kitsuneint.com/guides",
+          "source_filename": "99ee4822ae482a9118980049ec0c4470.jpg",
+          "original_filename": "99ee4822ae482a9118980049ec0c4470.jpg",
+          "page": 7,
+          "caption": "材料清单 01 · 材料与获取方式",
+          "page_version": "4.10 LIVE",
+          "data_origin": "图内说明：Alpha 4.10.0 PTU 12456044，86个巴努收集任务数据；页标题为4.10 LIVE。"
+        },
+        {
+          "src": "/guides/wikelo-material-02.webp",
+          "preview": "/guides/wikelo-material-02-preview.webp",
+          "width": 3105,
+          "height": 4150,
+          "source_url": "https://www.kitsuneint.com/guides",
+          "source_filename": "44e679cada1572a2084b30a383fd892c.jpg",
+          "original_filename": "44e679cada1572a2084b30a383fd892c.jpg",
+          "page": 8,
+          "caption": "材料清单 02 · 材料与获取方式（续）",
+          "page_version": "4.10 LIVE",
+          "data_origin": "图内说明：Alpha 4.10.0 PTU 12456044，86个巴努收集任务数据；页标题为4.10 LIVE。"
+        }
+      ],
+      "tags": [
+        "维克洛",
+        "巴努",
+        "兑换清单",
+        "材料获取",
+        "任务奖励",
+        "mission"
+      ],
+      "local_url": "/guides?guide=banu-checklist",
+      "readme": [
+        "兑换图集按作者页码01—06排序，材料图集按作者页码01—02排序。",
+        "兑换图标注4.10.2；材料图页标题标注4.10 LIVE，图内说明采集自Alpha 4.10.0 PTU 12456044的86个收集任务。不同版本信息不合并推断。",
+        "保留原图完整分辨率、作者署名和图内说明；页面名称使用“维克洛”，原图中的“巴努”标题保持原样。",
+        "点击攻略图可按原尺寸放大、缩小与滚动阅读，具体兑换条件和材料来源以当前游戏版本为准。"
+      ],
+      "title_en": "Wikelo Exchanges and Materials Checklist"
+    },
+    {
+      "id": "tactical-strike",
+      "title": "战术打击群",
+      "category": "mission",
+      "version": "4.8",
+      "summary": "任务路径与目标图解，保留来源版本用于对照。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "article_url": "https://www.bilibili.com/opus/1202136800428032008",
+      "license_url": "https://www.kitsuneint.com/guides",
+      "checked_at": "2026-10-24",
+      "published_ts": 1778732685,
+      "images": [
+        {
+          "src": "/guides/tactical-strike-01.webp",
+          "preview": "/guides/tactical-strike-01-preview.webp",
+          "width": 4996,
+          "height": 3514,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/488b3c10a1270fd17ac734e0e3bcd45a3461580127734560.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "战术打击群",
+        "mission"
+      ],
+      "local_url": "/guides?guide=tactical-strike",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "rockbreaker",
+      "title": "碎石者",
+      "category": "dungeon",
+      "version": "来源未标注",
+      "summary": "区域布局与流程图解，适合进入前查看路线。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "article_url": "https://www.bilibili.com/opus/1182830059147231254",
+      "license_url": "https://www.kitsuneint.com/guides",
+      "checked_at": "2026-10-24",
+      "published_ts": 1774237484,
+      "images": [
+        {
+          "src": "/guides/rockbreaker-01.webp",
+          "preview": "/guides/rockbreaker-01-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/602b4be075859bdd12cf46d67c5b20783461580127734560.jpg",
+          "page": 1
+        },
+        {
+          "src": "/guides/rockbreaker-02.webp",
+          "preview": "/guides/rockbreaker-02-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/0e3c34102c6b6ea75431f563288266da3461580127734560.jpg",
+          "page": 2
+        },
+        {
+          "src": "/guides/rockbreaker-03.webp",
+          "preview": "/guides/rockbreaker-03-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/930bfe0bdd9112a0f1524fbd40c12ff73461580127734560.jpg",
+          "page": 3
+        },
+        {
+          "src": "/guides/rockbreaker-04.webp",
+          "preview": "/guides/rockbreaker-04-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/4b61cd93b7f2b2b74f2d52939a44a9f13461580127734560.jpg",
+          "page": 4
+        },
+        {
+          "src": "/guides/rockbreaker-05.webp",
+          "preview": "/guides/rockbreaker-05-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/69f0b33a54f95ecc9fb25e4f9e666a433461580127734560.jpg",
+          "page": 5
+        }
+      ],
+      "tags": [
+        "碎石者",
+        "dungeon"
+      ],
+      "local_url": "/guides?guide=rockbreaker",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "shubin-induction",
+      "title": "舒宾星际入职指南",
+      "category": "mission",
+      "version": "来源未标注",
+      "summary": "任务操作与路线参考，按原作者图解逐步阅读。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "article_url": "https://www.bilibili.com/opus/1183499550058348548",
+      "license_url": "https://www.kitsuneint.com/guides",
+      "checked_at": "2026-10-24",
+      "published_ts": 1774393362,
+      "images": [
+        {
+          "src": "/guides/shubin-induction-01.webp",
+          "preview": "/guides/shubin-induction-01-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/5c92c1c96dbb1ac6d8c9bb7b10f8b8543461580127734560.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "舒宾星际入职指南",
+        "mission"
+      ],
+      "local_url": "/guides?guide=shubin-induction",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "qv-station",
+      "title": "QV 空间站",
+      "category": "dungeon",
+      "version": "来源未标注",
+      "summary": "空间站地图与推进路线，不将图中战利品视为固定掉落。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "article_url": "https://www.bilibili.com/opus/1137336047554789384",
+      "license_url": "https://www.kitsuneint.com/guides",
+      "checked_at": "2026-10-24",
+      "published_ts": 1763645084,
+      "images": [
+        {
+          "src": "/guides/qv-station-01.webp",
+          "preview": "/guides/qv-station-01-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/1ef41e503cff200b56ca332f13a3bfff3461580127734560.jpg",
+          "page": 1
+        },
+        {
+          "src": "/guides/qv-station-02.webp",
+          "preview": "/guides/qv-station-02-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/e97009df6ca4393949f87cddc957096f3461580127734560.jpg",
+          "page": 2
+        }
+      ],
+      "tags": [
+        "QV 空间站",
+        "dungeon"
+      ],
+      "local_url": "/guides?guide=qv-station",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "contested-zones",
+      "title": "争夺区",
+      "category": "poi",
+      "version": "来源未标注",
+      "summary": "区域布局与探索路线，结合游戏中的实际环境判断。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "article_url": "https://www.bilibili.com/opus/1132133871530278916",
+      "license_url": "https://www.kitsuneint.com/guides",
+      "checked_at": "2026-10-24",
+      "published_ts": 1762433858,
+      "images": [
+        {
+          "src": "/guides/contested-zones-01.webp",
+          "preview": "/guides/contested-zones-01-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/162b646bccc128c6496a814d78fe39863461580127734560.jpg",
+          "page": 1
+        },
+        {
+          "src": "/guides/contested-zones-02.webp",
+          "preview": "/guides/contested-zones-02-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/0378d4ec6db7201fe909314ce5fd62e43461580127734560.jpg",
+          "page": 2
+        },
+        {
+          "src": "/guides/contested-zones-03.webp",
+          "preview": "/guides/contested-zones-03-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/810170d26cbe58516251035b17f5c7003461580127734560.jpg",
+          "page": 3
+        },
+        {
+          "src": "/guides/contested-zones-04.webp",
+          "preview": "/guides/contested-zones-04-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/8293fb8bc305cff3638121d41774a0123461580127734560.jpg",
+          "page": 4
+        },
+        {
+          "src": "/guides/contested-zones-05.webp",
+          "preview": "/guides/contested-zones-05-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/d869f9f08bd7246e436ef5f8f2747f5c3461580127734560.jpg",
+          "page": 5
+        },
+        {
+          "src": "/guides/contested-zones-06.webp",
+          "preview": "/guides/contested-zones-06-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/c4c88307420a9a6af347ee2c8e2d72e13461580127734560.jpg",
+          "page": 6
+        },
+        {
+          "src": "/guides/contested-zones-07.webp",
+          "preview": "/guides/contested-zones-07-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/59f77d4764cb299ae268f9f4a9efdfe23461580127734560.jpg",
+          "page": 7
+        }
+      ],
+      "tags": [
+        "争夺区",
+        "poi"
+      ],
+      "local_url": "/guides?guide=contested-zones",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "onyx-facility",
+      "title": "玛瑙设施",
+      "category": "dungeon",
+      "version": "4.3",
+      "summary": "设施地图、区域关系与流程图解。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "article_url": "https://www.bilibili.com/opus/1125735156252934145",
+      "license_url": "https://www.kitsuneint.com/guides",
+      "checked_at": "2026-10-24",
+      "published_ts": 1760944041,
+      "images": [
+        {
+          "src": "/guides/onyx-facility-01.webp",
+          "preview": "/guides/onyx-facility-01-preview.webp",
+          "width": 7680,
+          "height": 4320,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/7b1ad7735d275efed5c20b2fd5f2de6a3461580127734560.jpg",
+          "page": 1
+        },
+        {
+          "src": "/guides/onyx-facility-02.webp",
+          "preview": "/guides/onyx-facility-02-preview.webp",
+          "width": 7680,
+          "height": 4320,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/9e255e8fdbf24c4d7ea1a6b0293ad3033461580127734560.jpg",
+          "page": 2
+        },
+        {
+          "src": "/guides/onyx-facility-03.webp",
+          "preview": "/guides/onyx-facility-03-preview.webp",
+          "width": 7680,
+          "height": 4320,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/4c42a9129e553833928e02d73113dd203461580127734560.jpg",
+          "page": 3
+        },
+        {
+          "src": "/guides/onyx-facility-04.webp",
+          "preview": "/guides/onyx-facility-04-preview.webp",
+          "width": 7680,
+          "height": 4320,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/2cd0250664144611b427ff41cf59b66b3461580127734560.jpg",
+          "page": 4
+        }
+      ],
+      "tags": [
+        "玛瑙设施",
+        "dungeon"
+      ],
+      "local_url": "/guides?guide=onyx-facility",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "stormbreaker",
+      "title": "风暴突破者",
+      "category": "event",
+      "version": "来源未标注",
+      "summary": "活动路线和流程参考，当前是否开放以游戏内为准。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "article_url": "https://www.bilibili.com/opus/1079289190890340369",
+      "license_url": "https://www.kitsuneint.com/guides",
+      "checked_at": "2026-10-24",
+      "published_ts": 1750129997,
+      "images": [
+        {
+          "src": "/guides/stormbreaker-01.webp",
+          "preview": "/guides/stormbreaker-01-preview.webp",
+          "width": 7040,
+          "height": 3960,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/cefc28a8821ce50aef429e5778000f3c3461580127734560.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "风暴突破者",
+        "event"
+      ],
+      "local_url": "/guides?guide=stormbreaker",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "calibration-mining",
+      "title": "校准与采矿",
+      "category": "mission",
+      "version": "来源未标注",
+      "summary": "作业流程与地图参考，可与站内矿业资料配合使用。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "article_url": "https://www.bilibili.com/opus/1077185107878477847",
+      "license_url": "https://www.kitsuneint.com/guides",
+      "checked_at": "2026-10-24",
+      "published_ts": 1749640102,
+      "images": [
+        {
+          "src": "/guides/calibration-mining-01.webp",
+          "preview": "/guides/calibration-mining-01-preview.webp",
+          "width": 6720,
+          "height": 3780,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/9c96ef662e44f1d5cbcd61047b7eddd63461580127734560.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "校准与采矿",
+        "mission"
+      ],
+      "local_url": "/guides?guide=calibration-mining",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "stanton-atlas",
+      "title": "斯坦顿探索图集",
+      "category": "poi",
+      "version": "来源未标注",
+      "summary": "星系地名与区域关系对照，作为兴趣点探索参考。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/wiki",
+      "article_url": "https://www.bilibili.com/opus/1062290848509591552",
+      "license_url": "https://www.kitsuneint.com/wiki",
+      "checked_at": "2026-10-24",
+      "published_ts": 1746172262,
+      "images": [
+        {
+          "src": "/guides/stanton-atlas-01.webp",
+          "preview": "/guides/stanton-atlas-01-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/cb8be38689348c1ee02f196e72f102ff3461580127734560.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "斯坦顿探索图集",
+        "poi"
+      ],
+      "local_url": "/guides?guide=stanton-atlas",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "pyro-atlas",
+      "title": "派罗探索图集",
+      "category": "poi",
+      "version": "来源未标注",
+      "summary": "星系地名与据点关系对照，作为兴趣点探索参考。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/wiki",
+      "article_url": "https://www.bilibili.com/opus/1072388565760999465",
+      "license_url": "https://www.kitsuneint.com/wiki",
+      "checked_at": "2026-10-24",
+      "published_ts": 1748523320,
+      "images": [
+        {
+          "src": "/guides/pyro-atlas-01.webp",
+          "preview": "/guides/pyro-atlas-01-preview.webp",
+          "width": 6400,
+          "height": 3600,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/32859b2b4b4c527d74b407cbb593e32f3461580127734560.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "派罗探索图集",
+        "poi"
+      ],
+      "local_url": "/guides?guide=pyro-atlas",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "odin-preview",
+      "title": "奥丁前瞻图集",
+      "category": "systems",
+      "version": "来源未标注",
+      "summary": "42 中队相关前瞻资料，不作为已实装飞船配置。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/wiki",
+      "article_url": "https://b23.tv/f5hWCE4",
+      "license_url": "https://www.kitsuneint.com/wiki",
+      "checked_at": "2026-10-24",
+      "published_ts": null,
+      "images": [
+        {
+          "src": "/guides/odin-preview-01.webp",
+          "preview": "/guides/odin-preview-01-preview.webp",
+          "width": 7680,
+          "height": 4320,
+          "source_url": "https://static.wixstatic.com/media/661e53_4aaf3add7c7543bd9afa87c51bff88bc~mv2.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "奥丁前瞻图集",
+        "systems"
+      ],
+      "local_url": "/guides?guide=odin-preview",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "vanduul-reference",
+      "title": "范杜尔飞船对比",
+      "category": "systems",
+      "version": "来源未标注",
+      "summary": "原作者的飞船视觉对比资料，与站内船型参数分别查阅。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/wiki",
+      "article_url": "https://www.bilibili.com/opus/1147951007731286034",
+      "license_url": "https://www.kitsuneint.com/wiki",
+      "checked_at": "2026-10-24",
+      "published_ts": 1766116572,
+      "images": [
+        {
+          "src": "/guides/vanduul-reference-01.webp",
+          "preview": "/guides/vanduul-reference-01-preview.webp",
+          "width": 5760,
+          "height": 3240,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/fb59e65d7a7407b240084fff640a54883461580127734560.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "范杜尔飞船对比",
+        "systems"
+      ],
+      "local_url": "/guides?guide=vanduul-reference",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "engineering",
+      "title": "工程玩法图解",
+      "category": "systems",
+      "version": "4.5",
+      "summary": "原作者工程系统图解，功能和数值需对照当前版本。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/news",
+      "article_url": "https://www.bilibili.com/opus/1147881188702027782",
+      "license_url": "https://www.kitsuneint.com/news",
+      "checked_at": "2026-10-24",
+      "published_ts": 1766100316,
+      "images": [
+        {
+          "src": "/guides/engineering-01.webp",
+          "preview": "/guides/engineering-01-preview.webp",
+          "width": 3881,
+          "height": 5187,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/eff43d2239b07f2d93f578047317f9eb3461580127734560.jpg",
+          "page": 1
+        },
+        {
+          "src": "/guides/engineering-02.webp",
+          "preview": "/guides/engineering-02-preview.webp",
+          "width": 3881,
+          "height": 5187,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/b46bc90f6be15ceea2abd62b918a86e33461580127734560.jpg",
+          "page": 2
+        },
+        {
+          "src": "/guides/engineering-03.webp",
+          "preview": "/guides/engineering-03-preview.webp",
+          "width": 3881,
+          "height": 5187,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/ba234696db99ffd57d34b396119457923461580127734560.jpg",
+          "page": 3
+        }
+      ],
+      "tags": [
+        "工程玩法图解",
+        "systems"
+      ],
+      "local_url": "/guides?guide=engineering",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "medical-gameplay",
+      "title": "医疗玩法图解",
+      "category": "systems",
+      "version": "4.3",
+      "summary": "历史版本的医疗系统图解，用于理解玩法与术语。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/news",
+      "article_url": "https://www.bilibili.com/opus/1110618417542463513",
+      "license_url": "https://www.kitsuneint.com/news",
+      "checked_at": "2026-10-24",
+      "published_ts": 1757424401,
+      "images": [
+        {
+          "src": "/guides/medical-gameplay-01.webp",
+          "preview": "/guides/medical-gameplay-01-preview.webp",
+          "width": 3881,
+          "height": 5187,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/73c5e03b1c881d47a1a7236515f4a45e3461580127734560.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "医疗玩法图解",
+        "systems"
+      ],
+      "local_url": "/guides?guide=medical-gameplay",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "onyx-qa",
+      "title": "玛瑙设施问答",
+      "category": "dungeon",
+      "version": "4.3",
+      "summary": "设施相关的来源问答资料，与地图图集关联阅读。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/news",
+      "article_url": "https://www.bilibili.com/opus/1102153264637411336",
+      "license_url": "https://www.kitsuneint.com/news",
+      "checked_at": "2026-10-24",
+      "published_ts": 1755453454,
+      "images": [
+        {
+          "src": "/guides/onyx-qa-01.webp",
+          "preview": "/guides/onyx-qa-01-preview.webp",
+          "width": 2484,
+          "height": 3320,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/f67779b497a80760fc1d71b3c984147b3461580127734560.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "玛瑙设施问答",
+        "dungeon"
+      ],
+      "local_url": "/guides?guide=onyx-qa",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    },
+    {
+      "id": "onyx-instance",
+      "title": "玛瑙副本补充",
+      "category": "dungeon",
+      "version": "4.3",
+      "summary": "副本相关来源资料，作为主图集的补充对照。",
+      "author": "KitsuneTvT / KITSUNE 泛星际报",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/news",
+      "article_url": "https://www.bilibili.com/opus/1102293276275245090",
+      "license_url": "https://www.kitsuneint.com/news",
+      "checked_at": "2026-10-24",
+      "published_ts": 1755486053,
+      "images": [
+        {
+          "src": "/guides/onyx-instance-01.webp",
+          "preview": "/guides/onyx-instance-01-preview.webp",
+          "width": 2484,
+          "height": 3320,
+          "source_url": "https://i0.hdslb.com/bfs/new_dyn/aa1d8345ab48f0ea4c7419ce32d9b8fb3461580127734560.jpg",
+          "page": 1
+        }
+      ],
+      "tags": [
+        "玛瑙副本补充",
+        "dungeon"
+      ],
+      "local_url": "/guides?guide=onyx-instance",
+      "readme": [
+        "先查看来源版本及图集目录，再按照图片中的路线和目标阅读。",
+        "点击攻略图可在站内按原尺寸放大、缩小及滚动阅读。",
+        "原图按作者的公开署名转载说明收录，图内署名和说明保留。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kitsune",
+      "name": "KITSUNE 泛星际报",
+      "url": "https://www.kitsuneint.com/",
+      "scope": "中文攻略、百科图集、工程与制造导引",
+      "status": "已读取百科、攻略和工具页",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "related": [],
+      "coverage": "已收录 18 篇授权图文，38 张完整攻略图，保留图内署名。",
+      "local_url": "/guides"
+    },
+    {
+      "id": "scminer",
+      "name": "SCMINER",
+      "url": "https://scminer.rocks/",
+      "scope": "矿物回波、矿头参考数据",
+      "status": "已采集字段；价格口径冲突未合并",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "related": [],
+      "coverage": "已收录矿物、矿头公开参数与 18 份精炼站设施档案，附独立矿种修正与站内关联。",
+      "local_url": "/industry?kind=material"
+    },
+    {
+      "id": "everark",
+      "name": "EverArk 永恒方舟",
+      "url": "https://everark-sc.com/zh-CN",
+      "scope": "中文装备、船舰与新闻对照",
+      "status": "已读取首页和部分船舰列表",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "related": [],
+      "coverage": "已读取公开页面和工具分类；本地参数另有独立来源，未将工具计算结果伪装为导入数据。",
+      "local_url": "/library?kind=items"
+    },
+    {
+      "id": "erkul",
+      "name": "Erkul DPS Calculator",
+      "url": "https://www.erkul.games/",
+      "scope": "配装和组件交叉核对",
+      "status": "已核对公开入口；未冒充已导入全库",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "related": [],
+      "coverage": "公开配装工具作为功能对照；本站提供独立的组件、挂架与候选比对，不复制未公开的计算结果。",
+      "local_url": "/library?kind=ships"
+    },
+    {
+      "id": "spviewer",
+      "name": "SPViewer",
+      "url": "https://www.spviewer.eu/",
+      "scope": "飞船性能比较",
+      "status": "已核对公开入口",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "related": [],
+      "coverage": "公开性能工具作为功能对照；本站提供尺寸沙盒及独立飞船参数，不将外部模拟值当作实测。",
+      "local_url": "/sandbox"
+    },
+    {
+      "id": "wiki",
+      "name": "Star Citizen Wiki",
+      "url": "https://starcitizen.tools/",
+      "scope": "玩法、矿物与任务百科",
+      "status": "按专题保留来源入口",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "related": [],
+      "coverage": "百科事实与游戏快照的辅助核对来源；官方与 Wiki 原文入口保留。",
+      "local_url": "/library"
+    },
+    {
+      "id": "uex",
+      "name": "UEX",
+      "url": "https://uexcorp.space/",
+      "scope": "物品价格与矿物分布",
+      "status": "已有结构化购买与分布数据，继续保留时间",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "related": [],
+      "coverage": "公开物品价格、地点关系及精炼站矿种修正已进入本站装备、矿物与精炼资料。",
+      "local_url": "/industry?kind=material"
+    },
+    {
+      "id": "flow",
+      "name": "SCM 社区工具",
+      "url": "https://scm.flowcld.com/",
+      "scope": "中文蓝图、品质与制造工具",
+      "status": "已核对公开资源；参考交互布局",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "related": [],
+      "coverage": "本站制造工作台包含配方、产物、材料与品质说明；品质模拟与实际产物属性分别标注。",
+      "local_url": "/industry"
+    },
+    {
+      "id": "exec",
+      "name": "ExecTimer",
+      "url": "https://exectimer.com/",
+      "scope": "行政机库社区计时",
+      "status": "独立社区计时源，非官方实测遥测",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "related": [],
+      "coverage": "公开机库循环状态由本站首页侧栏展示；社区推算与官方服务监控分别标注。",
+      "local_url": "/#hangar"
+    }
+  ],
+  "notes": [
+    {
+      "id": "kit-banu",
+      "title": "巴努物资清单",
+      "topic": "任务与获取",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "summary": "原页面标注了 4.10.2 巴努清单，可用于核对该版本任务物资。具体奖励仍需在任务中确认。",
+      "targets": [],
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "guide",
+      "related": []
+    },
+    {
+      "id": "kit-qv",
+      "title": "QV 空间站攻略",
+      "topic": "任务与获取",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "summary": "QV 空间站图集已完整收录为 2 页，可在本站查看区域地图与路线。相关争夺区另有 7 页图集，地图上的战利品提示不等于固定掉落保证。",
+      "targets": [],
+      "version": null,
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "guide",
+      "related": []
+    },
+    {
+      "id": "wiki-hangar",
+      "title": "行政机库与争夺区规则",
+      "topic": "任务与获取",
+      "source_id": "wiki",
+      "source_url": "https://starcitizen.tools/Guide:Executive_Hangars",
+      "summary": "计时只能帮助规划窗口，进入机库仍涉及争夺区物品与解锁条件。社区时钟可能与具体服务器出现偏差。",
+      "targets": [],
+      "version": null,
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "guide",
+      "related": []
+    },
+    {
+      "id": "flow-blueprint",
+      "title": "中文蓝图与品质工具",
+      "topic": "制造",
+      "source_id": "flow",
+      "source_url": "https://flowcld.xyz/tools/blueprint",
+      "summary": "提供中文制造规划参考。本站保留 SCU 与件数，品质效果按材料组展示，不把多个倍率自行相加。",
+      "targets": [],
+      "version": null,
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "guide",
+      "related": []
+    },
+    {
+      "id": "kit-blueprint",
+      "title": "制造与蓝图工具索引",
+      "topic": "制造",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/tools",
+      "summary": "将蓝图任务、矿点、品质模拟与中文制造工具分开使用，避免把任务奖励或模拟倍率当作所有配方的统一规则。",
+      "targets": [],
+      "version": null,
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "guide",
+      "related": []
+    },
+    {
+      "id": "kit-starmaps",
+      "title": "斯坦顿与派罗中文百科星图",
+      "topic": "宇宙设定",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/wiki",
+      "summary": "本站收录斯坦顿、派罗两幅完整中文星系图，可放大对照地名和据点关系。静态图不提供实时航线计算；实时导航保留官方 ARK 星图入口。",
+      "targets": [],
+      "version": null,
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "guide",
+      "related": []
+    },
+    {
+      "id": "kit-engineering",
+      "title": "工程玩法中文图解",
+      "topic": "工程",
+      "source_id": "kitsune",
+      "source_url": "https://www.bilibili.com/opus/1147881188702027782",
+      "summary": "本站收录 3 页原作者工程图解，来源标注为 4.5。图解用于理解系统与组件之间的关系；具体耐久、功率和兼容性请与本站当前物品快照对照。",
+      "targets": [],
+      "version": "4.5.0",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "guide",
+      "related": []
+    },
+    {
+      "id": "head-arbor-mh1",
+      "title": "Arbor MH1 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Arbor MH1",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 1,
+        "module_slots": 1,
+        "min_power": 117,
+        "max_power": 2340,
+        "optimal_range": 60,
+        "max_range": 180,
+        "resistance_percent": 25,
+        "instability_percent": -35
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Arbor MH1 采矿 激光",
+          "url": "/entry/arbor-mh1-mining-laser-2d92a9a2fa"
+        },
+        {
+          "name": "Arbor MH1 采矿 激光",
+          "url": "/entry/arbor-mh1-mining-laser-3d3bdbd004"
+        },
+        {
+          "name": "Arbor MH1 采矿 激光",
+          "url": "/entry/arbor-mh1-mining-laser-42805183bb"
+        }
+      ]
+    },
+    {
+      "id": "head-arbor-mh2",
+      "title": "Arbor MH2 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Arbor MH2",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 2,
+        "module_slots": 2,
+        "min_power": 145,
+        "max_power": 2900,
+        "optimal_range": 90,
+        "max_range": 270,
+        "resistance_percent": 25,
+        "instability_percent": -35
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Arbor MH2 采矿 激光",
+          "url": "/entry/arbor-mh2-mining-laser-31234ec226"
+        }
+      ]
+    },
+    {
+      "id": "head-helix-1",
+      "title": "Helix 1 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Helix 1",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 1,
+        "module_slots": 2,
+        "min_power": 780,
+        "max_power": 3900,
+        "optimal_range": 15,
+        "max_range": 45,
+        "resistance_percent": -30,
+        "instability_percent": 0
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Helix I 采矿 激光",
+          "url": "/entry/helix-i-mining-laser-6b00d0e266"
+        }
+      ]
+    },
+    {
+      "id": "head-helix-2",
+      "title": "Helix 2 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Helix 2",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 2,
+        "module_slots": 3,
+        "min_power": 1479,
+        "max_power": 4930,
+        "optimal_range": 30,
+        "max_range": 90,
+        "resistance_percent": -30,
+        "instability_percent": 0
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Helix II 采矿 激光",
+          "url": "/entry/helix-ii-mining-laser-543c30d859"
+        }
+      ]
+    },
+    {
+      "id": "head-hofstede-s1",
+      "title": "Hofstede-S1 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Hofstede-S1",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 1,
+        "module_slots": 1,
+        "min_power": 130,
+        "max_power": 2600,
+        "optimal_range": 45,
+        "max_range": 135,
+        "resistance_percent": -30,
+        "instability_percent": 10
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Hofstede-S1 采矿 激光",
+          "url": "/entry/hofstede-s1-mining-laser-99ac8d3030"
+        }
+      ]
+    },
+    {
+      "id": "head-hofstede-s2",
+      "title": "Hofstede-S2 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Hofstede-S2",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 2,
+        "module_slots": 2,
+        "min_power": 406,
+        "max_power": 4060,
+        "optimal_range": 60,
+        "max_range": 180,
+        "resistance_percent": -30,
+        "instability_percent": 10
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Hofstede-S2 采矿 激光",
+          "url": "/entry/hofstede-s2-mining-laser-5e27f9285a"
+        }
+      ]
+    },
+    {
+      "id": "head-impact-1",
+      "title": "Impact 1 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Impact 1",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 1,
+        "module_slots": 2,
+        "min_power": 520,
+        "max_power": 2600,
+        "optimal_range": 45,
+        "max_range": 135,
+        "resistance_percent": 10,
+        "instability_percent": -10
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Impact I 采矿 激光",
+          "url": "/entry/impact-i-mining-laser-be0bc2f661"
+        }
+      ]
+    },
+    {
+      "id": "head-impact-2",
+      "title": "Impact 2 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Impact 2",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 2,
+        "module_slots": 3,
+        "min_power": 1218,
+        "max_power": 4060,
+        "optimal_range": 60,
+        "max_range": 180,
+        "resistance_percent": 10,
+        "instability_percent": -10
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Impact II 采矿 激光",
+          "url": "/entry/impact-ii-mining-laser-6513da1eba"
+        },
+        {
+          "name": "Impact II 采矿 激光",
+          "url": "/entry/impact-ii-mining-laser-cc05f2be77"
+        }
+      ]
+    },
+    {
+      "id": "head-klein-s1",
+      "title": "Klein-S1 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Klein-S1",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 1,
+        "module_slots": 0,
+        "min_power": 468,
+        "max_power": 3120,
+        "optimal_range": 45,
+        "max_range": 135,
+        "resistance_percent": -45,
+        "instability_percent": 35
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Klein-S1 采矿 激光",
+          "url": "/entry/klein-s1-mining-laser-761bb3d0f7"
+        }
+      ]
+    },
+    {
+      "id": "head-klein-s2",
+      "title": "Klein-S2 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Klein-S2",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 2,
+        "module_slots": 1,
+        "min_power": 870,
+        "max_power": 4350,
+        "optimal_range": 60,
+        "max_range": 180,
+        "resistance_percent": -45,
+        "instability_percent": 35
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Klein-S2 采矿 激光",
+          "url": "/entry/klein-s2-mining-laser-9bf8497969"
+        }
+      ]
+    },
+    {
+      "id": "head-lancet-mh1",
+      "title": "Lancet MH1 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Lancet MH1",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 1,
+        "module_slots": 1,
+        "min_power": 624,
+        "max_power": 3120,
+        "optimal_range": 30,
+        "max_range": 90,
+        "resistance_percent": 0,
+        "instability_percent": -10
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Lancet MH1 采矿 激光",
+          "url": "/entry/lancet-mh1-mining-laser-b0f8a77728"
+        }
+      ]
+    },
+    {
+      "id": "head-lancet-mh2",
+      "title": "Lancet MH2 · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Lancet MH2",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 2,
+        "module_slots": 2,
+        "min_power": 1305,
+        "max_power": 4350,
+        "optimal_range": 45,
+        "max_range": 135,
+        "resistance_percent": 0,
+        "instability_percent": -10
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Lancet MH2 采矿 激光",
+          "url": "/entry/lancet-mh2-mining-laser-2c37c87699"
+        }
+      ]
+    },
+    {
+      "id": "head-pitman",
+      "title": "Pitman Mining Laser · 社区矿头参数",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mining-heads",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "mining-head",
+      "name": "Pitman Mining Laser",
+      "summary": "仅作为来源对照；与游戏快照不一致时保留两套口径，不覆盖原组件参数。",
+      "fields": {
+        "size": 1,
+        "module_slots": 2,
+        "min_power": 780,
+        "max_power": 3900,
+        "optimal_range": 40,
+        "max_range": 45,
+        "resistance_percent": 25,
+        "instability_percent": 35
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Pitman 采矿 激光",
+          "url": "/entry/pitman-mining-laser-da6af2d8e6"
+        }
+      ]
+    },
+    {
+      "id": "kit-mining",
+      "title": "校准与采矿中文图解",
+      "topic": "矿业",
+      "source_id": "kitsune",
+      "source_url": "https://www.kitsuneint.com/guides",
+      "summary": "校准与采矿图解已作为任务攻略收录。矿种雷达回波、抗性与不稳定性可在矿业资料中比较，矿头与模块的选择应同时核对尺寸、槽位和功率。",
+      "targets": [
+        "Prospector",
+        "MOLE",
+        "Golem"
+      ],
+      "version": null,
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "guide",
+      "related": [
+        {
+          "name": "德雷克 魔像",
+          "url": "/entry/golem-a8df5ecce9"
+        },
+        {
+          "name": "南船座 鼹鼠",
+          "url": "/entry/mole-a120692d34"
+        },
+        {
+          "name": "勘探者",
+          "url": "/entry/prospector-558fa026de"
+        }
+      ]
+    },
+    {
+      "id": "mineral-agricium",
+      "title": "Agricium · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/agricium",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Agricium",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3885,
+        "instability": "Medium",
+        "resistance": "High",
+        "density": "High"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Agricium",
+          "url": "/industry/material/mat-uex-1"
+        },
+        {
+          "name": "Agricium (矿石)",
+          "url": "/industry/material/mat-uex-2"
+        }
+      ]
+    },
+    {
+      "id": "mineral-aluminium",
+      "title": "Aluminium · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/aluminium",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Aluminium",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 4285,
+        "instability": "Very Low",
+        "resistance": "Low",
+        "density": "Low"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "铝",
+          "url": "/industry/material/mat-uex-5"
+        },
+        {
+          "name": "铝 (矿石)",
+          "url": "/industry/material/mat-uex-6"
+        }
+      ]
+    },
+    {
+      "id": "mineral-aslarite",
+      "title": "Aslarite · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/aslarite",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.458Z",
+      "kind": "mineral",
+      "name": "Aslarite",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3840,
+        "instability": "High",
+        "resistance": "High",
+        "density": "Low"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Aslarite",
+          "url": "/industry/material/mat-uex-193"
+        },
+        {
+          "name": "Aslarite (原矿)",
+          "url": "/industry/material/mat-uex-199"
+        }
+      ]
+    },
+    {
+      "id": "mineral-beryl",
+      "title": "Beryl · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/beryl",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Beryl",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3540,
+        "instability": "Medium",
+        "resistance": "High",
+        "density": "Low"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "绿柱石",
+          "url": "/industry/material/mat-uex-11"
+        },
+        {
+          "name": "绿柱石 (原矿)",
+          "url": "/industry/material/mat-uex-12"
+        }
+      ]
+    },
+    {
+      "id": "mineral-bexalite",
+      "title": "Bexalite · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/bexalite",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Bexalite",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3600,
+        "instability": "High",
+        "resistance": "High",
+        "density": "Medium"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Bexalite",
+          "url": "/industry/material/mat-uex-13"
+        },
+        {
+          "name": "Bexalite (原矿)",
+          "url": "/industry/material/mat-uex-14"
+        }
+      ]
+    },
+    {
+      "id": "mineral-borase",
+      "title": "Borase · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/borase",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Borase",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3570,
+        "instability": "Very Low",
+        "resistance": "Medium",
+        "density": "Medium"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Borase",
+          "url": "/industry/material/mat-uex-15"
+        },
+        {
+          "name": "Borase (矿石)",
+          "url": "/industry/material/mat-uex-16"
+        }
+      ]
+    },
+    {
+      "id": "mineral-copper",
+      "title": "Copper · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/copper",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Copper",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 4240,
+        "instability": "Low",
+        "resistance": "Low",
+        "density": "High"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "铜",
+          "url": "/industry/material/mat-uex-20"
+        },
+        {
+          "name": "铜 (矿石)",
+          "url": "/industry/material/mat-uex-21"
+        }
+      ]
+    },
+    {
+      "id": "mineral-corundum",
+      "title": "Corundum · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/corundum",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.458Z",
+      "kind": "mineral",
+      "name": "Corundum",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 4225,
+        "instability": "Low",
+        "resistance": "Medium",
+        "density": "Medium"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Corundum",
+          "url": "/industry/material/mat-uex-22"
+        },
+        {
+          "name": "Corundum (原矿)",
+          "url": "/industry/material/mat-uex-23"
+        }
+      ]
+    },
+    {
+      "id": "mineral-gold",
+      "title": "Gold · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/gold",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Gold",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3585,
+        "instability": "High",
+        "resistance": "High",
+        "density": "High"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "金",
+          "url": "/industry/material/mat-uex-33"
+        },
+        {
+          "name": "金 (矿石)",
+          "url": "/industry/material/mat-uex-34"
+        }
+      ]
+    },
+    {
+      "id": "mineral-hephaestanite",
+      "title": "Hephaestanite · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/hephaestanite",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Hephaestanite",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 4180,
+        "instability": "Medium",
+        "resistance": "Low",
+        "density": "Medium"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Hephaestanite",
+          "url": "/industry/material/mat-uex-39"
+        },
+        {
+          "name": "Hephaestanite (原矿)",
+          "url": "/industry/material/mat-uex-40"
+        }
+      ]
+    },
+    {
+      "id": "mineral-ice",
+      "title": "Ice · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/ice",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Ice",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 4300,
+        "instability": "Very Low",
+        "resistance": "Low",
+        "density": "Low"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Ice (原矿)",
+          "url": "/industry/material/mat-uex-125"
+        }
+      ]
+    },
+    {
+      "id": "mineral-iron",
+      "title": "Iron · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/iron",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.458Z",
+      "kind": "mineral",
+      "name": "Iron",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 4270,
+        "instability": "Low",
+        "resistance": "Low",
+        "density": "High"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "铁",
+          "url": "/industry/material/mat-uex-44"
+        },
+        {
+          "name": "铁 (矿石)",
+          "url": "/industry/material/mat-uex-45"
+        }
+      ]
+    },
+    {
+      "id": "mineral-laranite",
+      "title": "Laranite · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/laranite",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Laranite",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3825,
+        "instability": "Medium",
+        "resistance": "High",
+        "density": "High"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Laranite",
+          "url": "/industry/material/mat-uex-47"
+        },
+        {
+          "name": "Laranite (原矿)",
+          "url": "/industry/material/mat-uex-48"
+        }
+      ]
+    },
+    {
+      "id": "mineral-lindinium",
+      "title": "Lindinium · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/lindinium",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Lindinium",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3400,
+        "instability": "Extreme",
+        "resistance": "Extreme",
+        "density": "High"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Lindinium",
+          "url": "/industry/material/mat-uex-184"
+        },
+        {
+          "name": "Lindinium (矿石)",
+          "url": "/industry/material/mat-uex-185"
+        }
+      ]
+    },
+    {
+      "id": "mineral-ouratite",
+      "title": "Ouratite · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/ouratite",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.458Z",
+      "kind": "mineral",
+      "name": "Ouratite",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3370,
+        "instability": "High",
+        "resistance": "High",
+        "density": "Low"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Ouratite",
+          "url": "/industry/material/mat-uex-194"
+        },
+        {
+          "name": "Ouratite (原矿)",
+          "url": "/industry/material/mat-uex-210"
+        }
+      ]
+    },
+    {
+      "id": "mineral-quantainium",
+      "title": "Quantainium · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/quantainium",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.456Z",
+      "kind": "mineral",
+      "name": "Quantainium",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3170,
+        "instability": "Extreme",
+        "resistance": "Extreme",
+        "density": "High"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Quantainium",
+          "url": "/industry/material/mat-uex-58"
+        },
+        {
+          "name": "Quantainium (原矿)",
+          "url": "/industry/material/mat-uex-59"
+        }
+      ]
+    },
+    {
+      "id": "mineral-quartz",
+      "title": "Quartz · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/quartz",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.458Z",
+      "kind": "mineral",
+      "name": "Quartz",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 4210,
+        "instability": "Low",
+        "resistance": "Low",
+        "density": "Low"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "石英",
+          "url": "/industry/material/mat-uex-60"
+        },
+        {
+          "name": "石英 (原矿)",
+          "url": "/industry/material/mat-uex-61"
+        }
+      ]
+    },
+    {
+      "id": "mineral-riccite",
+      "title": "Riccite · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/riccite",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Riccite",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3385,
+        "instability": "High",
+        "resistance": "Extreme",
+        "density": "Low"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Riccite",
+          "url": "/industry/material/mat-uex-124"
+        },
+        {
+          "name": "Riccite (矿石)",
+          "url": "/industry/material/mat-uex-163"
+        }
+      ]
+    },
+    {
+      "id": "mineral-savrilium",
+      "title": "Savrilium · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/savrilium",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.458Z",
+      "kind": "mineral",
+      "name": "Savrilium",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3200,
+        "instability": "Extreme",
+        "resistance": "Extreme",
+        "density": "High"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Savrilium (矿石)",
+          "url": "/industry/material/mat-uex-187"
+        },
+        {
+          "name": "Savrilium",
+          "url": "/industry/material/mat-uex-188"
+        }
+      ]
+    },
+    {
+      "id": "mineral-silicon",
+      "title": "Silicon · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/silicon",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.458Z",
+      "kind": "mineral",
+      "name": "Silicon",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 4255,
+        "instability": "Low",
+        "resistance": "Low",
+        "density": "Low"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Silicon",
+          "url": "/industry/material/mat-uex-100"
+        },
+        {
+          "name": "Silicon (原矿)",
+          "url": "/industry/material/mat-uex-161"
+        }
+      ]
+    },
+    {
+      "id": "mineral-stileron",
+      "title": "Stileron · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/stileron",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Stileron",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3185,
+        "instability": "High",
+        "resistance": "High",
+        "density": "Medium"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Stileron",
+          "url": "/industry/material/mat-uex-122"
+        },
+        {
+          "name": "Stileron (原矿)",
+          "url": "/industry/material/mat-uex-162"
+        }
+      ]
+    },
+    {
+      "id": "mineral-taranite",
+      "title": "Taranite · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/taranite",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Taranite",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3555,
+        "instability": "High",
+        "resistance": "High",
+        "density": "High"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Taranite",
+          "url": "/industry/material/mat-uex-73"
+        },
+        {
+          "name": "Taranite (原矿)",
+          "url": "/industry/material/mat-uex-74"
+        }
+      ]
+    },
+    {
+      "id": "mineral-tin",
+      "title": "Tin · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/tin",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Tin",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 4195,
+        "instability": "Very Low",
+        "resistance": "Low",
+        "density": "Medium"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Tin",
+          "url": "/industry/material/mat-uex-103"
+        },
+        {
+          "name": "Tin (矿石)",
+          "url": "/industry/material/mat-uex-176"
+        }
+      ]
+    },
+    {
+      "id": "mineral-titanium",
+      "title": "Titanium · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/titanium",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Titanium",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3855,
+        "instability": "Very Low",
+        "resistance": "Medium",
+        "density": "Medium"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "钛",
+          "url": "/industry/material/mat-uex-75"
+        },
+        {
+          "name": "钛 (矿石)",
+          "url": "/industry/material/mat-uex-76"
+        }
+      ]
+    },
+    {
+      "id": "mineral-torite",
+      "title": "Torite · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/torite",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Torite",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3900,
+        "instability": "High",
+        "resistance": "Medium",
+        "density": "Low"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "Torite (矿石)",
+          "url": "/industry/material/mat-uex-189"
+        },
+        {
+          "name": "Torite",
+          "url": "/industry/material/mat-uex-190"
+        }
+      ]
+    },
+    {
+      "id": "mineral-tungsten",
+      "title": "Tungsten · 社区扫描资料",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/mineral-directory/tungsten",
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T14:53:57.457Z",
+      "kind": "mineral",
+      "name": "Tungsten",
+      "summary": "社区页面给出的矿种识别参考，不是精炼物品的回波，也不能单凭回波保证矿种。",
+      "fields": {
+        "radar_signature": 3870,
+        "instability": "Very Low",
+        "resistance": "Low",
+        "density": "High"
+      },
+      "quality": "社区参考，未与当前构建独立实测",
+      "related": [
+        {
+          "name": "钨",
+          "url": "/industry/material/mat-uex-77"
+        },
+        {
+          "name": "钨 (矿石)",
+          "url": "/industry/material/mat-uex-78"
+        }
+      ]
+    },
+    {
+      "id": "scmin-refinery",
+      "title": "精炼站与矿种加成对照",
+      "topic": "矿业",
+      "source_id": "scminer",
+      "source_url": "https://scminer.rocks/data/refineries",
+      "summary": "精炼站选择需同时核对矿种、加工方法和地点加成；本轮未将来源不明确的得率写入配方消耗。",
+      "targets": [],
+      "version": "4.10.2",
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "guide",
+      "related": []
+    },
+    {
+      "id": "wiki-hand-mining",
+      "title": "手持采矿的装备关系",
+      "topic": "矿业",
+      "source_id": "wiki",
+      "source_url": "https://starcitizen.tools/Mining",
+      "summary": "手持采矿围绕多功能工具与 OreBit 采矿附件展开，背包用于携带采集物。把工具、附件和矿物资料关联阅读。",
+      "targets": [
+        "Prospector",
+        "MOLE"
+      ],
+      "version": null,
+      "checked_at": "2026-10-23T15:10:07.746Z",
+      "kind": "guide",
+      "related": [
+        {
+          "name": "南船座 鼹鼠",
+          "url": "/entry/mole-a120692d34"
+        },
+        {
+          "name": "勘探者",
+          "url": "/entry/prospector-558fa026de"
+        }
+      ]
+    }
+  ]
+}

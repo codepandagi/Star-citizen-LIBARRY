@@ -1,0 +1,35 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import { Matrix4,Vector3,Quaternion } from './public/vendor/three.module.js';
+const report=[];
+function writer(vertices,indices,generator){
+ const min=[Infinity,Infinity,Infinity],max=[-Infinity,-Infinity,-Infinity];
+ vertices.forEach((v,i)=>{if(!Number.isFinite(v))throw Error('Invalid coordinate');min[i%3]=Math.min(min[i%3],v);max[i%3]=Math.max(max[i%3],v)});
+ const sorted=[0,1,2].sort((a,b)=>(max[a]-min[a])-(max[b]-min[b])),axes=[sorted[1],sorted[0],sorted[2]],pos=new Float32Array(vertices.length),idx=new Uint32Array(indices);
+ for(let i=0;i<vertices.length;i+=3)for(let k=0;k<3;k++)pos[i+k]=vertices[i+axes[k]];
+ let parity=0;for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)if(axes[i]>axes[j])parity++;
+ if(parity%2)for(let i=0;i<idx.length;i+=3)[idx[i+1],idx[i+2]]=[idx[i+2],idx[i+1]];
+ const normals=new Float32Array(pos.length);
+ for(let i=0;i<idx.length;i+=3){const a=idx[i]*3,b=idx[i+1]*3,c=idx[i+2]*3,u=[0,1,2].map(k=>pos[b+k]-pos[a+k]),v=[0,1,2].map(k=>pos[c+k]-pos[a+k]),n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];for(const at of[a,b,c])for(let k=0;k<3;k++)normals[at+k]+=n[k]}
+ for(let i=0;i<normals.length;i+=3){const n=Math.hypot(normals[i],normals[i+1],normals[i+2])||1;for(let k=0;k<3;k++)normals[i+k]/=n}
+ const arrays=[pos,normals,idx],bin=Buffer.concat(arrays.map(a=>Buffer.from(a.buffer)));let offset=0;
+ const doc={asset:{version:'2.0',generator},scene:0,scenes:[{nodes:[0]}],nodes:[{mesh:0}],meshes:[{primitives:[{attributes:{POSITION:0,NORMAL:1},indices:2,material:0}]}],materials:[{pbrMetallicRoughness:{baseColorFactor:[.58,.68,.73,1],metallicFactor:.15,roughnessFactor:.75},doubleSided:true}],buffers:[{byteLength:bin.length}],bufferViews:arrays.map(a=>{const r={buffer:0,byteOffset:offset,byteLength:a.byteLength};offset+=a.byteLength;return r}),accessors:[{bufferView:0,componentType:5126,count:pos.length/3,type:'VEC3',min:axes.map(k=>min[k]),max:axes.map(k=>max[k])},{bufferView:1,componentType:5126,count:pos.length/3,type:'VEC3'},{bufferView:2,componentType:5125,count:idx.length,type:'SCALAR'}]};
+ const json=Buffer.from(JSON.stringify(doc)),pad=Buffer.alloc((4-json.length%4)%4,32),head=Buffer.alloc(20),bh=Buffer.alloc(8);head.write('glTF');head.writeUInt32LE(2,4);head.writeUInt32LE(28+json.length+pad.length+bin.length,8);head.writeUInt32LE(json.length+pad.length,12);head.writeUInt32LE(0x4e4f534a,16);bh.writeUInt32LE(bin.length);bh.writeUInt32LE(0x004e4942,4);
+ return{bytes:Buffer.concat([head,json,pad,bh,bin]),triangles:idx.length/3,vertices:pos.length/3,source_bounds:min.map((v,i)=>max[i]-v),axes};
+}
+function weld(cell){const vertices=[],indices=[],map=new Map();return{vertices,indices,point(p){const key=p.map(v=>Math.round(v/cell)).join(',');let id=map.get(key);if(id===undefined){id=vertices.length/3;map.set(key,id);vertices.push(...p)}return id},triangle(a,b,c){if(a!==b&&b!==c&&a!==c)indices.push(a,b,c)}}}
+function readSTL(file){const b=fs.readFileSync(file),n=b.readUInt32LE(80);if(b.length!==84+n*50)throw Error('Invalid binary STL');const out=weld(.00001);for(let t=0;t<n;t++){const ids=[];for(let v=0;v<3;v++){const at=84+t*50+12+v*12;ids.push(out.point([b.readFloatLE(at),b.readFloatLE(at+4),b.readFloatLE(at+8)]))}out.triangle(...ids)}return{...out,input_triangles:n,sha256:crypto.createHash('sha256').update(b).digest('hex')}}
+function readGLB(file){const b=fs.readFileSync(file);if(b.toString('ascii',0,4)!=='glTF'||b.readUInt32LE(8)!==b.length)throw Error('Invalid GLB');const jsonLength=b.readUInt32LE(12),d=JSON.parse(b.toString('utf8',20,20+jsonLength)),bin=b.subarray(28+jsonLength),out=weld(.12);let input=0,skippedDamage=0;
+ function access(id){const a=d.accessors[id],v=d.bufferViews[a.bufferView];if(a.sparse||v.buffer!==0)throw Error('Unsupported external/sparse');return{a,at:(v.byteOffset||0)+(a.byteOffset||0),stride:v.byteStride||({SCALAR:1,VEC3:3}[a.type])*({5126:4,5125:4,5123:2,5121:1}[a.componentType])}}
+ function value(ac,i,k=0){const at=ac.at+i*ac.stride+k*4;return ac.a.componentType===5126?bin.readFloatLE(at):ac.a.componentType===5125?bin.readUInt32LE(at):ac.a.componentType===5123?bin.readUInt16LE(at):bin.readUInt8(at)}
+ function walk(id,parent){const n=d.nodes[id];if(/^dmg_/i.test(n.name||'')){skippedDamage++;return}const local=n.matrix?new Matrix4().fromArray(n.matrix):new Matrix4().compose(new Vector3(...(n.translation||[0,0,0])),new Quaternion(...(n.rotation||[0,0,0,1])),new Vector3(...(n.scale||[1,1,1]))),world=parent.clone().multiply(local);
+ if(n.mesh!=null)for(const p of d.meshes[n.mesh].primitives){if(p.mode!=null&&p.mode!==4)continue;const a=access(p.attributes.POSITION),ix=p.indices==null?null:access(p.indices),count=ix?ix.a.count:a.a.count,cache=new Map();function point(i){let id=cache.get(i);if(id===undefined){const v=new Vector3(value(a,i,0),value(a,i,1),value(a,i,2)).applyMatrix4(world);id=out.point([v.x,v.y,v.z]);cache.set(i,id)}return id}input+=count/3;for(let i=0;i<count;i+=3)out.triangle(point(ix?value(ix,i):i),point(ix?value(ix,i+1):i+1),point(ix?value(ix,i+2):i+2))}
+ for(const child of n.children||[])walk(child,world)}
+ for(const id of d.scenes[d.scene||0].nodes)walk(id,new Matrix4());return{...out,input_triangles:input,skippedDamage,sha256:crypto.createHash('sha256').update(b).digest('hex'),removed_textures:d.images?.length||0};
+}
+const catalogFile='public/sandbox-catalog.json',catalog=JSON.parse(fs.readFileSync(catalogFile));
+for(const entry of[{id:'javelin-d499d91ffc',file:'F:/LAJI/836465990/FileRecv/AEGIS_JAVELIN(1).stl',kind:'stl',zh:'圣盾 标枪'},{id:'vanduul-mauler',file:'F:/LAJI/836465990/FileRecv/EntityClassDefinition.VNCL_Mauler.glb',kind:'glb',zh:'剜度 拳击手驱逐舰'}]){
+ const src=entry.kind==='stl'?readSTL(entry.file):readGLB(entry.file),out=writer(src.vertices,src.indices,'DSA user supplied model · geometry-only sandbox');fs.writeFileSync('public/models/'+entry.id+'.glb',out.bytes);const ship=catalog.ships.find(s=>s.id===entry.id);if(!ship)throw Error('Catalog ship missing');Object.assign(ship,{zh:entry.zh,model_url:'/models/'+entry.id+'.glb',remote_model:null,model_source:'用户提供 '+entry.file.split('/').at(-1)+' · CIG飞船设计 · 单色几何预览',model_bytes:out.bytes.length,model_triangles:out.triangles,model_checked:'2026-10-26'});if(entry.kind==='stl')ship.production_status='in-concept';
+ report.push({id:entry.id,input_filename:entry.file.split('/').at(-1),input_sha256:src.sha256,input_triangles:src.input_triangles,skipped_damage_nodes:src.skippedDamage||0,removed_textures:src.removed_textures||0,output_bytes:out.bytes.length,output_triangles:out.triangles,output_vertices:out.vertices,source_bounds:out.source_bounds,normalized_axes:out.axes,catalog_dimensions:ship.dim,output_sha256:crypto.createHash('sha256').update(out.bytes).digest('hex')});console.log(report.at(-1));
+}
+fs.writeFileSync(catalogFile,JSON.stringify(catalog));fs.writeFileSync('sources/user-sandbox-models-report.json',JSON.stringify({checked:'2026-10-26',note:'GLB textures stripped, damaged variants omitted, vertices welded at 0.12 source units; display normalized to catalog dimensions. Original attachments untouched.',models:report},null,2));

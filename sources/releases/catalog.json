@@ -1,0 +1,625 @@
+{
+  "current": "4.10.3",
+  "checked_at": "2026-11-13T02:10:48.475Z",
+  "current_source": "https://robertsspaceindustries.com/en/development",
+  "retention": "当前正式版本 + 前两个小版本 + 上一内容大版本 + 已核实 PTU + 官方未来计划",
+  "entries": [
+    {
+      "id": "release-4-10-3",
+      "version": "4.10.3",
+      "date": "2026-11-12",
+      "label": "当前正式版本",
+      "title": "IAE 2956 与 Vanduul 入侵",
+      "sections": [
+        {
+          "title": "飞船",
+          "body": "RSI 银河和铁砧解放者加入正式版。银河支持更换中央模块，解放者可运载舰船和地面载具。",
+          "title_en": "Ships",
+          "body_en": "The RSI Galaxy and Anvil Liberator join LIVE. The Galaxy accepts interchangeable central modules, and the Liberator carries ships and ground vehicles."
+        },
+        {
+          "title": "任务与奖励",
+          "body": "InterSec 在 Nyx 增加对抗 Vanduul 的合同。蓝图奖励包括 LBCO Skarnov 步枪、三种尺寸的 BEHR 激光炮、Tailwind 飞行服，以及 Palatino 和 Corbel 重甲套装。",
+          "title_en": "Missions and rewards",
+          "body_en": "InterSec adds contracts against the Vanduul in Nyx. Blueprint rewards include the LBCO Skarnov rifle, three sizes of BEHR laser cannons, the Tailwind flight suit, and the Palatino and Corbel heavy armor sets."
+        },
+        {
+          "title": "版本与活动",
+          "body": "RSI 保留长期持久化进度。",
+          "title_en": "Release and expo",
+          "body_en": "RSI preserved long-term persistence."
+        },
+        {
+          "title": "11 月 17 日正式服部署",
+          "body": "RSI 状态页记录北京时间 11 月 17 日 01:15 部署 4.10.3-LIVE.13165946，公告称服务无需停机。",
+          "title_en": "November 16 LIVE deployment",
+          "body_en": "RSI Status recorded a no-downtime deployment of 4.10.3-LIVE.13165946 at 17:15 UTC on November 16."
+        },
+        {
+          "title": "IAE 2956 · 开幕与免费试玩",
+          "body": "IAE 于北京时间 11 月 14 日 00:00 在微科泰克新巴贝奇的托宾博览中心开幕。免费试玩活动期间，使用 RSI 账号即可参加，并可使用极光 Mk II。官方排期在对应日期的北京时间 00:00 轮换，入选载具可试玩 48 小时。具体型号的展区、商城报价和下架时刻以各自公告为准。",
+          "title_en": "IAE 2956 · Opening and Free Fly",
+          "body_en": "IAE opened at the Tobin Expo Center in New Babbage, microTech, on November 13 at 16:00 UTC. An RSI account is enough to join the Free Fly and access the Aurora Mk II during the event. Scheduled rotations begin at 16:00 UTC and selected vehicles are available to try for 48 hours. Showcase locations, store prices, and individual offer deadlines follow their respective announcements."
+        },
+        {
+          "title": "RSI 首日展出",
+          "body": "RSI 首日展出银河。此前搭载于星座 Mk V 的云雀首次单独销售。",
+          "title_en": "RSI showcase",
+          "body_en": "The opening RSI showcase features the Galaxy. The Skylark, previously offered with the Constellation Mk V, makes its standalone sales debut."
+        },
+        {
+          "title": "IAE 2956 · 起源跃动展出",
+          "body": "起源跃动展区于北京时间 11 月 15 日 00:00 开启。按官方排期，本轮入选载具可试玩 48 小时。商城的销售窗口与价格另行核实。",
+          "title_en": "IAE 2956 · Origin Jumpworks showcase",
+          "body_en": "The Origin Jumpworks showcase opened November 14 at 16:00 UTC. Selected vehicles are available to try for 48 hours. Store offer windows and prices are tracked separately."
+        },
+        {
+          "title": "IAE 2956 · 铁砧航天展出",
+          "body": "铁砧航天展区于北京时间 11 月 16 日 00:00 开启，展出舰船包括解放者。按官方排期，本轮入选载具可试玩 48 小时。商城报价与销售窗口另行核实。",
+          "title_en": "IAE 2956 · Anvil Aerospace showcase",
+          "body_en": "The Anvil Aerospace showcase opened November 15 at 16:00 UTC and featured the Liberator. Selected vehicles are available to try for 48 hours. Store prices and offer windows are tracked separately."
+        },
+        {
+          "title": "IAE 2956 · 十字军工业与坦布里",
+          "body": "十字军工业（Crusader Industries）与坦布里（Tumbril Land Systems）在北京时间 11 月 17 日 00:00 进入轮换。对应时段按官方 48 小时规则延续至北京时间 11 月 19 日 00:00，具体免费试玩型号按官方清单和游戏内终端确认。",
+          "title_en": "IAE 2956 · Crusader Industries and Tumbril",
+          "body_en": "The Crusader Industries and Tumbril Land Systems rotation began on November 16 at 16:00 UTC, with the scheduled 48-hour window ending November 18 at 16:00 UTC. Check the official roster and in-game terminals for individual free rentals."
+        },
+        {
+          "title": "IAE 2956 · 德雷克展日与 劫掠者（Marauder）",
+          "body": "德雷克展日于北京时间 11 月 18 日 00:00 开启。新推出的 劫掠者（Marauder） 已有 4.10.3 LIVE 官方反馈帖，是由一名驾驶员操作 7 个可更换 S3 武器挂点的中型战斗机。官方销售页列出的尺寸为长 20.5 米、宽 18.5 米、高 6.1 米，配备 2 面 S1 护盾。当前官网标价及购买状态使用最新目录快照，游戏内技术数值和 aUEC 购买另行核对。",
+          "title_en": "IAE 2956 · Drake showcase and Marauder",
+          "body_en": "The Drake showcase opened November 17 at 16:00 UTC. The new Marauder has an official 4.10.3 LIVE feedback thread. This single-pilot medium fighter has seven interchangeable S3 weapon hardpoints. The sales page lists a length of 20.5 m, a width of 18.5 m, a height of 6.1 m, and two S1 shields. Current pledge prices and availability use the latest catalog snapshot; in-game technical values and aUEC purchases are verified separately."
+        },
+        {
+          "title": "IAE 2956 · 海妖限量补货",
+          "body": "官方 FAQ 确认海妖与海妖私掠者各限每个账号一艘，分六波补货。北京时间均为 11 月 18 日：00:00、04:00、08:00、12:00、16:00、20:00。排期表示限量整船的补货窗口，不保证当前仍有库存，也不代表存在对应 WB CCU。实际购买资格、商品类型和结账库存按对应商品核对。",
+          "title_en": "IAE 2956 · Limited Kraken waves",
+          "body_en": "The official FAQ limits the Kraken and Kraken Privateer to one of each per account, offered in six waves: November 17 at 16:00 and 20:00 UTC, then November 18 at 00:00, 04:00, 08:00, and 12:00 UTC. These are limited whole-ship restock windows, not a guarantee of remaining stock or a corresponding Warbond CCU. Verify eligibility, offer type, and checkout stock per offer."
+        },
+        {
+          "title": "IAE 2956 · 其他限量舰船排期",
+          "body": "同一官方 FAQ 列出其他限量舰船的六波补货：890 Jump 为北京时间 11 月 15 日，Pioneer 为 11 月 19 日，Idris-P 与 Javelin 为 11 月 21 日；各日均为 00:00、04:00、08:00、12:00、16:00、20:00。每款每账号限一艘。历史排期保留，不将已经过去的波次显示为当前在售。",
+          "title_en": "IAE 2956 · Other limited-ship waves",
+          "body_en": "The same official FAQ schedules six waves for the 890 Jump starting November 14, the Pioneer starting November 18, and the Idris-P and Javelin starting November 20. Each starts at 16:00 and 20:00 UTC, followed by 00:00, 04:00, 08:00, and 12:00 UTC the next day. Each ship is limited to one per account. Past waves remain historical records rather than current availability."
+        },
+        {
+          "title": "IAE 2956 · 余下轮换与闭幕",
+          "body": "下列为北京时间起始日，均从 00:00 轮换：11 月 18 日德雷克；19 日 ARGO、联合外域、灰猫工业与 Grey’s Market；20 日克鲁格、Mirai 与武藏；21 日圣盾；22 日 Aopoa、巴努、埃斯佩里亚与 Gatac；23 日 Best in Show；24 日起进入闭幕展示。原排期图将闭幕段列至 11 月 27 日（官方日期）。具体商品截止、领奖和最终关停时刻需用各自来源确认。",
+          "title_en": "IAE 2956 · Remaining rotations and finale",
+          "body_en": "The published schedule lists the following start dates at 16:00 UTC: November 17, Drake; November 18, ARGO, Consolidated Outland, Greycat, and Grey’s Market; November 19, Kruger, Mirai, and MISC; November 20, Aegis; November 21, Aopoa, Banu, Esperia, and Gatac; November 22, Best in Show; November 23–27, the finale. Individual purchase, reward, and end times require their own source."
+        },
+        {
+          "title": "IAE 2956 · Best in Show",
+          "body": "CIG 公布的四款年度最佳展出舰船为 RSI Perseus、德雷克铁甲突袭型、Origin M80 和德雷克 Corsair。四款均有专属涂装与纪念币。",
+          "title_en": "IAE 2956 · Best in Show",
+          "body_en": "CIG named RSI Perseus, Drake Ironclad Assault, Origin M80, and Drake Corsair as the four finalists. Each receives an exclusive paint and a commemorative coin."
+        },
+        {
+          "title": "IAE 后续展出",
+          "body": "CIG 新闻稿公布 Gatac Hyūn 于 11 月 21 日亮相。日期采用新闻稿口径，对应北京时间 11 月 22 日 00:00 的展商轮换。Hyūn 的可飞状态与报价待核实；劫掠者（Marauder） 已实装的核验见德雷克展日条目。",
+          "title_en": "Upcoming IAE showcases",
+          "body_en": "CIG announced a November 21 showcase for the Gatac Hyūn, corresponding to the November 21 at 16:00 UTC exhibitor rotation. Its flight readiness and prices remain pending verification. The verified Marauder release is recorded in the Drake showcase section."
+        },
+        {
+          "title": "IAE 2956 · Twitch 掉宝",
+          "body": "关联 RSI 和 Twitch 账号后，可观看已启用掉宝的星际公民直播。累计看满 2 小时解锁 Venture 黑灰内衬服，4 小时解锁 Venture 黑色护甲套装，6 小时解锁橙色 MacFlex 背包。",
+          "title_en": "IAE 2956 · Twitch Drops",
+          "body_en": "Link your RSI and Twitch accounts, then watch a Drops-enabled Star Citizen stream. At 2 hours you unlock the black and gray Venture undersuit, at 4 hours the black Venture armor set, and at 6 hours the orange MacFlex backpack."
+        },
+        {
+          "title": "IAE 2956 · 原创视频赛",
+          "body": "「All in a Day’s Work」视频赛投稿截至北京时间 11 月 28 日 04:00。将不超过 60 秒的原创游戏视频上传至 YouTube，再在 RSI Community Hub 投稿。最多两位创作者，含投稿人，指定片尾至少保留 3 秒。",
+          "title_en": "IAE 2956 · Original video contest",
+          "body_en": "The “All in a Day’s Work” contest closes November 27 at 20:00 UTC. Upload an original Star Citizen video of up to 60 seconds to YouTube, then submit it on the RSI Community Hub. Up to two named creators may take part, including the submitter. Show the required end slate for at least three seconds."
+        }
+      ],
+      "build": "4.10.3-LIVE.13165946",
+      "state": "released",
+      "source_title": "RSI · Star Citizen Alpha 4.10.3",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+      "label_en": "Current live release",
+      "title_en": "IAE 2956 and the Vanduul Incursion",
+      "sources": [
+        {
+          "title": "RSI 状态页 · 4.10.3 正式服部署",
+          "title_en": "RSI Status · 4.10.3 LIVE Deployment",
+          "url": "https://status.robertsspaceindustries.com/issues/2026-11-12_live-deployment/"
+        },
+        {
+          "title": "RSI · IAE 2956 免费试玩与展商排期",
+          "title_en": "RSI · IAE 2956 Free Fly and Manufacturer Schedule",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21386-Intergalactic-Aerospace-Expo-2956-Free-Fly-And-Manufacturer-Schedule"
+        },
+        {
+          "title": "RSI Support · 展会参与及路线指南",
+          "title_en": "RSI Support · IAE Visitor Guide",
+          "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360056530134-Welcome-to-the-Intergalactic-Aerospace-Expo-2956"
+        },
+        {
+          "title": "RSI Support · IAE 2956 官方排期图",
+          "title_en": "RSI Support · IAE 2956 Official Schedule Graphic",
+          "url": "https://support.robertsspaceindustries.com/hc/article_attachments/44834018455447"
+        },
+        {
+          "title": "RSI · IAE 2956 RSI 展台",
+          "title_en": "RSI · IAE 2956 RSI Showcase",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21412-IAE-2956-RSI"
+        },
+        {
+          "title": "RSI · Skylark 舰船介绍",
+          "title_en": "RSI · Meet the Skylark",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21347-RSI-Skylark"
+        },
+        {
+          "title": "RSI · IAE 2956 新船问答",
+          "title_en": "RSI · IAE 2956 New Ships Q&A",
+          "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21448-Q-A-IAE-2956-New-Ships"
+        },
+        {
+          "title": "CIG · IAE 2956 新闻稿",
+          "title_en": "CIG · IAE 2956 Press Release",
+          "url": "https://www.gamespress.com/pt/PLAY-STAR-CITIZEN-FOR-FREE-DURING-INTERGALACTIC-AEROSPACE-EXPO-2956-FE"
+        },
+        {
+          "title": "RSI · IAE 2956 Origin Jumpworks",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21411-IAE-2956-Origin-Jumpworks"
+        },
+        {
+          "title": "RSI · IAE 2956 铁砧航天展出",
+          "title_en": "RSI · IAE 2956 Anvil Aerospace Showcase",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21410-IAE-2956-Anvil-Aerospace"
+        },
+        {
+          "title": "RSI · 解放者舰船专题",
+          "title_en": "RSI · Anvil Liberator",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21348-Anvil-Liberator"
+        },
+        {
+          "title": "RSI · IAE 2956 十字军工业",
+          "title_en": "RSI · IAE 2956 Crusader Industries",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21409-IAE-2956-Crusader-Industries"
+        },
+        {
+          "title": "RSI · IAE 2956 坦布里",
+          "title_en": "RSI · IAE 2956 Tumbril Land Systems",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21408-IAE-2956-Tumbril-Land-Systems"
+        },
+        {
+          "title": "RSI · IAE 2956 德雷克展日",
+          "title_en": "RSI · IAE 2956 Drake Interplanetary",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21407-IAE-2956-Drake-Interplanetary"
+        },
+        {
+          "title": "RSI · Drake Marauder 官方专题",
+          "title_en": "RSI · Drake Marauder",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21345-Drake-Marauder"
+        },
+        {
+          "title": "RSI · Marauder 4.10.3 LIVE 官方反馈",
+          "title_en": "RSI · Marauder 4.10.3 LIVE Feedback",
+          "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/4-10-3-live-feedback-drake-marauder/9226472"
+        },
+        {
+          "title": "RSI · IAE 2956 FAQ · 限量舰船六波补货",
+          "title_en": "RSI · IAE 2956 FAQ · Six Limited-Ship Waves",
+          "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/iae-2956-faq-choose-your-adventure/575984"
+        },
+        {
+          "title": "RSI · Twitch Drops: IAE 2956",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21434-Twitch-Drops-IAE-2956"
+        },
+        {
+          "title": "RSI · IAE 2956 原创视频赛规则",
+          "title_en": "RSI · IAE 2956 Original Video Contest Rules",
+          "url": "https://robertsspaceindustries.com/en/IAE-2956-All-In-A-Days-Work-Video-Contest"
+        }
+      ]
+    },
+    {
+      "id": "release-4-10-2",
+      "version": "4.10.2",
+      "date": "2026-10-09",
+      "label": "前一小版本",
+      "title": "RSI 探索月与星座系列焕新",
+      "sections": [
+        {
+          "title": "活动与奖励",
+          "body": "RSI Discovery Month 加入战斗、运输、回收与资源收集合同，通过职业进度解锁奖励。",
+          "title_en": "Events and rewards",
+          "body_en": "RSI Discovery Month adds combat, hauling, salvage, and resource-gathering contracts. Career progression unlocks rewards."
+        },
+        {
+          "title": "飞船与物理",
+          "body": "Constellation Mk IV 更新驾驶舱、货舱升降机、生活区和组件操作；重写松散物体的网络物理同步。",
+          "title_en": "Ships and physics",
+          "body_en": "The Constellation Mk IV gets updates to its cockpit, cargo lift, living quarters, and component interactions. The patch reworks networked physics for loose objects."
+        },
+        {
+          "title": "修复摘要",
+          "body": "修复任务接取后立即不可用、多站运输剩余货物丢失等问题，并处理崩溃与稳定性问题。",
+          "title_en": "Fix highlights",
+          "body_en": "The patch fixes contracts that become unavailable immediately after acceptance and cargo lost on multi-stop hauling contracts. It also addresses crashes and stability issues."
+        }
+      ],
+      "build": "4.10.2-LIVE.12881860",
+      "state": "released",
+      "source_title": "RSI · Star Citizen Alpha 4.10.2",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21351-Star-Citizen-Alpha-4102",
+      "label_en": "Previous minor release",
+      "title_en": "RSI Discovery Month and the Constellation Refresh"
+    },
+    {
+      "id": "release-4-10-1",
+      "version": "4.10.1",
+      "date": "2026-09-16",
+      "label": "前两小版本",
+      "title": "Orison 救援与玩法修正",
+      "sections": [
+        {
+          "title": "救援活动",
+          "body": "Orison Relief Support 提供重建、医疗运输与安保合同，按个人进度发放成品装备奖励。",
+          "title_en": "Relief event",
+          "body_en": "Orison Relief Support offers reconstruction, medical transport, and security contracts, with ready-to-use equipment rewards tied to individual progress."
+        },
+        {
+          "title": "系统调整",
+          "body": "地面载具支持软死亡；动植物采集物加入品质分级；扩大武器附件的战利品获取范围。",
+          "title_en": "System changes",
+          "body_en": "Ground vehicles can now enter soft death. Flora and fauna yields have quality grades, and weapon attachments are available from a wider range of loot sources."
+        },
+        {
+          "title": "运输与修复",
+          "body": "多提货点运输按各点货物重量分配，并修复补给合同、任务推进与载具受伤问题。",
+          "title_en": "Hauling and fixes",
+          "body_en": "Multi-pickup hauling contracts allocate cargo by weight at each pickup. The patch also fixes supply contracts, mission progression, and vehicle damage issues."
+        }
+      ],
+      "build": "4.10.1-LIVE.12650677",
+      "state": "released",
+      "source_title": "RSI · Star Citizen Alpha 4.10.1",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21330-Star-Citizen-Alpha-4101",
+      "label_en": "Two minor releases back",
+      "title_en": "Orison Relief and Gameplay Updates"
+    },
+    {
+      "id": "release-4-10-0",
+      "version": "4.10.0",
+      "date": "2026-08-26",
+      "label": "历史正式版本",
+      "title": "Orison 围城与制造奖励",
+      "sections": [
+        {
+          "title": "任务体验",
+          "body": "Siege of Orison V2 使用按需实例和队伍内重生检查点；Recco 在 Levski 提供面对面任务。",
+          "title_en": "Missions",
+          "body_en": "Siege of Orison V2 uses on-demand instances and group respawn checkpoints. Recco offers in-person missions in Levski."
+        },
+        {
+          "title": "制造与获取",
+          "body": "Wikelo 增加制造交付和图纸奖励；战利品分布调整，并加入 BUL-H4 超重甲与 Vendetta 重机枪。",
+          "title_en": "Crafting and acquisition",
+          "body_en": "Wikelo offers crafting deliveries and blueprint rewards. Loot distribution changes, and BUL-H4 super-heavy armor and the Vendetta machine gun join the game."
+        },
+        {
+          "title": "飞船系统",
+          "body": "调整氢燃料、量子燃料及燃油价格，修正装甲减伤，并更新载具申领与加急机制。",
+          "title_en": "Vehicle systems",
+          "body_en": "The patch adjusts hydrogen and quantum fuel and fuel prices, corrects armor damage reduction, and updates vehicle claiming and expediting."
+        }
+      ],
+      "build": "4.10.0-LIVE.12519617",
+      "state": "released",
+      "source_title": "RSI · Star Citizen Alpha 4.10",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21293-Star-Citizen-Alpha-410",
+      "label_en": "Earlier live release",
+      "title_en": "Siege of Orison and Crafting Rewards"
+    },
+    {
+      "id": "release-4-9-0",
+      "version": "4.9.0",
+      "date": null,
+      "label": "上一内容大版本",
+      "title": "Recco 合同与战斗反馈",
+      "sections": [
+        {
+          "title": "任务与图纸",
+          "body": "增加 Recco Battaglia 可重复合同，通过声望解锁蓝图和奖励载具。",
+          "title_en": "Missions and blueprints",
+          "body_en": "Recco Battaglia offers repeatable contracts, with blueprints and vehicle rewards unlocked through reputation."
+        },
+        {
+          "title": "采矿与货物",
+          "body": "更新扫描、采矿激光与 Nyx 资源分布，改进货运升降机，并为导弹和鱼雷加入货物占位框。",
+          "title_en": "Mining and cargo",
+          "body_en": "Scanning, mining lasers, and resource distribution in Nyx are updated. Cargo lifts improve, and missiles and torpedoes get cargo bounding boxes."
+        },
+        {
+          "title": "战斗与装备",
+          "body": "新增载具命中反馈与武器平衡调整，加入 Behring CQ7 步枪及 Bellator 服装。",
+          "title_en": "Combat and equipment",
+          "body_en": "The patch adds vehicle hit feedback, adjusts weapon balance, and adds the Behring CQ7 rifle and Bellator clothing."
+        }
+      ],
+      "build": "4.9.0-LIVE.12232306",
+      "state": "released",
+      "source_title": "RSI · Star Citizen Alpha 4.9",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21245-Star-Citizen-Alpha-49",
+      "label_en": "Previous major content release",
+      "title_en": "Recco Contracts and Combat Feedback"
+    },
+    {
+      "id": "alpha-5-0-ptu-13215521",
+      "version": "5.0",
+      "channel": "PTU",
+      "state": "testing",
+      "wave": "Wave 1",
+      "date": "2026-11-17",
+      "announced_at": "2026-11-17T16:56:24+00:00",
+      "source_modified_at": "2026-11-17T23:25:37+00:00",
+      "checked_at": "2026-11-17T23:27:51.985Z",
+      "test_window_ends_at": null,
+      "renamed_from": "4.11",
+      "build": "13215521",
+      "label": "公开测试服 · Wave 1",
+      "label_en": "Public Test Universe · Wave 1",
+      "title": "Alpha 5.0 PTU 13215521 · Nyx I 与稳定性更新",
+      "title_en": "Alpha 5.0 PTU 13215521 · Nyx I and Stability Updates",
+      "sections": [
+        {
+          "title": "测试环境与构建",
+          "body": "官方补丁帖确认 5.0.0-PTU.13215521 面向 Wave 1 测试者，服务器暂仅开放美国区，长期持久化启用。本条为 PTU 测试内容，尚未实装 LIVE。",
+          "title_en": "Test environment and build",
+          "body_en": "The official notes confirm 5.0.0-PTU.13215521 for Wave 1 testers, with US-only PTU servers and long-term persistence enabled. This is PTU test content and has not been promoted to LIVE."
+        },
+        {
+          "title": "声望、任务板与奖励",
+          "body": "Nyx I 其余公会的声望与奖励设置已完成，任务板美术和提示布局定稿。官方列出针对运输公会合同缺失、快递合同及后续合同无法生成、采集合同不发奖励的候选修复，仍需测试验证。",
+          "title_en": "Reputation, mission boards, and rewards",
+          "body_en": "Reputation and reward setup is complete for the remaining Nyx I guilds, with finalized notice-board art and tooltips. Potential fixes address missing transport-guild contracts, courier contracts and follow-ups failing to generate, and resource-gathering contracts not awarding rewards; these remain subject to testing."
+        },
+        {
+          "title": "Starchitect 地点",
+          "body": "补齐仓储、营地、住宅、物流与监视地点的攀爬标记，并调整道具、座椅与 AI 布置。新增灯光耀斑，监视塔灯光随电力状态变化，合同可要求恢复供电。公会大厅继续完善标识、导航、内饰与 AI 寻路。",
+          "title_en": "Starchitect locations",
+          "body_en": "Ledge markup now covers depot, campsite, habitation, logistics, and surveillance tiles, alongside prop, chair, and AI-placement updates. New lighting flares and power-dependent surveillance-tower lighting are added; contracts can require restoring tower power. Guild halls receive further signage, navigation, interior, and AI-pathing work."
+        },
+        {
+          "title": "Genesis 与 Nyx I",
+          "body": "重新调整生态群落过渡和植物优势分布，减弱湿表面的雨滴涟漪，并优化远景地形渲染。Nyx I 拉格朗日点已调整位置，以改善从 Delta Station 观察行星时的光照。",
+          "title_en": "Genesis and Nyx I",
+          "body_en": "Biome transitions and species dominance are retuned, rain ripples on wet surfaces are reduced, and distant terrain rendering is optimized. The Nyx I Lagrange point has moved to improve the planet’s lighting as seen from Delta Station."
+        },
+        {
+          "title": "战术打击小队",
+          "body": "战术打击小队交互的临时修正已替换为完整实现。由于近期战斗平衡导致无法完成，Assist Ship In Combat 合同暂时停用，待平衡稳定后再恢复。",
+          "title_en": "Tactical Strike Groups",
+          "body_en": "The temporary Tactical Strike Group interaction fix is replaced by a full implementation. The Assist Ship In Combat contract is temporarily disabled because recent combat-balance changes made it unwinnable, with a return planned after balance settles."
+        },
+        {
+          "title": "服务器网格与稳定性",
+          "body": "更新区域配置加载，复制层改为批量处理实体移除。候选修复覆盖服务器崩溃与内存耗尽、并行处理、界面节点、纹理整理和起落架缩放问题；Vulkan 崩溃报告加入更多诊断信息。",
+          "title_en": "Server meshing and stability",
+          "body_en": "Territory-configuration loading is updated, and the replication layer batches entity removals. Potential fixes address server crashes and memory exhaustion, parallel processing, UI nodes, texture defragmentation, and landing-gear scaling. Vulkan crash reports gain additional diagnostics."
+        },
+        {
+          "title": "装备说明与候选修复",
+          "body": "官方列出遥控炮塔状态 MFD、Mirai Guardian 配置 MFD 按钮及 Xanthule 飞行服背包兼容性说明的候选修复。候选修复不等同于已确认彻底解决。",
+          "title_en": "Equipment text and potential fixes",
+          "body_en": "Potential fixes cover remote-turret status MFDs, Mirai Guardian configuration-MFD buttons, and Xanthule flight-suit backpack-compatibility text. A potential fix is not confirmation that an issue is fully resolved."
+        },
+        {
+          "title": "测试结束时间",
+          "body": "官方补丁帖未给出本轮测试的结束时刻，继续保留待确认。旧 PTU 构建与核验记录保留供对照。",
+          "title_en": "Test end time",
+          "body_en": "The official notes do not specify an end time for this test. It remains unconfirmed, and previous PTU builds and verification records are retained for comparison."
+        }
+      ],
+      "source_title": "RSI Spectrum · Alpha 5.0 PTU 13215521 官方补丁",
+      "source_title_en": "RSI Spectrum · Alpha 5.0 PTU 13215521 Official Patch Notes",
+      "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1-1/9240527",
+      "source_scope": "已读取并保存官方 DiscussionForumPosting 正文，核对构建、测试批次、发布时间及各节变更。",
+      "source_scope_en": "The official DiscussionForumPosting body was read and saved, verifying the build, testing wave, publication time, and section-level changes.",
+      "sources": [
+        {
+          "title": "RSI · 官方原文核验存档",
+          "title_en": "RSI · Verified official source snapshot",
+          "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1-1/9240527"
+        }
+      ]
+    },
+    {
+      "id": "alpha-5-0-ptu-13201184",
+      "version": "5.0",
+      "channel": "PTU",
+      "state": "testing",
+      "wave": "Wave 1",
+      "date": null,
+      "announced_at": null,
+      "test_window_ends_at": null,
+      "renamed_from": "4.11",
+      "build": "13201184",
+      "label": "公开测试服 · Wave 1",
+      "label_en": "Public Test Universe · Wave 1",
+      "title": "Alpha 5.0 PTU 13201184 测试构建",
+      "title_en": "Alpha 5.0 PTU Build 13201184",
+      "sections": [
+        {
+          "title": "Wave 1 测试构建",
+          "body": "RSI 开发者追踪列出 Wakapedia-CIG 公布的 5.0.0-PTU.13201184，面向首批（Wave 1）测试者。",
+          "title_en": "Wave 1 test build",
+          "body_en": "The RSI Dev Tracker lists build 5.0.0-PTU.13201184, announced by Wakapedia-CIG for Wave 1 testers."
+        },
+        {
+          "title": "详细说明与测试时间",
+          "body": "完整变更参见官方补丁帖。具体玩法改动及测试结束时间待核实。",
+          "title_en": "Full notes and test window",
+          "body_en": "See the official patch notes for the full changelog. Individual gameplay changes and the end of the test window are pending verification."
+        }
+      ],
+      "source_title": "RSI Spectrum · 5.0 PTU 13201184 补丁帖",
+      "source_title_en": "RSI Spectrum · 5.0 PTU 13201184 Patch Notes",
+      "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes-1/9237938",
+      "source_scope": "RSI 开发者追踪已核对构建编号及测试批次。",
+      "source_scope_en": "The RSI Dev Tracker confirms the build number and testing wave.",
+      "sources": [
+        {
+          "title": "RSI · 开发者追踪",
+          "title_en": "RSI · Dev Tracker",
+          "url": "https://robertsspaceindustries.com/en/community/devtracker/"
+        }
+      ]
+    },
+    {
+      "id": "alpha-5-0-ptu-13189690",
+      "version": "5.0",
+      "channel": "PTU",
+      "state": "testing",
+      "wave": "Wave 1",
+      "date": null,
+      "announced_at": "2026-11-13",
+      "announcement_timezone": "source",
+      "test_window_ends_at": null,
+      "renamed_from": "4.11",
+      "build": "13189690",
+      "label": "公开测试服 · Wave 1",
+      "label_en": "Public Test Universe · Wave 1",
+      "title": "Alpha 5.0 PTU 新构建",
+      "title_en": "Alpha 5.0 PTU Update",
+      "sections": [
+        {
+          "title": "Wave 1 构建",
+          "body": "Wakapedia-CIG 公布面向 Wave 1 测试者的构建 5.0.0-PTU.13189690。",
+          "title_en": "Wave 1 build",
+          "body_en": "Wakapedia-CIG announced build 5.0.0-PTU.13189690 for Wave 1 testers."
+        },
+        {
+          "title": "Nyx I 地表与地点",
+          "body": "测试调整了 Nyx I 的植被与天气，以及 Starchitect 生成地点内的敌人布置、攀爬路径和战利品。",
+          "title_en": "Nyx I terrain and locations",
+          "body_en": "The test updates vegetation and weather on Nyx I, along with enemy placements, traversal routes, and loot at Starchitect-generated locations."
+        },
+        {
+          "title": "委托与声望",
+          "body": "委托管理器和本地委托面板显示合同作用范围。面板合同可发放奖励，部分雇主的声望和等级奖励已配置供测试。",
+          "title_en": "Contracts and reputation",
+          "body_en": "Contract scopes appear in the Contract Manager and local mission boards. Board contracts grant rewards, and several employers have reputation and rank rewards configured for testing."
+        },
+        {
+          "title": "周末战斗平衡试验",
+          "body": "官方为本轮周末测试加入击毁时间（TTK）调整以收集反馈。正式版交付计划尚未确认。",
+          "title_en": "Weekend combat balance test",
+          "body_en": "This weekend’s test gathers feedback on time-to-kill (TTK) changes. They are outside the current Alpha 5.0 release plan."
+        }
+      ],
+      "source_title": "RSI Spectrum · 5.0 PTU 13189690 补丁帖",
+      "source_title_en": "RSI Spectrum · 5.0 PTU 13189690 Patch Notes",
+      "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes/9230254",
+      "source_scope": "公告日期采用 RSI 开发者追踪显示的日期。",
+      "source_scope_en": "The announcement date follows the date shown by the RSI Devtracker.",
+      "sources": [
+        {
+          "title": "RSI · 开发者追踪",
+          "title_en": "RSI · Dev Tracker",
+          "url": "https://robertsspaceindustries.com/en/community/devtracker/"
+        },
+        {
+          "title": "RSI Spectrum · 周末 TTK 测试附注",
+          "title_en": "RSI Spectrum · Weekend TTK Test Notes",
+          "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-patch-notes/9230300"
+        }
+      ]
+    },
+    {
+      "id": "alpha-5-0-ptu-13119881",
+      "version": "5.0",
+      "channel": "PTU",
+      "state": "testing",
+      "wave": "Wave 1",
+      "date": null,
+      "announced_at": "2026-11-06",
+      "announcement_timezone": "Asia/Shanghai",
+      "source_post_created_at": "2026-11-05T19:59:50Z",
+      "test_window_ends_at": "2026-11-06T20:00:00Z",
+      "checked_at": "2026-11-06T18:12:33Z",
+      "renamed_from": "4.11",
+      "build": "13119881",
+      "label": "公开测试服 · Wave 1",
+      "label_en": "Public Test Universe · Wave 1",
+      "title": "Alpha 5.0 PTU 首轮测试",
+      "title_en": "Alpha 5.0 PTU · First Test",
+      "sections": [
+        {
+          "title": "Genesis · Nyx I 行星环境",
+          "body": "Nyx I 使用 Genesis 的 Planet Tech V5 生成地表。公开测试反馈重点包括生物群系过渡与地表环境表现。",
+          "title_en": "Genesis · Nyx I terrain",
+          "body_en": "Planet Tech V5, part of Genesis, generates the terrain of Nyx I. The public feedback thread covers biome transitions and surface environments."
+        },
+        {
+          "title": "QDSM · 行星内服务器网格",
+          "body": "Nyx I 采用行星内服务器网格。官方反馈帖确认这套测试沿用准动态服务器网格（QDSM）算法，进一步细分单颗行星的服务器覆盖范围。",
+          "title_en": "QDSM · Intraplanetary server meshing",
+          "body_en": "The Nyx I test uses quasi-dynamic server meshing to divide the server coverage within a single planet into smaller areas."
+        },
+        {
+          "title": "Starchitect · 程序生成地点",
+          "body": "Nyx I 布置了由 Starchitect 生成的兴趣点。官方路线图将该工具描述为按环境数据放置地点并用模块组装地点的系统。",
+          "title_en": "Starchitect · Procedural locations",
+          "body_en": "Starchitect places points of interest on Nyx I. CIG describes it as a system that uses environment data to place locations and builds them from modular parts."
+        },
+        {
+          "title": "本地委托面板",
+          "body": "测试包含本地委托面板。官方反馈帖说明，面板提供分布在接取据点不同距离范围内的合同。",
+          "title_en": "Local contract boards",
+          "body_en": "The boards offer contracts at different distances from the hub where the player accepts them."
+        }
+      ],
+      "source_title": "RSI Spectrum · 5.0 PTU Wave 1 补丁帖",
+      "source_title_en": "RSI Spectrum · 5.0 PTU Wave 1 Patch Notes",
+      "source_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/star-citizen-alpha-5-0-ptu-genesis-qdsm-starchitec/9213778",
+      "source_scope": "摘要依据 Spectrum 补丁帖公开元数据、官方开发者追踪的补丁与反馈摘录，以及 11 月 4 日路线图公告。",
+      "source_scope_en": "This summary draws on the public Spectrum metadata, official Devtracker excerpts, and the November 4 Roadmap Roundup.",
+      "sources": [
+        {
+          "title": "RSI · 开发者追踪",
+          "title_en": "RSI · Dev Tracker",
+          "url": "https://robertsspaceindustries.com/en/community/devtracker/"
+        },
+        {
+          "title": "RSI · 11 月 4 日路线图公告",
+          "title_en": "RSI · November 4 Roadmap Roundup",
+          "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21422-Roadmap-Roundup-November-4-2026"
+        }
+      ]
+    },
+    {
+      "id": "plan-intersec-2026-10-21",
+      "version": null,
+      "date": null,
+      "announced_at": "2026-10-21",
+      "label": "路线图存档",
+      "title": "InterSec Defence Solutions 任务包",
+      "title_en": "InterSec Defence Solutions Mission Pack",
+      "label_en": "Roadmap archive",
+      "state": "archived",
+      "build": null,
+      "released_in": "release-4-10-3",
+      "sections": [
+        {
+          "title": "官方新增计划",
+          "body": "扩展 Nyx 的 InterSec 合同，围绕 Vanduul 威胁增加任务与玩法机会，并提供可获取的新蓝图。",
+          "title_en": "Roadmap plans",
+          "body_en": "The plan expanded InterSec contracts in Nyx with missions centered on the Vanduul threat and new blueprints to earn."
+        },
+        {
+          "title": "交付状态",
+          "body": "10 月 21 日官方路线图将任务包列为 Committed。RSI 已在 Alpha 4.10.3 正式补丁中列出新合同和蓝图奖励。",
+          "title_en": "Release status",
+          "body_en": "The October 21 roadmap marked the mission pack Committed. The Alpha 4.10.3 live patch notes list the new contracts and blueprint rewards."
+        }
+      ],
+      "source_title": "RSI · Roadmap Roundup · 2026-10-21",
+      "source_url": "https://robertsspaceindustries.com/en/comm-link/transmission/21390-Roadmap-Roundup-October-21-2026"
+    }
+  ]
+}

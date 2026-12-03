@@ -1,0 +1,25 @@
+{
+  "currency": "USD",
+  "records": [
+    {
+      "ship_id": "109",
+      "ship_name": "Prospector",
+      "previous_msrp": 155,
+      "announced_msrp": 175,
+      "event": "IAE 2956 武藏厂商日",
+      "event_en": "IAE 2956 MISC Day",
+      "event_start_date": "2026-11-19",
+      "event_end_date": "2026-11-20",
+      "announcement_url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/iae-2956-faq-choose-your-adventure/575984",
+      "schedule_url": "https://robertsspaceindustries.com/en/comm-link/transmission/21389-Countdown-To-IAE-2956",
+      "observations": [
+        {
+          "checked_at": "2026-11-12T15:59:03.837Z",
+          "msrp": 155,
+          "source_url": "https://robertsspaceindustries.com/en/pledge/ships",
+          "purchasable": true
+        }
+      ]
+    }
+  ]
+}

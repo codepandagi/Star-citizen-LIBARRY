@@ -1,0 +1,1 @@
+import fs from 'node:fs';const r=await fetch('https://exectimer.com/timer-state.json',{signal:AbortSignal.timeout(15000)});const t=await r.text();fs.writeFileSync('sources/community/hangar-state.json',t);console.log(r.status,t.slice(0,2300));

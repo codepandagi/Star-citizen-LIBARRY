@@ -1,0 +1,166 @@
+{
+  "use_router": true,
+  "spa_mode": true,
+  "routerParams": {
+    "component": "AlexandriaPage",
+    "props": {
+      "api": {
+        "version": "latest",
+        "css": "https://robertsspaceindustries.com/alexandria/shared-library-ts/latest/generic.default.base.skin.css",
+        "script": "https://static.robertsspaceindustries.com/alexandria/shared-library-ts/latest/main.js"
+      },
+      "content": {
+        "js": "",
+        "css": "span.initial{font-size:inherit!important; margin-right:0px!important;}\n\n.variant-left a.image {\nfloat: left!important;\nmargin-top:0px!important;\nmargin-right:20px!important;\n}\n\nh1 {margin:20px 0px 30px 0px!important;}\n\n.rsi-markup .segment .content .image img{border-radius: 0!important}\n\n.rsi-markup .segment .content {padding-bottom:0px!important; padding-top:0px!important}\n\n.rsi-markup .segment .content .variant-left p {width:auto!important; max-width:none!important;}\n\n.mb-full img { width: 100%;\n}",
+        "html": null,
+        "htmlUrl": "https://robertsspaceindustries.com/alexandria/html/6a831fadf4e043377f12c2e5/6a8f32d07b8f0953a011a1dc/71djcyBU4FLcUeNqGpG2X9H7a7Y-en",
+        "skin": "generic.default.base",
+        "theme": null,
+        "skinUrl": "https://static.robertsspaceindustries.com/alexandria/shared-library-ts/latest/generic.default.base.skin.css"
+      }
+    }
+  },
+  "platformBar": {
+    "data": {
+      "root": "home",
+      "active": "dyn_bd_second_level_21293-Star-Citizen-Alpha-410",
+      "api": {
+        "nav": {
+          "load": [
+            "main",
+            "games",
+            "shop",
+            "explore",
+            "community",
+            "support",
+            "tools"
+          ]
+        }
+      },
+      "nodes": {
+        "dyn_bd_first_level_Patch-Notes": {
+          "slug": "dyn_bd_first_level_Patch-Notes",
+          "parent": "home",
+          "item": {
+            "title": "Patch Notes"
+          }
+        },
+        "dyn_bd_second_level_21293-Star-Citizen-Alpha-410": {
+          "slug": "dyn_bd_second_level_21293-Star-Citizen-Alpha-410",
+          "parent": "dyn_bd_first_level_Patch-Notes",
+          "item": {
+            "title": "Star Citizen Alpha 4.10"
+          }
+        },
+        "home": {
+          "toolbar": [
+            "launcher-link"
+          ]
+        },
+        "buy-star-citizen": {
+          "item": {
+            "link": {
+              "href": "/star-citizen/play-star-citizen"
+            }
+          }
+        }
+      },
+      "layouts": {},
+      "localeSelector": {
+        "available": {
+          "languages": [
+            "en"
+          ]
+        },
+        "selected": {
+          "language": "en"
+        },
+        "languages": {
+          "en": {
+            "code": "en",
+            "label": "English",
+            "codeLabel": "en",
+            "subLabel": null,
+            "altCodes": null,
+            "badges": [],
+            "url": "/en/comm-link/Patch-Notes/21293-Star-Citizen-Alpha-410"
+          }
+        },
+        "currency": {
+          "USD": {
+            "iso": "USD",
+            "symbol": "$",
+            "label": "United States dollar"
+          },
+          "CAD": {
+            "iso": "CAD",
+            "symbol": "$",
+            "label": "Canadian dollar"
+          },
+          "EUR": {
+            "iso": "EUR",
+            "symbol": "€",
+            "label": "Euro"
+          },
+          "GBP": {
+            "iso": "GBP",
+            "symbol": "£",
+            "label": "Pound sterling"
+          }
+        }
+      },
+      "primaryDomainUrl": "https://robertsspaceindustries.com",
+      "tools": {
+        "launcher-link": {
+          "title": "Play now",
+          "href": "/star-citizen/play-star-citizen"
+        }
+      }
+    },
+    "head": {
+      "breadCrumbCurrentItem": "Star Citizen Alpha 4.10",
+      "theme": ""
+    },
+    "isHidden": false
+  },
+  "footer": {
+    "isHidden": false,
+    "isMinimal": false,
+    "squadron42": {
+      "href": "https://squadron42.com/en/"
+    },
+    "starCitizen": {
+      "href": "https://starcitizen.com/en/"
+    }
+  },
+  "lang": "en",
+  "storeFront": "pledge",
+  "featureFlaggedComponents": [],
+  "domain": "rsi",
+  "launcherDownloadBaseUrl": "https://install.robertsspaceindustries.com/rel/2",
+  "env": {
+    "tokenName": "Rsi-Token",
+    "originUrl": "https://robertsspaceindustries.com",
+    "mainUrl": "https://robertsspaceindustries.com",
+    "allowedUrls": [
+      "https://robertsspaceindustries.com",
+      "https://squadron42.com",
+      "https://starcitizen.com"
+    ],
+    "externalProviderUrls": [
+      "https://api-issue-council.robertsspaceindustries.com:443/idp/auth/ext-idp/rsi/callback"
+    ]
+  },
+  "sentryParameters": {
+    "dsn": "https://12233516eb04aa545ed6dc2ae13525ad@sentry.cloudimperiumgames.com/62",
+    "environment": "prod",
+    "maxBreadcrumbs": 50,
+    "tracesSampleRate": 0.2,
+    "replaysSessionSampleRate": 0.1,
+    "replaysOnErrorSampleRate": 0.5,
+    "ignoreErrors": [
+      "Sign In failed. Please confirm you are not a bot",
+      "MultiStepRequired"
+    ]
+  }
+}

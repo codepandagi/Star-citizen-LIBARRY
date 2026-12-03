@@ -1,0 +1,301 @@
+{
+  "checked": "2026-10-25",
+  "discovery": "https://www.reddit.com/r/StarCitizenUniverse/comments/1tf7cof/rsi_3d_model_download_links_added_m80/",
+  "models": [
+    {
+      "id": "nautilus",
+      "url": "https://media.robertsspaceindustries.com/9gmwaxdtjwsnt/source.ctm",
+      "sha256": "fce73ff578552c6c55c24d88511e562f980357be1ee66ea3704873e24c490487",
+      "triangles": 1289885,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "vulcan",
+      "url": "https://robertsspaceindustries.com/media/6a5ypzjqsi3str/source/AEGIS_VULCAN.ctm",
+      "sha256": "4c4074c7c7b68b3c876cae4d45600d17adec276d62c43521664685284a6dfa2a",
+      "triangles": 1288107,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "crucible",
+      "url": "https://robertsspaceindustries.com/media/4blyneqonxfqbr/source/ANVIL-Crucible.ctm",
+      "sha256": "1f953006a6bda8398bac7df64255a1dddaebf6fd0f82a565ed5b6c503698ac3c",
+      "triangles": 424460,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "legionnaire",
+      "url": "https://media.robertsspaceindustries.com/8vspejutqmh43/source.ctm",
+      "sha256": "7e8e8705d84663eca0df21194eb8b4ce49ef70e4ad667d5ebdf6199f801cc02b",
+      "triangles": 875058,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "liberator",
+      "url": "https://media.robertsspaceindustries.com/p05ngl04o8ezx/source.ctm",
+      "sha256": "2fce1f569a2d60d538ad2aa5e678ebeecff05a30402a7530b9a5586dfd2ac4ce",
+      "triangles": 2069798,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "pioneer",
+      "url": "https://robertsspaceindustries.com/media/4qayc3taiskh3r/source/CNOU_PIONEER.ctm",
+      "sha256": "48710f63b92b3023304c942cb432f682136a7c0c17e650a797c66999942e871a",
+      "triangles": 989999,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "e1-spirit",
+      "url": "https://media.robertsspaceindustries.com/ox23fi4mey7kb/source.ctm",
+      "sha256": "fe9507713b340c8519b570fab05001d71222d9e9d02def8c2f8adae9eebaa5a9",
+      "triangles": 909274,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "genesis",
+      "url": "https://robertsspaceindustries.com/media/w558ix98pd084r/source/Crusader-Genesis-Starliner.ctm",
+      "sha256": "bf68f8e7ece2860e9a1ffc324c4758d5b037fecdbb0936060b5af670af1bad13",
+      "triangles": 258776,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "kraken",
+      "url": "https://robertsspaceindustries.com/media/bkqg6vmixwic8r/source/DRAKE_KRAKEN.ctm",
+      "sha256": "7296b94cbe3c30056fa78e9316d3c18f2e692c4b655b1ae599f5c8e1abc803b2",
+      "triangles": 760598,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "endeavor",
+      "url": "https://robertsspaceindustries.com/media/8irwyka793wucr/source/MISC-Endeavor.ctm",
+      "sha256": "8ed250e66523d5d98b86eb760af1d1c378c1517bed2f4612a99e8b681509c064",
+      "triangles": 507963,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "expanse",
+      "url": "https://media.robertsspaceindustries.com/gjedu643ymv6b/source.ctm",
+      "sha256": "458711cfa2ad1309f2d98ddf5edba2628a478d2c26175260f77829e1767cba0c",
+      "triangles": 977827,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "hull-d",
+      "url": "https://robertsspaceindustries.com/media/u044v5azkzfwtr/source/MISC-HullD.ctm",
+      "sha256": "2d18ff792b513ab806285b6ae34d5a4d5d80f194010cfb366128b0d3a6a801bb",
+      "triangles": 744060,
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "hull-e",
+      "url": "https://robertsspaceindustries.com/media/st2avbfbqgj5br/source/MISC-HullE.ctm",
+      "sha256": "9fe7dbcc59ddd2b55681a160978118b610aa14ac7126241b23f4d70cc9fe8572",
+      "triangles": 1186455,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "odyssey",
+      "url": "https://media.robertsspaceindustries.com/6zgrthwk046r8/source.ctm",
+      "sha256": "479338821506cca8d6833c75ec9226dd362e55b8895e1845bbb037c8cabcc88b",
+      "triangles": 918562,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "g12",
+      "url": "https://media.robertsspaceindustries.com/65vy8lvrl6pmi/source.ctm",
+      "sha256": "70addecf98156cbd92237549a9f2ad09eefecc6984e6b978bc3233eb651c4ebe",
+      "triangles": 839184,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "g12a",
+      "url": "https://media.robertsspaceindustries.com/arqsgn0u5fgan/source.ctm",
+      "sha256": "45d8eb8e9024ada2b83a464471cd24c030ede7616ec4488a0f41cfa3e0c91754",
+      "triangles": 919988,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "g12r",
+      "url": "https://media.robertsspaceindustries.com/35kua74sd3rou/source.ctm",
+      "sha256": "bb8ab9b633a3386056b65a600c16a963c37c83c40d42488f74254f939dbe78c4",
+      "triangles": 821931,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "arrastra",
+      "url": "https://media.robertsspaceindustries.com/9eqdurywku3r6/source.ctm",
+      "sha256": "0d5d98eaf3a51fb6e652716633b379a95a759535732175235e3bcf37aa3a189e",
+      "triangles": 67280,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "galaxy",
+      "url": "https://media.robertsspaceindustries.com/vmeefqhbg03j3/source.ctm",
+      "sha256": "0122a5b12e904d059c24f2408032929c3304d5c3940c0f8229096800ac39085e",
+      "triangles": 958541,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "orion",
+      "url": "https://robertsspaceindustries.com/media/1v8ddmkxqouesr/source/RSI-Orion2.ctm",
+      "sha256": "bfb1a9ca9ed4f24f6e6d1b7ba65a8f1bf63fb30dfcf6afea74e4d17b3d6062aa",
+      "triangles": 1105510,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "zeus-mk-ii-mr",
+      "url": "https://media.robertsspaceindustries.com/5hkahlymu8xjj/source.ctm",
+      "sha256": "a579d871375cb61c0ad1e917259de0ab810b4c4f8179b77e7634f06da64b7ac0",
+      "triangles": 247249,
+      "axes": [
+        0,
+        1,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "ranger-cv",
+      "url": "https://media.robertsspaceindustries.com/ed2k9ve63sy9q/source.ctm",
+      "sha256": "72f8d40ee3f45ebabee7b981188b8f75b4ea6b6c421c6a7fb3ab5a23287e977a",
+      "triangles": 734341,
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "ranger-rc",
+      "url": "https://media.robertsspaceindustries.com/rxfh5x5wynvo3/source.ctm",
+      "sha256": "4ab7273f36bc51b20f5deea54d47459c87f7b5edf6f6cf29c688805aa78b8bce",
+      "triangles": 799899,
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "ranger-tr",
+      "url": "https://media.robertsspaceindustries.com/b7tvpl7woo3s1/source.ctm",
+      "sha256": "77465a47d9e425258f1d9d2d665128ba7882ab9bd27e406d0c33e30cb0524ca3",
+      "triangles": 853903,
+      "axes": [
+        1,
+        0,
+        2
+      ],
+      "status": "converted"
+    },
+    {
+      "id": "pioneer-user-stl",
+      "file": "CNOU_PIONEER.stl",
+      "sha256": "93d46c90617baf1972fa6e4d583e0312a7179300076b9b10674e1d7ae6857213",
+      "triangles": 989999,
+      "status": "converted"
+    }
+  ]
+}

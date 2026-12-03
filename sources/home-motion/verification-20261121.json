@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-21",
+  "release": "release-20261121-hero-and-sources-r2",
+  "manifestSha256": "5ee76d4618909705478ec8169ca0fe16d4ab458da349cea1e5d843c0a1fc7dbe",
+  "sources": [
+    "https://robertsspaceindustries.com/en/",
+    "https://robertsspaceindustries.com/en/iae2956#/schedule/Mirai",
+    "https://robertsspaceindustries.com/pledge-store/api/upgrade/graphql"
+  ],
+  "hero": {
+    "added": 5,
+    "previousRetained": 8,
+    "total": 13,
+    "newVideoSlotsRatio": "4:1 recent/archive",
+    "normalHours": 168,
+    "eventHours": 12,
+    "sourceDocuments": 4,
+    "cachedDocuments": 4,
+    "qualityExclusion": "3914717 has an official 165×165 cover; not promoted to hero.",
+    "formalRangeReadback": true,
+    "localActualPlayback": true,
+    "formalBrowser": {
+      "verified": false,
+      "reason": "Browser tool stopped because the current Windows URL could not be confirmed; no browser bypass attempted."
+    }
+  },
+  "quotes": {
+    "eligibleOrigins": 244,
+    "verifiedOrigins": 244,
+    "pairs": 22919,
+    "quoteRecords": 23872,
+    "wbPairQuotes": 953,
+    "started_at": "2026-11-21T05:24:55.406Z",
+    "finished_at": "2026-11-21T05:38:39.034Z",
+    "formalReadback": true,
+    "allAvailableRowsMatched": true,
+    "scriptDailyTime": "09:00 Asia/Shanghai",
+    "maxRequests": 128,
+    "maxOrigins": 250,
+    "requestOrigins": 2,
+    "checkpointResumeVerified": true,
+    "softDurationMs": 420000
+  },
+  "opsRuns": [
+    {
+      "id": 50,
+      "result": "unchanged",
+      "scope": "media; reused recent verification without upstream requests"
+    },
+    {
+      "id": 51,
+      "result": "success",
+      "scope": "audit of actual full public quote verification, not a repeated source run"
+    },
+    {
+      "id": 52,
+      "result": "unchanged",
+      "scope": "RSI 公开匿名 WB / CCU 报价；账户资格、实际结账和销售截止单独核实。",
+      "upstreamRequests": 0
+    }
+  ],
+  "regressions": {
+    "websiteRelated": 69,
+    "previousPlannerAndSource": 40,
+    "operationsCollectorAndRuntimeLinux": 46,
+    "latestQuoteBatchAndEntryLinux": 28,
+    "perOriginPriceCache": 5,
+    "formalSite": 14,
+    "latestQuoteAndScopeLinux": 32
+  },
+  "unresolved": [
+    {
+      "case": "VER-03",
+      "detail": "Same-value duplicate pagination parameters normalized; actual Wiki full pagination remains unverified during original source backoff.",
+      "retryAt": "2026-11-21T07:00:24.305Z",
+      "nextScheduledCheck": "2026-11-21T09:00:00Z"
+    },
+    {
+      "case": "PRICE-01/03",
+      "detail": "Public quote data verified. Account eligibility, checkout price and exact withdrawal time remain independently unconfirmed."
+    }
+  ],
+  "retainedFailures": [
+    {
+      "phase": "production preflight",
+      "detail": "New test did not exist remotely; no live changes made."
+    },
+    {
+      "phase": "first media publication",
+      "detail": "Formal Caddy static media forwarding could not see shared new assets. Publisher rolled back catalog and release; original release preserved."
+    },
+    {
+      "phase": "manual full quote wrapper",
+      "detail": "Initial manual wrapper used a 120-second timeout. Completed batches were retained and remaining origins resumed without refetching completed origins."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "built_at": "2026-10-23T19:14:43.805Z",
+  "ship_overviews": 77,
+  "item_overviews": 3942,
+  "structured_profiles": {
+    "suit_armor": 4327,
+    "mining_laser": 20,
+    "mining_module": 31,
+    "mining_modifier": 37,
+    "iron_sight": 55
+  },
+  "note": "仅使用已收录字段整理中文概述；不改写来源原文或补造未知参数。"
+}

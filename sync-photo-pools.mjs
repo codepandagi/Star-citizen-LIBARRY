@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import {backgroundPhotos} from './public/photography.js';
+const catalog=JSON.parse(fs.readFileSync('public/photography/catalog.json'));
+const posters=JSON.parse(fs.readFileSync('public/posters.json'));
+const items=backgroundPhotos(catalog.photos).map(p=>({id:'photo-'+p.id,type:'image',name:'无垠星空 · '+p.name,src:p.src,width:p.width,height:p.height,source_url:p.url,entry_url:p.url,credit:catalog.author}));
+if(!items.length)throw Error('没有合适的横幅照片，保留旧轮播目录');
+posters.pools={explore:items,fleet:items.slice(31).concat(items.slice(0,31))};posters.source='授权影记摄影 / RSI 官方视频';posters.interval_seconds=12;
+for(const k of Object.keys(posters.assets))if(k.startsWith('/posters/'))delete posters.assets[k];
+fs.writeFileSync('public/posters.json',JSON.stringify(posters));
+console.log(`${items.length} proportional landscape images; official videos retained`);

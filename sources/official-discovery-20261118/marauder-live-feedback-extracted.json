@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DiscussionForumPosting",
+  "@id": "#thread",
+  "name": "[4.10.3 LIVE Feedback] Drake Marauder",
+  "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/4/thread/4-10-3-live-feedback-drake-marauder",
+  "datePublished": "2026-11-17T16:00:00+00:00",
+  "dateModified": "2026-11-17T23:16:22+00:00",
+  "author": {
+    "@type": "Person",
+    "@id": "#author-Shark-CIG",
+    "name": "Shark-CIG",
+    "identifier": "Shark-CIG",
+    "url": "https://robertsspaceindustries.com/en/citizens/Shark-CIG"
+  },
+  "interactionStatistic": [
+    {
+      "@type": "InteractionCounter",
+      "interactionType": "https://schema.org/ReplyAction",
+      "userInteractionCount": 66
+    },
+    {
+      "@type": "InteractionCounter",
+      "interactionType": "https://schema.org/ViewAction",
+      "userInteractionCount": 553
+    },
+    {
+      "@type": "InteractionCounter",
+      "interactionType": "https://schema.org/LikeAction",
+      "userInteractionCount": 7
+    }
+  ],
+  "image": "https://theverse.robertsspaceindustries.com/ulfw5tomm1pz7/source.jpg",
+  "articleBody": "Greetings!\n\nTake the power back with Drake’s version of the space-superiority fighter. Built for the people, not the military, the Marauder is designed to outgun anything else in its category, offering a wealth of combat options to suit every scenario.\n\nA feedback survey is available at: Drake Marauder Survey Form. This survey will be open until Dec 15.\n\nWe look forward to reading your feedback!\n\n-Shark\nPlayer Experience Team"
+}

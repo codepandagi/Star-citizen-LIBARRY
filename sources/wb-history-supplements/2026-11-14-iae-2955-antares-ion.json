@@ -1,0 +1,40 @@
+{
+  "schema": "dsa.wb-history-supplement.v1",
+  "checked_at": "2026-11-14",
+  "source_data_updated_at": null,
+  "purpose": "补录 IAE 2955 逐日活动表中因起始型号拼写错误而漏收的一条历史 WB 升级报价。",
+  "offers": [
+    {
+      "id": "iae2955-2025-12-01-243-200-wb",
+      "from": "243",
+      "to": "200",
+      "from_name": "Scorpius Antares",
+      "to_name": "Ares Ion",
+      "kind": "history",
+      "type": "WB",
+      "isUpgrade": true,
+      "price": 5,
+      "currency": "USD",
+      "taxIncluded": null,
+      "tax_basis": "活动表记录美元报价，未独立核对地区结算税费。",
+      "sale_date": "2025-12-01",
+      "date_basis": "community_daily_ccu_watch",
+      "history_expired": true,
+      "from_msrp_at_sale": 230,
+      "to_msrp_at_sale": 250,
+      "wb_upgrade_value_at_sale": 235,
+      "source": "TEST Squadron / FZD & Brictoria · IAE 2955",
+      "source_url": "https://testsquadron.com/threads/iae-2955-wb-ccu-watch.21888/",
+      "evidence_file": "sources/wb-history-review-20261103/iae2025-search.txt",
+      "evidence_row": "~~1st~~  | Ares ION  | $250  | $235  | $15  | $230 (Limited) - Scorpiuis Antares\n$200 (Permanent) - Constellation Taurus  | ~~$5 (Limited)\n$35 (Permanent)~~  | 75% (Limited)\n30% (Permanent)",
+      "review_status": "candidate_exact_pair",
+      "verification": "community_documented",
+      "acquired_at": "2026-11-03",
+      "checked_at": "2026-11-14",
+      "availableNow": false,
+      "requires_existing_historical_package": true,
+      "conditions": "原表把 Scorpius Antares 拼成 Scorpiuis Antares，已按准确型号 243 核对。记录日期为活动表观察日。"
+    }
+  ],
+  "pending": []
+}

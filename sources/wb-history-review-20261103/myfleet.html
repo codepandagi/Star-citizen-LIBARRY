@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <!-- site-head:start -->
+  <!-- Primary Meta Tags -->
+  <title>myfleet.gg -- Free 3D Fleet Viewer for Star Citizen | StarShip42 Successor</title>
+  <meta name="description" content="Free browser-based 3D fleet viewer for Star Citizen. View 241+ ships as interactive 3D models, import from HangarXPLOR & FleetYards, share your fleet with one click. No account required.">
+  <meta name="keywords" content="Star Citizen, fleet viewer, 3D ship viewer, StarShip42, fleet manager, ship database, HangarXPLOR, FleetYards, RSI Holoviewer, ship size comparison">
+  <meta name="author" content="Lesani">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://myfleet.gg/">
+
+  <!-- Open Graph / Facebook / Discord -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://myfleet.gg/">
+  <meta property="og:title" content="myfleet.gg -- Free 3D Fleet Viewer for Star Citizen">
+  <meta property="og:description" content="View your Star Citizen fleet in interactive 3D. 241+ ships, HangarXPLOR & FleetYards import, shareable links, customizable environments. No account needed.">
+  <meta property="og:image" content="https://myfleet.gg/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="myfleet.gg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://myfleet.gg/">
+  <meta name="twitter:title" content="myfleet.gg -- Free 3D Fleet Viewer for Star Citizen">
+  <meta name="twitter:description" content="Free 3D fleet viewer. 241+ ships, shareable links, no account needed. The StarShip42 successor.">
+  <meta name="twitter:image" content="https://myfleet.gg/og-image.jpg">
+
+  <!-- Theme / Mobile -->
+  <meta name="theme-color" content="#0a0a1a">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "myfleet.gg",
+    "url": "https://myfleet.gg",
+    "description": "Free browser-based 3D fleet viewer for Star Citizen with 241+ interactive ship models. Import from HangarXPLOR and FleetYards, share fleet links, customize environments.",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Web Browser",
+    "browserRequirements": "Requires WebGL support",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Lesani"
+    },
+    "sameAs": [
+      "https://www.reddit.com/r/myfleetgg/"
+    ],
+    "about": {
+      "@type": "VideoGame",
+      "name": "Star Citizen",
+      "url": "https://robertsspaceindustries.com"
+    }
+  }
+  </script>
+  <!-- site-head:end -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <script type="module" crossorigin src="/app/g3/index-Bgo4BkU-.js"></script>
+  <link rel="modulepreload" crossorigin href="/app/g3/preload-helper-Czpn1I53.js">
+  <link rel="stylesheet" crossorigin href="/app/g3/index-COpG-2ie.css">
+</head>
+<body>
+  <!-- site-landing:start -->
+  <!-- SEO: crawlable landing content, hidden once app loads -->
+  <header id="seo-hero" role="banner">
+    <h1>Star Citizen 3D Fleet Viewer</h1>
+    <p>
+      Build, visualize, and share your Star Citizen fleet in interactive 3D.
+      241+ ships from the RSI Holoviewer -- import from HangarXPLOR or FleetYards,
+      customize your scene, and share with one click. Free, no account required.
+      Join the community at <a href="https://www.reddit.com/r/myfleetgg/">r/myfleetgg</a>.
+    </p>
+  </header>
+
+  <noscript>
+    <div style="max-width: 800px; margin: 40px auto; padding: 20px; font-family: sans-serif; color: #ccc;">
+      <h1>myfleet.gg -- Star Citizen 3D Fleet Viewer</h1>
+      <p>
+        myfleet.gg is a free, browser-based 3D fleet viewer for Star Citizen -- the spiritual
+        successor to StarShip42. View 241+ ships from the RSI Holoviewer as interactive 3D models,
+        import your fleet from HangarXPLOR or FleetYards, and share your fleet with a single link.
+      </p>
+      <h2>Features</h2>
+      <ul>
+        <li>241+ Star Citizen ships rendered as interactive 3D models</li>
+        <li>Import from HangarXPLOR and FleetYards with auto name matching</li>
+        <li>One-click shareable fleet URLs</li>
+        <li>Drag-and-drop ordering, custom ship names, real-time fleet stats</li>
+        <li>Multiple skyboxes, ground presets, grid options, ship labels</li>
+        <li>Screenshot export, offline caching, mobile support</li>
+        <li>No account required -- fleet data stays in your browser</li>
+      </ul>
+      <h2>Ship Database</h2>
+      <p>
+        Browse ships from all Star Citizen manufacturers: Aegis Dynamics, Anvil Aerospace,
+        MISC, Origin Jumpworks, Drake Interplanetary, Crusader Industries, RSI, Argo,
+        Consolidated Outland, Esperia, Gatac, Tumbril, Greycat, and more.
+        Filter by size (Capital, Large, Medium, Small, Snub, Vehicle) or manufacturer.
+      </p>
+      <p>
+        This is an unofficial fan site. Star Citizen, Squadron 42, and all related marks,
+        logos, and assets are property of Cloud Imperium Games.
+      </p>
+      <p>JavaScript is required to use the 3D fleet viewer. Please enable JavaScript in your browser.</p>
+    </div>
+  </noscript>
+  <!-- site-landing:end -->
+
+  <div id="app">
+    <div id="sidebar-col">
+      <div id="sidebar-header">
+        <div class="logo">
+          <div class="logo-img" role="img" aria-label="myfleet.gg logo"></div>
+          <span class="logo-text">MY<span class="logo-accent">FLEET</span><span style="color:var(--text-muted);font-size:14px">.GG</span></span>
+        </div>
+      </div>
+      <aside id="sidebar">
+
+      <div id="ship-picker" class="panel">
+        <div class="panel-header">
+          <span class="panel-label">Ship Database</span>
+          <span class="panel-count" id="ship-count">0</span>
+        </div>
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="ship-search" placeholder="Search ships..." autocomplete="off">
+        </div>
+        <div id="filter-controls">
+          <select id="filter-role"><option value="">All Roles</option></select>
+          <select id="filter-manufacturer"><option value="">All Mfrs</option></select>
+          <select id="filter-size">
+            <option value="">All Sizes</option>
+            <option value="capital">Capital</option>
+            <option value="large">Large</option>
+            <option value="medium">Medium</option>
+            <option value="small">Small</option>
+            <option value="snub">Snub</option>
+            <option value="vehicle">Vehicle</option>
+          </select>
+        </div>
+        <ul id="ship-list"></ul>
+      </div>
+
+      <div id="fleet-panel" class="panel">
+        <div class="panel-header">
+          <span class="panel-label">My Fleet</span>
+          <span style="display:flex;align-items:center;gap:6px">
+            <button id="btn-treat-as-layout" class="fleet-clear-btn" title="Treat as Layout: hide Ship DB when not editing" style="font-size:10px;padding:2px 5px;letter-spacing:0.03em">Layout</button>
+            <span class="panel-count" id="fleet-count">0</span>
+            <button id="btn-clear-fleet" class="fleet-clear-btn" title="Clear fleet">x</button>
+          </span>
+        </div>
+        <ul id="fleet-list"></ul>
+        <div id="fleet-empty">
+          <span class="fleet-empty-default">Select ships to add</span>
+          <div class="fleet-empty-phone-hint">
+            <span class="hint-arrow">&#8593;</span>
+            <span>Tap the search bar to add ships</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="detail-panel" class="panel" hidden></div>
+      <div id="fleet-summary">
+        <div class="summary-label">Fleet Totals</div>
+        <div class="summary-grid">
+          <div class="summary-stat">
+            <span class="summary-value" id="summary-ships">0</span>
+            <span class="summary-unit">Ships</span>
+          </div>
+          <div class="summary-stat">
+            <span class="summary-value summary-crew" id="summary-crew">0</span>
+            <span class="summary-unit">Crew</span>
+          </div>
+          <div class="summary-stat">
+            <span class="summary-value summary-cargo" id="summary-cargo">0</span>
+            <span class="summary-unit">Cargo</span>
+          </div>
+        </div>
+      </div>
+      <div id="sidebar-footer">
+        <!-- site-extra-footer:start -->
+  <p>This is an unofficial fan site. Star Citizen, Squadron 42, and all related marks, logos, and assets are property of <a href="https://cloudimperiumgames.com" target="_blank" rel="noopener">Cloud Imperium Games</a>.</p>
+        <div id="attributions-toggle" class="attributions-toggle">
+          <span>Additional Attributions</span>
+          <svg class="attributions-arrow" viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+        </div>
+        <div id="attributions-content" class="attributions-content" hidden>
+          <p>Ship data from <a href="https://starcitizen.tools" target="_blank" rel="noopener">Star Citizen Wiki</a> and <a href="https://fleetyards.net" target="_blank" rel="noopener">FleetYards.net</a>.</p>
+          <p>Skybox textures by StumpyStrust (<a href="https://opengameart.org/content/space-skyboxes-0" target="_blank" rel="noopener">OpenGameArt</a>, CC0).</p>
+          <p>Spheremap backgrounds from <a href="https://spacespheremaps.com" target="_blank" rel="noopener">spacespheremaps.com</a>.</p>
+          <p>Star Citizen location spheremaps by <a href="https://www.flickr.com/photos/jonrellim/" target="_blank" rel="noopener">Jon Rellim</a>.</p>
+          <p>Human scale reference model from the RSI Holoviewer.</p>
+          <p>Campfire model by <a href="https://www.thingiverse.com/thing:3159282" target="_blank" rel="noopener">TheCaitasaurus</a> (Thingiverse).</p>
+          <p>Bengal Carrier (Old) and UEES Corvus (Old) models by unknown artist (shared via Google Drive).</p>
+          <p>Bengal Carrier, UEES Corvus, Retribution, and Pegasus models by a friend from the community.</p>
+        </div>
+        <p class="footer-copy">by <a href="https://ko-fi.com/lesani" target="_blank" rel="noopener">Lesani</a> | <a href="https://www.reddit.com/r/myfleetgg/" target="_blank" rel="noopener">r/myfleetgg</a> | <a href="https://www.robertsspaceindustries.com/enlist?referral=STAR-CD5Q-K7WK" target="_blank" rel="noopener">Play Star Citizen (STAR-CD5Q-K7WK)</a></p>
+  <!-- site-extra-footer:end -->
+      </div>
+      </aside>
+    </div>
+    <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle sidebar" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      <span class="sidebar-toggle-hint">Edit fleet</span>
+    </button>
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <main id="viewport">
+      <div id="toolbar">
+        <div class="logo logo-compact" id="toolbar-logo">
+          <div class="logo-img" role="img" aria-label="myfleet.gg logo"></div>
+        </div>
+        <!-- Fleet dropdown (hidden on mobile) -->
+        <div class="toolbar-dropdown" id="toolbar-fleet" data-compact-hide>
+          <button class="btn-toolbar-menu" title="Fleet">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+            <span class="toolbar-btn-label">Fleet</span>
+            <svg class="chevron" viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="toolbar-dropdown-panel" hidden>
+            <button id="btn-import" class="btn-tool" title="Import a myfleet.gg, HangarXPLOR, FleetYards, or Starjump FleetViewer JSON">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span>Import</span>
+            </button>
+            <button id="btn-export" class="btn-tool" title="Export fleet JSON">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+              <span>Export</span>
+            </button>
+            <button id="btn-export-starjump" class="btn-tool" title="Export Starjump FleetViewer JSON">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8l-5-5-5 5M12 3v12"/><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/></svg>
+              <span>Export Starjump</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Share button (standalone) -->
+        <button id="btn-copy-link" class="btn-toolbar-menu" title="Copy shareable link">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg>
+          <span class="toolbar-btn-label">Share</span>
+        </button>
+
+        <!-- Scene dropdown -->
+        <div class="toolbar-dropdown" id="toolbar-scene">
+          <button class="btn-toolbar-menu" title="Scene">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            <span class="toolbar-btn-label">Scene</span>
+            <svg class="chevron" viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="toolbar-dropdown-panel" hidden>
+            <button id="btn-screenshot" class="btn-tool" title="Download screenshot">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              <span>Capture</span>
+            </button>
+            <button id="btn-reset-view" class="btn-tool" title="Reset camera">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <span>Reset</span>
+            </button>
+            <button id="btn-clear" class="btn-tool btn-danger" title="Clear all ships">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+              <span>Clear</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Undo / Redo -->
+        <div class="toolbar-group" style="display:flex;gap:2px">
+          <button id="btn-undo" class="btn-icon" title="Undo (Ctrl+Z)" disabled>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h13a4 4 0 010 8H7"/><path d="M7 6L3 10l4 4"/></svg>
+          </button>
+          <button id="btn-redo" class="btn-icon" title="Redo (Ctrl+Y)" disabled>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10H8a4 4 0 000 8h9"/><path d="M17 6l4 4-4 4"/></svg>
+          </button>
+        </div>
+
+        <!-- Gizmo controls (conditional, same as before) -->
+        <div class="toolbar-group gizmo-controls" hidden>
+          <button id="btn-gizmo-move" class="btn-tool" title="Move (G)">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 9l-3 3 3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20"/></svg>
+            <span>Move</span>
+          </button>
+          <button id="btn-gizmo-rotate" class="btn-tool" title="Rotate (R)">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0118.8-4.3M22 12.5a10 10 0 01-18.8 4.2"/></svg>
+            <span>Rotate</span>
+          </button>
+          <button id="btn-gizmo-space" class="btn-tool" title="Toggle World/Local (T)">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            <span id="gizmo-space-label">World</span>
+          </button>
+          <button id="btn-gizmo-reset" class="btn-tool" title="Reset position">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+            <span>Reset</span>
+          </button>
+        </div>
+
+        <!-- Right side utilities -->
+        <div style="margin-left:auto;display:flex;align-items:center;gap:4px">
+          <a href="https://ko-fi.com/lesani" target="_blank" rel="noopener" class="ko-fi-toolbar-link" title="Support on Ko-fi">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 3.011.723 4.311z"/></svg>
+            <span class="toolbar-btn-label">Ko-fi</span>
+          </a>
+          <a href="https://www.reddit.com/r/myfleetgg/" target="_blank" rel="noopener" class="reddit-toolbar-link" title="r/myfleetgg on Reddit">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M14.238 15.348c.085.084.085.221 0 .306-.465.462-1.194.687-2.231.687l-.008-.002-.008.002c-1.036 0-1.766-.225-2.231-.688-.085-.084-.085-.221 0-.305.084-.084.222-.084.307 0 .379.377 1.008.561 1.924.561l.008.002.008-.002c.915 0 1.544-.184 1.924-.561.085-.084.223-.084.307 0zm-3.44-2.418c0-.507-.414-.919-.922-.919-.509 0-.922.412-.922.919 0 .506.414.918.922.918.508 0 .922-.412.922-.918zm4.04-.919c-.509 0-.922.412-.922.919 0 .506.414.918.922.918.508 0 .922-.412.922-.918 0-.507-.414-.919-.922-.919zM12 2C6.478 2 2 6.477 2 12c0 5.522 4.478 10 10 10 5.523 0 10-4.478 10-10 0-5.523-4.477-10-10-10zm5.655 11.405c.012.116.018.233.018.351 0 1.795-2.091 3.25-4.671 3.25-2.581 0-4.673-1.455-4.673-3.25 0-.118.006-.236.018-.351-.348-.196-.602-.558-.602-.98 0-.626.507-1.132 1.134-1.132.307 0 .584.127.783.328.782-.553 1.86-.902 3.065-.94l.621-2.928.019-.004 2.059.486c.166-.348.52-.59.929-.59.568 0 1.029.46 1.029 1.028 0 .566-.461 1.026-1.029 1.026-.562 0-1.02-.455-1.028-1.015l-1.856-.438-.546 2.576c1.149.054 2.176.404 2.93.944.199-.2.476-.328.783-.328.627 0 1.134.506 1.134 1.132 0 .422-.254.784-.602.98z"/></svg>
+            <span class="toolbar-btn-label">Reddit</span>
+          </a>
+          <a href="https://github.com/Lesani/myfleet.gg" target="_blank" rel="noopener" class="btn-icon" title="Report a bug on GitHub">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2l1.88 1.88"/><path d="M14.12 3.88L16 2"/><path d="M9 7.13v-1a3.003 3.003 0 016 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 014-4h4a4 4 0 014 4v3c0 3.3-2.7 6-6 6z"/><path d="M12 20v-9"/><path d="M6.53 9C4.6 8.8 3 7.1 3 5"/><path d="M6 13H2"/><path d="M3 21c0-2.1 1.7-3.9 3.8-4"/><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"/><path d="M22 13h-4"/><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"/></svg>
+          </a>
+          <button id="btn-shortcuts" class="btn-icon" title="Keyboard shortcuts">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </button>
+          <button id="btn-edit-mode" class="btn-icon" title="Edit mode (E)">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+          </button>
+          <div class="toolbar-dropdown" style="position:relative">
+            <button id="btn-layout" class="btn-icon" title="Fleet layout">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+            </button>
+            <div id="layout-popover" class="toolbar-dropdown-panel" hidden>
+              <!-- Mode buttons are generated from LAYOUT_MODES in ui.js so this
+                   list stays in sync with the settings dropdown automatically. -->
+              <div id="layout-mode-list"></div>
+              <div style="margin-top:6px;padding-top:6px;border-top:1px solid var(--border);color:var(--text-muted);font-size:11px">Fine-tune spacing in Edit mode (E)</div>
+            </div>
+          </div>
+          <div class="toolbar-dropdown" style="position:relative">
+            <button id="btn-settings" class="btn-icon" title="Settings">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+            </button>
+            <div id="settings-popover" class="settings-popover" hidden></div>
+          </div>
+          <!-- Phone-only hamburger menu: folds Settings/Bug/Reddit out of the toolbar -->
+          <div class="toolbar-dropdown phone-overflow" style="position:relative">
+            <button id="btn-phone-menu" class="btn-icon phone-only" title="More">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+            <div id="phone-menu-popover" class="toolbar-dropdown-panel phone-menu-popover" hidden>
+              <button id="phone-menu-settings" class="btn-tool" title="Settings">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+                <span>Settings</span>
+              </button>
+              <a href="https://github.com/Lesani/myfleet.gg" target="_blank" rel="noopener" class="btn-tool" title="Report a bug on GitHub">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2l1.88 1.88"/><path d="M14.12 3.88L16 2"/><path d="M9 7.13v-1a3.003 3.003 0 016 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 014-4h4a4 4 0 014 4v3c0 3.3-2.7 6-6 6z"/><path d="M12 20v-9"/></svg>
+                <span>Report bug</span>
+              </a>
+              <a href="https://www.reddit.com/r/myfleetgg/" target="_blank" rel="noopener" class="btn-tool" title="r/myfleetgg on Reddit">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.478 2 2 6.477 2 12c0 5.522 4.478 10 10 10 5.523 0 10-4.478 10-10 0-5.523-4.477-10-10-10z"/></svg>
+                <span>Reddit</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <canvas id="c"></canvas>
+      <div id="viewport-overlay">
+        <div id="viewcube-buttons">
+          <button id="btn-cam-fit" class="btn-icon" title="Fit all ships">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </button>
+          <button id="btn-cam-ortho" class="btn-icon" title="Toggle projection">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7l10-5 10 5-10 5-10-5z"/><path d="M2 7v10l10 5V12"/><path d="M22 7v10l-10 5V12"/></svg>
+          </button>
+          <button id="btn-freefly" class="btn-icon" title="Free-fly camera (V)">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </button>
+        </div>
+        <div id="viewcube-container"></div>
+        <button id="btn-viewcube-toggle" class="btn-icon" title="Toggle camera controls" hidden>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 9l4 3-4 3V9z"/></svg>
+        </button>
+        <button id="btn-pegman" class="btn-icon" title="Walk around (drag to surface)">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><circle cx="12" cy="4" r="2.5"/><path d="M15.9 8.1c-.5-.5-1.2-.8-2-.9H10c-.8.1-1.5.4-2 .9L5.2 11l1.5 1.4L9 10v13h2v-6h2v6h2V10l2.3 2.4 1.5-1.4L15.9 8.1z"/></svg>
+        </button>
+        <div class="corner-bracket top-left"></div>
+        <div class="corner-bracket top-right"></div>
+        <div class="corner-bracket bottom-left"></div>
+        <div class="corner-bracket bottom-right"></div>
+        <div id="version-tag"></div>
+      </div>
+      <div id="marquee-overlay" hidden></div>
+      <div id="annotation-overlay"></div>
+      <div id="annotation-prop-panel" hidden></div>
+      <div id="cloud-prop-panel" hidden></div>
+      <div id="ship-popup" hidden></div>
+      <div id="session-conflict" class="session-conflict" hidden>
+        <p>You have a saved session. Editing this fleet will replace it.</p>
+        <div class="session-conflict-buttons">
+          <button id="session-conflict-continue">Continue</button>
+          <button id="session-conflict-restore">Restore previous session</button>
+          <button id="session-conflict-cancel">Cancel</button>
+        </div>
+      </div>
+      <div id="layout-warning" hidden>
+        <p>Auto-layout will not work as expected until all positions are reset in the settings menu.</p>
+        <button id="layout-warning-ok">OK</button>
+      </div>
+      <div id="confirm-modal" class="confirm-modal" hidden>
+        <div class="confirm-modal-content">
+          <p id="confirm-modal-message"></p>
+          <div class="confirm-modal-buttons">
+            <button id="confirm-modal-ok" class="btn-tool">OK</button>
+            <button id="confirm-modal-cancel" class="btn-tool">Cancel</button>
+          </div>
+        </div>
+      </div>
+      <div id="crash-guard-modal" class="confirm-modal" hidden>
+        <div class="confirm-modal-content">
+          <p>Rapid reload detected, page may have crashed due to memory pressure.</p>
+          <div class="confirm-modal-buttons">
+            <button id="crash-guard-load" class="btn-tool">Load anyway</button>
+            <button id="crash-guard-clear" class="btn-tool">Clear scene</button>
+          </div>
+        </div>
+      </div>
+      <div id="hover-tooltip" hidden></div>
+      <div id="perf-stats" class="perf-stats" hidden>
+        <div id="perf-fps">FPS: --</div>
+        <div id="perf-triangles">Triangles: --</div>
+        <div id="perf-draw-calls">Draw calls: --</div>
+        <div id="perf-geometries">Geometries: --</div>
+        <div id="perf-textures">Textures: --</div>
+        <div id="perf-frame-time">Frame: -- ms</div>
+        <div id="perf-heap" style="display:none">Heap: -- MB</div>
+        <div id="dev-options" class="dev-options" hidden>
+          <div class="dev-options-title">Developer</div>
+        </div>
+      </div>
+      <div id="shortcuts-panel" class="shortcuts-panel" hidden>
+        <div class="shortcuts-panel-header">
+          <span>Keyboard Shortcuts</span>
+          <button id="shortcuts-close" class="btn-icon" title="Close">&times;</button>
+        </div>
+        <table class="shortcuts-table">
+          <tr><th colspan="2">Selection</th></tr>
+          <tr><td><kbd>Click</kbd></td><td>Select ship</td></tr>
+          <tr><td><kbd>Ctrl</kbd>+<kbd>Click</kbd></td><td>Toggle in selection</td></tr>
+          <tr><td><kbd>Shift</kbd>+<kbd>Click</kbd></td><td>Add to selection</td></tr>
+          <tr><td><kbd>Shift</kbd>+<kbd>Drag</kbd></td><td>Marquee select</td></tr>
+          <tr><td><kbd>Ctrl</kbd>+<kbd>A</kbd></td><td>Select all</td></tr>
+          <tr><td><kbd>Esc</kbd></td><td>Deselect all</td></tr>
+          <tr><th colspan="2">History</th></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Undo</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>Y</kbd></td><td>Redo</td></tr>
+    <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></td><td>Redo</td></tr>
+    <tr><th colspan="2">Transform</th></tr>
+          <tr><td><kbd>G</kbd></td><td>Move mode</td></tr>
+          <tr><td><kbd>R</kbd></td><td>Rotate mode</td></tr>
+          <tr><td><kbd>T</kbd></td><td>World / Local space</td></tr>
+          <tr><td><kbd>Shift</kbd>+<kbd>Drag gizmo</kbd></td><td>Duplicate</td></tr>
+          <tr><td><kbd>Delete</kbd></td><td>Remove selected</td></tr>
+          <tr><td><kbd>E</kbd></td><td>Toggle edit mode</td></tr>
+          <tr><td><kbd>O</kbd></td><td>Toggle orthographic view</td></tr>
+          <tr><td><kbd>P</kbd></td><td>Performance stats</td></tr>
+        </table>
+      </div>
+
+      <!-- Full-Screen Search Overlay (Phone) -->
+      <div id="search-overlay" class="search-overlay" hidden>
+        <div class="search-overlay-header">
+          <svg class="search-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="overlay-search" placeholder="Search ships..." autocomplete="off">
+          <button id="search-overlay-back" class="btn-icon" title="Close search" aria-label="Close search">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <div id="overlay-results" class="search-overlay-results"></div>
+      </div>
+
+    </main>
+    <div id="edit-panel" class="edit-panel" hidden>
+      <div class="edit-panel-header">
+        <span class="edit-panel-title">Edit Scene</span>
+        <button id="edit-panel-mode" class="edit-panel-mode-btn" title="Enter edit mode" aria-label="Enter edit mode">
+          <span id="edit-panel-mode-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+          </span>
+          <span id="edit-panel-mode-label">Edit Mode</span>
+        </button>
+        <button id="edit-panel-close" class="edit-panel-close-btn" title="Close panel" aria-label="Close panel">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6l-12 12"/></svg>
+        </button>
+      </div>
+      <div id="edit-panel-content" class="edit-panel-content">
+      </div>
+    </div>
+    <button id="edit-panel-reopen" class="edit-panel-reopen" aria-label="Open edit panel" title="Open edit panel">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+    </button>
+  </div>
+  <input type="file" id="file-import" accept=".json" hidden>
+  <script>
+    // Auto-reload on stale chunk errors (deploy changed hashes while HTML was cached).
+    // Catches both fetch failures ("Failed to fetch dynamically imported module") and
+    // syntax errors ("Unexpected token '<'", "html is not valid JS") that occur when
+    // a stale chunk URL gets served the SPA's index.html via the redirect fallback.
+    function isStaleChunkError(msg) {
+      if (!msg) return false;
+      return msg.indexOf('Failed to fetch dynamically imported module') !== -1
+        || msg.indexOf('error loading dynamically imported module') !== -1
+        || msg.indexOf('is not valid JS') !== -1
+        || msg.indexOf("Unexpected token '<'") !== -1
+        || msg.indexOf('Unexpected token <') !== -1;
+    }
+    function reloadOnce() {
+      if (!sessionStorage.getItem('chunk-reload')) {
+        sessionStorage.setItem('chunk-reload', '1');
+        location.reload();
+      }
+    }
+    window.addEventListener('error', function(e) {
+      if (isStaleChunkError(e.message)) reloadOnce();
+    });
+    window.addEventListener('unhandledrejection', function(e) {
+      var r = e.reason;
+      var msg = r && (r.message || (typeof r === 'string' ? r : ''));
+      if (isStaleChunkError(msg)) reloadOnce();
+    });
+  </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a54ae075dba74ea4',t:'MTc5MzcwMzY0Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a54ae075dba74ea4',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

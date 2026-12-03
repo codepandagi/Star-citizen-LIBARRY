@@ -1,0 +1,121 @@
+{
+  "reviewedAt": "2026-11-02",
+  "targetVersion": "4.10",
+  "status": "partial-spatial-evidence",
+  "sources": [
+    {
+      "name": "RSI 新舰问答",
+      "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21086-Q-A-DefenseCon-2956-New-Ships",
+      "scope": "结构调整说明，无货舱坐标"
+    },
+    {
+      "name": "RSI 锐伦介绍",
+      "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21140-Gatac-Railen",
+      "scope": "官方外观与装卸参考，无空间变换表"
+    },
+    {
+      "name": "Star Citizen Wiki 提取数据",
+      "url": "https://api.star-citizen.wiki/vehicles/drak-ironclad",
+      "scope": "4.10 网格尺寸与分区，不能确认舱壁和间距"
+    },
+    {
+      "name": "scunpacked-data",
+      "url": "https://github.com/StarCitizenWiki/scunpacked-data/tree/1340c8303709904165e2da0fa7060bce0624260b",
+      "scope": "货架骨骼引用；未包含被引用的 CGA / SOCPAK 几何"
+    },
+    {
+      "name": "Reclaimer 数据",
+      "url": "https://api.star-citizen.wiki/vehicles/aegs-reclaimer",
+      "scope": "总量 420 SCU"
+    },
+    {
+      "name": "Reclaimer 甲板资料",
+      "url": "https://starcitizen.tools/Reclaimer",
+      "scope": "处理甲板 240、货物甲板 180；未实测层高"
+    },
+    {
+      "name": "SC Cargo",
+      "url": "https://sc-cargo.space",
+      "scope": "布局示意坐标，无同版本实舱测量证明"
+    },
+    {
+      "name": "Ratjack",
+      "url": "https://ratjack.net/Star-Citizen/Cargo-Grids/",
+      "scope": "箱体排布参考，非舱壁测量"
+    },
+    {
+      "name": "Cargo Grid Reference Guide",
+      "url": "https://robertsspaceindustries.com/community-hub/post/cargo-grid-reference-guide-vqkv5cQI8ZCLC",
+      "scope": "作者说明为优化装箱数量的等距示意图"
+    },
+    {
+      "name": "Schaulers",
+      "url": "https://schaulers.space/manifest",
+      "scope": "二维区域与箱型容量；缺少高度、朝向和碰撞边界"
+    },
+    {
+      "name": "Jokers Gambit",
+      "url": "https://jokersgambit.org/trade?tab=cargo",
+      "scope": "4.10.2 网格尺寸；缺少空间位置"
+    },
+    {
+      "name": "VerseToolkit",
+      "url": "https://versetoolkit.com/cargo/?ship=gama-railen",
+      "scope": "尺寸装箱计算，不能证明倾斜货架位置"
+    },
+    {
+      "name": "SC DataHub",
+      "url": "https://www.sc-datahub.com/tools/cargo/planner",
+      "scope": "公开规划页，无可验证的实舱坐标"
+    },
+    {
+      "name": "GLS Companion",
+      "url": "https://github.com/OmegaTron75/GLSCompanion",
+      "scope": "声称支持货物几何，未取得可复核的坐标资料"
+    },
+    {
+      "name": "SCMDB",
+      "url": "https://scmdb.net/",
+      "scope": "首页可读，资源请求失败；本轮未取得坐标"
+    },
+    {
+      "name": "SPViewer",
+      "url": "https://www.spviewer.eu/performance",
+      "scope": "请求遇到跳转或连接失败；本轮未取得新坐标"
+    },
+    {
+      "name": "Erkul",
+      "url": "https://www.erkul.games/",
+      "scope": "连接失败；本轮未取得新坐标"
+    },
+    {
+      "name": "Ironclad 社区实装反馈",
+      "url": "https://www.reddit.com/r/starcitizen/comments/1tbex9f/ironclad_secure_cargo_storage/",
+      "scope": "安全舱在主舱上方；未给出测量高度"
+    },
+    {
+      "name": "Railen 社区装载反馈",
+      "url": "https://www.reddit.com/r/starcitizen/comments/1u951qr/railen_cargo_grid/",
+      "scope": "倾斜区与间隙反馈；无可核验角度"
+    }
+  ],
+  "findings": [
+    "铁甲原版：四块主舱网格 2160 SCU、五块安全舱网格 40 SCU；官网 2204 与提取合计 2200 存在差异，社区另计升降机容量，不能混合为一个实舱。",
+    "锐伦：六块网格合计 640 SCU；货架具有展开动画。相对骨骼偏移为零不等于船体坐标为零，真实角度和动画姿态未取得。",
+    "克拉克：六块 64 SCU 加三块 24 SCU，合计 456；保留分舱校准要求，尚未取得实际间距。",
+    "小刀：4 SCU 尺寸资料仍不能证明舱内真实位置、门洞与可超载边界；旧图和当前字段存在解释差异。",
+    "现有锐伦及克拉克 GLB 均只有一个合并节点，没有骨骼、动画或货舱节点，不能作为真实空间依据。",
+    "打捞者增加两甲板独立摆放与展开总览；显示高差不是实测层高，实验地板不是舱壁。"
+  ],
+  "remaining": [
+    "同版本货舱局部坐标与旋转",
+    "活动货架展开状态",
+    "舱壁、门洞、净高、非网格可摆放空间",
+    "铁甲容量差异复核"
+  ],
+  "rejected": [
+    "不以旧概念容量覆盖 4.10 数据",
+    "不以自动排开的示意坐标推算实际超载量",
+    "不将网格上层细分误当成独立二楼地板"
+  ]
+}

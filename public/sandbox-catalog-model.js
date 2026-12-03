@@ -1,0 +1,4 @@
+export const byLength=(a,b)=>(a.dim?.length??Infinity)-(b.dim?.length??Infinity)||String(a.name).localeCompare(String(b.name));
+export const orderedByLength=rows=>[...rows].sort(byLength);
+export function hostGroups(ships,unavailable=[]){return ['flight-ready','in-concept','npc'].map(status=>({status,label:status==='npc'?'NPC / 历史尺寸参照':status==='in-concept'?'概念 · 按长度升序':'可飞 · 按长度升序',ships:orderedByLength(ships.filter(s=>s.production_status===status)),unavailable:unavailable.filter(s=>s.production_status===status)}));}
+export function hostTransform(value={}){const out={x:0,y:0,z:0,rotation:0,locked:true};for(const key of ['x','y','z']){const n=value[key]??0;if(!Number.isFinite(n)||Math.abs(n)>10000||key==='y'&&n<0)throw Error('基准飞船坐标无效');out[key]=n;}out.locked=value.locked!==false;return out;}

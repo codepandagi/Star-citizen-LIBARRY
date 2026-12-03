@@ -1,0 +1,258 @@
+{
+  "url": "https://scminer.rocks/data/refineries",
+  "rows": [],
+  "links": [
+    {
+      "href": "/",
+      "text": "SCMINER"
+    },
+    {
+      "href": "/updates",
+      "text": "UPDATES"
+    },
+    {
+      "href": "/account",
+      "text": "ACCOUNT"
+    },
+    {
+      "href": "/data/where-to-mine",
+      "text": "Where to MineHOT"
+    },
+    {
+      "href": "/data/refineries",
+      "text": "Refinery DecksNEW"
+    },
+    {
+      "href": "/data/mining-heads",
+      "text": "Mining HeadsNEW"
+    },
+    {
+      "href": "/data/gadgets",
+      "text": "Gadgets & ModulesNEW"
+    },
+    {
+      "href": "/data/mineral-directory",
+      "text": "Mineral Directory"
+    },
+    {
+      "href": "/data/ore-by-location",
+      "text": "Ore by Location"
+    },
+    {
+      "href": "/data/signature-scanner",
+      "text": "Signature Scanner"
+    },
+    {
+      "href": "/compare",
+      "text": "Compare Matrix"
+    },
+    {
+      "href": "/calculators/rock-crackability",
+      "text": "Can I Crack It?NEW"
+    },
+    {
+      "href": "/calculators/refinery-tracker",
+      "text": "Refinery TrackerNEW"
+    },
+    {
+      "href": "/calculators/aaron-halo",
+      "text": "Aaron Halo NavigatorNEW"
+    },
+    {
+      "href": "/calculators/laser-simulator",
+      "text": "Laser SimulatorNEW"
+    },
+    {
+      "href": "/calculators/work-order",
+      "text": "Is It Worth Mining?NEW"
+    },
+    {
+      "href": "/calculators/loadout",
+      "text": "Ship Loadout Builder"
+    },
+    {
+      "href": "/calculators/rock-cluster",
+      "text": "Rock Cluster Analyzer"
+    },
+    {
+      "href": "/guides",
+      "text": "Battaglia Missions Guide4.10"
+    },
+    {
+      "href": "/updates",
+      "text": "UPDATES & NEWSLIVE"
+    },
+    {
+      "href": "/account",
+      "text": "MINER ACCOUNT & CLOUD SYNC"
+    },
+    {
+      "href": "/",
+      "text": "Home"
+    },
+    {
+      "href": "/calculators/work-order",
+      "text": "IS IT WORTH MINING?"
+    },
+    {
+      "href": "/calculators/refinery-tracker",
+      "text": "REFINERY TRACKER"
+    },
+    {
+      "href": "/data/refineries/arc-l1",
+      "text": "Stanton SYSTEMHigh UEE SecurityARC-L1\"Wide Forest\"Top Ore Bonus:Quartz (+11%)Quartz+11%Beryl+7%Titanium+5%Quantainium+3%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large, Extra-Large (Hangars 1–6)10 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/arc-l2",
+      "text": "Stanton SYSTEMHigh UEE SecurityARC-L2\"Lively Pathway\"Top Ore Bonus:Gold (+7%)Gold+7%Copper+6%Quantainium+3%Titanium+3%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large9 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/arc-l4",
+      "text": "Stanton SYSTEMMedium SecurityARC-L4\"Faint Glen\"Top Ore Bonus:Taranite (+5%)Taranite+5%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large11 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/cru-l1",
+      "text": "Stanton SYSTEMHigh UEE SecurityCRU-L1\"Ambitious Dream\"Top Ore Bonus:Corundum (+7%)Corundum+7%Beryl+7%Iron+2%Tungsten+2%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large, Extra-Large9 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/hur-l1",
+      "text": "Stanton SYSTEMHigh UEE SecurityHUR-L1\"Green Glade\"Top Ore Bonus:Tungsten (+4%)Tungsten+4%Quantainium+2%Laranite+2%Borase+1%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large, Extra-Large11 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/hur-l2",
+      "text": "Stanton SYSTEMHigh UEE SecurityHUR-L2\"Faithful Dream\"Top Ore Bonus:Quantainium (+2%)Quantainium+2%Beryl+1%Corundum+1%Gold+1%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large8 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/mic-l1",
+      "text": "Stanton SYSTEMHigh UEE SecurityMIC-L1\"Shallow Frontier\"Top Ore Bonus:Agricium (+8%)Agricium+8%Aluminium+7%Copper+4%Corundum+2%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large, Extra-Large8 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/mic-l2",
+      "text": "Stanton SYSTEMHigh UEE SecurityMIC-L2\"Long Forest\"Top Ore Bonus:Tungsten (+9%)Tungsten+9%Bexalite+9%Gold+9%Titanium+6%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large11 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/mic-l5",
+      "text": "Stanton SYSTEMHigh UEE SecurityMIC-L5\"Modern Icarus\"Top Ore Bonus:Titanium (+13%)Titanium+13%Bexalite+12%Borase+9%Copper+9%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large10 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/levski",
+      "text": "Nyx SYSTEMMedium SecurityLevski\"Nyx\"Top Ore Bonus:Pressurized Ice (+10%)Pressurized Ice+10%Tin+9%Taranite+8%Iron+8%FACILITY:Surface City / HubPAD SIZES:Surface Hangars 1–6 (Up to Large/XL)22 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/pyro-gateway",
+      "text": "Stanton SYSTEMHigh UEE SecurityPyro Gateway\"Stanton\"Top Ore Bonus:Corundum (+7%)Corundum+7%Beryl+7%Iron+2%Tungsten+2%FACILITY:Jump Point GatewayPAD SIZES:Capital / XL Docking Hub9 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/nyx-gateway-stanton",
+      "text": "Stanton SYSTEMHigh UEE SecurityNyx Gateway\"Stanton\"Top Ore Bonus:Quartz (+11%)Quartz+11%Beryl+7%Titanium+5%Quantainium+3%FACILITY:Jump Point GatewayPAD SIZES:Capital / XL Docking Hub10 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/terra-gateway",
+      "text": "Stanton SYSTEMHigh UEE SecurityTerra Gateway\"Stanton\"Top Ore Bonus:Agricium (+8%)Agricium+8%Aluminium+7%Copper+4%Corundum+2%FACILITY:Jump Point GatewayPAD SIZES:Capital / XL Docking Hub8 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/ruin-station",
+      "text": "Pyro SYSTEMLawless Outlaw ZoneRuin Station\"Pyro\"Top Ore Bonus:Tungsten (+4%)Tungsten+4%Laranite+2%Quantainium+2%Borase+1%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large (Hazardous Approach)11 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/checkmate-station",
+      "text": "Pyro SYSTEMLawless Outlaw ZoneCheckmate Station\"Pyro\"Top Ore Bonus:Tungsten (+4%)Tungsten+4%Laranite+2%Quantainium+2%Borase+1%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large11 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/orbituary",
+      "text": "Pyro SYSTEMLawless Outlaw ZoneOrbituary\"Pyro\"Top Ore Bonus:Tungsten (+4%)Tungsten+4%Quantainium+2%Laranite+2%Borase+1%FACILITY:Lagrange StationPAD SIZES:Small, Medium, Large11 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/nyx-gateway-pyro",
+      "text": "Pyro SYSTEMLawless Outlaw ZoneNyx Gateway\"Pyro\"Top Ore Bonus:Tungsten (+4%)Tungsten+4%Quantainium+2%Laranite+2%Borase+1%FACILITY:Jump Point GatewayPAD SIZES:Large / Capital11 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/data/refineries/stanton-gateway",
+      "text": "Pyro SYSTEMMedium SecurityStanton Gateway\"Pyro\"Top Ore Bonus:Tungsten (+4%)Tungsten+4%Quantainium+2%Laranite+2%Borase+1%FACILITY:Jump Point GatewayPAD SIZES:Large / Capital11 Ore MultipliersSTATION PROFILE"
+    },
+    {
+      "href": "/calculators/refinery-tracker",
+      "text": "Refinery TrackerTRACKERDirect in-game OCR terminal scan and live countdowns"
+    },
+    {
+      "href": "/calculators/work-order",
+      "text": "Is It Worth Mining?PROFITCalculate multi-crew payout splits and station fees"
+    },
+    {
+      "href": "/data/where-to-mine",
+      "text": "Where to MineHOTSPOTSFind high-yield deposits closest to your favorite refinery"
+    },
+    {
+      "href": "/data/where-to-mine",
+      "text": "Where to Mine"
+    },
+    {
+      "href": "/data/refineries",
+      "text": "Refinery Decks"
+    },
+    {
+      "href": "/data/mineral-directory",
+      "text": "Mineral Directory"
+    },
+    {
+      "href": "/data/mining-heads",
+      "text": "Mining Heads"
+    },
+    {
+      "href": "/data/gadgets",
+      "text": "Mining Gadgets"
+    },
+    {
+      "href": "/data/ore-by-location",
+      "text": "Ore by Location"
+    },
+    {
+      "href": "/data/signature-scanner",
+      "text": "Signature Scanner"
+    },
+    {
+      "href": "/calculators/loadout",
+      "text": "Loadout Calculator"
+    },
+    {
+      "href": "/calculators/rock-crackability",
+      "text": "Can I Crack It?"
+    },
+    {
+      "href": "/calculators/aaron-halo",
+      "text": "Aaron Halo"
+    },
+    {
+      "href": "/calculators/refinery-tracker",
+      "text": "Refinery Tracker"
+    },
+    {
+      "href": "/guides",
+      "text": "Battaglia Missions"
+    },
+    {
+      "href": "/compare",
+      "text": "Versus Matrix"
+    },
+    {
+      "href": "/updates",
+      "text": "UPDATES & NEWS"
+    },
+    {
+      "href": "/contact",
+      "text": "CONTACT & SUPPORT"
+    },
+    {
+      "href": "https://www.robertsspaceindustries.com/enlist?referral=STAR-9YNG-FX6K",
+      "text": "ENLIST"
+    },
+    {
+      "href": "https://www.google.com/preferences/source?url=https%3A%2F%2Fscminer.rocks",
+      "text": "PREFER ON GOOGLE[SEARCH]"
+    },
+    {
+      "href": "https://ko-fi.com/Y3V223MLR9",
+      "text": "SUPPORT ON KO-FI[DONATE]"
+    }
+  ]
+}

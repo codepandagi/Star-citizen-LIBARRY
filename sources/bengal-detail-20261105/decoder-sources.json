@@ -1,0 +1,38 @@
+[
+  {
+    "file": "DRACOLoader.js",
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/loaders/DRACOLoader.js",
+    "bytes": 16781,
+    "sha256": "7a4a51c694a6c9f983be452cc82b365e69ce08424654e3f245b4115e6efef258"
+  },
+  {
+    "file": "draco_wasm_wrapper.js",
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/libs/draco/gltf/draco_wasm_wrapper.js",
+    "bytes": 58456,
+    "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6"
+  },
+  {
+    "file": "draco_decoder.wasm",
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/libs/draco/gltf/draco_decoder.wasm",
+    "bytes": 192420,
+    "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac"
+  },
+  {
+    "file": "draco_decoder.js",
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/libs/draco/gltf/draco_decoder.js",
+    "bytes": 512465,
+    "sha256": "8625489da79a805f4f2a7d511c3e52d8b4085608a9d2a4d5f4f9de5db0aea04f"
+  },
+  {
+    "file": "DRACO-LICENSE",
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/libs/draco/README.md",
+    "bytes": 1489,
+    "sha256": "8b9d277bf5743f4ce8d85d63c16690071b53f81796e877d4d395af943bde02a0"
+  },
+  {
+    "file": "THREE-LICENSE",
+    "url": "https://raw.githubusercontent.com/mrdoob/three.js/r180/LICENSE",
+    "bytes": 1081,
+    "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+  }
+]

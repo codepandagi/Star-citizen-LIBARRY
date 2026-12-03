@@ -1,0 +1,1 @@
+import{DatabaseSync}from'node:sqlite';import{label}from'./public/localization.js';const d=new DatabaseSync('storage/library.sqlite',{readOnly:true});console.log(d.prepare("SELECT manufacturer,count(*) n FROM records WHERE kind IN('ships','items') GROUP BY manufacturer ORDER BY n DESC").all().filter(x=>x.manufacturer&&!label(x.manufacturer)).slice(0,35));

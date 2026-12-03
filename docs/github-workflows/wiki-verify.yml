@@ -1,0 +1,105 @@
+name: Verify Wiki changes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wiki-verify
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DSA_WIKI_STATE_DIR: work/wiki-ci-state
+      REVIEW_DIR: work/wiki-ci-review
+    steps:
+      - name: Check out the reviewed catalog and baseline
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js 24
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Verify the collector with fixtures
+        run: |
+          test -s sources/releases/catalog.json
+          test -s sources/wiki-refresh/state.json
+          node --test wiki-version-refresh.test.mjs wiki-event-cadence.test.mjs
+
+      - name: Restore prior collector state
+        id: state
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: ${{ env.DSA_WIKI_STATE_DIR }}
+          key: wiki-state-${{ hashFiles('wiki-version-refresh.mjs', 'sources/wiki-refresh/state.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: wiki-state-${{ hashFiles('wiki-version-refresh.mjs', 'sources/wiki-refresh/state.json') }}-
+
+      - name: Collect and report Wiki changes
+        id: check
+        env:
+          MANUAL_CHECK: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          node --input-type=module <<'NODE'
+          import {mkdir, readFile, writeFile} from 'node:fs/promises';
+          import {join} from 'node:path';
+          import {readWikiVersionDiff, refreshWikiVersions} from './wiki-version-refresh.mjs';
+
+          const root = process.cwd();
+          const stateDirectory = process.env.DSA_WIKI_STATE_DIR;
+          const result = await refreshWikiVersions({
+            root, stateDirectory, force:process.env.MANUAL_CHECK === 'true',
+          });
+          const diff = await readWikiVersionDiff(root, undefined, {stateDirectory});
+          const catalog = JSON.parse(await readFile('sources/releases/catalog.json','utf8'));
+          const officialBuild = catalog.entries.find(entry => entry.version === catalog.current && entry.state === 'released')?.build;
+          const report = {
+            runStatus:result.status,
+            dataStatus:diff.status,
+            checkedAt:diff.checkedAt,
+            successfulAt:diff.successfulAt,
+            retryAt:result.retryAt || diff.retryAt,
+            errorReason:diff.errorReason,
+            baselineBuild:result.baselineBuild || diff.fromBuild,
+            officialBuild,
+            wikiDiffBuild:diff.toBuild,
+            candidates:diff.candidates,
+            counts:diff.counts,
+            truncated:diff.truncated,
+            source:diff.source,
+            commit:process.env.GITHUB_SHA,
+          };
+          const output = process.env.REVIEW_DIR;
+          await mkdir(output,{recursive:true});
+          await writeFile(join(output,'wiki-report.json'), JSON.stringify(report,null,2)+'\n');
+          await writeFile(join(output,'wiki-diff.json'), JSON.stringify(diff,null,2)+'\n');
+          console.log(JSON.stringify(report,null,2));
+          if (['stale','offline','busy'].includes(result.status)) process.exitCode = 1;
+          NODE
+
+      - name: Save collector state and retry window
+        if: ${{ !cancelled() && hashFiles('work/wiki-ci-state/state.json') != '' }}
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: ${{ env.DSA_WIKI_STATE_DIR }}
+          key: ${{ steps.state.outputs.cache-primary-key }}
+
+      - name: Upload the Wiki review files
+        if: ${{ !cancelled() && hashFiles('work/wiki-ci-review/wiki-report.json', 'work/wiki-ci-review/wiki-diff.json') != '' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: wiki-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.REVIEW_DIR }}/wiki-report.json
+            ${{ env.REVIEW_DIR }}/wiki-diff.json
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,26 @@
+{
+  "added": 4690,
+  "coverage": {
+    "ships": {
+      "total": 256,
+      "translated": 169
+    },
+    "items": {
+      "total": 12617,
+      "translated": 6058
+    },
+    "changes": {
+      "total": 835,
+      "translated": 0
+    },
+    "versions": {
+      "total": 39,
+      "translated": 0
+    },
+    "worlds": {
+      "total": 4,
+      "translated": 0
+    }
+  },
+  "checked_at": "2026-10-23T18:07:14.406Z"
+}
