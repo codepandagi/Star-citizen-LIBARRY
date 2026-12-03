@@ -13,6 +13,8 @@ node deployment/bootstrap.mjs publish --ref main
 
 这个入口每次从 GitHub 当前固定提交取得发布程序并校验文件，再执行计划或发布。运维脚本和服务器更新器也来自同一提交。本机入口不存放 GitHub 令牌或服务器口令。
 
+本机也提供 `F:\CODEX\work\dsa-cloud-release` 入口：`检查线上更新.cmd` 查看计划，`发布线上更新.cmd` 发布。可选的 `config.local.json` 只保存本机代理、主机和现有 SSH 密钥路径，留在本机；`runtime/gh.exe` 使用已经登录的官方 GitHub CLI。
+
 `plan` 读取 GitHub 固定提交和服务器现状，生成差异与完整性清单；仅向独立暂存目录写入辅助文件。`publish` 只下载及上传需要改变的文件，在服务器校验后上线。也可指定 `--scope site` 或 `--scope ops`，以及 `--ref 完整提交号`。指定 `--gh 路径` 可使用已有的便携 GitHub CLI。SSH 主机、用户和现有密钥可通过 `--host`、`--user`、`--identity` 明确指定。
 
 首次纳管需要 `--base 已审核的GitHub提交号`。服务器已有、仓库此前尚未收录的运维文件必须先核对，只有首次纳管可显式使用 `--adopt-existing-ops`。正常发布使用服务器上次成功收据，不再填写首次参数。

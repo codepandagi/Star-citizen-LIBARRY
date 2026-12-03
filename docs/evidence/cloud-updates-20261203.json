@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-03T15:49:28.147865+00:00",
+  "repository": "XGx2/Star-citizen-LIBARRY",
+  "first_commit": "2d9085859ab81f190459512311652b76d16c0295",
+  "site_release": "/srv/dsa/releases/release-20261123-official-first",
+  "ops_files_verified": 68,
+  "changed_ops_files": 32,
+  "transferred_bytes": 767171,
+  "configuration_preserved": true,
+  "repeat_status": "unchanged",
+  "tests": {
+    "ops_windows": 196,
+    "publisher_client": 4,
+    "publisher_linux": 20
+  },
+  "site_program_changes": 0,
+  "scheduler_nodes": [
+    "00:05",
+    "01:00",
+    "09:00",
+    "17:00"
+  ]
+}

@@ -25,8 +25,8 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 403,
-      "sha256": "da63d5a18c17e698daf447ccdafa5184bb0cf4e20bb998634ac7ac9715b6bfa3"
+      "bytes": 445,
+      "sha256": "f5b3c4aaa4119c8f54df51aa2041f84bebad63833640d2468af906f0afc08221"
     },
     {
       "path": "AGENTS.md",
@@ -270,13 +270,18 @@
     },
     {
       "path": "deployment/README.md",
-      "bytes": 3486,
-      "sha256": "1a91c0a78d6ccf16aa0fa9d4879e1610769f1e72689153390bd87027a9ef202a"
+      "bytes": 3783,
+      "sha256": "3a8019ee17232e33dd4604bd47505f6f2e379e2a9a0c704dc2a0553c4d437402"
     },
     {
       "path": "deployment/bootstrap.mjs",
       "bytes": 2675,
       "sha256": "247259ee3a9f45859161453616fdf5e67612786994a027f8eb23f401049773c4"
+    },
+    {
+      "path": "deployment/local-entry.mjs",
+      "bytes": 1146,
+      "sha256": "677a7ae3c2bc3409b734004c09d38dfb80374074c31c770103b8cb258c9a9070"
     },
     {
       "path": "deployment/release.mjs",
@@ -287,6 +292,11 @@
       "path": "deployment/release.test.mjs",
       "bytes": 2011,
       "sha256": "c963389cd25f488d1b073958f0a0d1c49681712640eca5b92fced0d5b375eacd"
+    },
+    {
+      "path": "deployment/run-online.cmd",
+      "bytes": 294,
+      "sha256": "f5a938e0a84ec4e02952a632a9cad97323fe2d59986bdf6e821ef2bac15f78ab"
     },
     {
       "path": "deployment/server.py",
@@ -325,13 +335,13 @@
     },
     {
       "path": "docs/UPDATE-CASES.md",
-      "bytes": 71040,
-      "sha256": "045691d81cd876249b56339125f75b0694df853cb3c20b8a7dc65eefdf1acf01"
+      "bytes": 72708,
+      "sha256": "52bf69ee6129c454d2616471949b19c4fea687f8c2e0e84152bd7771c7c457d5"
     },
     {
       "path": "docs/UPDATE-CHECKLIST.md",
-      "bytes": 32213,
-      "sha256": "2f50e8192aaa98660f82e644dad62532f7119af6d304c39ccf23cfa5d205cb16"
+      "bytes": 32466,
+      "sha256": "f9a28b9229c447cd9ff00849e1ed83447ed4d14f94564453d49b20af02bc9201"
     },
     {
       "path": "docs/VERIFICATION-20261120-MULTICHANNEL.md",
@@ -357,6 +367,11 @@
       "path": "docs/VERSION-UPDATE.md",
       "bytes": 7091,
       "sha256": "196bb30d14bef64c9a8d74cd8575c62e3c9be60fcb3e5d234d602c2ed97bbaad"
+    },
+    {
+      "path": "docs/evidence/cloud-updates-20261203.json",
+      "bytes": 628,
+      "sha256": "eb28fcf8ffca2dfbcedeb981e9c4067a986f9b9f61402e3fee722fb1bb2aac80"
     },
     {
       "path": "docs/evidence/live-status-release-20261120.json",
