@@ -1,4 +1,4 @@
-> **GitHub 完整快照：** Node.js 24+ 下运行 `npm start`；首次启动自动还原已校验资料库。上传范围、排除项和调度说明见 [docs/GITHUB.md](docs/GITHUB.md)。下方保留历史项目说明。
+> **线上代码更新：** 网站与 `ops/` 运维脚本统一在本仓库维护，按固定 Git 提交发布到正式服务器；入口和保护规则见 [deployment/README.md](deployment/README.md)。Node.js 24+ 下运行 `npm start` 可在本机还原资料库并预览。下方保留历史项目说明。
 
 # DSA 星海档案 v3 · 首页 / 百科 / CCU 与 WB
 

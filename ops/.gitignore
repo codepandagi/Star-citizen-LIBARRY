@@ -1,0 +1,23 @@
+# Program sources are versioned; machine state and credentials stay private.
+/runtime/
+/work/
+/state/
+/cache/
+/logs/
+node_modules/
+__pycache__/
+*.pyc
+/server.config.json
+/config.json
+*.local.json
+management-token.txt
+*.secret
+*.sqlite*
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.tmp

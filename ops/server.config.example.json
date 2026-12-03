@@ -1,0 +1,68 @@
+{
+  "projectRoot": "/srv/dsa/current",
+  "stateDirectory": "/var/lib/dsa-operations",
+  "reviewedDirectory": "/var/lib/dsa-reviewed",
+  "tokenFile": "management-token.txt",
+  "port": 8092,
+  "scheduleEnabled": false,
+  "requireOnline": true,
+  "publicOrigin": "https://scdsa.wiki",
+  "incrementalSteps": [
+    "rsiNews",
+    "wiki",
+    "incremental"
+  ],
+  "maintenanceSteps": [
+    "events",
+    "health",
+    "pages",
+    "backup",
+    "retention"
+  ],
+  "initialSources": {
+    "incremental": false,
+    "news": false,
+    "rsiNews": false,
+    "wiki": false,
+    "backup": false,
+    "retention": false
+  },
+  "rsiNews": {
+    "enabled": false,
+    "verifyOrigin": "http://127.0.0.1:8080"
+  },
+  "wiki": {
+    "enabled": false
+  },
+  "commerce": {
+    "catalogEnabled": false
+  },
+  "officialEvents": {
+    "enabled": false
+  },
+  "activityVerification": {
+    "enabled": false,
+    "maxRequests": 6
+  },
+  "health": {
+    "systemd": true,
+    "checkProjectDatabase": true
+  },
+  "retention": {
+    "enabled": false,
+    "minAgeDays": 3
+  },
+  "heroMedia": {
+    "enabled": false,
+    "publishDirectory": "/var/lib/dsa-wiki/hero-media",
+    "verifyOrigin": "http://127.0.0.1:8080"
+  },
+  "wbccuVerification": {
+    "enabled": false,
+    "publishDirectory": "/var/lib/dsa-wiki/ccu",
+    "verifyOrigin": "http://127.0.0.1:8080",
+    "maxRequests": 128,
+    "maxOrigins": 250,
+    "maxDurationMs": 420000
+  }
+}

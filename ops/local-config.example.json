@@ -1,0 +1,15 @@
+{
+  "port": 8765,
+  "pollMinutes": 5,
+  "remoteUrl": "",
+  "remoteTokenFile": "management-token.txt",
+  "sshTunnel": {
+    "enabled": false,
+    "host": "39.96.114.134",
+    "username": "root",
+    "identityFile": "",
+    "remotePort": 8092
+  },
+  "publicUrls": []
+}
+

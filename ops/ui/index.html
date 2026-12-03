@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>DSA 运维后台</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="shell masthead-inner">
+    <a class="brand" href="#overview"><span>DSA</span><strong>运维后台</strong></a>
+    <nav aria-label="功能导航">
+      <a href="#overview" data-page="overview">总览</a>
+      <a href="#runs" data-page="runs">任务记录</a>
+      <a href="#coverage" data-page="coverage">更新覆盖</a>
+      <a href="#activities" data-page="activities">活动与版本</a>
+      <a href="#settings" data-page="settings">设置与维护</a>
+    </nav>
+    <div class="connection">
+      <span id="connection-mode" class="tag quiet" role="status">正在读取本机服务</span>
+      <small id="connection-time"></small>
+    </div>
+  </div>
+</header>
+<main class="shell">
+  <div class="page-title">
+    <div><h1 id="page-title">运行总览</h1><p id="page-caption">下一次运行时间待确认</p></div>
+    <button type="button" id="sync-button">同步远端记录</button>
+  </div>
+  <p id="connection-note" class="notice" role="status" hidden></p>
+  <div class="notice" role="status" id="action-result" hidden><span></span> <button id="action-run" type="button" hidden>查看任务</button></div>
+
+  <section id="overview" aria-labelledby="page-title">
+    <div class="stat-grid" id="overview-stats" aria-live="polite"></div>
+    <p id="overview-runtime" class="overview-runtime" aria-live="polite"></p>
+    <section class="actions" aria-label="常用操作">
+      <article class="action-card"><h2>立即增量更新</h2><p>按现有来源检查并验证已确认的差异。</p><button type="button" class="primary" data-command="run" data-kind="incremental">立即更新</button></article>
+      <article class="action-card"><h2>检查服务健康</h2><p>读取服务器、数据库和公开页面状态。</p><button type="button" data-command="run" data-kind="health">立即健康检查</button></article>
+      <article class="action-card"><h2>检查活动与版本</h2><p>按现有来源查明公告、日期和待核项目。</p><button type="button" data-command="run" data-kind="events">检查活动与版本</button></article>
+      <article class="action-card"><h2>本机检查公网访问</h2><p id="overview-probe">当前没有本机检查结果。</p><button id="probe-button" type="button">从本机检查</button></article>
+    </section>
+  </section>
+
+  <section class="workbench" id="runs" aria-label="任务记录与日志">
+    <aside class="panel filters">
+      <h2>筛选记录</h2>
+      <form id="run-filters">
+        <label>关键词<input type="search" name="query" placeholder="编号、条目、错误" maxlength="120"></label>
+        <div class="date-fields">
+          <label>开始日期<input type="date" name="dateFrom"></label>
+          <label>结束日期<input type="date" name="dateTo"></label>
+        </div>
+        <label>任务类型<select name="kind" id="kind-filter"><option value="">全部</option></select></label>
+        <label>触发方式<select name="trigger" id="trigger-filter"><option value="">全部</option></select></label>
+        <label>执行结果<select name="state" id="state-filter"><option value="">全部</option></select></label>
+        <div class="buttons"><button type="submit" class="primary">应用筛选</button><button type="reset">清空</button></div>
+      </form>
+      <button id="show-issues" type="button" class="text-button">查看失败任务</button>
+    </aside>
+    <div class="records">
+      <section class="panel" aria-labelledby="runs-heading">
+        <div class="panel-header"><h2 id="runs-heading">任务记录</h2><button id="export-runs" type="button" disabled>导出本页</button></div>
+        <p class="loading" id="runs-status" role="status">正在加载任务记录…</p>
+        <div class="table-scroll">
+          <table id="run-table" hidden><thead><tr><th scope="col">计划时间</th><th scope="col">任务</th><th scope="col">触发</th><th scope="col">结果</th></tr></thead><tbody id="run-rows"></tbody></table>
+        </div>
+        <div class="pager" id="run-pagination" hidden>
+          <button id="run-prev" type="button">上一页</button><span id="run-page-number">第 1 页</span><button id="run-next" type="button">下一页</button>
+        </div>
+      </section>
+      <section id="run-detail" class="panel detail" aria-live="polite" tabindex="-1" hidden></section>
+    </div>
+    <section class="panel log-panel" aria-labelledby="logs-heading">
+      <div class="panel-header"><h2 id="logs-heading">任务日志</h2><button id="all-logs" type="button">查看本页日志</button></div>
+      <label class="log-search">日志搜索<input id="log-query" type="search" placeholder="按时间或内容查找"></label>
+      <div class="log-actions">
+        <label class="check"><input id="log-follow" type="checkbox"> 跟随最新</label>
+        <button id="copy-logs" type="button" disabled>复制</button>
+      </div>
+      <p id="logs-status" class="muted log-status" role="status"></p>
+      <ol id="log-items" class="log-items" tabindex="0" aria-label="日志内容"></ol>
+      <button id="more-logs" type="button" hidden>显示更多</button>
+    </section>
+  </section>
+
+  <section id="activities" aria-labelledby="page-title" hidden>
+    <div id="activity-content" aria-live="polite"></div>
+  </section>
+
+  <section id="coverage" class="panel coverage" aria-labelledby="page-title" hidden>
+    <form id="coverage-filters" class="coverage-filters" aria-label="筛选更新覆盖">
+      <label>内容类别<select name="category" id="coverage-category"><option value="">全部类别</option></select></label>
+      <label>来源<select name="source" id="coverage-source"><option value="">全部来源</option></select></label>
+      <label>本次结果<select name="result" id="coverage-result"><option value="">全部结果</option></select></label>
+      <label>对应页面<select name="page" id="coverage-page"><option value="">全部页面</option></select></label>
+      <button type="reset">清空筛选</button>
+    </form>
+    <p id="coverage-status" class="loading" role="status">正在读取更新覆盖…</p>
+    <div class="table-scroll" aria-label="更新覆盖表" role="region" tabindex="0" id="coverage-table-region" hidden>
+      <table id="coverage-table">
+        <thead><tr><th scope="col">内容类别</th><th scope="col">来源</th><th scope="col">对应页面</th>
+          <th scope="col">计划频率</th><th scope="col">最近尝试</th><th scope="col">最近成功</th>
+          <th scope="col">本次结果</th><th scope="col">待处理内容</th></tr></thead>
+        <tbody id="coverage-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="settings" class="settings-grid" aria-labelledby="page-title" hidden>
+    <section class="panel settings-card">
+      <h2>任务安排</h2>
+      <p>以下为北京时间。活动与版本节点并入固定轮次。</p>
+      <dl class="fact-list">
+        <div><dt>增量更新</dt><dd>00:05、09:00、17:00</dd></div>
+        <div><dt>增量保底</dt><dd>01:00 核对当天 00:05 的结果</dd></div>
+        <div><dt>其他任务</dt><dd>01:00、09:00、17:00</dd></div>
+      </dl>
+      <div class="buttons">
+        <button type="button" data-command="preview" data-kind="incremental">试运行增量更新</button>
+        <button type="button" data-command="pause" data-kind="incremental">暂停增量排程</button>
+        <button type="button" data-command="resume" data-kind="incremental">恢复增量排程</button>
+      </div>
+      <p class="muted" id="schedule-state"></p>
+      <div id="source-settings"></div>
+    </section>
+    <section class="panel settings-card">
+      <h2>本机连接</h2>
+      <div id="local-config"></div>
+      <p>远端连接地址和访问凭据由本机配置。修改后重新启动本机服务。</p>
+      <p id="local-cache-state" class="muted"></p>
+    </section>
+    <section class="panel settings-card">
+      <h2>本机公网检查记录</h2>
+      <div id="probe-history"></div>
+      <p class="muted">只反映本机能否访问公网地址。服务器内部状态需由远端检测服务确认。</p>
+      <button id="settings-probe" type="button">立即检查</button>
+    </section>
+    <section class="panel settings-card">
+      <h2>留存检查</h2><p>可先查看留存规则匹配的记录。</p>
+      <button type="button" data-command="preview" data-kind="retention">预览留存检查</button>
+    </section>
+  </section>
+</main>
+</body>
+</html>

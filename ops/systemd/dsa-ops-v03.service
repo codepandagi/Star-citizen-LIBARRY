@@ -1,0 +1,25 @@
+[Unit]
+Description=DSA independent operations service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=dsa
+Group=dsa
+WorkingDirectory=/opt/dsa-ops-v03
+ExecStart=/opt/node/v24.17.0/bin/node /opt/dsa-ops-v03/ops.mjs --config /etc/dsa-ops/server.config.json server
+Restart=on-failure
+RestartSec=5s
+TimeoutStopSec=25s
+KillMode=control-group
+StateDirectory=dsa-operations
+StateDirectoryMode=0700
+UMask=0077
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectHome=true
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target

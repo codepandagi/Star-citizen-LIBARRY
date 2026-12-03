@@ -1,0 +1,141 @@
+{
+  "projectRoot": "/srv/dsa/current",
+  "stateDirectory": "/var/lib/dsa-operations",
+  "reviewedDirectory": "/var/lib/dsa-reviewed",
+  "tokenFile": "management-token.txt",
+  "port": 8092,
+  "scheduleEnabled": true,
+  "requireOnline": true,
+  "publicOrigin": "http://127.0.0.1:8080",
+  "incrementalSteps": [
+    "rsiNews",
+    "officialVersions",
+    "wikiVersion",
+    "wikiMissions",
+    "commerce",
+    "wbccu",
+    "siteData",
+    "incremental"
+  ],
+  "maintenanceSteps": [
+    "events",
+    "health",
+    "pages",
+    "backupStatus",
+    "retention",
+    "creator",
+    "media",
+    "weekly",
+    "monthly"
+  ],
+  "scheduledSourceWindows": {
+    "wikiVersion": {
+      "times": [
+        "09:00",
+        "17:00"
+      ]
+    },
+    "wikiMissions": {
+      "times": [
+        "09:00",
+        "17:00"
+      ]
+    },
+    "creator": {
+      "time": "09:00"
+    },
+    "wbccu": {
+      "time": "09:00"
+    },
+    "weekly": {
+      "time": "09:00",
+      "weekday": "MO"
+    },
+    "monthly": {
+      "time": "17:00",
+      "weekday": "MO",
+      "firstWeek": true
+    }
+  },
+  "onceDailySources": [
+    "wbccu"
+  ],
+  "initialSources": {
+    "incremental": false,
+    "news": false,
+    "wiki": false,
+    "backup": false
+  },
+  "rsiNews": {
+    "enabled": true,
+    "publishDirectory": "/var/lib/dsa-wiki/news",
+    "verifyOrigin": "http://127.0.0.1:8080"
+  },
+  "productionWiki": {
+    "enabled": true,
+    "stateDirectory": "/var/lib/dsa-wiki"
+  },
+  "commerce": {
+    "catalogEnabled": true,
+    "publishSnapshot": "/var/lib/dsa-wiki/official-ships.json"
+  },
+  "officialEvents": {
+    "enabled": true,
+    "publishSnapshot": "/var/lib/dsa-wiki/official-ship-notes.json"
+  },
+  "activityVerification": {
+    "enabled": true,
+    "maxRequests": 6
+  },
+  "wiki": {
+    "enabled": false
+  },
+  "health": {
+    "systemd": true,
+    "checkProjectDatabase": true
+  },
+  "contentChecks": {
+    "loopbackOrigin": "http://127.0.0.1:8080"
+  },
+  "pageChecks": [
+    {
+      "path": "/",
+      "format": "html"
+    },
+    {
+      "path": "/news",
+      "format": "html"
+    },
+    {
+      "path": "/api/health",
+      "format": "json",
+      "expectedOk": true
+    },
+    {
+      "path": "/api/changes",
+      "format": "json",
+      "field": "data"
+    }
+  ],
+  "retention": {
+    "enabled": true,
+    "minAgeDays": 3
+  },
+  "heroMedia": {
+    "enabled": true,
+    "publishDirectory": "/var/lib/dsa-wiki/hero-media",
+    "verifyOrigin": "http://127.0.0.1:8080"
+  },
+  "wbccuVerification": {
+    "enabled": true,
+    "publishDirectory": "/var/lib/dsa-wiki/ccu",
+    "verifyOrigin": "http://127.0.0.1:8080",
+    "maxRequests": 128,
+    "maxOrigins": 250,
+    "maxDurationMs": 420000
+  },
+  "officialVersions": {
+    "enabled": true,
+    "publishSnapshot": "/var/lib/dsa-wiki/official-releases.json"
+  }
+}
