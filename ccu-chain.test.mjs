@@ -713,3 +713,30 @@ test('a chain keeps the target that waits for its start', () => {
   state.start = 'a';
   assert.equal(projectChain(state, ships).target, null);
 });
+
+test('库存读回保留自定义价、版别和涂装，来源不同的同款券可以独立指定', async()=>{
+  const {inventoryLot}=await import('./public/ccu-chain.js');
+  const painted={from:'a',to:'b',type:'WB',price:5,sku:'212',variant:'paint',note:'金'.repeat(240)};
+  const imported=importInventory(JSON.stringify([
+    {...painted,price_basis:'legacy'},{...painted,price_basis:'custom'},
+    {...painted,variant:'custom',price_basis:'custom'},{...painted,variant:'recorded'},
+    {...painted,variant:'invalid',price_basis:'invalid'}
+  ]),catalog);
+  const [old,custom,plain,recorded,unclassified]=imported.accepted;
+  assert.equal(old.price_basis,'legacy');
+  assert.equal(custom.price_basis,'custom');
+  assert.equal(plain.variant,'custom');
+  assert.equal(recorded.variant,'recorded');
+  assert.equal(unclassified.price_basis,undefined);
+  assert.equal(unclassified.variant,undefined);
+  assert.notEqual(inventoryLot(old).stockKey,inventoryLot(custom).stockKey);
+  assert.equal(old.note,painted.note);
+  const {upgradeForHangar}=await import('./public/ccu-ticket-desk.js');
+  const copy=upgradeForHangar(old);
+  assert.equal(copy.note,painted.note);
+  assert.equal(copy.price_basis,'legacy');
+  assert.equal(copy.sku,'212');
+  const roundTrip=importInventory(JSON.stringify([copy]),catalog).accepted[0];
+  assert.equal(inventoryLot(roundTrip).stockKey,inventoryLot(old).stockKey);
+  assert.equal(upgradeForHangar({...plain,note:''}).note,'');
+});

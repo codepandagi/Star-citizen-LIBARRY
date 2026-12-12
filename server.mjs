@@ -14,7 +14,7 @@ import {readGameContentLifecycle,filterGameContentLifecycle} from './game-conten
 import {newsApi} from './news-api.mjs';
 import {openFeedbackStore,feedbackApi} from './market-feedback.mjs';
 import {officialPairPrices,enrichShipSales,planningShipCatalog,upgradePlanningObservations,recentUpgradeOffers,additionalUpgradeModels,withDatedUpgradeHistory} from './ccu-prices.mjs';
-import {readShipPriceChanges,applyCatalogShipPrices,applyShipRecordPrice} from './ship-price-changes.mjs';
+import {readShipPriceChanges,applyShipRecordPrice} from './ship-price-changes.mjs';
 import {readPriceHistorySources,shipPriceHistoryApi,shipHistoryDirectory,latestShipWarbonds} from './ship-price-history.mjs';
 import {readOfficialShipObservations,applyOfficialShipRecord,officialShipAdditions,applyOfficialPlanningCatalog,readOfficialShipNotes,mergeOfficialShipNotes} from './official-ship-observations.mjs';
 import {offlineJSON,offlineFile,isOffline,cachedShipThumbnail} from './offline.mjs';
@@ -160,7 +160,7 @@ export function createServer(dbPath=path.join(root,'storage/library.sqlite'),opt
  }
  if(u.pathname==='/api/ccu/wb-refresh'){if(req.method!=='GET')return json(405,{error:'此接口仅提供后台维护状态'});return json(200,await readWbRefreshStatus(root,{runtime:options.wbRefreshRuntime}));}
  if(cargoAsset(root,req,res,u))return;
- if(u.pathname==='/api/ccu/feedback'||u.pathname.startsWith('/api/ccu/feedback/'))return await feedbackApi(req,res,u,feedbackStore(),applyCatalogShipPrices(JSON.parse(readCatalog.get().value),currentShipPrices()));
+ if(u.pathname==='/api/ccu/feedback'||u.pathname.startsWith('/api/ccu/feedback/'))return await feedbackApi(req,res,u,feedbackStore(),planningCatalog());
  if(req.method==='GET'&&u.pathname==='/api/ccu/prices'){const prices=currentShipPrices();const data=officialPairPrices(db,planningCatalog(prices),u.searchParams.get('from'),u.searchParams.get('to'),prices,officialRecord,u.searchParams.get('history')==='1');return data?json(200,data):json(400,{error:'请选择原价递增的有效升级型号'});}
  if(req.method==='GET'&&u.pathname==='/api/ccu/ship-snapshot'){
   catalogBody('ships',language);

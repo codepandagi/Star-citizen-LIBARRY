@@ -1,12 +1,19 @@
 import {availableUnits, inventoryCoupon, inventoryLot, known} from './ccu-chain.js';
 import {installChainView} from './ccu-chain-view.js';
-import {deriveCoupon, editionLabel, money, routeCoupons} from './ccu-price-draft.js';
+import {deriveCoupon, money, routeCoupons} from './ccu-price-draft.js';
 import {shipName} from './ship-price-history.js';
 import {shipArt,upgradeArt} from './ccu-ship-art.js';
 import {installShipSnapshot} from './ccu-ship-snapshot.js';
 import {notify} from './ccu-workbench.js';
 
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// Keep edition and pricing metadata separate from the user's original note.
+export function upgradeForHangar(row){
+  return {from:row.from,to:row.to,price:known(row.price)&&row.price>0?row.price:null,quantity:1,
+    type:row.type==='WB'||row.type==='CCU'?row.type:'UNKNOWN',variant:row.variant||'',
+    price_basis:row.price_basis||null,sku:row.sku||'',note:row.note||''};
+}
 
 export function installTicketDesk({section, workbench, ships, liveShips=ships, getPair, getPairIds, getRouteWarbonds, getPlanOffers, choosePair, getInventory, addShips, loadSnapshot, english, siteOrigin}) {
   const t = (zh,en) => english ? en : zh;
@@ -271,9 +278,7 @@ export function installTicketDesk({section, workbench, ships, liveShips=ships, g
   function addHangar(row){
     if(!row)return;
     let answered=false;
-    const upgrade={from:row.from,to:row.to,price:known(row.price)&&row.price>0?row.price:null,quantity:1,
-      type:row.type==='WB'||row.type==='CCU'?row.type:'UNKNOWN',variant:row.variant||'',sku:row.sku||'',
-      note:[editionLabel(row,t),row.note].filter(Boolean).join(' · ')};
+    const upgrade=upgradeForHangar(row);
     window.dispatchEvent(new CustomEvent('dsa-inventory-add-upgrade',{detail:{upgrade,done:result=>{
       answered=true;
       notify(result.ok?(known(upgrade.price)?t('已加入机库。','Added to your hangar.'):t('已加入机库，成本记为待核。','Added to your hangar with the cost still to confirm.')):result.error,{hold:result.ok?2600:4200});

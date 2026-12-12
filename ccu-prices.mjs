@@ -172,6 +172,6 @@ export function officialPairPrices(db,catalog,from,to,prices=readShipPriceChange
   from:{...currentA,manufacturer_zh:manufacturerZh(currentA.manufacturer),sale_metadata:shipSaleMetadata(applyShipRecordPrice(ad,prices))},to:{...currentB,manufacturer_zh:manufacturerZh(currentB.manufacturer),sale_metadata:shipSaleMetadata(applyShipRecordPrice(bd,prices))},
   verified_directory_at:checked[0]||null,currency:'USD',standard_difference:difference,
   checked_at:[ad.official_checked_at,bd.official_checked_at].filter(Boolean).sort()[0]||null,
-  current_upgrade_sale:'unknown',
+  basis:'官网船体原价差额；不代表该升级包当前可购买或当期 WB 报价',current_upgrade_sale:'unknown',
   historical:history.sort((x,y)=>x.date.localeCompare(y.date)),sources};
 }

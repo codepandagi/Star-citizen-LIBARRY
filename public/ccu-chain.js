@@ -994,7 +994,10 @@ export function inventoryLot(stock) {
   const coupon={from:String(stock.from),to:String(stock.to),type:stock.pricing_type||stock.type||'UNKNOWN',owned:true,
       price:known(stock.price)?stock.price:null,sku:stock.sku||stock.cig_id||'',sourceId:stock.id??null,
       variant:stock.variant||'',price_basis:stock.price_basis||null,note:stock.note||'',date:stock.date||null,channel:'inventory'};
-  const key=JSON.stringify(stock.id!=null?['id',String(stock.id)]:['lot',coupon.type,coupon.price,coupon.sku,coupon.variant,coupon.note,stock.insurance??null]);
+  const fields=['lot',coupon.type,coupon.price,coupon.sku,coupon.variant,coupon.note,stock.insurance??null];
+  // Avoid changing keys for previously saved lots that had no separate price basis.
+  if (coupon.price_basis && coupon.price_basis!==coupon.variant) fields.push(coupon.price_basis);
+  const key=JSON.stringify(stock.id!=null?['id',String(stock.id)]:fields);
   return {key,coupon,stockKey:JSON.stringify([coupon.from,coupon.to,key])};
 }
 

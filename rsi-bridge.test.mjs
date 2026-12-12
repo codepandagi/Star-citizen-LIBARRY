@@ -50,7 +50,7 @@ function mockWorker({tabs=[{...rsi.tab,url:rsi.url}],oldContentScript=false}={})
 
 test('扩展权限仅限指定的 DSA CCU 页面和 RSI，扫描器与共享源码一致',()=>{
  const manifest=JSON.parse(read('manifest.json'));
- assert.equal(manifest.version,'2.5.7');
+ assert.equal(manifest.version,'2.5.8');
  assert.equal(manifest.manifest_version,3);
  assert.equal(manifest.incognito,'not_allowed');
  assert.deepEqual(manifest.host_permissions,[rsiOrigin+'/*',dsaOrigin+'/*',officialOrigin+'/*']);

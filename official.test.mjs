@@ -42,6 +42,7 @@ test('官网确认勘探者新标价后，详情与规划使用 175 美元并保
  assert.equal(manufacturerZh('Tumbril'),'盾博尔');assert.equal(manufacturerZh(''), '');
  assert.equal(pair.from.msrp,175);
  assert.equal(pair.standard_difference,10);
+ assert.match(pair.basis,/官网船体原价差额/);
  assert.equal(pair.historical[0].cost,30);
 });
 

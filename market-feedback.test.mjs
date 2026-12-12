@@ -88,3 +88,38 @@ test('重新上架的 CIG ID 分开保存和统计，旧记录与未填 ID 的�
   fs.rmSync(directory,{recursive:true,force:true});
  }
 });
+
+test('价格记录与选船目录一致，归档型号与补充型号均能查询、提交、读回、撤回',async()=>{
+ const directory=fs.mkdtempSync(path.join(os.tmpdir(),'dsa-feedback-models-'));
+ const server=createServer(undefined,{feedbackDirectory:directory});
+ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+ try{
+  const origin='http://127.0.0.1:'+server.address().port, api=origin+'/api/ccu';
+  const catalog=await (await fetch(api+'/catalog?scope=ships')).json();
+  const endpoint=api+'/feedback';
+  for(const to of ['156','329']){
+   assert.ok(catalog.ships.some(s=>s.id===to));
+   const pair='?from=154&to='+to;
+   assert.equal((await fetch(api+'/prices'+pair+'&history=1')).status,200);
+   const initial=await fetch(endpoint+pair);
+   assert.equal(initial.status,200);
+   const cookie=initial.headers.get('set-cookie').split(';')[0];
+   const post=(path,body)=>fetch(endpoint+path,{method:'POST',headers:{origin,cookie,'content-type':'application/json'},body:JSON.stringify(body)});
+   const create=await post('',{from:'154',to,type:'WB',currency:'USD',price:5,variant:'legacy',kind:'trade',platform:'player',observed_date:new Date().toISOString().slice(0,10)});
+   assert.equal(create.status,201);
+   const {id}=await create.json();
+   const read=async()=> (await fetch(endpoint+pair,{headers:{cookie}})).json();
+   const record=(await read()).rows[0];
+   assert.equal(record.id,id);
+   assert.equal(record.mine,true);
+   assert.equal(record.price,5);
+   assert.equal((await post('/'+id+'/withdraw',{})).status,200);
+   assert.equal((await read()).total,0);
+  }
+  assert.equal((await fetch(endpoint+'?from=154&to=unknown')).status,400);
+ }finally{
+  server.closeAllConnections();
+  await new Promise(resolve=>server.close(resolve));
+  fs.rmSync(directory,{recursive:true,force:true});
+ }
+});
