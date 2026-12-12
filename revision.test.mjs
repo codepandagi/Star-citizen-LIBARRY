@@ -8,7 +8,7 @@ test('距离优先按可靠地区层级排序；价格排序独立，缺失出�
 test('同步扩展只申请限定源权限，账号查询仅通过同源只读接口',()=>{
  const manifest=JSON.parse(fs.readFileSync('rsi-bridge/manifest.json'));
  assert.deepEqual(manifest.permissions,['storage']);
- assert.deepEqual(manifest.host_permissions,['https://robertsspaceindustries.com/*','http://127.0.0.1:8080/*']);
+ assert.deepEqual(manifest.host_permissions,['https://robertsspaceindustries.com/*','http://127.0.0.1:8080/*','https://scdsa.wiki/*']);
  const scripts=manifest.content_scripts.find(entry=>entry.js.includes('rsi.js')).js;
  const source=scripts.map(file=>fs.readFileSync('rsi-bridge/'+file,'utf8')).join('\n');
  assert.doesNotMatch(source,/document\.cookie|chrome\.cookies/);

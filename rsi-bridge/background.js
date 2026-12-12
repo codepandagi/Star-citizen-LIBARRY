@@ -95,14 +95,14 @@ async function start(message,sender,destination){
  return {ok:true};
 }
 
-async function openInventory(sender){
- const source=new URL(sender.url),target=new URL(INVENTORY_PAGE);
+async function openInventory(windowId,params){
+ const target=new URL(INVENTORY_PAGE);
  target.searchParams.set('tab','wb');
  for(const key of ['from','to']){
-  const values=source.searchParams.getAll(key);
+  const values=params?.getAll(key)||[];
   if(values.length===1&&/^\d{1,12}$/.test(values[0]))target.searchParams.set(key,values[0]);
  }
- await chrome.tabs.create({windowId:sender.tab.windowId,url:target.href});
+ await chrome.tabs.create({windowId,url:target.href});
  return {ok:true};
 }
 
@@ -156,7 +156,7 @@ chrome.runtime.onMessage.addListener((message,sender,reply)=>{
   if(!validSender(sender)||!message)return {ignored:true};
   if(publicDSA(sender.url)){
    if(message.type==='DSA_HELLO')return {version:VERSION};
-   if(message.type==='DSA_OPEN'&&nonce(message.requestId))return openInventory(sender);
+   if(message.type==='DSA_OPEN'&&nonce(message.requestId))return openInventory(sender.tab.windowId,new URL(sender.url).searchParams);
    return {ignored:true};
   }
   if(dsa(sender.url)){
@@ -201,6 +201,10 @@ chrome.runtime.onConnect.addListener(port=>{
    if(session?.destination==='inventory'&&session.dsaDocument===documentId&&session.dsaTab===tab.id)await cancel(session);
   }).catch(()=>{});
  });
+});
+
+chrome.action.onClicked.addListener(tab=>{
+ if(!tab.incognito)return openInventory(tab.windowId);
 });
 
 chrome.runtime.onInstalled.addListener(()=>{

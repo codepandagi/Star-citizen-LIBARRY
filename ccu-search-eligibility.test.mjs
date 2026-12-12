@@ -5,6 +5,8 @@ import {customUpgradeCandidate} from './public/fleet-user-wb.js';
 
 class Element {
  constructor(tag){this.tagName=tag;this.children=[];this.attributes={};this.listeners=new Map();this.value='';}
+ get textContent(){return (this.text||'')+this.children.map(child=>child.textContent).join('');}
+ set textContent(value){this.text=value;this.children=[];}
  append(...children){for(const child of children){child.parentElement=this;this.children.push(child);}}
  replaceChildren(...children){for(const child of this.children)child.parentElement=null;this.children=[];this.append(...children);}
  setAttribute(name,value){this.attributes[name]=value;}
@@ -196,6 +198,20 @@ test('autocomplete rejects stale equal or lower candidates after the start or qu
  choose(to,'high');assert.equal(to.value,'high');
 });
 
+test('a planner refresh restores the actual historical endpoint after rebuilding eligible options',context=>{
+ const end=new Select('high'),id='ccu-chain-target';
+ page(context,new Map([[id,end]]));
+ let selected='high';
+ const refresh=installCCUSearch(catalog,[id],{filterShip:ship=>ship.id===selected || ship.msrp>775});
+ assert(!optionIds(end).includes('low'));
+ selected='low';
+ refresh({[id]:selected});
+ assert.equal(end.value,'low');
+ assert.match(fields(end).input.value,/Prospector/);
+ assert(!optionIds(end).includes('ninety'));
+ refresh();assert.equal(end.value,'low');
+});
+
 test('normal searches without a custom filter retain the entire catalog, including archived and capital models',context=>{
  const select=new Select('cap');page(context,new Map([['from',select]]));
  const refresh=installCCUSearch(catalog,['from']);
@@ -204,4 +220,47 @@ test('normal searches without a custom filter retain the entire catalog, includi
  choose(select,'archive');assert.equal(select.value,'archive');
  click(fields(select).clear);refresh();assert.equal(select.value,'');assert.equal(fields(select).input.value,'');
  assert.equal(select.children.length,catalog.ships.length);
+});
+
+test('erasing a route query restores choices and only the explicit clear removes a ship',context=>{
+ const select=new Select('dur');
+ page(context,new Map([['ccu-chain-start',select]]));
+ document.documentElement.lang='zh';
+ const ships=catalog.ships.map(ship=>ship.id==='dur'?{...ship,zh:'自由枪骑兵 DUR'}:ship);
+ installCCUSearch({ships},['ccu-chain-start'],{priceReference:()=>({price:150,side:'below'}),clearOnEmpty:false});
+ const {input,list,clear}=fields(select);
+ let changes=0;
+ select.addEventListener('change',()=>changes++);
+ input.onfocus();input.value='Starter';input.oninput();
+ assert.ok(list.children.length<ships.length);
+ input.value='';input.oninput();input.onsearch();
+ assert.equal(list.hidden,false);assert.equal(list.children.length,ships.length);
+ const current=list.children.find(option=>option.id===input.attributes['aria-activedescendant']);
+ assert.equal(current.attributes['aria-label'],'自由枪骑兵 DUR / Freelancer DUR · USD 135.00');
+ assert.equal(current.textContent,current.attributes['aria-label']);
+ assert.equal(select.value,'dur');assert.equal(changes,0);
+ click(clear);assert.equal(select.value,'');assert.equal(changes,1);
+});
+
+test('workbench menus sort by price, open at the opposite price and keep the stored selection until chosen',context=>{
+ const start=new Select('dur'),end=new Select('target');
+ page(context,new Map([['market-from',start],['market-to',end]]));
+ const models={ships:[...catalog.ships.map(ship=>({...ship,popularity:ship.msrp})),{id:'unknown',name:'Starter Unknown'}]};
+ installCCUSearch(models,['market-from','market-to'],{showPrice:false,
+  priceReference:id=>id==='market-from'?{price:model(end.value)?.msrp,side:'below'}:{price:model(start.value)?.msrp,side:'above'}});
+ for(const [select,anchor] of [[start,'dur'],[end,'equal-target']]){
+  const {input,list}=fields(select),original=select.value,label=input.value;
+  input.onfocus();
+  assert.equal(input.attributes['aria-activedescendant'],list.id+'-'+anchor);
+  assert.equal(list.children.at(-1).id,list.id+'-unknown');
+  assert.ok(list.children.find(option=>option.id===list.id+'-low').textContent.includes('155.00'));
+  const values=list.children.map(option=>models.ships.find(ship=>option.id===list.id+'-'+ship.id)?.msrp??Infinity);
+  assert.deepEqual(values,[...values].sort((a,b)=>a-b));
+  input.value='Starter';input.oninput();
+  const found=list.children.map(option=>option.textContent);
+  assert.match(found[0],/Forty/);assert.match(found[1],/Ninety/);
+  input.onkeydown({key:'Escape',preventDefault(){}});
+  assert.equal(select.value,original);assert.equal(input.value,label);
+  assert.ok(!label.includes('USD'));assert.equal(list.hidden,true);
+ }
 });

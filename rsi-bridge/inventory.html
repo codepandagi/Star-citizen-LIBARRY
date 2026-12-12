@@ -4,28 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; form-action 'none'; base-uri 'none'">
-  <title>RSI 库存工作区 · DSA</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self' https://scdsa.wiki/api/ccu/feedback https://scdsa.wiki/api/ccu/extension-data https://scdsa.wiki/api/ccu/catalog https://scdsa.wiki/api/ccu/upgrade-observations https://scdsa.wiki/api/ccu/fleet-evidence https://scdsa.wiki/api/ccu/secondary-market https://scdsa.wiki/official-price-history.json https://scdsa.wiki/offline-assets/; worker-src 'self'; form-action 'none'; base-uri 'none'">
+  <title>CCU / WB 工作台 · DSA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="revision-ui.css">
+  <link rel="stylesheet" href="appearance.css">
   <link rel="stylesheet" href="inventory-page.css">
   <script src="dsa.js" defer></script>
   <script src="inventory-page.js" type="module"></script>
 </head>
-<body>
-  <main class="inventory-workspace">
-    <header class="workspace-heading">
-      <p class="eyebrow">DSA / CCU</p>
-      <h1>RSI 库存工作区</h1>
-      <p>机库、回购和舰队规划数据保存在当前浏览器的扩展内。规划使用扩展内置的目录和历史资料。</p>
-    </header>
-    <p id="workspace-status" class="panel" role="status">正在读取内置目录…</p>
-    <nav class="workspace-tabs" aria-label="CCU 工作区" hidden>
-      <button type="button" data-tab="wb" aria-controls="wb">我的库存</button>
-      <button type="button" data-tab="planner" aria-controls="planner">升级规划器</button>
-    </nav>
-    <section id="wb" aria-label="我的库存" hidden></section>
-    <section id="planner" aria-label="升级规划器" hidden>
-      <div hidden><label><input type="checkbox" id="market">第三方报价</label></div>
-    </section>
+<body data-view="ccu">
+  <main id="app">
+    <div class="container" data-page="ccu">
+      <p id="workspace-status" role="status">正在读取内置目录…</p>
+      <div class="library-tools" aria-label="公共资料库">
+        <output id="library-status" role="status" aria-live="polite"></output>
+        <button type="button" id="library-sync" disabled>
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6.5 6.5 0 0 0-11-3L3 7m0-4v4h4M4 12a6.5 6.5 0 0 0 11 3l2-2m0 4v-4h-4"/></svg>
+          <span>更新资料库</span>
+        </button>
+      </div>
+      <div id="workspace"></div>
+      <section id="wb" hidden></section>
+      <details id="advanced-planner" hidden>
+        <summary>舰队联合升级规划</summary>
+        <section id="planner">
+          <div hidden><label><input type="checkbox" id="market">第三方报价</label></div>
+        </section>
+      </details>
+    </div>
   </main>
 </body>
 </html>

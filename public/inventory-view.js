@@ -61,19 +61,16 @@ export function groupInventoryEntries(entries){
   const key=JSON.stringify([row.ship||'',row.from||'',row.to||'',type,insurance.key]);
   let group=groups.get(key);
   if(!group){
-   group={key,ship:row.ship,from:row.from,to:row.to,type,insurance,members:[],quantity:0,enabledQuantity:0,prices:new Map()};
+   group={key,ship:row.ship,from:row.from,to:row.to,type,insurance,members:[],quantity:0,prices:new Map()};
    groups.set(key,group);
   }
   const count=quantity(row),price=knownCost(row.price)?row.price:null;
   group.members.push({row,index});
   group.quantity+=count;
-  if(row.enabled!==false)group.enabledQuantity+=count;
   group.prices.set(price,(group.prices.get(price)||0)+count);
  }
  return [...groups.values()].map(({prices,...group})=>({
   ...group,
-  enabled:group.members.every(({row})=>row.enabled!==false),
-  partial:group.members.some(({row})=>row.enabled!==false)&&group.members.some(({row})=>row.enabled===false),
   costs:[...prices].sort(([a],[b])=>(a??Infinity)-(b??Infinity)).map(([price,count])=>({price,quantity:count}))
  }));
 }
@@ -119,8 +116,8 @@ export function inventorySnapshotHTML(catalog,state,exportedAt=new Date().toISOS
  const ships=new Map(catalog.ships.map(ship=>[String(ship.id),ship]));
  const name=id=>(english?ships.get(String(id))?.name:ships.get(String(id))?.zh||ships.get(String(id))?.name)||id;
  const direction=row=>row.ship?name(row.ship):name(row.from)+' → '+name(row.to);
- const table=rows=>'<table><thead><tr>'+t('<th>型号 / 升级方向</th><th>属性</th><th>保险</th><th>数量</th><th>单价分布 / USD</th><th>已启用</th>','<th>Ship model / Upgrade direction</th><th>Pricing type</th><th>Insurance</th><th>Quantity</th><th>Unit costs / USD</th><th>Enabled</th>')+'</tr></thead><tbody>'+
-  groupInventoryEntries(rows.map((row,index)=>({row,index}))).map(group=>'<tr><td>'+escapeHTML(direction(group))+'</td><td>'+escapeHTML(group.type)+'</td><td>'+escapeHTML(inventoryInsuranceLabel(group.insurance,english))+'</td><td>'+group.quantity+'</td><td>'+escapeHTML(inventoryCostDistribution(group,english))+'</td><td>'+group.enabledQuantity+'</td></tr>').join('')+'</tbody></table>';
+ const table=rows=>'<table><thead><tr>'+t('<th>型号 / 升级方向</th><th>属性</th><th>保险</th><th>数量</th><th>单价分布 / USD</th>','<th>Ship model / Upgrade direction</th><th>Pricing type</th><th>Insurance</th><th>Quantity</th><th>Unit costs / USD</th>')+'</tr></thead><tbody>'+
+  groupInventoryEntries(rows.map((row,index)=>({row,index}))).map(group=>'<tr><td>'+escapeHTML(direction(group))+'</td><td>'+escapeHTML(group.type)+'</td><td>'+escapeHTML(inventoryInsuranceLabel(group.insurance,english))+'</td><td>'+group.quantity+'</td><td>'+escapeHTML(inventoryCostDistribution(group,english))+'</td></tr>').join('')+'</tbody></table>';
  const buybacks=[...(state.buybacks||[]),...(state.buybackFleet||[]),...(state.buybackOther||[])];
  const buybackTable=buybacks.map(row=>{
   const {site,estimate}=buybackDisplayPrices(row,ships,english);

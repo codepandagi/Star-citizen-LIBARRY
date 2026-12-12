@@ -422,10 +422,10 @@ test('RSI 回传页保持库存标签，点开市场后独立请求价格与玩�
  assert.equal(market.hidden,false);
  assert.equal(updatedURL,'/ccu'+search+fragment);
  assert.deepEqual(requests.map(url=>url.split('?')[0]).sort(),[
-  '/api/ccu/feedback','/api/ccu/prices','/api/ccu/secondary-market','/api/config','/official-price-history.json'
+  '/api/ccu/feedback','/api/ccu/prices','/api/ccu/secondary-market','/api/config'
  ]);
  tabs[0].onclick();
- assert.equal(requests.length,5);
+ assert.equal(requests.length,4);
 });
 
 test('同型号从机库自动带入最低已知累计成本，保留点名的船和手动值',()=>{

@@ -1,5 +1,5 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {parseNews} from './operations-core.mjs';import {operationsApi} from './operations-api.mjs';import {presentStatus,summarizeStatus} from './public/official-status.js';
-import {officialPairPrices} from './ccu-prices.mjs';
+import {officialPairPrices,manufacturerZh} from './ccu-prices.mjs';
 import {applyCatalogShipPrices,applyShipRecordPrice,readShipPriceChanges,resolveShipPriceChanges} from './ship-price-changes.mjs';
 import {shipPriceChangeNotice,shipSaleSnapshot} from './public/ships.js';
 
@@ -36,6 +36,10 @@ test('官网确认勘探者新标价后，详情与规划使用 175 美元并保
  const db={prepare:()=>({get:slug=>({payload:JSON.stringify({raw:{skus:[{source:'upgrade_api',
   title:'Standard Edition',price:slug==='prospector'?155:185,imported_at:'2026-10-23T10:00:00Z'}]}})})})};
  const pair=officialPairPrices(db,priceCatalog,prospector.id,target.id,prices);
+ // the pair ships carry the maker's Chinese name so the page can strip it from zh
+ assert.equal(typeof pair.from.manufacturer_zh,'string');
+ assert.ok(!pair.from.zh||!pair.from.manufacturer_zh||pair.from.zh.startsWith(pair.from.manufacturer_zh));
+ assert.equal(manufacturerZh('Tumbril'),'盾博尔');assert.equal(manufacturerZh(''), '');
  assert.equal(pair.from.msrp,175);
  assert.equal(pair.standard_difference,10);
  assert.equal(pair.historical[0].cost,30);

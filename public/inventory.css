@@ -1,39 +1,113 @@
-.inventory-panel{margin-bottom:20px}.inventory-panel p{max-width:100ch}.inventory-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}.inventory-summary span{padding:12px;background:#0b1e2bcc;border:1px solid #385367;border-radius:8px;font-size:13px}.inventory-summary b{display:block;margin-top:5px;font-size:21px;color:#ddc48a}.inventory-panel textarea{width:100%;background:#0c1c29;color:inherit;border:1px solid #3b5365;border-radius:5px;padding:10px}.inventory-scroll{max-height:350px;overflow:auto}.inventory-scroll td input[type=number]{width:110px}.inventory-add{display:grid;grid-template-columns:2fr 2fr 1fr .7fr 1fr auto;gap:10px;align-items:end;margin-top:15px}.inventory-add label{min-width:0}.inventory-add select{width:100%}@media(max-width:1000px){.inventory-add{grid-template-columns:1fr 1fr}.inventory-summary{grid-template-columns:1fr 1fr}}
-
-.inventory-fleet-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,292px),1fr));gap:10px;margin-bottom:16px}
-.inventory-fleet-card{display:grid;align-content:start;gap:6px;min-width:0;padding:9px;background:var(--panel);border:1px solid var(--line);border-radius:6px}
-.inventory-fleet-identity,.inventory-fleet-meta{display:flex;align-items:center;gap:8px}
-.inventory-fleet-identity img{width:60px;height:40px;flex:0 0 auto;object-fit:contain}
-.inventory-fleet-identity b{display:block;overflow-wrap:anywhere;font-size:14px}
-.inventory-fleet-card small{display:block;color:var(--muted);font-size:12px;line-height:1.4;overflow-wrap:anywhere}
-.inventory-fleet-prices{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
-.inventory-fleet-card .inventory-saving{font-size:12px;white-space:nowrap}
-.inventory-fleet-card .inventory-saving strong{font-size:13px}
-.inventory-fleet-card button{padding:5px 7px;margin:0;font-size:12px;white-space:nowrap}
-.inventory-fleet-meta{justify-content:space-between}
-.inventory-fleet-prices.inventory-cost-readonly{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px}
-.inventory-cost-readonly{line-height:1.5;overflow-wrap:anywhere}
-.inventory-cost-readonly>span{display:inline}
-.inventory-fleet-card .inventory-cost-readonly .inventory-saving{white-space:normal}
-.inventory-cost-readonly strong{font-variant-numeric:tabular-nums;font-size:15px}
-.inventory-members{margin-top:8px}
+/* ── 我的机库: one page (user's reference, 2026-12-10) ───────────────────────────────────────────
+   Title with the two main buttons · RSI sync folded into a bar · filters · the ships and the upgrades as
+   two blocks · buybacks, other items, entries to review, the file import and the manual entry folded ·
+   the quote form folded above the quotes. Width rules are written for the viewport; the right column
+   of /ccu mirrors them for its own pane. Only the base colour variables are used, so the extension's
+   workspace page shows the same layout. */
+.hangar,.hangar-quotes{min-width:0}
+.hangar [hidden],.hangar-quotes[hidden]{display:none!important}
+.hangar-icon{flex:0 0 auto;color:var(--muted)}
+.hangar-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;margin:0 0 14px}
+.hangar-head .eyebrow{margin:0 0 4px}
+.hangar-head h2{margin:0;font-size:28px;line-height:1.2;font-weight:600}
+/* the site stacks a .actions block on narrow screens; these two stay rows of buttons */
+.hangar-actions,.hangar-bar-body>.actions{flex-direction:row}
+.hangar-actions .hangar-sync-action{display:contents}
+.hangar-bar{margin:0 0 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.hangar-bar>summary{display:flex;align-items:center;gap:10px;min-height:46px;padding:10px 16px;font-size:15px;font-weight:600;line-height:1.4;cursor:pointer;list-style:none}
+.hangar-bar>summary::-webkit-details-marker{display:none}
+.hangar-bar>summary::before{content:"";flex:0 0 auto;width:0;height:0;border-style:solid;border-width:5px 0 5px 7px;border-color:transparent transparent transparent currentColor;opacity:.75;transition:transform .15s}
+.hangar-bar[open]>summary::before{transform:rotate(90deg)}
+.hangar-bar>summary small{font-size:13px;font-weight:400;color:var(--muted);white-space:nowrap}
+.hangar-bar>summary .hangar-brief{flex:1 1 0;min-width:0;margin-left:auto;overflow:hidden;text-overflow:ellipsis}
+.hangar-bar-body{padding:0 16px 16px}
+.hangar-bar-body>p{margin:10px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+.hangar-bar-body>.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0 0}
+.hangar-bar-body>.actions :is(button,.button){margin:0;white-space:nowrap}
+.hangar-bar-body>.actions .button{display:inline-flex;align-items:center;text-decoration:none}
+.hangar-bar-body>details{margin-top:10px}
+.hangar-bar-body>details>summary{cursor:pointer;font-size:13px;color:var(--muted)}
+.hangar-bar-body>details>p{margin:6px 0 0;font-size:13px;line-height:1.65;color:var(--muted)}
+.hangar-bar-body>label{display:grid;gap:5px;margin:12px 0 0;font-size:12px;color:var(--muted)}
+.hangar textarea{width:100%;min-height:64px;resize:vertical;font:inherit;color:inherit;border:1px solid var(--line);border-radius:6px;padding:8px 10px;background:transparent}
+#inventory-import-status .inventory-scroll{max-height:260px;overflow:auto}
+#inventory-import-status:not(:empty){display:block;margin-top:10px;font-size:13px}
+.hangar-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;align-items:end;margin:0 0 12px;padding:0 0 14px;border-bottom:1px solid var(--line)}
+.hangar-form>label{margin:0}
+.hangar-form>.field-row{display:contents}
+.hangar-form> :is(.muted,button,[role=status]){grid-column:1/-1}
+.hangar-form>.muted{margin:0}
+.hangar-form>button{justify-self:start}
+.hangar-form>[role=status]{grid-column:1/-1;margin:0}
+.hangar-form>[role=status]:empty{display:none}
+.hangar-filters{display:grid;grid-template-columns:minmax(160px,2fr) repeat(3,minmax(104px,1fr));gap:12px 14px;margin:0 0 16px}
+.hangar-filters label{display:grid;gap:5px;margin:0;font-size:12px;color:var(--muted);min-width:0}
+.hangar-filters :is(input,select){width:100%;min-width:0;margin:0;padding:9px 10px;font-size:14px;color:var(--text)}
+.hangar-form :is(input,select){width:100%;min-width:0;margin:0}
+.hangar-form>button{justify-self:start}
+.hangar-search{position:relative;font-size:0}
+.hangar-search::before{content:"";position:absolute;left:12px;bottom:13px;width:14px;height:14px;background:currentColor;color:var(--muted);opacity:.8;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.8-3.8'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.8-3.8'/%3E%3C/svg%3E") center/contain no-repeat;pointer-events:none}
+.hangar-search input{padding-inline-start:36px;font-size:14px}
+.hangar-block{margin:0 0 14px;padding:14px 16px 16px;border:1px solid var(--line);border-radius:12px;background:var(--panel);min-width:0}
+.hangar-block-title{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;margin:0 0 12px;font-size:18px;font-weight:650;line-height:1.3}
+.hangar-block-title small{font-size:14px;font-weight:400;color:var(--muted)}
+.hangar-block-meta{display:flex;flex-wrap:wrap;gap:2px 16px;margin-left:auto;font-size:12px;font-weight:400;color:var(--muted)}
+.hangar-block-meta b{color:var(--text);font-variant-numeric:tabular-nums}
+.hangar-block-title>button{display:inline-flex;align-items:center;gap:6px;margin-left:auto;padding:6px 14px;font-size:13px;white-space:nowrap}
+.hangar-block-title>:is(.hangar-block-meta,button)~button{margin-left:0}
+.hangar-add-toggle .hangar-plus{flex:0 0 auto}
+.hangar-block .empty{padding:28px 12px;font-size:14px;line-height:1.7}
+/* ships: the art, the name, the figures (cost · quantity · saving), the line of facts, the action */
+.hangar-ship{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 16px;align-items:center;padding:8px;border:1px solid var(--line);border-radius:10px}
+.hangar-ship+.hangar-ship{margin-top:10px}
+/* the picture takes the full height of its row (user, 2026-12-10): at least 19:12, taller when the row is */
+.hangar-ship-art{display:block;align-self:stretch;width:170px;aspect-ratio:19/12;border-radius:8px;overflow:hidden;background:var(--line)}
+.hangar-ship-art img,.hangar-route-art img{display:block;width:100%;height:100%;object-fit:cover}
+.hangar-ship-body{display:grid;gap:3px;min-width:0}
+.hangar-ship-stats strong{display:block;min-width:0}
+.hangar-ship-name{font-size:17px;font-weight:650;line-height:1.3;word-break:keep-all;overflow-wrap:anywhere}
+.hangar-ship-sub,.hangar-ship-meta{font-size:12px;line-height:1.5;color:var(--muted)}
+.hangar-ship-stats{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 0;margin:6px 0 2px;font-size:13px;color:var(--muted)}
+.hangar-ship-stats>span{display:inline-flex;align-items:baseline;gap:6px;max-width:100%;padding:0 14px;border-left:1px solid var(--line)}
+.hangar-ship-stats>span:first-child{padding-inline-start:0;border-left:0}
+.hangar-ship-stats>span:last-child{padding-inline-end:0}
+.hangar-ship-stats strong{font-size:16px;color:var(--text);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.hangar-ship-actions button{margin:0;padding:8px 14px;font-size:13px;white-space:nowrap}
+.hangar-ship>.inventory-members{grid-column:2/4}
+.inventory-members{margin-top:6px}
 .inventory-members summary{cursor:pointer;font-size:13px;color:var(--muted)}
 .inventory-member{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
 .inventory-member>span{font-size:12px;overflow-wrap:anywhere}
-.inventory-member button{flex-shrink:0}
-.inventory-buybacks{margin:14px 0 10px}
-.inventory-buybacks>summary{cursor:pointer}
-.inventory-buybacks>summary small{margin-inline-start:5px;color:var(--muted)}
-.inventory-buybacks>p{margin:5px 0}
-.inventory-buybacks td{font-size:13px}
-.rsi-connect{margin-bottom:15px;border-color:#82b4b76b}.rsi-connect h2{margin-top:4px}.rsi-connect p{font-size:12px;line-height:1.7;max-width:95ch}.ccu-ship-picker{position:relative;width:100%;min-width:0}.ccu-ship-picker input{width:100%;margin:0}.ccu-ship-matches{position:absolute;inset:calc(100% + 4px) 0 auto;max-height:280px;overflow:auto;background:#102b3d;border:1px solid #83b0b2;border-radius:5px;box-shadow:0 12px 35px #0008;z-index:100;padding:4px}.ccu-ship-matches button{display:block;width:100%;font-size:12px;padding:9px;text-align:left;border:0;border-radius:3px;background:transparent;color:#d2e2e1}.ccu-ship-matches button:hover,.ccu-ship-matches button[aria-selected=true]{background:#31525e}.ccu-ship-matches[hidden]{display:none}
-
-/* Synced inventory prices stay readable and separate from paid costs. */
-.inventory-scroll td>b{font-size:15px;white-space:nowrap}.inventory-scroll td>small{display:block;margin-top:4px;line-height:1.5}
-
-
-/* Full-page asset overview; no nested vertical list windows. */
-#inventory-list .inventory-scroll,#inventory-buybacks .inventory-scroll{max-height:none;overflow:visible}.inventory-panel .table-wrap{max-height:none;overflow-x:auto;overflow-y:visible}.inventory-panel table{width:100%;font-size:14px}.inventory-panel th,.inventory-panel td{padding:9px 10px}.inventory-panel td small{display:block;margin:2px 0;font-size:12px;line-height:1.4}.inventory-summary{grid-template-columns:repeat(5,minmax(0,1fr));margin:10px 0}.inventory-summary span{padding:9px}.inventory-filters{display:grid;grid-template-columns:minmax(220px,2fr) repeat(3,minmax(120px,1fr));gap:10px;margin:14px 0}.inventory-filters label{display:grid;gap:5px;font-size:13px;min-width:0}.inventory-filters input,.inventory-filters select{width:100%;padding:8px;min-width:0}.inventory-saving{font-weight:700;color:var(--accent);font-size:14px}html[data-theme=light] .inventory-summary span{background:#e5eef7;border-color:#a8bdd0;color:#243f5c}html[data-theme=light] .inventory-summary b{color:#435c79}@media(max-width:700px){.inventory-filters{grid-template-columns:1fr 1fr}.inventory-summary{grid-template-columns:1fr 1fr}.inventory-fleet-grid{grid-template-columns:1fr}}
+.inventory-member button{flex-shrink:0;margin:0}
+.inventory-saving{font-weight:700;color:var(--accent);font-size:14px}
+/* upgrades: one line per group of equal coupons */
+.hangar-block .table-wrap{overflow-x:auto}
+.hangar-block table{width:100%;border-collapse:collapse;font-size:14px}
+.hangar-block :is(th,td){padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.hangar-block thead th{font-size:12px;font-weight:500;color:var(--muted);background:color-mix(in srgb,var(--line) 22%,transparent)}
+.hangar-block tbody tr:last-child td{border-bottom:0}
+.hangar-block td small{display:block;margin-top:2px;font-size:12px;line-height:1.4;color:var(--muted)}
+.hangar-route{display:flex;align-items:center;gap:12px;min-width:220px}
+.hangar-route-art{display:block;flex:0 0 auto;width:72px;aspect-ratio:3/2;border-radius:6px;overflow:hidden;background:var(--line)}
+.hangar-route>span:last-child{min-width:0}
+.hangar-route b{display:block;font-weight:600;line-height:1.35;word-break:keep-all;overflow-wrap:break-word}
+.hangar-block :is(th,td):nth-child(n+4){text-align:right;white-space:nowrap}
+.hangar-block .inventory-quantity b{font-size:15px}
+.hangar-type{white-space:nowrap}
+.hangar-route-name,.hangar-route-sub{white-space:nowrap}
+/* English attribute lines are longer than the narrowest table: there they may break between parts, never inside one. */
+:lang(en) .hangar-route-sub{white-space:normal}
+.hangar-ship-meta .inventory-cost-part,.hangar-ship-sub .inventory-cost-part{white-space:nowrap}
+/* a cost is never broken inside a figure; a distribution wraps between its parts */
+.hangar-block .inventory-cost-readonly{white-space:normal;overflow-wrap:normal;word-break:normal}
+.hangar-block .inventory-cost-readonly .inventory-cost-part{white-space:nowrap}
+/* quotes */
+.hangar-quotes .custom-quote{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.hangar-quotes .custom-quote:last-child{border-bottom:0}
+.hangar-quotes .custom-quote .sale-meta{grid-column:1/-1}
+.hangar-quotes .custom-quote strong{margin:0;font-size:14px}
+.hangar-quotes .custom-quote p{margin:0}
+.hangar-quotes .custom-quote button{grid-column:2;grid-row:2/4;align-self:center;padding:6px 12px}
 .inventory-review-form{
  display:grid;
  grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));
@@ -52,3 +126,55 @@
 .ccu-ship-picker>.ccu-ship-clear{position:absolute;inset-inline-end:4px;top:50%;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;width:32px;min-width:32px;height:32px;min-height:32px;margin:0;padding:0;border:0;border-radius:4px;background:transparent;color:var(--text,#d2e2e1);font-size:21px;line-height:1;z-index:1}
 .ccu-ship-picker>.ccu-ship-clear:hover{background:#83b0b22b}
 .ccu-ship-picker>.ccu-ship-clear[hidden]{display:none}
+/* Width tiers are written for the viewport and mirrored for the right column of /ccu, so the hangar
+   is laid out by the width it really gets: next to the planner on a laptop window, alone on a phone. */
+/* less room: a smaller ship picture; a coupon line may wrap its names */
+@media(max-width:759px){.hangar-ship-art{width:140px}.hangar-route{min-width:0}}
+/* a narrow column (next to the planner on a laptop window): the search takes its own row above the three
+   selects; a ship keeps its picture and takes the button underneath; each coupon line becomes a card whose
+   figures carry their names */
+@media(max-width:679px){
+ .hangar-filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hangar-search{grid-column:1/-1}
+ .hangar-ship{grid-template-columns:auto minmax(0,1fr)}
+ .hangar-ship-art{grid-row:1/3;width:120px}
+ .hangar-ship-actions{grid-column:2}
+ .hangar-ship-actions button{width:100%}
+ .hangar-ship>.inventory-members{grid-column:1/-1}
+ .hangar-ship-stats>span{padding:0 10px}
+ .hangar-block thead{display:none}
+ .hangar-block table,.hangar-block tbody{display:block}
+ .hangar-block tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+ .hangar-block tbody tr:last-child{border-bottom:0}
+ #app .hangar-block tbody tr:nth-child(even)>td{background:none!important}
+ .hangar-block tbody td{display:block;min-width:0;padding:0;border:0;white-space:normal}
+ .hangar-block tbody td:nth-child(1){grid-column:1/-1;grid-row:1}
+ .hangar-block tbody td.hangar-route{display:flex}
+ .hangar-route-name,.hangar-route-sub{white-space:normal}
+ .hangar-block tbody td:nth-child(n+2)::before{content:attr(data-label);margin-right:6px;font-size:12px;color:var(--muted)}
+ .hangar-block tbody td.inventory-quantity{text-align:left;white-space:nowrap}
+ .hangar-block tbody td.inventory-saving{text-align:left;white-space:normal}
+ .inventory-saving .inventory-cost-part{white-space:nowrap}
+}
+/* a small phone width: a shorter title, a smaller picture, the forms in one column */
+@media(max-width:519px){
+ .hangar-head h2{font-size:22px}
+ .hangar-ship-art{width:96px}
+ .hangar-form{grid-template-columns:minmax(0,1fr)}
+}
+/* a phone: the title over the two buttons, each folded bar breaks its status onto a second line */
+@media(max-width:499px){
+ .hangar-head{flex-direction:column;align-items:stretch;gap:10px}
+ .hangar-actions>button,.hangar-actions>span>button{flex:1 1 0;min-width:0;white-space:nowrap}
+ .hangar-bar>summary{flex-wrap:wrap}
+ .hangar-bar>summary .hangar-brief{flex:1 0 100%;margin-left:0;text-align:left;white-space:normal}
+}
+.ccu-ship-picker{position:relative;width:100%;min-width:0}.ccu-ship-picker input{width:100%;margin:0}.ccu-ship-matches{position:absolute;inset:calc(100% + 4px) 0 auto;max-height:280px;overflow:auto;background:#102b3d;border:1px solid #83b0b2;border-radius:5px;box-shadow:0 12px 35px #0008;z-index:100;padding:4px}.ccu-ship-matches button{display:block;width:100%;font-size:12px;padding:9px;text-align:left;border:0;border-radius:3px;background:transparent;color:#d2e2e1}.ccu-ship-matches button:hover,.ccu-ship-matches button[aria-selected=true]{background:#31525e}.ccu-ship-matches[hidden]{display:none}
+
+.ccu-catalog-art{display:inline-flex;position:relative;isolation:isolate;width:100%;height:100%;overflow:hidden;vertical-align:middle;background:#233742}
+.ccu-art-tile{position:relative;display:grid;place-items:center;min-width:0;width:100%;height:100%;background:linear-gradient(140deg,#3b5960,#203443);color:#dce9e8;font:600 12px/1 system-ui}
+.ccu-art-tile img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.ccu-catalog-art.is-pair>.ccu-art-tile{width:54%;flex:none;clip-path:polygon(0 0,100% 0,85% 100%,0 100%)}
+.ccu-catalog-art.is-pair>.ccu-art-tile+ .ccu-art-tile{margin-left:-8%;clip-path:polygon(16% 0,100% 0,100% 100%,1% 100%)}
+.hangar .hangar-route-art{width:88px;aspect-ratio:1.85}
+.hangar-buyback-art{display:inline-block;vertical-align:middle;width:62px;height:32px;margin-inline-end:8px;border-radius:5px;overflow:hidden}

@@ -1,7 +1,720 @@
-.ccu-market{padding-top:20px}.market-heading{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:18px}.market-heading h2{font-size:clamp(22px,2.6vw,34px);margin:9px 0}.market-heading p:not(.eyebrow){font-size:12px;color:#a7bbc5;line-height:1.8}.market-heading button{flex-shrink:0}.market-pair{display:grid;grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr) auto;gap:16px;align-items:end;padding:18px!important;position:relative;z-index:3}.market-pair>span{align-self:center;margin-top:18px;color:#a6d0ce}.market-pair label{display:block;font-size:11px;color:#9eb7c4;min-width:0}.market-pair .ccu-ship-picker{margin-top:8px}.market-pair input{width:100%;font-size:12px}.market-pair>button{height:42px;white-space:nowrap}.market-columns{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.3fr);gap:18px;margin:18px 0}.market-official,.market-community{min-width:0;padding:22px!important}.market-official-label{display:flex;justify-content:space-between;align-items:center;gap:8px}.market-official-label>small{font-size:10px;color:#90a8b6}.market-ship-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}.market-ship-pair>div{min-width:0}.market-ship-pair img{display:block;width:100%;height:100px;object-fit:contain;background:radial-gradient(ellipse,#37536844,transparent)}.market-ship-pair small{display:block;color:#8ea9b7;font-size:10px;margin-top:8px}.market-ship-pair h3{font-size:17px;margin:6px 0;line-height:1.5}.market-ship-pair span{display:block;font-size:11px;color:#93aebd}.market-ship-pair b{display:block;font-size:17px;margin-top:8px;font-variant-numeric:tabular-nums}.market-baseline{padding:20px;background:linear-gradient(110deg,#1e484c99,#12344044);border:1px solid #8cc5c34d;border-radius:7px;display:grid;gap:7px}.market-baseline span{font-size:12px;color:#bbd5d9}.market-baseline strong{font-size:38px;letter-spacing:-.04em;color:#d1eeea;font-variant-numeric:tabular-nums}.market-baseline small,.market-note,.market-cost>small{font-size:10px;color:#93adbb;line-height:1.8}.market-note{margin:12px 0}.market-cost{border-top:1px solid #89a6b52e;padding-top:15px;margin-top:16px}.market-cost label{font-size:11px;display:grid;gap:8px;color:#afc7cf}.market-cost input{max-width:230px}.market-cost>div{display:flex;gap:20px;justify-content:space-between;margin:15px 0}.market-cost>div small{display:block;font-size:10px;color:#8faab7}.market-cost b{font-size:21px;display:block;margin-top:6px}.market-cost strong{font-size:28px;display:block;margin-top:3px}.market-cost .saving{color:#9ed6c5}.market-cost .premium{color:#e9b18f}.market-history,.market-sources{border-top:1px solid #89a6b529;margin-top:16px;padding-top:12px;font-size:11px;line-height:1.8}.market-history p{display:grid;gap:4px}.market-history p>span,.market-history small{color:#96afbd;font-size:10px}.market-sources a{display:inline-block;margin:5px 12px 0 0;color:#adcfcb}.market-community .section-heading{align-items:start;margin-bottom:16px}.market-community h3{font-size:20px;margin:8px 0}.market-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-top:1px solid #89a6b529;padding-top:15px}.market-filters label{font-size:10px;color:#9db8c5;display:grid;gap:7px}.market-filters select{width:100%;font-size:11px;padding:9px}.market-trend-group{border-bottom:1px solid #89a6b52e;padding:18px 0}.market-trend-title{display:flex;justify-content:space-between;gap:10px}.market-trend-title b{font-size:12px}.market-trend-title small{font-size:10px;color:#94afbc}.market-price-summary{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-top:15px}.market-price-summary small{font-size:10px;color:#92aeba;display:block;margin-bottom:5px}.market-price-summary strong{font-size:28px;color:#c2e6e0}.market-price-summary b{font-size:13px;font-variant-numeric:tabular-nums}.price-trend{display:block;width:100%;height:auto;margin-top:6px;overflow:visible}.price-trend text{fill:#94afbb;font-size:10px}.price-trend circle{fill:#bfe6dd;stroke:#183945;stroke-width:2}.trend-grid{stroke:#809eae29;stroke-dasharray:4 5}.trend-line{fill:none;stroke:#a7d5ca;stroke-width:2.4;stroke-linejoin:round}.trend-range{stroke:#85b9b3;stroke-width:2;opacity:.6}.market-trend-group>small{font-size:10px;color:#9cb3be}.market-empty{min-height:210px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 12px}.market-empty>span{font-size:35px;color:#8dbab6}.market-empty h4{font-size:15px;margin:10px 0 4px}.market-empty p{font-size:11px;color:#92aab7;line-height:1.8}.market-empty button{font-size:11px;margin-top:8px}.market-snapshot{font-size:11px;border:1px solid #8ba8b537;border-radius:6px;padding:12px;margin-top:12px}.market-snapshot p{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.market-snapshot b{color:#d2bd8e;font-size:17px}.market-snapshot span{font-size:10px;color:#afc6d0}.market-snapshot small{width:100%;font-size:10px;color:#8ca6b4}.market-feedback{padding:24px!important;scroll-margin-top:110px;margin-bottom:18px}.market-feedback h3{font-size:24px;margin:7px 0}.market-feedback p{font-size:12px;color:#a7bdc8;line-height:1.9}.market-report-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}.market-report-grid label{font-size:11px;color:#9fb9c6;display:grid;gap:8px}.market-report-grid input,.market-report-grid select{width:100%;font-size:12px}.market-report-grid .market-note-field{grid-column:span 2}.market-form-actions{display:flex;align-items:center;gap:20px}.market-form-actions span{font-size:10px;color:#8da9b8;line-height:1.7}.market-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}.market-records{padding:22px!important;margin:18px 0}.market-records h3{font-size:18px;margin:0}.market-records td{font-size:12px}.market-records td small{max-width:360px}.market-records td strong{white-space:nowrap}.market-records td button{font-size:10px;white-space:nowrap}.market-records>div>small{display:block;font-size:10px;color:#8da8b8;margin-top:12px}.market-records [role=status]{font-size:11px}.market-report-link{display:block;margin-top:7px;font-size:10px}
-@media(max-width:1000px){.market-columns{grid-template-columns:1fr 1fr}.market-official,.market-community{padding:16px!important}.market-report-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.market-pair{grid-template-columns:minmax(0,1fr) 15px minmax(0,1fr)}.market-pair>button{grid-column:1/-1}.market-price-summary{flex-wrap:wrap}.market-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){.market-heading{align-items:start;flex-direction:column;gap:6px}.market-columns{grid-template-columns:1fr}.market-report-grid{grid-template-columns:1fr 1fr}.market-pair{gap:8px;padding:12px!important}.market-pair input{font-size:11px}.market-form-actions{align-items:start;flex-direction:column;gap:10px}.market-price-summary strong{font-size:25px}.market-heading h2{font-size:25px}.market-ship-pair img{height:90px}.market-records{padding:15px!important}.market-report-grid .market-note-field{grid-column:1/-1}}
+.ccu-market{padding-top:20px}.market-ship-pair .ccu-ship-picker{margin-top:6px}.market-ship-pair .ccu-ship-picker input{width:100%;font-size:15px;font-weight:600}.market-ship-pair .ccu-ship-clear{display:none}.market-ship-pair b{display:block;font-size:17px;margin-top:8px;font-variant-numeric:tabular-nums}.market-columns{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.3fr);gap:18px;margin:0 0 18px}.market-official,.market-community{min-width:0;padding:22px!important}/* the two ship pictures are the head band of the left card: they run to its edges (out of the 22px
+   content padding, 8px into the gap so they meet at a thin seam) and the top corners follow the card */
+.market-official{--market-pad:22px;--market-radius:9px}
+.market-ship-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 20px}
+.market-ship-pair>div>img:first-child,.market-ship-pair>div>.market-ship-art:first-child{width:calc(100% + var(--market-pad) + 8px);margin:calc(-1 * var(--market-pad)) 0 0 calc(-1 * var(--market-pad))}
+.market-ship-pair>div:last-child>img:first-child,.market-ship-pair>div:last-child>.market-ship-art:first-child{margin-left:-8px}
+.market-ship-pair>div:first-child>img:first-child,.market-ship-pair>div:first-child>.market-ship-art:first-child{border-top-left-radius:var(--market-radius)}
+.market-ship-pair>div:last-child>img:first-child,.market-ship-pair>div:last-child>.market-ship-art:first-child{border-top-right-radius:var(--market-radius)}
+@media(max-width:700px){.market-official{--market-pad:16px}}.market-ship-pair>div{min-width:0}.market-ship-pair img{display:block;width:100%;height:auto;aspect-ratio:910/512;object-fit:cover;background:#3753683d}
+/* a picture that cannot be fetched still keeps its full-width box (910:512) as a plain tinted block */
+.market-ship-pair .market-ship-art{aspect-ratio:910/512;background:#3753683d}.market-ship-pair small{display:block;color:#8ea9b7;font-size:10px;margin-top:0}.market-ship-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}.market-ship-head svg{color:#8ea9b7;flex:0 0 auto}html[data-theme=light] #app .market-ship-head svg{color:#40546d!important}.market-ship-pair span{display:block;font-size:11px;color:#93aebd}.market-baseline{padding:20px;background:linear-gradient(110deg,#1e484c99,#12344044);border:1px solid #8cc5c34d;border-radius:7px;display:grid;gap:7px}.market-baseline span{font-size:12px;color:#bbd5d9}.market-baseline strong{font-size:38px;letter-spacing:-.04em;color:#d1eeea;font-variant-numeric:tabular-nums}.market-baseline small,.market-note{font-size:10px;color:#93adbb;line-height:1.8}html[data-theme=light] #app .market-baseline span,html[data-theme=light] #app .market-baseline small{color:var(--muted)!important}html[data-theme=light] #app .market-baseline strong{color:var(--text)!important}.market-note{margin:12px 0}.market-history,.market-sources{border-top:1px solid #89a6b529;margin-top:16px;padding-top:12px;font-size:11px;line-height:1.8}.market-history p{display:grid;gap:4px}.market-history p>span,.market-history small{color:#96afbd;font-size:10px}.market-sources a{display:inline-block;margin:5px 12px 0 0;color:#adcfcb}.market-community .section-heading{align-items:start;margin-bottom:16px}.market-community h3{font-size:20px;margin:8px 0}.market-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border-top:1px solid #89a6b529;padding-top:15px}.market-filters label{font-size:10px;color:#9db8c5;display:grid;gap:7px}.market-filters select{width:100%;font-size:11px;padding:9px}.market-trend-group{border-bottom:1px solid #89a6b52e;padding:18px 0}.market-trend-title{display:flex;justify-content:space-between;gap:10px}.market-trend-title b{font-size:12px}.market-trend-title small{font-size:10px;color:#94afbc}.market-price-summary{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-top:15px}.market-price-summary small{font-size:10px;color:#92aeba;display:block;margin-bottom:5px}.market-price-summary strong{font-size:28px;color:#c2e6e0}.market-price-summary b{font-size:13px;font-variant-numeric:tabular-nums}.price-trend{display:block;width:100%;height:auto;margin-top:6px;overflow:visible}.price-trend text{fill:#94afbb;font-size:10px}.price-trend circle{fill:#bfe6dd;stroke:#183945;stroke-width:2}.trend-grid{stroke:#809eae29;stroke-dasharray:4 5}.trend-line{fill:none;stroke:#a7d5ca;stroke-width:2.4;stroke-linejoin:round}.trend-range{stroke:#85b9b3;stroke-width:2;opacity:.6}.market-trend-group>small{font-size:10px;color:#9cb3be}.market-empty{min-height:210px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 12px}.market-empty>span{font-size:35px;color:#8dbab6}.market-empty h4{font-size:15px;margin:10px 0 4px}.market-empty p{font-size:11px;color:#92aab7;line-height:1.8}.market-empty button{font-size:11px;margin-top:8px}.market-snapshot{font-size:11px;border:1px solid #8ba8b537;border-radius:6px;padding:12px;margin-top:12px}.market-snapshot p{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.market-snapshot b{color:#d2bd8e;font-size:17px}.market-snapshot span{font-size:10px;color:#afc6d0}.market-snapshot small{width:100%;font-size:10px;color:#8ca6b4}.market-feedback{padding:24px!important;scroll-margin-top:110px;margin-bottom:18px}.market-feedback h3{font-size:24px;margin:7px 0}.market-feedback p{font-size:12px;color:#a7bdc8;line-height:1.9}.market-report-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}.market-report-grid label{font-size:11px;color:#9fb9c6;display:grid;gap:8px}.market-report-grid input,.market-report-grid select{width:100%;font-size:12px}.market-report-grid .market-note-field{grid-column:span 2}.market-form-actions{display:flex;align-items:center;gap:20px}.market-form-actions span{font-size:10px;color:#8da9b8;line-height:1.7}.market-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}.market-records{padding:22px!important;margin:18px 0}.market-records h3{font-size:18px;margin:0}.market-records td{font-size:12px}.market-records td small{max-width:360px}.market-records td strong{white-space:nowrap}.market-records td button{font-size:10px;white-space:nowrap}.market-records>div>small{display:block;font-size:10px;color:#8da8b8;margin-top:12px}.market-records [role=status]{font-size:11px}.market-report-link{display:block;margin-top:7px;font-size:10px}
+@media(max-width:1000px){.market-columns{grid-template-columns:1fr 1fr}.market-official,.market-community{padding:16px!important}.market-report-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.market-price-summary{flex-wrap:wrap}.market-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.market-columns{grid-template-columns:1fr}.market-report-grid{grid-template-columns:1fr 1fr}.market-form-actions{align-items:start;flex-direction:column;gap:10px}.market-price-summary strong{font-size:25px}.market-ship-pair .ccu-ship-picker input{font-size:13px;padding:8px 10px}.market-records{padding:15px!important}.market-report-grid .market-note-field{grid-column:1/-1}}
 
 .market-selected-pair{padding:10px 14px;border-left:2px solid #a7c9c2;background:#24434c55;color:#c6e2df!important;font-size:13px!important}.market-feedback{margin-top:18px}
 
-.official-trend-panel{margin:18px 0;padding:14px 0;border-top:1px solid #8298ba33}.official-trend-panel h3{margin:0}.official-trend-panel label{font-size:11px;display:flex;align-items:center;gap:8px}.official-trend-panel select{width:auto;min-width:190px;padding:7px}.official-price-trend{width:100%;max-height:200px;font-size:11px;color:#bdc9dc}.official-price-trend text{fill:currentColor}.official-trend-note{font-size:12px;color:#afc1d3;line-height:1.6}
+/* Per-ship price history (left container): one bare dated list per ship, 年月日 / 常规价格 / WB 价格 (gold). */
+.ship-price-history{margin:18px 0;padding:14px 0 2px;border-top:1px solid #8298ba33}
+.ship-price-history .sph-head{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:baseline;margin-bottom:8px}
+.sph-title{margin:0;font-size:16px;line-height:1.3;display:flex;align-items:baseline;gap:8px;min-width:0}
+.sph-title small{font-size:12px;font-weight:400;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sph-head-end{display:flex;align-items:baseline;justify-content:space-between;gap:8px;min-width:0}
+.sph-head .sph-legend{margin:0;gap:10px}
+.sph-col .sph-col-title{display:none}
+/* stacked tables keep one row of heading: the first table's title and the legend; the second table brings its own title */
+@media (max-width:700px){.sph-head{grid-template-columns:1fr auto}.sph-title.is-bare{display:none}.sph-col[data-sph-role=to] .sph-col-title{display:flex;margin-bottom:8px}}
+
+.sph-legend{list-style:none;margin:0 0 0 auto;padding:0;display:flex;gap:12px;font-size:10px;line-height:1;color:var(--muted);white-space:nowrap}
+.sph-legend li{display:flex;align-items:center;gap:5px}
+.sph-swatch{display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--text);flex:0 0 auto}
+.sph-swatch.is-wb{background:#d9bc85}
+.sph-swatch.is-up{background:#e9b18f}
+.sph-swatch.is-down{background:#9ed6c5}
+html[data-theme=light] #app .sph-swatch.is-wb{background:#9a6b00}
+html[data-theme=light] #app .sph-swatch.is-up{background:#9a4b1f}
+html[data-theme=light] #app .sph-swatch.is-down{background:#1f6b4f}
+.sph-columns{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.sph-columns:before{content:'';position:absolute;left:50%;top:0;bottom:0;border-left:1px solid var(--line)}
+/* Lists scroll on their own without a visible bar (wheel, trackpad, touch, or keyboard once focused);
+   the fade under the last visible row is the only sign that older dates remain. Scroll chaining is
+   held back only while a list really overflows (JS toggles .is-overflowed), so hovering a short list
+   still scrolls the page. */
+.sph-col{position:relative;min-width:0}
+.sph-scroll{max-height:320px;overflow-y:auto}
+.sph-col.is-overflowed .sph-scroll{overscroll-behavior:contain}
+.sph-scroll{scrollbar-width:none}
+.sph-scroll::-webkit-scrollbar{display:none;width:0;height:0}
+.sph-scroll:focus-visible{outline:2px solid #d9bc85;outline-offset:2px;border-radius:4px}
+
+.sph-col.is-overflowed:not(.is-at-end):after{content:'';position:absolute;left:0;right:0;bottom:0;height:28px;background:linear-gradient(transparent,var(--panel));pointer-events:none}
+.sph-table{width:100%;border-collapse:collapse;font-size:11px;font-variant-numeric:tabular-nums}
+.sph-table td{text-align:center;padding:4px 0;border-bottom:1px dashed var(--line);color:var(--text);white-space:nowrap}
+.sph-table tr:last-child td{border-bottom:0}
+.sph-table td:first-child{color:var(--muted)}
+.sph-table td.is-up{color:#e9b18f}
+.sph-table td.is-down{color:#9ed6c5}
+html[data-theme=light] #app .sph-table td.is-up{color:#9a4b1f}
+html[data-theme=light] #app .sph-table td.is-down{color:#1f6b4f}
+/* Gold reads as gold in both themes (the global --gold turns navy in light mode). */
+.sph-table td.sph-wb{color:#d9bc85;font-weight:600}
+html[data-theme=light] #app .sph-table td.sph-wb{color:#9a6b00}
+.sph-table td.sph-empty{text-align:center;color:var(--muted);padding:6px 0}
+.sph-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:700px){.sph-columns{grid-template-columns:minmax(0,1fr)}.sph-columns:before{display:none}.sph-col+.sph-col{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}}
+
+/* Price control (left container): the user decides what each ship is worth —
+   原价 / WB switch, a price picked from the history list, or a manual amount.
+   The difference card and 「保存到我的报价」 follow whatever is chosen here. */
+.market-price{margin-top:8px}
+.market-price-row{display:flex;align-items:center;gap:2px 7px;flex-wrap:wrap}
+.market-price-actions{display:inline-flex;align-items:center;flex:none;gap:2px;white-space:nowrap}
+.market-price .market-price-value{flex:0 0 auto}
+.market-price .market-price-value{margin-top:0;font-size:20px;line-height:1.25}
+.market-price.is-wb .market-price-value{color:#d9bc85}
+/* the light theme forces every <b> to navy with !important, so the WB gold has to answer in kind */
+html[data-theme=light] #app .market-price.is-wb .market-price-value{color:#9a6b00!important}
+.market-price .market-price-toggle{flex:0 0 auto;padding:3px 9px;font-size:10px;line-height:1.4;min-height:0;gap:4px;border-color:var(--line);background:transparent;color:var(--muted)}
+.market-price .market-price-toggle i{font-style:normal;font-size:11px;line-height:1.2;opacity:.55}
+.market-price .market-price-toggle:not(:disabled):hover{color:var(--text);border-color:var(--muted)}
+.market-price .market-price-toggle[aria-pressed=true]{border-color:#d9bc85;background:#d9bc8526;color:#e4cc98}
+.market-price .market-price-toggle[aria-pressed=true] i{opacity:.8}
+html[data-theme=light] #app .market-price-toggle[aria-pressed=true]{background:#9a6b001f!important;color:#9a6b00!important;border-color:#9a6b00!important}
+
+.market-price .market-price-toggle:disabled{opacity:.45;cursor:not-allowed}
+.market-price-foot{display:flex;align-items:center;gap:6px;margin-top:4px}
+.market-price-foot .market-price-origin{display:inline;flex:0 1 auto;min-width:0;margin-top:0;overflow-wrap:anywhere}
+#market-overview .market-price [data-price-edit]{display:inline-grid;place-items:center;width:32px;height:32px;min-height:0;padding:0;border:0;background:transparent!important;box-shadow:none;color:var(--text);flex:none}
+/* The pencil drawing grows (16 → 18px, 20px on touch); the button itself keeps its 32px / 40px box. */
+#market-overview .market-price [data-price-edit] svg{display:block;width:18px;height:18px}
+#market-overview .market-price [data-price-edit]:hover{background:var(--ccu-tint)!important}
+@media(pointer:coarse){#market-overview .ccu-ticket-tools [data-jump-tools]{min-height:44px}#market-overview .market-price [data-price-edit]{width:40px;height:40px}#market-overview .market-price [data-price-edit] svg{width:20px;height:20px}}
+.market-price.is-editing [data-price-edit]{opacity:.45;pointer-events:none}
+/* 改价 swaps the figure for an input of the same size, so the row neither grows nor shifts. */
+.market-price .market-price-input{flex:0 0 auto;margin:0;padding:0 4px;font:inherit;font-size:20px;font-weight:700;line-height:1.25;height:25px;border:1px solid #d9bc85;border-radius:4px;background:transparent;color:var(--text);text-align:left;min-width:0}
+.market-price.is-wb .market-price-input{color:#d9bc85}
+.market-price .market-price-input.is-invalid{border-color:#e0755f}
+html[data-theme=light] #app .market-price.is-wb .market-price-input{color:#9a6b00!important}
+/* a figure typed by hand is shown in violet and nothing else; it wins over the WB gold when both apply */
+.market-price.is-manual .market-price-value,.market-price.is-manual .market-price-input{color:#c9b8ff}
+html[data-theme=light] #app .market-price.is-manual .market-price-value,html[data-theme=light] #app .market-price.is-manual .market-price-input{color:#6b4fd0!important}
+/* One line by default. The figure, the 原价 / WB switch and the pencil stay together for as long as the
+   column can hold them. The ship pair grid is a query container, so the sizes follow the real column
+   width (two narrow columns from 1001px up, one full-width column on phones), not the window.
+   Figure and switch each get a minimum width shared by both ships: with equal content the two rows
+   keep one line or wrap together, never one of them alone (that 1px difference was the reported
+   「只有目标型号换行」). Under 336px for the pair (phones) all three cannot fit: the switch and the
+   pencil keep their designed second line, aligned to the left end. */
+#market-overview .market-price{--ccu-price-size:clamp(23px,2vw,28px);--ccu-switch-size:12px;--ccu-switch-pad:8px;--ccu-switch-min:5em;--ccu-price-gap:6px}
+#market-overview .market-ship-pair{container:ccu-pair / inline-size}
+#market-overview .market-price-row{gap:2px var(--ccu-price-gap)}
+/* set by ccu-market.js on the row that still fits, once the other ship's row has to break */
+#market-overview .market-price-row.is-force-wrap>:is(.market-price-value,.market-price-input){flex-basis:100%}
+#market-overview .market-price-value{min-width:3.72em;font-variant-numeric:tabular-nums}
+#market-overview .market-price-toggle{padding-inline:var(--ccu-switch-pad);min-width:var(--ccu-switch-min);justify-content:center}
+html[lang="en"] #market-overview .market-price{--ccu-switch-min:6.4em}
+@container ccu-pair (max-width:439px){#market-overview .market-price{--ccu-price-size:21px;--ccu-switch-size:10px;--ccu-switch-pad:7px;--ccu-price-gap:5px}}
+@container ccu-pair (max-width:381px){#market-overview .market-price{--ccu-price-size:19px;--ccu-switch-size:10px;--ccu-switch-pad:5px;--ccu-price-gap:4px}}
+.market-baseline-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+#market-baseline #market-plan{border-color:#d9bc85;color:#e4cc98;white-space:nowrap}
+html[data-theme=light] #app #market-baseline #market-plan{color:#9a6b00!important;border-color:#9a6b00!important}
+#market-baseline .market-baseline-actions button{padding:7px 12px;font-size:11px;line-height:1.4;min-height:0;gap:0}
+#market-baseline .market-baseline-actions button:disabled{opacity:.55;cursor:not-allowed}
+.market-baseline #market-quote-status{margin:0;font-size:10px;line-height:1.6}
+.market-baseline .market-baseline-gap{color:#9ed6c5}
+.market-baseline .market-baseline-gap.is-up{color:#e9b18f}
+html[data-theme=light] #app .market-baseline .market-baseline-gap{color:#1f6b4f!important}
+html[data-theme=light] #app .market-baseline .market-baseline-gap.is-up{color:#9a4b1f!important}
+
+/* Every price in the lists is a pick button; it reads as plain text until hovered or chosen. */
+.sph-table td.sph-none{color:var(--muted);font-weight:400}
+.sph-table td .sph-pick{display:inline-block;margin:-2px -6px -2px 0;padding:2px 6px;border:1px solid transparent;border-radius:4px;background:transparent;color:inherit;font:inherit;letter-spacing:inherit;line-height:inherit;min-height:0;cursor:pointer;transition:background .12s,border-color .12s}
+.sph-table td .sph-pick:hover{background:#8298ba26;border-color:var(--line)}
+.sph-table td .sph-pick.is-selected{border-color:#d9bc85;background:#d9bc8526}
+.sph-table td .sph-pick:focus-visible{outline:2px solid #d9bc85;outline-offset:1px}
+html[data-theme=light] #app .sph-pick{background:transparent!important;border-color:transparent!important;color:inherit!important}
+html[data-theme=light] #app .sph-pick:hover{background:#526d8d1f!important}
+html[data-theme=light] #app .sph-pick.is-selected{background:#9a6b001f!important;border-color:#9a6b00!important}
+
+/* Right container (2026-12-08): ONE card in the right column whose header is the small tab row.
+   The other top tabs dock their single DOM instance into its panes (public/ccu-workbench.js).
+   The column is the query container that folds docked tools with mirrored copies of their own
+   narrow-screen rules. The frame cards of a docked tool become sections of this one card.
+   Class names carry the ccu-workbench- prefix on purpose: the site already has a .workbench-tabs
+   component (industry workbench) with its own sticky bar, padding and colours. */
+#market-overview .ccu-workbench{--ccu-sticky-top:102px;--ccu-tab-veil:rgba(24,40,56,.92);min-width:0;padding:0;container-type:inline-size;container-name:ccu-workbench;scroll-margin-top:calc(var(--ccu-sticky-top) + 8px)}
+html[data-theme=light] #market-overview .ccu-workbench{--ccu-tab-veil:rgba(246,249,252,.9)}
+/* tab row = card header: transparent at rest so the card gradient shows through; frosted only while it sticks */
+#market-overview .ccu-workbench .ccu-workbench-tabs{position:sticky;top:var(--ccu-sticky-top);z-index:4;display:flex;gap:2px;margin:0;padding:0 11px;border-bottom:1px solid var(--line);border-top-left-radius:inherit;border-top-right-radius:inherit;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;background:transparent;transition:background-color .15s}
+#market-overview .ccu-workbench.is-stuck .ccu-workbench-tabs{background:var(--ccu-tab-veil);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 8px 14px -12px rgba(0,0,0,.35)}
+#market-overview .ccu-workbench .ccu-workbench-tabs::-webkit-scrollbar{display:none}
+#market-overview .ccu-workbench .ccu-workbench-tabs button{flex:0 0 auto;padding:11px 12px;font-size:12px;line-height:1.3;color:var(--muted);border:0;border-bottom:2px solid transparent;border-radius:0;background:none;white-space:nowrap;min-height:0}
+#market-overview .ccu-workbench .ccu-workbench-tabs button:hover{color:var(--text)}
+#market-overview .ccu-workbench .ccu-workbench-tabs button.active{color:var(--accent);border-bottom-color:var(--accent)}
+/* the light theme paints every button; inactive tabs must stay transparent over the card (and over the frosted bar) */
+html[data-theme=light] #market-overview .ccu-workbench .ccu-workbench-tabs button:not(.active){background:transparent!important}
+/* the tab is the title: the player-reference card no longer repeats it */
+#market-overview .ccu-workbench-pane[data-pane=community] .section-heading>div{display:none}
+#market-overview .ccu-workbench-pane{min-width:0;padding:22px 22px 24px;scroll-margin-top:8px}
+#market-overview .ccu-workbench-pane[hidden]{display:none}
+#market-overview .ccu-workbench .is-docked{min-width:0}
+#market-overview .ccu-workbench .ccu-workbench-status{margin:0;padding:0;color:var(--muted);font-size:12px}
+/* flattened: the frame cards of a docked tool (the reference card, the offer panel, RSI sync, inventory,
+   my quotes, the planner inputs, the report form and the records) lose border, gradient and padding;
+   result cards deeper inside a tool stay cards */
+/* the light theme paints every card with !important, so this rule carries it too and outranks it */
+#market-overview .ccu-workbench.ccu-workbench :is(.ccu-workbench-pane,.planner-layout,.fleet-ship-groups,.fleet-input-grid,.fleet-planner)>.panel{min-width:0;margin:0;padding:0;border:0;border-radius:0;background:none!important;box-shadow:none}
+#market-overview .ccu-workbench-pane>.market-community{padding:0!important}
+#market-overview .ccu-workbench :is(.fleet-input-grid,.fleet-ship-groups){gap:0}
+/* one section after another: space plus a hairline instead of a card edge */
+#market-overview .ccu-workbench :is(.ccu-workbench-pane,.planner-layout,.fleet-ship-groups,.fleet-input-grid)>.panel+.panel,#market-overview .ccu-workbench .fleet-input-grid>.fleet-ship-groups+.panel,#market-overview .ccu-workbench-pane>.panel+.planner-layout{margin-top:22px;padding-top:22px;border-top:1px solid var(--line)}
+/* the wide-only four-column route chain does not fit the right column */
+@media(min-width:1500px){.ccu-workbench .fleet-route-chain{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}}
+/* after 保存到我的报价: a way into the hangar small tab */
+#market-baseline #market-quote-status [data-workbench-open]{display:inline;padding:0 0 0 6px;font-size:10px;line-height:1.6;min-height:0;border:0;background:none;color:#d9bc85;text-decoration:underline;cursor:pointer}
+html[data-theme=light] #app #market-baseline #market-quote-status [data-workbench-open]{color:#9a6b00!important}
+
+/* the offer table in the right column keeps the route, the price and the actions; the date,
+   inventory-status and source columns stay on the full-width tab */
+@container ccu-workbench (max-width:900px){.ccu-workbench #quote-results th:nth-child(4),.ccu-workbench #quote-results td:nth-child(4),.ccu-workbench #quote-results th:nth-child(5),.ccu-workbench #quote-results td:nth-child(5){display:none}.ccu-workbench #quote-results .table-ship .image,.ccu-workbench #quote-results .market-report-link{display:none}}
+/* the action column stays in view when the table still needs a horizontal scroll */
+.ccu-workbench #quote-results th:last-child,.ccu-workbench #quote-results td:last-child{position:sticky;right:0;background:var(--panel,#0f1a26)}
+/* light theme: the card is a pale gradient; match its right edge so the odd rows show no band (even rows keep the zebra rule) */
+html[data-theme=light] .ccu-workbench #quote-results td:last-child{background:#e6edf5}
+
+#market-overview {--ccu-tint:#8db9b91a;--ccu-link:#90cfc2;--ccu-warning:#dfba7b;--ccu-on-fill:#102e2b;--ccu-planned:#e7ad68}
+html[data-theme=light] #market-overview {--ccu-link:#32776f;--ccu-warning:#8b5818;--ccu-tint:#397a8010;--ccu-on-fill:#fff;--ccu-planned:#a5601a}
+#market-overview.is-legacy-report [data-ledger-mode=inventory],#market-overview [hidden] {display:none!important}
+#market-overview .market-columns {align-items:start}
+#market-official {scroll-margin-top:calc(var(--ccu-sticky-top,96px) + 8px)}
+@media(min-width:901px) {
+  #market-overview .market-official {position:sticky;top:calc(var(--ccu-sticky-top,96px) + 2px);max-height:calc(100dvh - var(--ccu-sticky-top,96px) - 4px);overflow:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+}
+#market-overview .market-ship-pair {margin-bottom:12px}
+#market-overview {--ccu-insert-size:36px}
+@media (pointer:coarse) {#market-overview {--ccu-insert-size:44px}}
+#market-overview:not(.is-legacy-report) .market-ship-pair {grid-template-columns:minmax(0,1fr) var(--ccu-insert-size) minmax(0,1fr);gap:0}
+#market-overview:not(.is-legacy-report) [data-pair-ship] {display:grid;grid-template-rows:subgrid;grid-row:1 / span 4;row-gap:0}
+#market-overview:not(.is-legacy-report) [data-pair-ship=from] {grid-column:1}
+#market-overview:not(.is-legacy-report) [data-pair-ship=to] {grid-column:3}
+#market-overview [data-insert-ship=pair] {grid-column:2;grid-row:2;align-self:center;justify-self:center;margin-top:6px}
+#app #market-overview :is(.ccu-insert-ship,.ccu-edge-add) {display:grid;place-items:center;min-width:0;min-height:0;padding:0;border:0;border-radius:6px;background:transparent!important;color:var(--ccu-link)!important;box-shadow:none!important;font-size:24px;font-weight:500;line-height:1}
+#app #market-overview .ccu-insert-ship {width:var(--ccu-insert-size);height:max(40px,var(--ccu-insert-size))}
+#app #market-overview .ccu-insert-ship:hover:enabled {background:var(--ccu-tint)!important}
+#app #market-overview :is(.ccu-insert-ship,.ccu-edge-add):focus-visible {outline:2px solid var(--ccu-link);outline-offset:-3px}
+#app #market-overview .ccu-insert-ship:disabled {opacity:.35;cursor:default}
+#app #market-overview.is-legacy-report [data-insert-ship=pair] {display:none}
+#market-overview .market-ship-pair .ccu-ship-picker input {font-size:13px}
+#market-overview .market-ship-pair .ccu-ship-matches {z-index:8;max-height:min(240px,35vh)}
+#market-overview .market-ship-pair .ccu-ship-matches,#market-overview .ccu-chain-route .ccu-ship-matches {width:max(100%,min(290px,85cqi));overscroll-behavior:contain}
+#market-overview [data-pair-ship=to] .ccu-ship-matches,#market-overview #ccu-chain-target + .ccu-ship-picker .ccu-ship-matches {inset-inline:auto 0}
+#app #market-overview .is-price-ordered [role=option] {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:8px;padding:5px 8px;min-height:32px;line-height:1.35;background:transparent!important}
+#market-overview .is-price-ordered [role=option]>span {font-size:inherit;color:inherit}
+#market-overview .is-price-ordered .ccu-match-name {display:flex;align-items:baseline;min-width:0;gap:4px}
+#market-overview .ccu-match-name b {font-weight:500;overflow-wrap:anywhere}
+#app #market-overview .ccu-match-name small {min-width:0;flex:1;color:var(--muted)!important;font-size:12px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#market-overview .is-price-ordered .ccu-match-price {font-variant-numeric:tabular-nums;white-space:nowrap}
+#app #market-overview .is-price-ordered [role=option]:is(:hover,[aria-selected=true]) {background:var(--ccu-tint)!important}
+#app #market-overview .is-price-ordered [aria-selected=true] {box-shadow:inset 3px 0 var(--ccu-link)}
+@media (hover:none),(any-pointer:coarse) {#app #market-overview .is-price-ordered [role=option] {min-height:40px}}
+#market-overview .market-ship-head>small {font-size:14px;font-weight:650;line-height:1.45}
+#market-overview .market-ship-head .ship-clock {display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px}
+#market-overview .market-ship-head .ship-clock svg {display:block;width:19px;height:19px}
+#market-overview .market-price-value,#market-overview .market-price-input {margin:0;font-size:var(--ccu-price-size,clamp(23px,2vw,28px));line-height:1.15;letter-spacing:-.035em}
+#market-overview .market-price-input {max-width:100%;height:1.25em}
+#market-overview .market-price-toggle {font-size:var(--ccu-switch-size,12px);min-height:26px}
+#market-overview #market-official {padding:0!important}
+.ccu-official-content {padding:0 var(--market-pad) var(--market-pad)}
+.ccu-pair-photos {display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-radius:var(--market-radius) var(--market-radius) 0 0;background:var(--panel)}
+.ccu-pair-photos>div {position:relative;aspect-ratio:910/512;min-width:0;max-height:28dvh;background:var(--ccu-tint)}
+.ccu-pair-photos img {display:block;width:100%;height:100%;object-fit:cover}
+#app #market-overview .ccu-pair-step {position:absolute;bottom:2px;display:grid;place-items:center;width:44px;height:44px;padding:0;margin:0;border:0;background:transparent!important;color:#fff!important;box-shadow:none}
+.ccu-pair-step[data-pair-step=from] {left:2px}
+.ccu-pair-step[data-pair-step=to] {right:2px}
+.ccu-pair-step svg {pointer-events:none;filter:drop-shadow(0 1px 2px #000) drop-shadow(0 0 2px #000b)}
+.ccu-pair-step:disabled {opacity:.35}
+#app #market-overview .ccu-pair-step:focus-visible {outline:2px solid #fff;outline-offset:-5px}
+#app #market-overview.is-legacy-report .ccu-pair-step {display:none}
+@media(min-width:901px){.ccu-pair-photos {position:sticky;top:0;z-index:6}}
+@media(max-width:1000px){#market-official {--market-pad:16px}}
+/* 701-900px: with the height capped, each photo kept its ratio and shrank to 258px, leaving blank
+   space inside its grid track. Stretch to the track and let object-fit crop; narrower tracks (phones)
+   keep the uncropped ratio. */
+@media(max-width:900px){.ccu-pair-photos>div {max-height:145px;width:100%}}
+#market-overview .market-price-row>:is(.market-price-value,.market-price-input) {margin-inline-end:auto}
+#market-overview .ccu-ticket-desk {padding:10px 12px 7px;background:var(--ccu-tint);border:1px solid var(--line);border-radius:8px}
+.ccu-ticket-heading,.ccu-ticket-quote,.ccu-ticket-extras,.ccu-ticket-tools,.ccu-report-extras {display:flex;align-items:center;flex-wrap:wrap;gap:7px 10px}
+.ccu-ticket-heading {align-items:baseline;gap:4px 10px}
+/* The figure group opens out into the heading so that CCU / 现行 and 花费 sit on one baseline.
+   The figure block takes the free space (content right-aligned); the green button follows it, or
+   drops to its own right-aligned line when the card is too narrow to hold all three. */
+.ccu-ticket-quote {display:contents}
+#market-overview .ccu-ticket-quote .market-baseline {flex:1 0 auto;min-width:max-content;text-align:end}
+#market-overview .ccu-ticket-quote #market-plan {margin-left:auto;align-self:center}
+#market-overview .ccu-ticket-quote #market-plan {background:#275b61!important;color:white!important;border:0;min-height:35px;padding:7px 12px;font-weight:650}
+.ccu-ticket-heading [data-ticket-meta] {display:flex;align-items:baseline;gap:7px;white-space:nowrap}
+[data-ticket-meta]>b {font-size:clamp(20px,1.9vw,24px);line-height:1.15}
+.ccu-delta>span {font-size:11px;color:var(--muted)}
+.ccu-delta>span {flex:none}
+#market-overview .market-baseline {min-width:0;padding:0;background:transparent;border:0;gap:2px}
+.ccu-delta {display:flex;align-items:baseline;justify-content:flex-end;flex-wrap:wrap;gap:0 6px}
+#market-overview .ccu-delta strong {font-size:clamp(31px,3.1vw,40px);font-variant-numeric:tabular-nums;line-height:1.06;letter-spacing:-.04em;color:var(--text)}
+#market-overview #market-draft-reset {min-height:26px;padding:2px 3px;font-size:12px;background:transparent!important;border:0;color:var(--ccu-link)}
+/* The hangar's stock table scrolls inside its own wrapper. The compact inventory rules leave
+   #inventory-list's wrapper visible, which would widen the whole page on a phone once a coupon is in. */
+#market-overview .ccu-workbench #inventory-list .inventory-scroll,#market-overview .ccu-workbench #inventory-buybacks .inventory-scroll {overflow-x:auto;overflow-y:visible}
+/* 「查看工具 ↓」 is the only way from the card to the tool on a phone: a full-size button like the
+   others on the page, not a text link. */
+#market-overview .ccu-ticket-tools button {min-height:38px;padding:8px 14px;font-size:13px;font-weight:650;line-height:1.2;border:1px solid var(--line);border-radius:6px;background:var(--panel)!important;box-shadow:none;color:var(--text)}
+#market-overview .ccu-ticket-tools button:hover {border-color:var(--muted);background:var(--ccu-tint)!important}
+.ccu-ticket-extras {margin-top:8px;padding-top:7px;border-top:1px solid var(--line)}
+.ccu-ticket-desk label,.ccu-node-dialog label {margin:0}
+#market-overview .ccu-check {display:inline-flex;flex-direction:row;align-items:center;gap:5px;margin:0;font-size:12px;white-space:nowrap}
+#market-overview .ccu-check input {width:16px;height:16px;margin:0;accent-color:var(--ccu-link)}
+#market-overview .ccu-extra-note {flex:1 1 125px;min-width:0;display:flex;flex-direction:row;align-items:center;gap:6px;font-size:12px;margin:0;white-space:nowrap}
+#market-overview .ccu-extra-note input {width:0;min-width:0;flex:1;margin:0;padding:4px 7px;min-height:30px;font-size:12px}
+.ccu-ticket-tools {justify-content:flex-end}
+.ccu-ledger-switch {display:inline-flex;align-items:center;gap:2px}
+#market-overview .ccu-ledger-switch button {border:0;box-shadow:none;background:transparent!important;padding:4px 8px;min-height:28px;line-height:1.2;font-size:12px;color:var(--muted)}
+#market-overview .ccu-ledger-switch button[aria-pressed=true],html[data-theme=light] #app #market-overview .ccu-ledger-switch button[aria-pressed=true] {background:var(--ccu-link)!important;color:var(--ccu-on-fill)!important;font-weight:700}
+.ccu-node-dialog label {display:grid;gap:5px;font-size:12px;color:var(--muted)}
+.ccu-node-actions {display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.ccu-dialog-head {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ccu-dialog-head h3 {margin:0}
+.ccu-chain-status {font-size:12px;line-height:1.6;margin:4px 0 0;color:var(--muted)}
+.ccu-chain-status:empty {display:none}
+/* Floating notice: short results (已加入机库 …) appear centred below the sticky header and fade
+   out, so the ticket card keeps its height (user's choice, 2026-12-08). It never takes clicks. */
+#dsa-notice {position:fixed;top:101px;left:50%;z-index:80;transform:translate(-50%,-8px);max-width:min(92vw,520px);padding:10px 18px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--text);font-size:13px;line-height:1.5;text-align:center;box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease}
+#dsa-notice.is-shown {opacity:1;transform:translate(-50%,0)}
+#dsa-notice.is-leaving {opacity:0;transform:translate(-50%,-8px);transition-duration:.32s}
+@media(max-width:800px){#dsa-notice {top:143px}}
+#market-overview.is-legacy-report .ccu-ticket-desk {display:block}
+.ccu-market-ledger {margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+.ccu-ledger-head {display:flex;align-items:center;justify-content:space-between;gap:4px 8px;margin-bottom:8px}
+.ccu-ledger-head .sph-legend {gap:8px}
+.ccu-ledger-switch {border:1px solid var(--line);border-radius:6px;padding:2px;flex:none}
+#market-overview .ship-price-history {border:0;padding:0;margin:0}
+#market-overview .sph-scroll {max-height:220px}
+#market-overview .sph-table {margin:0;min-width:0;table-layout:auto}
+#market-overview .sph-table thead {position:sticky;top:0;z-index:1;background:var(--panel)}
+#market-overview .sph-table th {vertical-align:bottom;text-align:center;padding:6px 0 7px;font-size:11px;line-height:1.3;border-bottom:1px solid var(--line);white-space:nowrap}
+#market-overview .sph-table th:first-child {white-space:normal;overflow-wrap:anywhere;font-size:12px;color:var(--text)}
+#market-overview .sph-table td {padding:5px 0}
+#market-overview .sph-table .sph-pick {margin-right:0;padding-inline:3px}
+.ccu-brief-list {max-height:260px;overflow:auto}
+#market-overview .ccu-brief-list button {display:flex;justify-content:space-between;align-items:center;text-align:left;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:8px 2px;gap:12px}
+.ccu-brief-list :is(b,small) {display:block}.ccu-brief-list small,.ccu-brief-list button>span+span {font-size:11px;color:var(--muted)}
+.ccu-brief-list button>span+span {white-space:nowrap}
+[data-brief-inventory]>button {margin:8px 0 0;font-size:12px}
+#market-overview .ccu-workbench-pane>.ccu-record-heading {display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
+#market-overview .ccu-workbench-pane[data-pane=community]>.ccu-record-heading>div {display:block;min-width:0}
+#market-overview .ccu-record-heading [data-record-context] {margin:0;font-size:clamp(16px,2vw,21px);line-height:1.35;overflow-wrap:anywhere}
+.ccu-record-heading small,.ccu-record-list small,.ccu-record-list span,.ccu-record-empty,.ccu-report-basis,.ccu-record-insights>summary {color:var(--muted);font-size:12px}
+#market-overview .ccu-record-heading button {flex:none;min-height:32px;padding:5px 9px;font-size:12px}
+#market-overview:not(.is-legacy-report) [data-legacy-field],#market-overview.is-legacy-report :is([data-ticket-meta],#market-plan,[data-open-report],[data-report-basis],[data-modern-field],[data-cancel-report]) {display:none!important}
+#market-overview .ccu-record-editor {margin:0 0 10px;border-block:1px solid var(--line);scroll-margin-top:calc(var(--ccu-sticky-top,90px) + 50px)}
+#market-overview .ccu-record-editor .market-feedback {display:block;border:0;padding:10px 0!important;background:none!important;box-shadow:none;margin:0}
+#market-overview .ccu-record-editor .market-feedback>div:first-child h3,#market-overview .ccu-record-editor #market-report-pair {display:none}
+#market-overview .ccu-report-basis {margin:0 0 8px}
+#market-overview .ccu-record-editor .market-report-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#market-overview :is(.ccu-record-filters,.ccu-record-editor) label {margin:0;min-width:0;font-size:11px}
+#market-overview :is(.ccu-record-filters,.ccu-record-editor) :is(input:not([type=checkbox]),select) {box-sizing:border-box;width:100%;min-width:0;margin:2px 0 0;min-height:31px;padding:4px 6px;font-size:12px}
+#market-overview .ccu-report-extras {margin:8px 0}
+#market-overview .ccu-record-editor .market-form-actions {display:flex;align-items:center;flex-direction:row;flex-wrap:wrap;gap:5px 8px;margin:6px 0 0}
+.ccu-record-editor .market-form-actions button {min-height:30px;padding:5px 9px;font-size:12px}
+.ccu-record-editor .market-form-actions small {font-size:10px}
+#market-overview .ccu-record-filters {display:flex;align-items:flex-end;gap:6px;flex-wrap:wrap;padding:0 0 8px;margin:0;border:0}
+.ccu-record-filters>label {flex:1 1 65px}
+.ccu-record-filters .ccu-extra-filters {flex:1 1 75px;min-width:0}
+.ccu-extra-filters summary,.ccu-record-insights>summary {cursor:pointer;font-size:12px;padding:7px 1px}
+.ccu-record-filters .ccu-extra-filters[open] {flex-basis:100%}
+.ccu-extra-filters>div {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#market-overview .ccu-workbench .market-records {display:block;border:0!important;padding:0!important;margin:0!important;background:none!important}
+#market-overview .market-records .section-heading {display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0;padding-block:6px;border-top:1px solid var(--line)}
+#market-overview .market-records .section-heading h3 {font-size:14px;margin:0}
+#market-overview #market-refresh,#market-overview .ccu-record-ops [data-report-id] {border:0;background:transparent!important;font-size:11px;padding:3px 6px;min-height:27px}
+.ccu-record-list {list-style:none;margin:0;padding:0}
+.ccu-record-list li {display:grid;grid-template-columns:minmax(64px,.65fr) minmax(0,1.6fr) auto;gap:5px 10px;padding:8px 0;align-items:center;border-top:1px solid var(--line);scroll-margin-top:calc(var(--ccu-sticky-top,90px) + 54px)}
+.ccu-record-list li[data-just-saved] {background:var(--ccu-tint)}
+.ccu-record-price,.ccu-record-detail {display:grid;gap:2px;min-width:0;overflow-wrap:anywhere}
+.ccu-record-price strong {font-size:18px;font-variant-numeric:tabular-nums}
+.ccu-record-detail b {font-size:13px}
+.ccu-record-ops {display:flex;align-items:center;gap:3px;flex-wrap:wrap;justify-content:flex-end}
+#market-overview .ccu-record-ops [data-apply-record] {font-size:12px;min-height:30px;padding:4px 7px}
+#market-overview .ccu-record-empty {padding:13px 0;margin:0}
+#market-overview :is(#market-action-status,#market-report-status):empty {display:none}
+.ccu-record-insights {border-top:1px solid var(--line);margin-top:5px}
+#market-overview .ccu-record-insights>.market-community {margin:0;padding:0!important;border:0;background:none!important;box-shadow:none}
+#market-overview .ccu-record-insights .market-trend-group {margin-block:8px}
+#market-overview .ccu-back-to-pair,#market-overview [data-jump-tools] {display:none}
+@container ccu-workbench (max-width:540px) {
+  #market-overview .ccu-record-editor .market-report-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ccu-record-ops {flex-direction:column;align-items:flex-end}
+}
+@container ccu-workbench (max-width:420px) {
+  #market-overview .ccu-record-filters {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 8px}
+  .ccu-extra-filters[open] {grid-column:1/-1}
+  .ccu-record-list li {grid-template-columns:minmax(0,1fr) auto;gap:2px 8px}
+  .ccu-record-price {grid-column:1;grid-row:1;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px}
+  .ccu-record-detail {grid-column:1;grid-row:2}
+  .ccu-record-ops {grid-column:2;grid-row:1/span 2}
+}
+.ccu-workbench-toolbar {display:contents}
+.ccu-chain-picker {margin:0 0 12px}
+.ccu-chain-picker>summary {display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none;padding:2px 3px 4px;border-radius:4px}
+.ccu-chain-picker>summary::-webkit-details-marker {display:none}
+.ccu-chain-picker>summary::after {content:"";width:8px;height:8px;flex:none;margin:0 4px 4px 0;border:solid var(--muted);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.ccu-chain-picker[open]>summary::after {transform:rotate(225deg);margin-block:4px 0}
+.ccu-chain-picker>summary:focus-visible {outline:2px solid var(--ccu-link);outline-offset:2px}
+.ccu-chain-title {display:grid;flex:1;min-width:0;gap:2px;text-align:left}
+.ccu-chain-title>b {font-size:20px;line-height:1.3;overflow-wrap:anywhere}
+.ccu-chain-title>small,.ccu-chain-count {font-size:12px;color:var(--muted)}
+.ccu-chain-title>small {line-height:1.4;overflow-wrap:anywhere}
+.ccu-chain-count {white-space:nowrap}
+.ccu-chain-list {display:grid;margin-top:9px;border-block:1px solid var(--line);max-height:310px;overflow:auto}
+#market-overview .ccu-chain-list button {display:flex;align-items:center;gap:8px;padding:8px 10px;color:var(--text);background:transparent!important;border:0;border-radius:0}
+#market-overview .ccu-chain-list button+button {border-top:1px solid var(--line)}
+#market-overview .ccu-chain-list button[aria-pressed=true],html[data-theme=light] #app #market-overview .ccu-chain-list button[aria-pressed=true] {background:var(--ccu-tint)!important}
+.ccu-chain-list b {font-size:14px}
+/* planner header (user, 2026-12-09): the start ship and the target ship as two narrow search
+   pickers, the chain switcher as a bare control on the same line; its list opens as a panel. */
+.ccu-chain-route {display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 10px;margin:0 0 12px}
+/* 246px: the label of the common pair (盾博尔 新星 / Nova · $120.00) fits next to the ×; longer names scroll */
+.ccu-chain-ship {display:block;flex:1 1 150px;max-width:246px;min-width:0;margin:0}
+.ccu-chain-ship>span {display:block;height:16px;line-height:16px;margin:0 0 4px;font-size:11px;color:var(--muted)}
+.ccu-chain-route .ccu-ship-picker {margin:0}
+#market-overview .ccu-chain-route .ccu-ship-picker input {font-size:13px;font-weight:600}
+/* 8px more room for the label inside these two pickers, so that both still show it in full when the
+   pane is only 530px wide */
+#market-overview .ccu-chain-route .ccu-ship-picker>input[type=search] {padding-inline:10px 34px}
+#market-overview .ccu-chain-route .ccu-ship-picker>.ccu-ship-clear {inset-inline-end:2px;width:28px;min-width:28px}
+#market-overview .ccu-chain-route .ccu-ship-matches {z-index:12;max-height:min(280px,40vh)}
+.ccu-chain-route .ccu-insert-ship {flex:none;align-self:flex-end;margin-block-end:2px}
+/* no frame around the switcher: its line is the inputs' line (label strip above, 45px control) */
+.ccu-chain-route .ccu-chain-picker {position:relative;flex:none;margin:0 0 0 auto}
+.ccu-chain-route .ccu-chain-picker>summary {display:inline-flex;align-items:center;gap:8px;min-height:45px;padding:0 4px 0 8px;border:0;border-radius:4px;color:var(--muted);white-space:nowrap;font-size:12px}
+.ccu-chain-route .ccu-chain-picker>summary::after {width:7px;height:7px;margin:0;border-color:currentColor}
+.ccu-chain-route .ccu-chain-picker[open]>summary::after {margin:0}
+.ccu-chain-route .ccu-chain-picker>summary:hover {color:var(--text)}
+.ccu-chain-route .ccu-chain-picker>summary .ccu-chain-title {display:none}
+/* open: one panel hanging under the control, its right edge on the line's right edge */
+.ccu-chain-route .ccu-chain-menu {position:absolute;top:100%;right:0;z-index:11;width:min(300px,calc(100vw - 64px));margin-top:4px;padding:6px;background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 26px #0b1a2a33}
+#market-overview .ccu-chain-route .ccu-chain-list {margin:0;border:0;max-height:min(310px,45vh)}
+#market-overview .ccu-chain-route .ccu-chain-list button {border-radius:6px;padding:8px 10px}
+#market-overview .ccu-chain-route .ccu-chain-list button+button {border-top:0}
+#market-overview .ccu-chain-route [data-new-chain] {width:100%;margin-top:4px;padding-inline:10px;border-radius:6px;justify-content:flex-start;text-align:left}
+/* Narrower panes. The switcher never takes a line of its own: from 660px it stands on the pickers'
+   line (with the arrow); below that it moves up to the end of the caption line, where there is room.
+   The two pickers stay side by side down to 530px, where both labels still show in full; below
+   that (a docked pane in a 900–1040px window, phones) each takes a line. */
+@container ccu-workbench (max-width:659px) and (min-width:530px) {
+  .ccu-chain-route {display:grid;grid-template-columns:minmax(0,1fr) var(--ccu-insert-size) minmax(0,1fr);grid-template-rows:auto 45px;column-gap:2px}
+  .ccu-chain-route .ccu-insert-ship {grid-column:2;grid-row:2;align-self:center;margin:0}
+  .ccu-chain-route>.ccu-chain-ship:nth-of-type(1) {grid-column:1;grid-row:1/3}
+  .ccu-chain-route>.ccu-chain-ship:nth-of-type(2) {grid-column:3;grid-row:1/3}
+  .ccu-chain-route .ccu-chain-picker {grid-column:3;grid-row:1;justify-self:end;align-self:start;margin:0}
+  .ccu-chain-route .ccu-chain-picker>summary {min-height:20px;height:20px;padding:0 2px}
+  .ccu-chain-route .ccu-chain-menu {right:0}
+}
+@container ccu-workbench (max-width:529px) {
+  .ccu-chain-route {display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 45px auto auto 45px;row-gap:2px;column-gap:0}
+  .ccu-chain-route .ccu-insert-ship {grid-column:1;grid-row:3;justify-self:center;margin:0}
+  .ccu-chain-ship {max-width:none}
+  .ccu-chain-route>.ccu-chain-ship:nth-of-type(1) {grid-column:1;grid-row:1/3}
+  .ccu-chain-route>.ccu-chain-ship:nth-of-type(2) {grid-column:1;grid-row:4/6}
+  .ccu-chain-route .ccu-chain-picker {grid-column:1;grid-row:1;justify-self:end;align-self:start;margin:0}
+  .ccu-chain-route .ccu-chain-picker>summary {min-height:20px;height:20px;padding:0 2px}
+  .ccu-chain-route .ccu-chain-menu {right:0;left:auto}
+}
+#market-overview [data-new-chain] {margin-top:5px;padding:6px 8px;min-height:32px;border:0;background:transparent!important;color:var(--ccu-link)}
+.ccu-chain-totals {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);padding:12px 0}
+/* four figures: two rows on a phone */
+@container ccu-workbench (max-width:479px) {
+  .ccu-chain-totals {grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
+  .ccu-chain-totals>div:nth-child(3) {padding-left:0;border-left:0}
+}
+.ccu-chain-totals>div {padding:0 12px;border-left:1px solid var(--line)}
+.ccu-chain-totals>div:first-child {padding-left:0;border:0}
+.ccu-chain-totals span,.ccu-chain-totals strong {display:block}
+.ccu-chain-totals span {font-size:11px;color:var(--muted)}
+.ccu-chain-totals strong {margin-top:4px;font-size:clamp(16px,2.1vw,27px);line-height:1.15;letter-spacing:-.04em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ccu-chain-warning {line-height:1.7;margin:9px 0}
+.ccu-chain-warning {font-size:12px;color:var(--ccu-warning)}
+.ccu-chain-map,.ccu-chain-empty {background-color:var(--ccu-tint);background-image:radial-gradient(var(--line) .8px,transparent .8px);background-size:14px 14px;border:1px solid var(--line);border-radius:8px}
+.ccu-chain-empty {text-align:center;padding:50px 18px}
+.ccu-chain-empty h3 {margin:0}.ccu-chain-empty p {font-size:13px;color:var(--muted)}
+.ccu-chain-key {display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:10px 0 6px;flex-wrap:wrap}
+.ccu-chain-key small,.ccu-chain-key span {font-size:11px;color:var(--muted)}
+.ccu-chain-key span {display:inline-flex;align-items:center;gap:5px}
+.ccu-chain-key span::before {content:"";width:12px;height:9px;background:var(--line);border-radius:3px}
+.ccu-chain-key .is-planned::before {border:2px dashed var(--ccu-planned);background:transparent}
+.ccu-chain-map {position:relative;display:grid;grid-template-columns:repeat(var(--chain-cols,1),minmax(0,1fr));gap:56px 68px;align-items:center;padding:18px}
+.ccu-chain-map>.has-entry-bend {margin-top:18px}
+.ccu-chain-map>svg {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:var(--ccu-link);stroke-width:2;stroke-linejoin:round}
+.ccu-chain-map svg .is-gap {stroke:var(--ccu-planned)}
+.ccu-chain-edge.is-gap>path {stroke-dasharray:4 4}
+.ccu-chain-edge.is-aside>path {stroke:var(--line)}
+.ccu-chain-edge.is-before,.ccu-chain-edge.is-aside {opacity:.55}
+.ccu-chain-edge text {stroke:none;fill:var(--text);font-family:inherit;letter-spacing:0;font-variant-numeric:tabular-nums}
+.ccu-chain-edge .ccu-edge-price {font-size:12px;font-weight:750}
+.ccu-chain-edge .ccu-edge-type {fill:var(--muted);font-size:10px;font-weight:600}
+#market-overview .ccu-chain-node {position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;justify-self:center;gap:0;text-align:left;min-width:0;min-height:0;padding:0 0 8px;width:min(100%,220px);overflow:hidden;border:0;border-radius:7px;background:var(--panel);color:var(--text)}
+#market-overview .ccu-chain-node.is-planned {border:2px dashed var(--ccu-planned)!important}
+.ccu-chain-node:hover>b {text-decoration:underline;text-underline-offset:2px}
+#market-overview .ccu-chain-node:focus-visible,html[data-theme=light] #app #market-overview .ccu-chain-node:focus-visible {outline:2px solid var(--text);outline-offset:2px}
+.ccu-chain-node.is-before {opacity:.65}
+#market-overview .ccu-chain-node.is-goal {width:min(75%,325px);box-shadow:0 3px 10px #16212a19}
+#market-overview .ccu-chain-map[data-columns="1"]>.ccu-chain-node:not(.is-goal) {width:min(72%,200px)}
+#market-overview .ccu-chain-map[data-columns="1"]>.ccu-chain-node.is-goal {width:min(90%,325px)}
+.ccu-ship-art {position:relative;display:block;aspect-ratio:2.2;background:linear-gradient(125deg,#293e50,#536c77);overflow:hidden}
+.ccu-chain-node.is-goal .ccu-ship-art {aspect-ratio:2.1}
+.ccu-ship-art img {display:block;width:100%;height:100%;object-fit:cover}
+.ccu-node-role {position:absolute;left:5px;top:5px;background:#132431e8;color:#fff;border-radius:3px;padding:2px 5px;font-size:10px;line-height:1.35}
+html[data-theme=light] #app .ccu-chain-node .ccu-node-role {color:#fff!important}
+.ccu-chain-node>b,.ccu-node-prices {margin:5px 8px 0}
+.ccu-chain-node>b {overflow-wrap:anywhere;white-space:normal;line-height:1.3;font-size:13px}
+.ccu-chain-node.is-goal>b {font-size:17px}
+.ccu-route-stop {position:relative;justify-self:center;min-width:0;width:min(100%,220px)}
+.ccu-route-stop.is-goal {width:min(75%,325px)}
+#market-overview .ccu-chain-map .ccu-route-stop>.ccu-chain-node {width:100%}
+#market-overview .ccu-chain-map[data-columns="1"] .ccu-route-stop {width:min(72%,200px)}
+#market-overview .ccu-chain-map[data-columns="1"] .ccu-route-stop.is-goal {width:min(90%,325px)}
+.ccu-branch-overlay {position:absolute;inset:2px 2px auto;aspect-ratio:2.2;display:flex;align-items:flex-end;justify-content:flex-end;pointer-events:none}
+.ccu-route-stop.is-goal>.ccu-branch-overlay {aspect-ratio:2.1}
+#app #market-overview .ccu-branch-switch {display:grid;place-items:end;pointer-events:auto;min-height:32px;min-width:40px;border:0;padding:0 4px 4px;background:transparent!important;box-shadow:none;color:#fff!important}
+#app #market-overview .ccu-branch-switch>span {display:inline-flex;align-items:center;gap:4px;padding:3px 5px;border-radius:5px;background:#102331e8;color:#fff!important;font-size:11px;font-weight:650;line-height:15px;font-variant-numeric:tabular-nums}
+#app #market-overview .ccu-branch-switch:hover>span,#app #market-overview .ccu-branch-switch:focus-visible>span {background:#183e50;outline:2px solid #fff}
+@media (pointer:coarse) {#app #market-overview .ccu-branch-switch {min-width:44px;min-height:44px}}
+.ccu-route-draft {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0;color:var(--ccu-link);font-size:12px;line-height:1.35}
+#app #market-overview .ccu-route-draft button {flex:none;min-height:32px;border:0;padding:3px 8px;background:transparent!important;color:var(--muted)}
+.ccu-node-prices {display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;font-variant-numeric:tabular-nums}
+.ccu-node-prices>span {display:grid;gap:1px;line-height:1.15}
+.ccu-node-prices small {font-size:10px;font-weight:400;color:var(--muted)}
+.ccu-node-prices strong {font-size:15px}
+.ccu-node-prices em {font-size:12px;font-style:normal;font-weight:500;color:var(--muted)}
+/* Node actions and the confirmation before steps are removed hang off their control: a card under
+   the ship card or the picker (above it when the space below is short) with a tip that points at
+   it. Not a modal: the page around it stays usable (user, 2026-12-09). */
+.ccu-node-dialog {position:fixed;inset:auto;z-index:120;box-sizing:border-box;margin:0;color:var(--text);background:var(--panel);padding:6px;width:min(284px,calc(100vw - 24px));border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 26px #0b1a2a33;overscroll-behavior:contain}
+.ccu-node-dialog::before {content:"";position:absolute;top:-7px;left:var(--tip,18px);width:12px;height:12px;margin-left:-6px;background:var(--panel);border-left:1px solid var(--line);border-top:1px solid var(--line);transform:rotate(45deg)}
+.ccu-node-dialog.is-above::before {top:auto;bottom:-7px;transform:rotate(225deg)}
+.ccu-node-dialog.is-placing {visibility:hidden}
+.ccu-middle-dialog {width:min(338px,calc(100vw - 24px));max-height:calc(100dvh - 16px)}
+.ccu-middle-dialog .ccu-ship-picker {display:flex;flex-direction:column;gap:4px;margin:0}
+.ccu-middle-dialog.is-above .ccu-ship-picker {flex-direction:column-reverse}
+#app #market-overview .ccu-middle-dialog input {padding:6px 8px;min-height:36px;border:0;border-radius:5px;background:var(--ccu-tint)!important}
+#app #market-overview .ccu-middle-dialog input:focus {outline:1px solid var(--ccu-link);outline-offset:-1px}
+.ccu-middle-dialog [role=status] {margin:6px 0 10px;color:var(--muted);font-size:12px}
+.ccu-middle-dialog [role=status]:empty,.ccu-middle-dialog .ccu-ship-clear {display:none}
+#market-overview .ccu-middle-dialog .ccu-ship-matches {position:static;padding:0;max-height:min(200px,var(--ccu-list-space,200px));overscroll-behavior:contain;box-shadow:none;border:0;background:transparent}
+@media (pointer:coarse) {#market-overview .ccu-middle-dialog input {font-size:16px}}
+/* the card of a target that waits for its start */
+/* The confirmation is three lines: title with the count, one line per step, the result with the
+   two buttons. Cancel is the way out, so there is no × (user, 2026-12-09). */
+.ccu-route-confirm {width:min(360px,calc(100vw - 32px));padding:12px 14px}
+.ccu-route-confirm .ccu-dialog-head {justify-content:flex-start;gap:10px}
+.ccu-route-confirm .ccu-dialog-head small {font-size:12px;color:var(--muted);white-space:nowrap}
+.ccu-route-confirm ul {margin:8px 0 0;padding:0;list-style:none;display:grid;gap:4px;max-height:min(240px,38dvh);overflow:auto;overscroll-behavior:contain}
+/* one line per step: the two ships stay on one line, the price note sits at its end and drops under it when the card is narrow */
+.ccu-route-confirm li {display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--ccu-tint)}
+.ccu-route-confirm li b {flex:none;white-space:nowrap}
+.ccu-route-confirm li small {flex:1 1 110px;min-width:0;text-align:right;font-size:12px;color:var(--muted)}
+.ccu-confirm-foot {display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap;margin-top:10px}
+.ccu-confirm-foot .ccu-node-actions {margin:0;flex-wrap:nowrap;gap:6px}
+.ccu-confirm-after {margin:0;font-size:12px;color:var(--muted)}
+.ccu-node-dialog input {min-width:0;width:100%}
+.ccu-node-menu {--action-size:34px;width:min(328px,calc(100vw - 16px))}
+@media (hover:none),(any-pointer:coarse) {.ccu-node-menu {--action-size:42px}}
+.ccu-node-head {display:flex;align-items:center;justify-content:space-between;min-height:var(--action-size);gap:6px;padding-left:7px}
+.ccu-node-head h3 {margin:0;font-size:14px;line-height:1.3;overflow-wrap:anywhere;outline:0}
+.ccu-node-head h3 span {font-size:13px;white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
+.ccu-node-gift {display:block;margin:0 7px 3px;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+.ccu-node-menu label {grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px;margin:3px 4px 4px 7px}
+#market-overview .ccu-node-menu select {width:100%;min-width:0;min-height:var(--action-size);padding:3px 6px;font-size:13px;text-overflow:ellipsis}
+.ccu-node-tools {display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;border-top:1px solid var(--line);margin-top:4px;padding-top:3px}
+#app #market-overview .ccu-node-menu button {flex:none;min-width:0;min-height:var(--action-size);padding:4px 5px;border:none;border-radius:5px;background:transparent!important;color:var(--ccu-link)!important;font-size:13px;line-height:1.25;font-weight:500}
+#app #market-overview .ccu-node-tools button:is([data-cut-from],[data-delete-ship]) {font-size:12px;color:var(--muted)!important}
+#app #market-overview .ccu-node-menu button:is(:hover,:focus-visible) {background:color-mix(in srgb,var(--ccu-link) 16%,transparent)!important}
+#app #market-overview .ccu-node-tools button:is([data-cut-from],[data-delete-ship]):is(:hover,:focus-visible) {background:#c448401a!important;color:color-mix(in srgb,#ed564d 65%,var(--text))!important}
+.ccu-nearby {--price-cols:minmax(0,1fr) 51px 50px;margin-top:3px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.ccu-near-head {display:grid;grid-template-columns:var(--price-cols);gap:6px;padding:5px 7px 3px;text-align:right;font-size:11px;color:var(--muted)}
+.ccu-near-head span:first-child {text-align:left}
+.ccu-near-list {max-height:calc(4 * var(--action-size));overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+#app #market-overview .ccu-near-list button {display:grid;grid-template-columns:42px var(--price-cols);align-items:center;gap:6px;padding:3px 7px;width:100%;text-align:right;color:var(--text)!important;font-size:12px}
+#market-overview .ccu-near-list .ccu-catalog-art {width:42px;height:24px;border-radius:4px}
+#market-overview .ccu-near-name {min-width:0;text-align:left;overflow-wrap:anywhere;line-height:1.25}
+#app #market-overview .ccu-near-delta {font-size:12px;color:var(--muted)!important;white-space:nowrap}
+#app #market-overview .ccu-near-delta.is-same {font-weight:600;color:var(--ccu-link)!important}
+#market-overview .ccu-ticket-actions .primary,html[data-theme=light] #app #market-overview .ccu-ticket-actions .primary {background:#275b61!important;color:white!important;border-color:#275b61!important}
+#market-overview .ccu-ticket-actions .primary:hover {filter:brightness(1.15)}
+.ccu-node-dialog button {min-height:36px}
+@container ccu-workbench (max-width:540px) {
+  #market-overview .ccu-workbench .market-filters,#market-overview .ccu-workbench .market-report-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ccu-chain-map {padding:12px}
+}
+@media(max-width:900px) {
+  #market-overview .market-columns {grid-template-columns:minmax(0,1fr)}
+  #market-overview .ccu-workbench-pane {padding:16px}
+  #market-overview [data-jump-tools] {display:block;width:100%;margin:4px 0 0}
+  #market-overview .ccu-workbench-toolbar {display:flex;align-items:center;position:sticky;top:var(--ccu-sticky-top);z-index:4;border-bottom:1px solid var(--line);border-radius:inherit;background:var(--panel)}
+  #market-overview .ccu-workbench .ccu-workbench-tabs {flex:1;min-width:0;position:static;border:0;box-shadow:none;background:none}
+  #market-overview .ccu-back-to-pair {display:block;flex:none;margin:0 6px 0 0;padding:4px 6px;font-size:11px;min-height:34px}
+  #market-overview .market-ship-pair>div>img:first-child {max-height:145px;object-fit:cover}
+  #market-overview .ccu-workbench .ccu-workbench-tabs {padding-inline:6px}
+  #market-overview .ccu-workbench .ccu-workbench-tabs button {padding-inline:9px;min-height:42px}
+  #market-overview .sph-scroll {max-height:140px}
+}
+@media(max-width:520px) {
+  .ccu-chain {--chain-gap:22px}
+  #market-overview .ccu-ledger-switch button {min-height:34px}
+  #market-overview .ccu-ticket-desk {padding:9px 10px 5px;gap:6px 8px}
+  .ccu-ledger-head .sph-legend {gap:5px}
+  .ccu-ledger-head .sph-legend li {gap:3px}
+  .ccu-ledger-head .sph-swatch {width:7px;height:7px}
+  #market-overview .ccu-ledger-switch button {padding-inline:6px}
+  .ccu-chain-key {gap:6px 8px}
+  .ccu-node-prices {column-gap:8px}
+  #market-overview .sph-pick {min-height:28px}
+  .ccu-chain-totals>div {padding-inline:8px}
+  .ccu-chain-node>b,.ccu-node-prices {margin-inline:5px}
+}
+@media(max-width:380px) {
+  .ccu-ticket-heading,.ccu-ticket-quote {gap:5px}
+  .ccu-ledger-head {gap:3px}
+  #market-overview .ccu-ledger-switch button {padding-inline:4px;font-size:11px}
+  .ccu-ledger-head .sph-legend {font-size:9px;gap:4px}
+}
+
+#market-overview .ccu-brief-list button>.ccu-catalog-art{width:52px;height:30px;flex:none;border-radius:4px}
+#market-overview .ccu-brief-list button>span:nth-child(2){flex:1;min-width:0;white-space:normal}
+#market-overview .ccu-workbench-pane[data-pane=snapshot]{padding:clamp(8px,1.25vw,18px)}
+.ccu-snapshot{--snap-head:color-mix(in srgb,var(--panel) 88%,var(--ccu-link));--snap-sel:color-mix(in srgb,var(--panel) 87%,var(--ccu-link));display:flex;flex-direction:column;gap:12px;min-width:0}
+.snapshot-search{display:flex;align-items:center;gap:10px;padding:0 12px;min-height:40px;border:1px solid var(--line);border-radius:7px}
+.snapshot-search svg{width:19px;flex:none;color:var(--muted)}
+#app #market-overview .snapshot-search input{flex:1;min-width:0;width:auto;min-height:38px;padding:0;border:0;background:transparent!important;box-shadow:none}
+.snapshot-search:focus-within{outline:2px solid var(--ccu-link);outline-offset:1px}
+.snapshot-search output,.snapshot-index{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.snapshot-scroll{overflow:auto;overscroll-behavior:contain;max-height:clamp(265px,calc(100dvh - 305px),840px);border:1px solid var(--line);border-radius:8px;scroll-padding-top:42px;scrollbar-width:thin}
+#market-overview .ccu-snapshot table{width:100%;min-width:0;border-collapse:separate;border-spacing:0;table-layout:fixed;font-variant-numeric:tabular-nums;margin:0}
+#market-overview .ccu-snapshot th,#market-overview .ccu-snapshot td{padding:6px clamp(3px,.6vw,9px);text-align:right;line-height:1.2;white-space:normal;border:0;border-bottom:1px solid var(--line)}
+#market-overview .ccu-snapshot th{position:sticky;top:0;z-index:1;background:var(--snap-head)!important;font-weight:650}
+#market-overview .ccu-snapshot th:first-child{width:46%;text-align:left}
+#market-overview .ccu-snapshot th:last-child{width:18%}
+#market-overview .ccu-snapshot th>span{display:inline-flex;align-items:center;max-width:100%;gap:2px}
+#app #market-overview .ccu-snapshot th button,#app #market-overview .snapshot-ship,#app #market-overview .snapshot-actions [data-action=clear]{display:inline-flex;align-items:center;justify-content:center;gap:2px;min-width:0;min-height:28px;margin:0;padding:2px;border:0;background:transparent!important;box-shadow:none;font:inherit;color:inherit}
+#app #market-overview .ccu-snapshot th button{font-size:12px;white-space:nowrap}
+.ccu-snapshot th i{font-style:normal;color:var(--muted)}
+.ccu-snapshot th[aria-sort=ascending] i,.ccu-snapshot th[aria-sort=descending] i{color:var(--ccu-link)}
+.snapshot-filter svg{width:13px;height:13px}
+#app #market-overview .ccu-snapshot th .snapshot-filter{width:22px;color:var(--muted)}
+#app #market-overview .ccu-snapshot th .snapshot-filter:is(.is-filtered,[aria-expanded=true]){background:var(--ccu-tint)!important;color:var(--ccu-link)}
+.snapshot-filters{display:flex;align-items:end;gap:8px;flex-wrap:wrap;padding:8px 10px;border-radius:6px;background:var(--ccu-tint)}
+.snapshot-filters label{min-width:0;max-width:100%;display:grid;gap:3px;font-size:12px;color:var(--muted)}
+#market-overview .snapshot-filters :is(input,select){width:auto;max-width:100%;min-height:31px;margin:0}
+#market-overview .snapshot-filters input{width:7em}
+#market-overview .snapshot-filters button{padding:4px 8px;min-height:31px}
+.snapshot-notice{font-size:13px;color:var(--muted)}
+#market-overview .ccu-snapshot tr:last-child td{border-bottom:0}
+#market-overview .ccu-snapshot tbody td{font-size:clamp(12px,1vw,15px)}
+.ccu-snapshot tr[data-id]{cursor:pointer}
+.ccu-snapshot tbody tr:hover td{background:var(--ccu-tint)!important}
+.ccu-snapshot tr.is-selected td{background:var(--snap-sel)!important}
+.ccu-snapshot tr.is-selected td:first-child{box-shadow:inset 4px 0 var(--ccu-link)}
+#market-overview .ccu-snapshot td:first-child{text-align:left}
+#app #market-overview .snapshot-ship{display:flex;justify-content:flex-start;width:100%;text-align:left;gap:clamp(5px,.7vw,11px)}
+.snapshot-index{flex:0 0 2.4ch;text-align:center}
+.snapshot-ship>.ccu-catalog-art{width:clamp(32px,3vw,46px);aspect-ratio:1;height:auto;flex:none;border-radius:50%}
+.snapshot-name{min-width:0}
+.snapshot-name :is(b,small){display:block;overflow-wrap:anywhere}
+.snapshot-name b{font-size:13px;line-height:1.3}
+.snapshot-name small{margin-top:2px;font-size:11px;line-height:1.25;color:var(--muted)}
+#market-overview .ccu-snapshot td.snapshot-msrp{font-size:clamp(13px,1.17vw,17px);font-weight:750}
+.snapshot-sale{display:inline-block;white-space:normal;border-radius:4px;padding:4px 7px;background:var(--line);font-size:11px;font-weight:650}
+.snapshot-sale:is([data-cadence=limited],[data-cadence=quantity_limited]){color:var(--ccu-warning);background:color-mix(in srgb,var(--ccu-warning) 17%,transparent)}
+.snapshot-bar{position:sticky;bottom:8px;z-index:2;display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;justify-content:space-between;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);box-shadow:0 5px 16px #10263312}
+.snapshot-summary,.snapshot-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.snapshot-summary{flex:1 1 0;min-width:0;border-inline-start:3px solid var(--ccu-link);padding-inline-start:9px}
+.snapshot-summary b{font-size:13px;overflow-wrap:anywhere}
+.snapshot-summary strong{font-size:19px;font-variant-numeric:tabular-nums}
+#app #market-overview .snapshot-sandbox{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;min-height:34px;padding:0 3px;color:var(--ccu-link);font-size:12px;font-weight:650;text-decoration:none}
+.snapshot-sandbox svg{width:16px;height:16px}
+#app #market-overview .snapshot-sandbox:hover{text-decoration:underline;text-underline-offset:3px}
+.snapshot-sandbox:focus-visible{outline:2px solid currentColor;outline-offset:2px;border-radius:3px}
+@container (max-width:660px){
+  .snapshot-actions{flex-basis:100%;justify-content:flex-end}
+}
+#app #market-overview .snapshot-actions button{min-height:33px;padding:5px 9px;font-size:12px}
+#app #market-overview .snapshot-actions :is([data-action=chain],[data-action=coupon],[data-action=ships]){color:#fff!important;background:#28635f!important;border-color:#28635f}
+#app #market-overview .snapshot-actions [data-action=clear]{font-size:19px;min-width:28px}
+.ccu-wishlist{margin-bottom:14px}.ccu-wishlist>div{display:flex;align-items:center;gap:8px;padding-top:5px}.ccu-wishlist>div>span{margin-left:auto;font-size:12px}
+#market-overview .ccu-snapshot [hidden],.ccu-wishlist[hidden]{display:none}
+@container (max-width:490px){
+  #market-overview .ccu-snapshot th:first-child{width:40%}
+  #market-overview .ccu-snapshot th:last-child{width:19%}
+  #market-overview .ccu-snapshot th,#market-overview .ccu-snapshot td{padding:5px 3px}
+  #app #market-overview .ccu-snapshot th button{font-size:11px;min-height:32px;padding:0}
+  #app #market-overview .ccu-snapshot th .snapshot-filter{width:18px}
+  .snapshot-index{display:none}.snapshot-name b{font-size:12px}.snapshot-name small{font-size:10px}
+  .snapshot-ship>.ccu-catalog-art{width:28px}.snapshot-sale{font-size:10px;padding:4px}
+  .snapshot-summary,.snapshot-actions{gap:5px}.snapshot-bar{padding:8px}.snapshot-scroll{max-height:57dvh}
+}
+@container (max-width:410px){
+  .snapshot-bar{gap:4px 6px}
+  .snapshot-summary b{font-size:12px}
+  .snapshot-summary strong{font-size:16px}
+  #app #market-overview .snapshot-actions button{padding-inline:5px}
+  #app #market-overview .snapshot-sandbox {min-height:36px;padding-inline:0;gap:3px}
+}
+@container (max-width:355px){
+  #market-overview .ccu-workbench .ccu-workbench-tabs{padding-inline:2px}
+  #market-overview .ccu-workbench .ccu-workbench-tabs button{font-size:11px;padding-inline:4px}
+  #market-overview .ccu-snapshot th:first-child{width:36%}
+  #market-overview .ccu-snapshot th:last-child{width:18%}
+  #market-overview .ccu-snapshot th>span{display:flex;flex-direction:column;gap:0}
+  .ccu-snapshot th[aria-sort=none] i{display:none}
+  #app #market-overview .ccu-snapshot th button{width:100%;min-height:26px}
+  #app #market-overview .ccu-snapshot th .snapshot-filter{width:100%}
+}
+#app #market-overview .snapshot-search .snapshot-pin{flex:none;min-height:26px;padding:3px 7px;font-size:11px;color:var(--muted);border:0;background:transparent!important}
+#app #market-overview .snapshot-pin[aria-pressed=true]{background:var(--ccu-tint)!important;color:var(--ccu-link)}
+#app #market-overview .snapshot-pin[hidden]{display:none}
+#market-overview .ccu-snapshot th+th{border-inline-start:1px solid var(--line)}
+html[data-theme=light] #app #market-overview .snapshot-sale:is([data-cadence=limited],[data-cadence=quantity_limited]){background:#f7e5c6;color:#74470e}
+@container (max-width:490px){
+  .snapshot-search{gap:5px;padding-inline:7px}
+  #app #market-overview .snapshot-search input{font-size:12px}
+  .snapshot-search output{font-size:10px}
+}
+
+.ccu-chain-stock {margin-top:16px;padding-top:12px;border-top:1px solid var(--line);container-type:inline-size}
+.ccu-stock-head {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.ccu-chain-stock h3 {margin:0}
+.ccu-stock-modes {display:inline-flex;gap:2px;background:var(--panel-2,var(--bg));border-radius:7px;padding:2px}
+#market-overview .ccu-stock-modes button {border:0;background:transparent!important;min-height:32px;padding:4px 10px;font-size:13px;white-space:nowrap}
+#app #market-overview .ccu-stock-modes button[aria-pressed=true] {background:var(--ccu-link)!important;color:var(--ccu-on-fill)!important;border-radius:5px}
+.ccu-stock-policy,.ccu-stock-empty {font-size:12px;color:var(--muted);margin:6px 0}
+.ccu-stock-row {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;border-top:1px solid var(--line)}
+.ccu-stock-row b,.ccu-stock-row small {display:block;overflow-wrap:anywhere}
+.ccu-stock-row b {font-size:13px}.ccu-stock-row small {color:var(--muted);font-size:12px}
+.ccu-stock-actions {display:flex;gap:4px;flex-wrap:wrap}
+.ccu-stock-actions {justify-content:flex-end}
+#market-overview .ccu-stock-actions select,#market-overview .ccu-stock-actions button {width:auto;font-size:12px;min-height:32px;padding:3px 7px}
+@container(max-width:360px){.ccu-stock-row{align-items:flex-start;flex-wrap:wrap}.ccu-stock-modes button,.ccu-stock-actions select{min-height:36px}}
+
+.ccu-chain-inserts {position:absolute;inset:0;pointer-events:none}
+.ccu-chain-edge>.ccu-edge-hit {stroke:none;fill:transparent;pointer-events:all}
+#market-overview button.ccu-edge-add {position:absolute;width:36px;height:36px;margin:0;outline:none;opacity:0;pointer-events:auto;cursor:pointer}
+/* The symbol is 16px from the stroke. Extend the hit area away from the line. */
+.ccu-edge-add[data-side=below] {transform:translate(-50%,-14px)}
+.ccu-edge-add[data-side=left] {transform:translate(calc(14px - 100%),-50%)}
+.ccu-edge-add[data-side=right] {transform:translate(-14px,-50%)}
+.ccu-edge-add[data-side=below]>span {top:4px}
+.ccu-edge-add[data-side=left]>span {right:4px}
+.ccu-edge-add[data-side=right]>span {left:4px}
+#app #market-overview .ccu-edge-add>span {position:absolute;pointer-events:none;display:flex;align-items:center;justify-content:center;width:20px;height:20px;font:inherit;color:inherit!important}
+#market-overview .ccu-edge-add:is(:hover,:focus-visible,.is-over,[aria-expanded=true]) {opacity:1}
+@media (hover:none),(any-pointer:coarse) {
+  .ccu-chain-map {row-gap:60px} /* 44px tap target with 8px clear on either side */
+  #market-overview button.ccu-edge-add {width:44px;height:44px;opacity:1}
+}

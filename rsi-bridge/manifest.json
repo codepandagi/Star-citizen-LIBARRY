@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "DSA RSI 只读机库同步",
-  "version": "2.3.6",
+  "version": "2.5.7",
   "minimum_chrome_version": "106",
   "incognito": "not_allowed",
   "description": "点击 DSA 同步后，从同一浏览器中已打开的 RSI 机库只读读取机库与回购。",
@@ -10,7 +10,8 @@
   ],
   "host_permissions": [
     "https://robertsspaceindustries.com/*",
-    "http://127.0.0.1:8080/*"
+    "http://127.0.0.1:8080/*",
+    "https://scdsa.wiki/*"
   ],
   "background": {
     "service_worker": "background.js"
@@ -41,6 +42,6 @@
     }
   ],
   "action": {
-    "default_title": "在 DSA CCU 页面同步 RSI 机库"
+    "default_title": "打开 DSA RSI 只读库存工作区"
   }
 }

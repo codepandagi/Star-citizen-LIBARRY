@@ -730,7 +730,8 @@ export function installFleetPlanner(catalog,inventoryControl,initialQuery=locati
    customStatus.textContent=t(error.message,'Check the ship models and amount before saving.');
   }
  };
- window.addEventListener('dsa-ccu-pair',event=>{const {from,to}=event.detail||{};if(!shipMap.has(String(from))||!shipMap.has(String(to)))return;input.starts=[{id:'S1',ship:String(from),quantity:1,unitCost:null,retained:0,consumed:0,insurance:'LTI'}];input.targets=[{id:'T1',ship:String(to),quantity:1,priority:1}];invalidate();draw();});
+ // unitCost arrives when the market overview's price draft values the start ship differently from the catalog.
+ window.addEventListener('dsa-ccu-pair',event=>{const {from,to,unitCost}=event.detail||{};if(!shipMap.has(String(from))||!shipMap.has(String(to)))return;const cost=Number.isFinite(unitCost)&&unitCost>=0?unitCost:null;input.starts=[{id:'S1',ship:String(from),quantity:1,unitCost:cost,...(cost==null?{}:{manualCost:true}),retained:0,consumed:0,insurance:'LTI'}];input.targets=[{id:'T1',ship:String(to),quantity:1,priority:1}];invalidate();draw();});
  window.addEventListener('dsa-select-start',event=>{
   const ship=event.detail;
   if(!ship||!shipMap.has(String(ship.ship)))return;

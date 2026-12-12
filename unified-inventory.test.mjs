@@ -25,9 +25,7 @@ test('视图按方向属性和真实保险分组，已付单价分布不合并�
  assert.equal(groups.length,5);
  const months=groups.find(group=>group.type==='WB'&&group.insurance.key==='months-120');
  assert.equal(months.quantity,3);
- assert.equal(months.enabledQuantity,2);
- assert.equal(months.partial,true);
- assert.equal(months.enabled,false);
+ assert.deepEqual(Object.keys(months).filter(key=>/enabled|partial/i.test(key)),[]);
  assert.deepEqual(months.costs,[{price:5,quantity:2},{price:10,quantity:1}]);
  assert.equal(inventoryCostDistribution(months),'$5.00 × 2 · $10.00 × 1');
  assert.deepEqual(months.members.map(({index})=>index),[0,1]);
@@ -41,6 +39,7 @@ test('视图按方向属性和真实保险分组，已付单价分布不合并�
  assert.match(html,/A&lt;script&gt;/);
  assert.match(html,/&lt;Gear&gt;/);
  assert.doesNotMatch(html,/<script>|type="application\/json"|account_hash/);
+  assert.doesNotMatch(html,/已启用|Enabled/);
 });
 const snapshot=(rows=[])=>({schema:1,source:'RSI My Hangar',bay:'all',bays:['hangar','buyback'],checked_at:checked,account_hash:account,complete:true,rows});
 const state=()=>({rows:[{id:'u',from:'a',to:'b',price:7,enabled:false,cost_basis:'用户保存的实际累计成本'}],fleet:[{id:'s:0',ship:'a',price:0,cost_basis:'用户保存的实际累计成本'}],buybacks:[{id:'old'}],buybackFleet:[{id:'old:0'}],account});
@@ -51,9 +50,9 @@ class MemoryStorage{
  setItem(k,v){this.writes.push(k);if(this.fail===k){this.fail=null;throw Error('quota');}this.values.set(k,String(v));}
  removeItem(k){this.values.delete(k);}
 }
-test('两类资产完整匹配后一次构建，人工零成本与停用状态保留，回购不冒充已拥有',()=>{
+test('两类资产完整匹配后一次构建，人工零成本与人工条目保留，回购不冒充已拥有',()=>{
  const old=state(),pending=matched(),next=mergeRSIInventoryState(old,pending);
- assert.equal(next.rows[0].price,7);assert.equal(next.rows[0].enabled,false);assert.equal(next.fleet[0].price,0);
+ assert.equal(next.rows[0].price,7);assert.equal('enabled' in next.rows[0],false);assert.equal(next.fleet[0].price,0);
  assert.equal(next.buybacks[0].owned,false);assert.equal(next.buybacks[0].price,null);assert.equal(next.buybacks[0].reference_value,5);
  assert.equal(next.buybackFleet[0].owned,false);assert.equal(next.buybackFleet[0].price,null);assert.equal(next.buybackFleet[0].cost_basis,'');
  assert.equal(old.buybacks[0].id,'old');assert.equal(next.rows.length,1);assert.equal(next.fleet.length,1);
@@ -153,29 +152,49 @@ test('单条与合并库存数量只读，校正旧 RSI 数量并保留导入数
  try{
   globalThis.document={head:{append(){}},createElement:()=>({}),querySelector:node,querySelectorAll:()=>visibleFields};globalThis.window={dispatchEvent:event=>events.push(event.type)};globalThis.localStorage=storage;globalThis.sessionStorage=new MemoryStorage({'dsa-inventory-active':'1'});
   const inventory=installInventory(catalog,()=>changes++);let html=node('#inventory-list').innerHTML;
-  assert.doesNotMatch(html,/data-(?:cost|quantity)=|type="number"|移除/);
-  assert.match(html,/aria-checked="mixed"/);
-  assert.match(html,/<td class="inventory-cost-readonly">\$5\.00 × 2 · \$20\.00 × 1<\/td>/);
-  assert.match(html,/<td class="inventory-saving">\$45\.00 · \$30\.00<\/td>/);
-  assert.equal((html.match(/data-enable-group=/g)||[]).length,2);
-  assert.match(html,/<td class="inventory-quantity"><b>3<\/b><\/td>/);
-  assert.match(html,/<td class="inventory-quantity"><b>1<\/b><\/td>/);
-  node('#inventory-list').onchange({target:{dataset:{enableGroup:'0'},checked:true}});
+  assert.doesNotMatch(html,/<input|data-(?:cost|quantity)=|type="number"|移除/);
+  assert.match(html,/<td class="inventory-cost-readonly" data-label="成本"><span class="inventory-cost-part">\$5\.00 × 2<\/span> · <span class="inventory-cost-part">\$20\.00 × 1<\/span><\/td>/);
+  assert.match(html,/<td class="inventory-saving" data-label="节省"><span class="inventory-cost-part">\$45\.00 × 2<\/span> · <span class="inventory-cost-part">\$30\.00 × 1<\/span><\/td>/);
+  assert.match(html,/<td class="inventory-quantity" data-label="数量"><b>3<\/b><\/td>/);
+  assert.match(html,/<td class="inventory-quantity" data-label="数量"><b>1<\/b><\/td>/);
   assert.deepEqual(inventory.getFleetInput().inventory.map(row=>row.price),[20,5,8]);
   assert.deepEqual(inventory.getFleetInput().inventory.map(row=>row.id),initial.map(row=>row.id));
-  assert(inventory.getFleetInput().inventory.every(row=>row.enabled!==false));
-  assert.equal(changes,1);assert.equal(events.filter(x=>x==='dsa-inventory-changed').length,1);
-  node('#inventory-list').onchange({target:{dataset:{quantity:'2'},value:'4'}});
-  assert.deepEqual(inventory.getFleetInput().inventory.map(row=>row.quantity),[1,2,1]);
-  assert.deepEqual(JSON.parse(storage.getItem('dsa-inventory')).map(row=>row.quantity),[1,2,1]);
-  node('#inventory-list').onchange({target:{dataset:{cost:'0'},value:'1'}});
-  assert.equal(inventory.getFleetInput().inventory[0].price,20);
-  assert.equal(changes,1);
+  assert(inventory.getFleetInput().inventory.every(row=>!('enabled' in row)));
+  assert.equal(changes,0);assert.equal(events.filter(x=>x==='dsa-inventory-changed').length,0);
   node('#inventory-category').onchange({target:{value:'ship'}});assert.equal(node('#inventory-list').hidden,true);assert.equal(node('#inventory-buybacks').closest().hidden,true);assert.equal(node('#inventory-fleet').innerHTML,'');
  }finally{for(const [key,value] of Object.entries(original)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}}
 });
 
-test('机库紧凑显示同步成本和已知节省，折叠回购保留零元与未知金额',t=>{
+test('机库两个块各自的录入表单走导入校验：整船写成机库导出形状的船，升级包写成已持有的券；对不上的不写入',()=>{
+ const original=Object.fromEntries(['document','window','localStorage','sessionStorage','setTimeout','clearTimeout','FormData'].map(k=>[k,globalThis[k]])),nodes=new Map(),events=[],notice={textContent:'',classList:{remove(){},add(){}}},section={hidden:false,insertAdjacentHTML(){}},statusLine={textContent:''};let resets=0;
+ const node=selector=>{if(!nodes.has(selector)){nodes.set(selector,{innerHTML:'',textContent:'',hidden:false,checked:true,value:'',dataset:{},insertAdjacentHTML(){},closest:()=>section});}return nodes.get(selector);};
+ const storage=new MemoryStorage({'dsa-inventory':'[]','dsa-fleet':'[]','dsa-buybacks':'[]','dsa-buyback-fleet':'[]'});
+ try{
+  globalThis.document={head:{append(){}},createElement:()=>({classList:{remove(){},add(){}},setAttribute(){}}),getElementById:()=>notice,querySelector:s=>s==='.ccu-workbench'?null:node(s),querySelectorAll:()=>[]};
+  globalThis.window={dispatchEvent:event=>events.push(event.type)};globalThis.localStorage=storage;globalThis.sessionStorage=new MemoryStorage();globalThis.setTimeout=()=>1;globalThis.clearTimeout=()=>{};globalThis.FormData=class{constructor(form){return new Map([...form]);}};
+  const inventory=installInventory(catalog,()=>{});
+  const submit=data=>{const form={reset(){resets++;},querySelector:()=>statusLine,[Symbol.iterator]:function*(){yield* Object.entries(data);}};node('#inventory-add').onsubmit({preventDefault(){},target:form});};
+  submit({name:'b',price:'120',quantity:'2',insurance:'120'});
+  const fleet=inventory.getFleetInput().fleet;
+  assert.equal(fleet.length,1);assert.equal(fleet[0].ship,'b');assert.equal(fleet[0].name,'B');assert.equal(fleet[0].type,'ship');
+  assert.equal(fleet[0].price,120);assert.equal(fleet[0].quantity,2);assert.equal(fleet[0].insurance,'120');assert.equal(fleet[0].source,'用户机库导出');
+  assert.equal(JSON.parse(storage.getItem('dsa-fleet')).length,1);assert.equal(resets,1);assert.equal(statusLine.textContent,'已加入机库');
+  assert.equal(events.filter(x=>x==='dsa-inventory-changed').length,1);
+  submit({name:'no such ship',price:'1',quantity:'1'});
+  assert.equal(inventory.getFleetInput().fleet.length,1);assert.equal(resets,1);assert.equal(statusLine.textContent,'船体无法唯一匹配');
+  submit({name:'a',price:'1',quantity:'1'});
+  assert.equal(inventory.getFleetInput().fleet.length,2);assert.equal(inventory.getFleetInput().fleet[1].insurance,null);
+  // the same form shape in 机库升级包 files one owned upgrade; a direction that does not climb is refused
+  const addUpgrade=data=>{const target={reset(){resets++;},querySelector:()=>statusLine,[Symbol.iterator]:function*(){yield* Object.entries(data);}};node('#inventory-add-upgrade').onsubmit({preventDefault(){},target});};
+  addUpgrade({from:'a',to:'b',type:'WB',price:'7',quantity:'2'});
+  assert.deepEqual(inventory.getFleetInput().inventory.map(row=>[row.from,row.to,row.price,row.quantity,row.type,row.owned]),[['a','b',7,2,'WB',true]]);
+  assert.equal(JSON.parse(storage.getItem('dsa-inventory')).length,1);assert.equal(resets,3);assert.equal(statusLine.textContent,'已加入机库');
+  addUpgrade({from:'no such ship',to:'a',type:'CCU',price:'1',quantity:'1'});
+  assert.equal(inventory.getFleetInput().inventory.length,1);assert.equal(resets,3);assert.equal(statusLine.textContent,'起点 / 终点无法唯一匹配，或不是递增升级');
+ }finally{for(const [key,value] of Object.entries(original)){if(value===undefined)delete globalThis[key];else globalThis[key]=value;}}
+});
+
+test('机库紧凑显示同步成本和已知节省，折叠回购保留零元与未知金额',async t=>{
  const nodes=new Map(),events=[];let fields=[];
  const node=selector=>{
   if(!nodes.has(selector))nodes.set(selector,{
@@ -205,27 +224,43 @@ test('机库紧凑显示同步成本和已知节省，折叠回购保留零元�
   return result;
  };
  const inventory=installInventory(catalog,()=>{});
+ assert.match(node('#inventory-buybacks').innerHTML,/尚未同步回购记录/);
+ inventory.replaceFromRSI(matchRSISnapshot(snapshot([]),catalog));
+ assert.match(node('#inventory-buybacks').innerHTML,/已同步，回购清单为空/);
  inventory.replaceFromRSI(snapshotWithOther());
  const cards=()=>node('#inventory-fleet').innerHTML;
  assert.match(cards(),/inventory-cost-readonly/);
- assert.match(cards(),/\$0\.00 × 1 · 未记录 × 1/);
+ assert.match(cards(),/\$0\.00 × 1<\/span> · <span class="inventory-cost-part">未记录 × 1/);
  assert.doesNotMatch(cards(),/data-fleet-cost|data-fleet-cost-save/);
  assert.doesNotMatch(node('#wb').innerHTML,/inventory-save-all|备份库存 JSON/);
  assert.match(node('#wb').innerHTML,/导出库存快照/);
  assert.doesNotMatch(cards(),/\$80\.00|待补|待核/);
  assert.deepEqual(inventory.getFleetInput().fleet.map(row=>row.price),[0,null,null,null]);
  assert.equal(inventory.getFleetInput().fleet[2].reference_value,80);
- assert.match(node('#wb').innerHTML,/<details class="inventory-buybacks" id="inventory-buyback-section"><summary>回购记录/);
- assert.match(node('#wb').innerHTML,/不计入已持有库存/);
+ assert.match(node('#wb').innerHTML,/<details class="hangar-bar" id="inventory-buyback-section"><summary>回购记录 <small id="inventory-buyback-count"><\/small><\/summary>/);
+ assert.match(node('#wb').innerHTML,/<section class="hangar-block" id="inventory-upgrade-block">/);
  assert.match(node('#inventory-buybacks').innerHTML,/<td>A<\/td><td>船体<\/td><td>1<\/td><td><\/td><td><\/td>/);
  assert.match(node('#inventory-buybacks').innerHTML,/<td>B<\/td><td>船体<\/td><td>1<\/td><td>\$0\.00 · 页面参考<\/td><td><\/td>/);
  assert.match(node('#inventory-buybacks').innerHTML,/<td>Paint &amp; Paint<\/td><td>商品<\/td><td>1<\/td><td>\$6\.00 · 页面参考<\/td><td><\/td>/);
  assert.match(node('#inventory-buybacks').innerHTML,/<td>Model &lt;Display&gt;<\/td><td>商品<\/td><td>1<\/td><td>\$0\.00 · 页面参考<\/td><td><\/td>/);
  assert.match(node('#inventory-buybacks').innerHTML,/<td>Gear<\/td><td>商品<\/td><td>1<\/td><td title="含税">EUR\s7\.50<\/td><td><\/td>/);
  assert.doesNotMatch(node('#inventory-buybacks').innerHTML,/待核|待补/);
- assert.match(node('#inventory-list').innerHTML,/class="inventory-saving">—<\/td>/);
- assert.match(node('#inventory-summary').innerHTML,/已知升级成本小计 <b><\/b>/);
+ assert.match(node('#inventory-list').innerHTML,/class="inventory-saving" data-label="节省">—<\/td>/);
+ assert.match(node('#inventory-summary').innerHTML,/已付合计 <b><\/b>/);
  assert.equal(node('#inventory-buyback-count').textContent,'5 条');
+ const download={click:t.mock.fn()};
+ let releaseDownload;
+ t.mock.method(document,'createElement',tag=>{assert.equal(tag,'a');return download;},{times:1});
+ t.mock.method(globalThis,'setTimeout',callback=>{releaseDownload=callback;},{times:1});
+ node('#inventory-export').onclick();
+ try{
+  assert.equal(download.click.mock.callCount(),1);
+  assert.equal(download.download,'DSA-库存快照.html');
+  const report=await (await fetch(download.href)).text();
+  assert.match(report,/<title>DSA 库存快照<\/title>/);
+  assert.match(report,/Paint &amp; Paint/);
+  assert.match(report,/EUR\s7\.50/);
+ }finally{releaseDownload();}
  assert.deepEqual(inventory.getFleetInput().buybacks,[]);
  assert.deepEqual(JSON.parse(storage.getItem('dsa-buyback-other')),other);
  node('#inventory-category').onchange({target:{value:'buyback'}});
@@ -240,6 +275,8 @@ test('机库紧凑显示同步成本和已知节省，折叠回购保留零元�
  assert.deepEqual(JSON.parse(storage.getItem('dsa-buyback-other')),other);
  node('#inventory-fleet').onclick({target:{closest:selector=>selector==='[data-base]'?{dataset:{base:'1'}}:null}});
  assert.equal(events.find(event=>event.type==='dsa-select-start').detail.price,60);
+ // 用作起始船 opens the chain planner; the workbench module is loaded on demand (the sync extension ships without it).
+ await new Promise(resolve=>setTimeout(resolve,30));
  assert(events.some(event=>event.type==='[data-tab="planner"]'));
  const reopened=installInventory(catalog,()=>{});
  node('#inventory-search').oninput({target:{value:'Model'}});
@@ -375,7 +412,7 @@ async function withExtensionReceiver(check,origin='http://127.0.0.1:8080',path='
   installRSISync(catalog,{replaceFromRSI:data=>commits.push(data)});
   await new Promise(resolve=>queueMicrotask(resolve));
   const receive=(type,requestId,fields={},overrides={})=>listeners.get('message')?.({
-   source:window,origin,data:{channel:'DSA_RSI_EXTENSION_V2',type,requestId,...fields},...overrides
+   source:window,origin,data:{channel:'DSA_RSI_EXTENSION_V2',type,requestId,supportsToolbarSync:true,...fields},...overrides
   });
   const runNextTimer=()=>{
    const [id,{callback,delay}]=timers.entries().next().value;
@@ -453,6 +490,22 @@ test('旧扩展的连接提示不延长机库应答期限，超时后可重试',
   assert.match(node('#rsi-sync-status').textContent,/连接 RSI 机库超时.*刷新.*原库存已保留/);
   assert.equal(node('#rsi-sync-start').disabled,false);
   receive('RESULT',id,{snapshot:localSnapshot});
+  assert.equal(commits.length,0);
+ });
+});
+
+test('旧扩展握手后提示更新，受支持的扩展应答后才启动',async()=>{
+ await withExtensionReceiver(({node,sent,receive,commits})=>{
+  const hello=sent[0].message.requestId;
+  receive('READY',hello,{version:'2.3.6',supportsToolbarSync:undefined});
+  assert.match(node('#rsi-sync-brief').textContent,/请更新 RSI 同步扩展至 2\.3\.7/);
+  node('#rsi-sync-start').onclick();
+  assert.equal(node('#rsi-sync-box').open,true);
+  assert.deepEqual(sent.map(entry=>entry.message.type),['HELLO']);
+  receive('READY',hello);
+  receive('READY',hello,{supportsToolbarSync:undefined});
+  node('#rsi-sync-start').onclick();
+  assert.equal(sent.at(-1).message.type,'SYNC');
   assert.equal(commits.length,0);
  });
 });

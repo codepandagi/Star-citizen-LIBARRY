@@ -31,7 +31,7 @@
  }
 
  document.addEventListener('click',event=>{
-  if(atPage()&&event.isTrusted&&event.target?.closest?.('#wb .rsi-connect #rsi-sync-start'))clickedUntil=Date.now()+3000;
+  if(atPage()&&event.isTrusted&&event.target?.closest?.('button#rsi-sync-start'))clickedUntil=Date.now()+3000;
  },true);
 
  function fail(requestId,error){
@@ -75,7 +75,7 @@
   if(typeof requestId!=='string'||!/^[a-f0-9]{32}$/.test(requestId))return;
   if(type==='HELLO'){
    void sendRuntime({type:'DSA_HELLO'}).then(result=>{
-    if(result?.version===version&&atPage())send('READY',requestId);
+    if(result?.version===version&&atPage())send('READY',requestId,{supportsToolbarSync:true});
    }).catch(()=>{});
    return;
   }

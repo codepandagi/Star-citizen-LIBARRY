@@ -1,9 +1,17 @@
 import fs from 'node:fs';
 import {readRuntimeUpgradeObservations,runtimeUpgradeVersion} from './ccu-official-runtime.mjs';
 import {applyCatalogShipPrices,applyShipRecordPrice,readShipPriceChanges} from './ship-price-changes.mjs';
+import {applyOfficialPlanningCatalog} from './official-ship-observations.mjs';
 
 const upgradeObservationFile=new URL('./sources/ccu-rsi-observations.json',import.meta.url);
 const upgradeObservationMaxAge=24*60*60*1000;
+// Chinese maker names by English name (盾博尔 for Tumbril); the catalog writes the maker into zh.
+const manufacturerFile=new URL('./sources/i18n/manufacturers.json',import.meta.url);
+let manufacturerNames=null;
+export function manufacturerZh(name){
+ if(manufacturerNames===null){try{manufacturerNames=JSON.parse(fs.readFileSync(manufacturerFile,'utf8')).names||{};}catch{manufacturerNames={};}}
+ return manufacturerNames[String(name??'').trim()]||'';
+}
 const emptyUpgradePlanning={checkedAt:null,coverage:null,rows:[]};
 const noAdditionalUpgradeModels=[];
 let cachedUpgradeObservations;
@@ -60,10 +68,7 @@ export function additionalUpgradeModels(){
   .map(model=>({id:String(model.id),name:model.name.trim(),zh:model.zh||model.name.trim(),msrp:model.msrp,permalink:null,upgradeable:true}));
 }
 
-export function recentUpgradeOffers({checkedAt,coverage,rows}){
- return rows.map(([from,to,type,price,sku,limitedTimeOffer,stock,observedAt])=>({from,to,type,price,sku,limitedTimeOffer,stock,
-  checked_at:observedAt||coverage?.originsCheckedAt?.[from]||checkedAt,availableNow:true}));
-}
+export {recentUpgradeOffers} from './public/ccu-price-draft.js';
 
 export function withDatedUpgradeHistory(original){
  const directory=new URL('./sources/',import.meta.url);
@@ -118,6 +123,13 @@ export function withArchivedInventoryModels(catalog){
  if(catalog.ships.some(ship=>String(ship.id)===emeraldPledgeModel.id))return catalog;
  return {...catalog,ships:[...catalog.ships,{...emeraldPledgeModel}]};
 }
+export function planningShipCatalog(original,prices,additional,official,notes){
+ const catalog=withArchivedInventoryModels(original);
+ const known=new Set(catalog.ships.map(ship=>String(ship.id)));
+ const ships=[...catalog.ships];
+ for(const model of additional)if(!known.has(model.id)){ships.push(model);known.add(model.id);}
+ return applyOfficialPlanningCatalog(applyCatalogShipPrices({...catalog,ships},prices),official,notes);
+}
 export function shipSaleMetadata(x){const curated=x.raw?.curated_data||{},availability=curated.pledge_availability||'',cadence=/^Always available$/i.test(availability)?'permanent':/time.?limited/i.test(availability)?'limited':/quantity.?limited/i.test(availability)?'quantity_limited':/out of production|no longer available|retir/i.test(availability)?'retired':/limited|promotion|exclusive/i.test(availability)?'special':'unknown';const last=x.last_sale_at||x.sale_history?.filter(r=>r.verified&&r.event==='sale_start'&&r.source_url?.startsWith('https://robertsspaceindustries.com/')).sort((a,b)=>b.date.localeCompare(a.date))[0]?.date||null;return {cadence,label:{permanent:'常驻发售',limited:'限时发售',quantity_limited:'限量发售',retired:'已停止发售',special:'特殊获取',unknown:'发售周期待核实'}[cadence],last_sale_at:last,source:curated.page_url||null,checked_at:curated.synced_at||null,purchasable:x.sale_snapshot?.purchasable??null,purchasable_checked_at:x.sale_snapshot?.checked_at||x.sale_snapshot?.date||null,purchasable_source_url:x.sale_snapshot?.source_url||null,last_purchasable_record_at:x.last_purchasable_record_at||null};}
 export function enrichShipSales(db,catalog,prices=readShipPriceChanges()){
  const detail=db.prepare('SELECT payload FROM details WHERE slug=?');
@@ -127,7 +139,7 @@ export function enrichShipSales(db,catalog,prices=readShipPriceChanges()){
  })};
 }
 
-export function officialPairPrices(db,catalog,from,to,prices=readShipPriceChanges(),mapRecord=record=>record){
+export function officialPairPrices(db,catalog,from,to,prices=readShipPriceChanges(),mapRecord=record=>record,allowHistorical=false){
  const a=catalog.ships.find(ship=>ship.id===from),b=catalog.ships.find(ship=>ship.id===to);
  if(!a||!b||a.id===b.id)return null;
  const details=db.prepare('SELECT payload FROM details WHERE slug=?');
@@ -137,7 +149,7 @@ export function officialPairPrices(db,catalog,from,to,prices=readShipPriceChange
  };
  const ad=detail(a),bd=detail(b);
  const [currentA,currentB]=applyCatalogShipPrices({ships:[a,b]},prices).ships;
- if(currentA.msrp>0&&currentB.msrp>0&&currentB.msrp<=currentA.msrp)return null;
+ if(!allowHistorical&&currentA.msrp>0&&currentB.msrp>0&&currentB.msrp<=currentA.msrp)return null;
  const standard=record=>record.raw?.skus?.filter(sku=>sku.source==='upgrade_api'&&sku.title?.trim()==='Standard Edition'&&sku.price>0)||[];
  const history=[];
  const difference=currentA.msrp>0&&currentB.msrp>0?Math.round((currentB.msrp-currentA.msrp)*100)/100:null;
@@ -157,9 +169,9 @@ export function officialPairPrices(db,catalog,from,to,prices=readShipPriceChange
  ].filter(source=>source.url?.startsWith('https://'));
  const checked=[currentA.msrp_checked_at,currentB.msrp_checked_at].filter(Boolean).sort();
  return {...upgradePairObservations(readUpgradeObservations(),from,to),
-  from:{...currentA,sale_metadata:shipSaleMetadata(applyShipRecordPrice(ad,prices))},to:{...currentB,sale_metadata:shipSaleMetadata(applyShipRecordPrice(bd,prices))},
+  from:{...currentA,manufacturer_zh:manufacturerZh(currentA.manufacturer),sale_metadata:shipSaleMetadata(applyShipRecordPrice(ad,prices))},to:{...currentB,manufacturer_zh:manufacturerZh(currentB.manufacturer),sale_metadata:shipSaleMetadata(applyShipRecordPrice(bd,prices))},
   verified_directory_at:checked[0]||null,currency:'USD',standard_difference:difference,
   checked_at:[ad.official_checked_at,bd.official_checked_at].filter(Boolean).sort()[0]||null,
-  basis:'官网船体原价差额；不代表该升级包当前可购买或当期 WB 报价',current_upgrade_sale:'unknown',
+  current_upgrade_sale:'unknown',
   historical:history.sort((x,y)=>x.date.localeCompare(y.date)),sources};
 }

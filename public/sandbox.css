@@ -17,3 +17,13 @@ html[data-theme=light] .sandbox-mode-card{color:#263f5b;background:#f1f6fb;borde
 @media(max-width:600px){.sandbox-heading .sandbox-workspace-tabs{gap:8px}.sandbox-mode-card{min-height:76px;padding:12px 10px;gap:8px}.sandbox-mode-card svg{width:24px;height:24px}.sandbox-mode-card strong{font-size:17px}.sandbox-mode-card small{font-size:11px}.sandbox-mode-indicator{display:none}.sandbox-page .sandbox-cargo-frame{height:calc(100dvh - 190px);min-height:560px}}
 
 #sb-objects .sb-scene-object{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:stretch}#sb-objects .sb-scene-object button{margin:0;min-width:0}#sb-objects .sb-scene-object [data-delete-object]{padding:7px;font-size:12px}
+
+/* Light UI around the dark 3D viewport. */
+html[data-theme=light] #app .sandbox-layout :is(.sandbox-library,.sandbox-inspector,.sandbox-stage-toolbar,.sandbox-help,.sandbox-host-matches){background:var(--panel);color:var(--text)}
+html[data-theme=light] #app #sb-viewport :is(#sb-scene-stats b,#sb-loading,.sandbox-scene-caption){color:#c6e5e8!important}
+html[data-theme=light] #app .sandbox-stage-toolbar #sb-axes[aria-pressed=true]{color:var(--accent)}
+.sandbox-link-note{padding:8px 14px;color:#ffe2a8;background:#342917;font-size:13px;overflow-wrap:anywhere}
+@media(max-width:520px){
+ .sandbox-layout.has-linked-ships .sandbox-stage{order:-1;height:auto}
+ .sandbox-layout.has-linked-ships #sb-viewport{flex:none;min-height:0;height:clamp(290px,calc(100dvh - 400px),460px)}
+}

@@ -1,6 +1,8 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
 import vm from 'node:vm';
 import {RSI_BOOKMARK_VERSION,scanRSIAssets} from './public/rsi-bookmark.js';
 
@@ -23,9 +25,10 @@ const completeSnapshot={schema:1,source:'RSI My Hangar',complete:true,bay:'all',
 
 function mockWorker({tabs=[{...rsi.tab,url:rsi.url}],oldContentScript=false}={}){
  const ephemeral={},sent=[],created=[],activated=[],storedLocal=[];
- let listener,installed,removed,updated,connected;
+ let listener,installed,removed,updated,connected,toolbarClick;
  const chrome={runtime:{id:extensionId,getManifest:()=>({version}),getURL:file=>extensionOrigin+'/'+file,onMessage:{addListener(fn){listener=fn;}},
   onConnect:{addListener(fn){connected=fn;}},onInstalled:{addListener(fn){installed=fn;}}},
+  action:{onClicked:{addListener(fn){toolbarClick=fn;}}},
   storage:{session:{async get(key){return {[key]:structuredClone(ephemeral[key])};},async set(payload){Object.assign(ephemeral,structuredClone(payload));},async remove(key){delete ephemeral[key];}},local:{async remove(key){storedLocal.push(key);}}},
   tabs:{onRemoved:{addListener(fn){removed=fn;}},onUpdated:{addListener(fn){updated=fn;}},async query(){return tabs;},
    async create(opts){created.push(structuredClone(opts));return {id:30};},async update(...args){activated.push(args);},async sendMessage(id,message,target){
@@ -42,15 +45,15 @@ function mockWorker({tabs=[{...rsi.tab,url:rsi.url}],oldContentScript=false}={})
   connected(port);
   return {posted,send:body=>message?.(body),disconnect:()=>port.disconnect(),get closed(){return port.closed;}};
  };
- return {ask:(from,message)=>new Promise(resolve=>listener(message,from,result=>resolve(structuredClone(result)))),attach,installed,removed,updated,ephemeral,sent,created,activated,storedLocal};
+ return {ask:(from,message)=>new Promise(resolve=>listener(message,from,result=>resolve(structuredClone(result)))),toolbarClick,attach,installed,removed,updated,ephemeral,sent,created,activated,storedLocal};
 }
 
 test('扩展权限仅限指定的 DSA CCU 页面和 RSI，扫描器与共享源码一致',()=>{
  const manifest=JSON.parse(read('manifest.json'));
- assert.equal(manifest.version,'2.3.6');
+ assert.equal(manifest.version,'2.5.7');
  assert.equal(manifest.manifest_version,3);
  assert.equal(manifest.incognito,'not_allowed');
- assert.deepEqual(manifest.host_permissions,[rsiOrigin+'/*',dsaOrigin+'/*']);
+ assert.deepEqual(manifest.host_permissions,[rsiOrigin+'/*',dsaOrigin+'/*',officialOrigin+'/*']);
  assert.deepEqual(manifest.permissions,['storage']);
  assert.deepEqual(manifest.content_scripts[0].js,['scanner.js','rsi.js']);
  assert.deepEqual(manifest.content_scripts[0].matches,[rsiOrigin+'/account/pledges*',rsiOrigin+'/en/account/pledges*']);
@@ -125,6 +128,15 @@ test('公网规划器仅能打开扩展内置页，转交安全型号参数且�
   {windowId:3,url:extensionOrigin+'/inventory.html?tab=wb&from=154&to=226'},
   {windowId:3,url:extensionOrigin+'/inventory.html?tab=wb'}
  ]);
+ assert.deepEqual(bridge.sent,[]);
+ assert.deepEqual(bridge.ephemeral,{});
+});
+
+test('工具栏打开独立库存页，扫描仍需在页内点击',async()=>{
+ const bridge=mockWorker();
+ await bridge.toolbarClick({windowId:5,incognito:true});
+ await bridge.toolbarClick({windowId:6,url:'https://example.test/?from=1&to=2'});
+ assert.deepEqual(bridge.created,[{windowId:6,url:extensionOrigin+'/inventory.html?tab=wb'}]);
  assert.deepEqual(bridge.sent,[]);
  assert.deepEqual(bridge.ephemeral,{});
 });
@@ -239,11 +251,14 @@ test('DSA 页面握手不启动扫描，跨源、伪点击与错误 nonce 不能
  vm.runInContext(read('dsa.js'),vm.createContext({URL,window,document,location:new URL(dsa.url),chrome,setTimeout:()=>1,clearTimeout:()=>{}}));
  const channel='DSA_RSI_EXTENSION_V2_REQUEST';
  const pageMessage=(type,override={})=>events.message({origin:dsaOrigin,source:window,data:{channel,type,requestId},...override});
- const click=isTrusted=>events.click({isTrusted,target:{closest:()=>true}});
+ // The actual button can be docked outside #wb, or clicked via a child icon.
+ const click=(isTrusted,onSyncButton=true)=>events.click({isTrusted,target:{closest:selector=>onSyncButton&&selector==='button#rsi-sync-start'?{}:null}});
  pageMessage('HELLO');await new Promise(resolve=>setImmediate(resolve));
  assert.equal(posts.at(-1).message.type,'READY');
+ assert.equal(posts.at(-1).message.supportsToolbarSync,true);
  assert.equal(posts.at(-1).message.channel,'DSA_RSI_EXTENSION_V2');
  click(false);pageMessage('SYNC');
+ click(true,false);pageMessage('SYNC');
  click(true);pageMessage('SYNC',{origin:'https://example.test'});
  pageMessage('SYNC',{data:{channel:'DSA_RSI_EXTENSION_REQUEST',type:'SYNC',requestId}});
  assert.deepEqual(runtime,[{type:'DSA_HELLO'}]);
@@ -343,4 +358,49 @@ test('公网网页只有真实点击能打开内置页，没有扫描及接收�
  assert(posts.every(({message})=>!('snapshot'in message)&&message.version===version));
 });
 
+test('内置页用到的模块，静态 import 只能指向同样打进包里的文件',()=>{
+ // 2026-12-10：机库页静态引用了没打包的 /ccu 工作台，内置页整页打不开；规划器引用的 fleet-canvas.js 同样漏在包外。
+ const build=fs.readFileSync('rsi-bridge/build-package.mjs','utf8');
+ const list=name=>[...build.match(new RegExp('const '+name+'=\\[([^\\]]*)\\]'))[1].matchAll(/'([^']+)'/g)].map(([,file])=>file);
+ const shipped=new Set([...list('publicModules'),...list('bridgeFiles')]);
+ for(const file of list('publicModules')){
+  const source=fs.readFileSync(path.join('public',file),'utf8');
+  for(const [,spec] of source.matchAll(/^import\s+(?:[^'"]*?\sfrom\s+)?['"]([^'"]+)['"]/gm)){
+   assert.ok(shipped.has(spec.replace(/^\.\//,'')),file+' 引用了没有打包的 '+spec);
+  }
+ }
+ for(const file of fs.readdirSync('rsi-bridge').filter(name=>/\.(js|html)$/.test(name))){
+  const source=fs.readFileSync(path.join('rsi-bridge',file),'utf8');
+  for(const [,spec] of source.matchAll(/^import\s+(?:[^'"]*?\sfrom\s+)?['"]\.\/public\/([^'"]+)['"]/gm)){
+   assert.ok(shipped.has(spec),'内置页引用了没有打包的 public/'+spec);
+  }
+ }
+});
+test('提供下载的 ZIP 内含当前桥接代码、扫描器、内置页及其依赖',()=>{
+ execFileSync(process.platform==='win32'?'python':'python3',['-c',`
+from pathlib import Path
+from zipfile import ZipFile
+with ZipFile('public/rsi-bridge.zip') as archive:
+    assert archive.testzip() is None
+    import json
+    ships=json.loads(archive.read('data/catalog.json'))['ships']
+    history={row['id']: row for row in json.loads(archive.read('data/history.json'))}
+    prices=json.loads(archive.read('data/snapshot.json'))
+    assert {row['id'] for row in prices} == set(history) == {ship['id'] for ship in ships}
+    thumbs={ship['thumbnail'].lstrip('/') for ship in ships if ship.get('thumbnail')}
+    assert thumbs and thumbs == {name for name in archive.namelist() if name.startswith('offline-assets/')}
+    for thumb in thumbs:
+        assert archive.read(thumb) == (Path('public') / thumb).read_bytes(), thumb
+    for row in prices:
+        recent=next((r for r in history[row['id']]['rows'] if r['warbond'] is not None), {})
+        assert row['warbond']==recent.get('warbond') and row['date']==recent.get('date')
+    assert b'class="workspace-tabs"' not in archive.read('inventory.html')
+    for path in Path('rsi-bridge').iterdir():
+        if path.suffix in {'.js', '.html', '.css', '.json', '.md'}:
+            assert archive.read(path.name).decode().splitlines() == path.read_text(encoding='utf-8').splitlines(), path.name
+    assert archive.read('ccu-market.css') == Path('public/ccu-market.css').read_bytes()
+    for name in ['public/rsi-sync.js', 'public/inventory-ui.js', 'public/fleet-canvas.js', 'public/ccu-market.js', 'public/ccu-ticket-desk.js', 'public/ccu-chain.js', 'public/ccu-stock-plan.js', 'public/ccu-chain-view.js', 'public/ccu-ship-snapshot.js', 'public/ccu-ship-art.js', 'public/ccu-workbench.js']:
+        assert archive.read(name).decode().splitlines() == Path(name).read_text(encoding='utf-8').splitlines(), name
+`]);
+});
 test('no creator video is attributed to multiple accounts',()=>{const d=JSON.parse(fs.readFileSync('public/creators/videos.json')),seen=new Map();for(const [mid,a]of Object.entries(d.accounts))for(const k of ['latest','popular'])for(const v of a[k]){assert(!seen.has(v.bvid)||seen.get(v.bvid)===mid);seen.set(v.bvid,mid);}});

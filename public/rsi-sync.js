@@ -161,7 +161,7 @@ export function matchRSISnapshot(snapshot,catalog){
    pledgetitle:row.title
   },insurance);
  }
- const result=importInventory(JSON.stringify(input),catalog),issues=[];
+ const result=importInventory(JSON.stringify(input),catalog,{ownedDirections:!isBuyback}),issues=[];
  for(const issue of result.issues){
   const entry=input[issue.row-1],pledge=pledges.get(entry?.id);
   if(isBuyback&&pledge)unclassifiedCards.set(pledge.id,pledge);
@@ -230,39 +230,48 @@ export function installRSISync(catalog,inventory){
  const extension=location.protocol==='chrome-extension:'&&location.pathname==='/inventory.html';
  const supported=hosted||official||extension||origin===LOCAL_DSA_ORIGIN&&ccuPath;
  const action=hosted?t('打开 RSI 库存同步','Open RSI Inventory Sync'):t('识别并同步','Scan and sync');
- host.insertAdjacentHTML('afterbegin',`<section class="panel rsi-connect" data-no-translate>
-  <p class="eyebrow">MY HANGAR / RSI SYNC</p>
-  <h2>${t('同步 RSI 全部资产','Sync RSI Inventory')}</h2>
-  <p>${t('完整读取机库与回购后，自动分类船体、升级包和回购记录。资产保存在当前浏览器。','Sync ships, upgrades, and buyback entries from RSI. Your inventory is saved in this browser.')}</p>
-  ${supported?`<p>${hosted?t('在同一个桌面 Edge 或 Chrome 中安装扩展，点击下方按钮打开库存工作区。同步和库存规划在扩展页完成。','Install the extension in desktop Edge or Chrome, then open Inventory Sync below to scan your hangar and plan upgrades.'):t('在同一个桌面 Edge 或 Chrome 中，登录 RSI 并保持 My Hangar 标签页打开，再点击「识别并同步」。','Sign in to RSI in the same desktop Edge or Chrome profile. Leave My Hangar open, then select Scan and sync.')}</p>
-  <div class="actions"><button type="button" class="button primary" id="rsi-sync-start">${action}</button>
-   <button type="button" class="button" id="rsi-sync-cancel" hidden>${t('取消同步','Cancel sync')}</button>
-   ${extension?`<a class="button" href="https://robertsspaceindustries.com/en/account/pledges" target="_blank" rel="noopener noreferrer">${t('打开 RSI My Hangar','Open RSI My Hangar')}</a>`:`<a class="button" href="/rsi-bridge.zip" download>${t('下载 RSI 同步扩展','Download RSI Sync Extension')}</a>`}</div>
-  ${extension?'':`<details><summary>${t('安装或更新扩展','Install or update the extension')}</summary><p>${t('解压下载的文件。在 <code>edge://extensions</code> 或 <code>chrome://extensions</code> 启用开发人员模式，选择「加载解压缩的扩展」，选中含 <code>manifest.json</code> 的目录。更新时覆盖原扩展目录并点「重新加载」，然后刷新 DSA 和 My Hangar 标签。','Unzip the download. Open <code>edge://extensions</code> or <code>chrome://extensions</code>, enable Developer mode, select Load unpacked, and choose the folder containing <code>manifest.json</code>. To update, replace the existing extension files, select Reload, then refresh both DSA and My Hangar.')}</p></details>`}
-  ${official?`<details><summary>${t('RSI 提示「规划页未确认保存」','RSI says the planner did not confirm the save')}</summary><p>${t('这是旧同步书签的提示。请在同一个浏览器配置中打开','This message comes from the old sync bookmarklet. In the same browser profile, open')} <a href="https://scdsa.wiki/ccu?tab=wb">${t('CCU / WB 查询 → 我的 WB / CCU 报价','CCU / WB Planner → My WB / CCU Quotes')}</a>${t('，保留已登录的 RSI My Hangar 标签，再点击「识别并同步」。显示「库存已保存」后即可切换到「升级规划器」。','. Keep the signed-in My Hangar tab open and select Scan and sync. Once your inventory is saved, you can switch to Upgrade Planner.')}</p></details>`:''}
-  <p id="rsi-sync-status" role="status">${t('正在检测 RSI 同步扩展…','Checking for the RSI Sync extension…')}</p>`:`<p>${t('此访问地址未启用 RSI 同步。','RSI sync is unavailable at this address.')}</p>`}
-  <div id="rsi-sync-preview"></div>
- </section>`);
+ // The sync is one folded bar of the hangar page; its main button sits in the page title next to the export
+ // button (user's reference, 2026-12-10). Where that page is not present the bar carries the button itself.
+ const slot=host.querySelector?.('[data-hangar-sync]'),actionSlot=host.querySelector?.('[data-hangar-sync-action]');
+ const startButton=`<button type="button" class="button primary" id="rsi-sync-start">${action}</button>`;
+ const checking=t('正在检测 RSI 同步扩展…','Checking for the RSI Sync extension…'),unavailable=t('此访问地址未启用 RSI 同步。','RSI sync is unavailable at this address.');
+ const bar=`<details class="hangar-bar hangar-sync" id="rsi-sync-box"><summary><span>${t('同步 RSI 全部资产','Sync RSI Inventory')} / ${t('安装或更新扩展','Install or update the extension')}</span><small class="hangar-brief" id="rsi-sync-brief">${supported?checking:unavailable}</small></summary><div class="hangar-bar-body">
+   ${supported?`<p>${t('完整读取机库与回购后，自动分类船体、升级包和回购记录。资产保存在当前浏览器。','Sync ships, upgrades, and buyback entries from RSI. Your inventory is saved in this browser.')}</p>
+<p>${hosted?t('在同一个桌面 Edge 或 Chrome 中安装扩展，点击下方按钮打开库存工作区。同步和库存规划在扩展页完成。','Install the extension in desktop Edge or Chrome, then open Inventory Sync below to scan your hangar and plan upgrades.'):t('在同一个桌面 Edge 或 Chrome 中，登录 RSI 并保持 My Hangar 标签页打开，再点击「识别并同步」。','Sign in to RSI in the same desktop Edge or Chrome profile. Leave My Hangar open, then select Scan and sync.')}</p>
+   <div class="actions">${actionSlot?'':startButton}
+<button type="button" class="button" id="rsi-sync-cancel" hidden>${t('取消同步','Cancel sync')}</button>
+${extension?`<a class="button" href="https://robertsspaceindustries.com/en/account/pledges" target="_blank" rel="noopener noreferrer">${t('打开 RSI My Hangar','Open RSI My Hangar')}</a>`:`<a class="button" href="/rsi-bridge.zip" download>${t('下载 RSI 同步扩展','Download RSI Sync Extension')}</a>`}</div>}
+${extension?'':`<details><summary>${t('安装或更新扩展','Install or update the extension')}</summary><p>${t('解压下载的文件。在 <code>edge://extensions</code> 或 <code>chrome://extensions</code> 启用开发人员模式，选择「加载解压缩的扩展」，选中含 <code>manifest.json</code> 的目录。更新时覆盖原扩展目录并点「重新加载」，然后刷新 DSA 和 My Hangar 标签。','Unzip the download. Open <code>edge://extensions</code> or <code>chrome://extensions</code>, enable Developer mode, select Load unpacked, and choose the folder containing <code>manifest.json</code>. To update, replace the existing extension files, select Reload, then refresh both DSA and My Hangar.')}</p></details>`}
+${official?`<details><summary>${t('RSI 提示「规划页未确认保存」','RSI says the planner did not confirm the save')}</summary><p>${t('这是旧同步书签的提示。请在同一个浏览器配置中打开','This message comes from the old sync bookmarklet. In the same browser profile, open')} <a href="https://scdsa.wiki/ccu?tab=wb">${t('CCU / WB 查询 → 我的 WB / CCU 报价','CCU / WB Planner → My WB / CCU Quotes')}</a>${t('，保留已登录的 RSI My Hangar 标签，再点击「识别并同步」。显示「库存已保存」后即可切换到「升级规划器」。','. Keep the signed-in My Hangar tab open and select Scan and sync. Once your inventory is saved, you can switch to Upgrade Planner.')}</p></details>`:''}
+   <p id="rsi-sync-status" role="status">${checking}</p>`:`<p>${unavailable}</p>`}
+   <div id="rsi-sync-preview"></div>
+ </div></details>`;
+ if(slot){slot.innerHTML=bar;if(actionSlot)actionSlot.innerHTML=startButton;}else host.insertAdjacentHTML('afterbegin',bar);
+
  if(new URLSearchParams(location.search).get('tab')==='wb')queueMicrotask(()=>document.querySelector('[data-tab="wb"]')?.click());
  if(!supported)return;
  const status=document.querySelector('#rsi-sync-status');
  const preview=document.querySelector('#rsi-sync-preview');
  const start=document.querySelector('#rsi-sync-start');
  const cancel=document.querySelector('#rsi-sync-cancel');
+ // The folded bar shows the first clause of the status on its title; the whole message is inside it.
+ const brief=document.querySelector('#rsi-sync-brief');
+ const show=message=>{status.textContent=message;brief.textContent=String(message||'').split(/。| · /)[0].replace(/\.\s.*$/,'').trim();};
  const helloId=requestId();
  const post=(type,id)=>window.postMessage({channel:EXTENSION_REQUEST,type,requestId:id},origin);
+ const updateRequired=t('请更新 RSI 同步扩展至 2.3.7 或更新版本。下载并覆盖原目录，在扩展管理页点「重新加载」，再刷新本页和 RSI My Hangar。','Update RSI Sync to version 2.3.7 or later. Replace the extension files, reload it in your browser’s extension manager, then refresh this page and My Hangar.');
  const missing=english?(extension
   ?'The extension is not responding. Reload DSA RSI Sync in your browser’s extension manager, then refresh this page.'
-  :`RSI Sync was not detected. Enable the extension${official?' (version 2.3.0 or later)':''} in your browser’s extension manager, then refresh this page.`):extension?'扩展后台未响应。请在扩展管理页重新加载 DSA RSI 只读机库同步，再刷新此页。'
-  :`未检测到 RSI 同步扩展。请在当前浏览器的扩展管理页确认 DSA RSI 只读机库同步已启用且无报错${official?'，版本为 2.3.0 或更新':''}，再刷新此页。`;
- let active=null,ready=false,discoveryTimer;
+  :`RSI Sync was not detected. Enable the extension in your browser’s extension manager, then refresh this page.`):extension?'扩展后台未响应。请在扩展管理页重新加载 DSA RSI 只读机库同步，再刷新此页。'
+  :`未检测到 RSI 同步扩展。请在当前浏览器的扩展管理页确认 DSA RSI 只读机库同步已启用且无报错，再刷新此页。`;
+ let active=null,ready=false,needsUpdate=false,discoveryTimer;
 
  function finish(message){
   clearTimeout(active?.timer);
   active=null;
   start.disabled=false;
   cancel.hidden=true;
-  status.textContent=message;
+  show(message);
  }
 
  function applySnapshot(snapshot){
@@ -291,8 +300,16 @@ export function installRSISync(catalog,inventory){
   if(event.source!==window||event.origin!==origin||event.data?.channel!==EXTENSION_RESPONSE)return;
   const {type,requestId:id,message,snapshot,error}=event.data;
   if(type==='READY'&&id===helloId){
+   if(event.data.supportsToolbarSync!==true){
+    if(!ready){
+     needsUpdate=true;
+     if(!active)show(updateRequired);
+    }
+    return;
+   }
    clearTimeout(discoveryTimer);
-   if(!ready&&!active)status.textContent=hosted?t('已连接 RSI 同步扩展。可打开库存工作区。','RSI Sync is connected. You can open the inventory workspace.'):t('已连接 RSI 同步扩展。请保持已登录的 My Hangar 标签页打开。','RSI Sync is connected. Leave the signed-in My Hangar tab open.');
+   needsUpdate=false;
+   if(!ready&&!active)show(hosted?t('已连接 RSI 同步扩展。可打开库存工作区。','RSI Sync is connected. You can open the inventory workspace.'):t('已连接 RSI 同步扩展。请保持已登录的 My Hangar 标签页打开。','RSI Sync is connected. Leave the signed-in My Hangar tab open.'));
    ready=true;
    return;
   }
@@ -312,7 +329,7 @@ export function installRSISync(catalog,inventory){
      finish(t('同步超时，请重试。原库存已保留。','Sync timed out. Try again. Your inventory was kept.'));
     },15*60*1000);
    }
-   status.textContent=syncMessage(message,'正在读取 RSI 机库和回购…','Reading RSI hangar and buybacks…');
+   show(syncMessage(message,'正在读取 RSI 机库和回购…','Reading RSI hangar and buybacks…'));
   }else if(type==='RESULT'){
    finish(snapshot?applySnapshot(snapshot):syncMessage(error,'RSI 同步失败。原库存已保留。','RSI sync failed. Your inventory was kept.'));
   }
@@ -323,23 +340,29 @@ export function installRSISync(catalog,inventory){
   if(ready)return;
   post('HELLO',helloId);
   if(attempt<4)discoveryTimer=setTimeout(()=>discover(attempt+1),700);
-  else if(!active)status.textContent=missing;
+  else if(!active)show(needsUpdate?updateRequired:missing);
  }
  discover();
 
  start.onclick=event=>{
   if(active||event?.isTrusted===false)return;
   preview.replaceChildren();
+  const box=document.querySelector('#rsi-sync-box');
+  if(box)box.open=true;
+  if(needsUpdate&&!ready){
+   show(updateRequired);
+   return;
+  }
   const id=requestId();
   active={id,timer:setTimeout(()=>{
    if(!hosted)post('CANCEL',id);
    const timeout=hosted?t('打开库存工作区超时，请刷新此页后再试。','Opening the inventory workspace timed out. Refresh this page and try again.')
     :t('连接 RSI 机库超时。请刷新已登录的 RSI My Hangar 标签，再点识别并同步。原库存已保留。','Connection to My Hangar timed out. Refresh the signed-in RSI tab and scan again. Your inventory was kept.');
-   finish(ready?timeout:missing);
+   finish(ready?timeout:needsUpdate?updateRequired:missing);
   },10000)};
   start.disabled=true;
   cancel.hidden=hosted;
-  status.textContent=hosted?t('正在打开库存工作区…','Opening the inventory workspace…'):t('正在连接 RSI 同步扩展…','Connecting to the RSI Sync extension…');
+  show(hosted?t('正在打开库存工作区…','Opening the inventory workspace…'):t('正在连接 RSI 同步扩展…','Connecting to the RSI Sync extension…'));
   if(!ready)post('HELLO',helloId);
   post(hosted?'OPEN':'SYNC',id);
  };
